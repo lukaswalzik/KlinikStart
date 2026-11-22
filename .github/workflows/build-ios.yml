@@ -10,14 +10,12 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
-      - name: Tests und iPhone-Build
-        run: |
-          unzip -q AssistenzarztLernen-v0.1.zip
-          cd AssistenzarztLernen
-          bash Scripts/check-core.sh
-          bash Scripts/build-ipa.sh
+      - name: Swift-Core-Tests ausführen
+        run: bash Scripts/check-core.sh
+      - name: IPA erstellen
+        run: bash Scripts/build-ipa.sh
       - uses: actions/upload-artifact@v7
         with:
-          path: AssistenzarztLernen/build/AssistenzarztLernen.ipa
+          path: build/AssistenzarztLernen.ipa
           archive: false
           if-no-files-found: error

@@ -1,0 +1,120 @@
+import Foundation
+
+struct Level: Codable, Identifiable {
+    let id: String
+    let title: String
+    let weeks: String
+    let lessons: [LessonReference]
+}
+
+struct LessonReference: Codable, Identifiable {
+    let id: String
+    let title: String
+    let minutes: Int?
+}
+
+struct Lesson: Codable {
+    let id: String
+    let objective: String
+    let sections: [Section]
+    let cards: [Flashcard]
+    let questions: [Question]
+    let sources: [Source]
+
+    struct Section: Codable {
+        let title: String
+        let body: String
+    }
+
+    struct Source: Codable {
+        let title: String
+        let url: URL
+    }
+}
+
+struct Flashcard: Codable, Identifiable {
+    let id: String
+    let prompt: String
+    let answer: String
+}
+
+struct Question: Codable, Identifiable {
+    let id: String
+    let prompt: String
+    let options: [String]
+    let correctIndex: Int
+    let explanation: String
+}
+
+struct Curriculum {
+    let levels: [Level]
+    let content: [String: Lesson]
+
+    var lessons: [LessonReference] {
+        levels.flatMap { $0.lessons }
+    }
+
+    init(directory: URL) throws {
+        let decoder = JSONDecoder()
+        let index = directory.appendingPathComponent("curriculum.json")
+        let manifest = try decoder.decode(Manifest.self, from: Data(contentsOf: index))
+        let lessonDirectory = directory.appendingPathComponent("lessons", isDirectory: true)
+        let files = try FileManager.default.contentsOfDirectory(
+            at: lessonDirectory, includingPropertiesForKeys: nil, options: .skipsHiddenFiles
+        )
+        let includedLessons = try files.filter { $0.pathExtension == "json" }.map { file in
+            let lesson = try decoder.decode(Lesson.self, from: Data(contentsOf: file))
+            guard lesson.id == file.deletingPathExtension().lastPathComponent else {
+                throw ContentError.invalidLesson(lesson.id)
+            }
+            return lesson
+        }
+        try self.init(levels: manifest.levels, includedLessons: includedLessons)
+    }
+
+    init(levels: [Level], includedLessons: [Lesson]) throws {
+        let references = levels.flatMap { $0.lessons }
+        let knownIDs = Set(references.map(\.id))
+        guard !references.isEmpty,
+              Set(levels.map(\.id)).count == levels.count,
+              knownIDs.count == references.count else {
+            throw ContentError.invalidManifest
+        }
+        var lessonsByID: [String: Lesson] = [:]
+        var cardIDs = Set<String>()
+
+        for lesson in includedLessons {
+            guard knownIDs.contains(lesson.id),
+                  lessonsByID[lesson.id] == nil,
+                  !lesson.sections.isEmpty,
+                  Set(lesson.questions.map(\.id)).count == lesson.questions.count,
+                  lesson.questions.allSatisfy({ $0.options.count >= 2 && $0.options.indices.contains($0.correctIndex) }) else {
+                throw ContentError.invalidLesson(lesson.id)
+            }
+            for card in lesson.cards {
+                guard cardIDs.insert(card.id).inserted else {
+                    throw ContentError.duplicateCard(card.id)
+                }
+            }
+            lessonsByID[lesson.id] = lesson
+        }
+
+        self.levels = levels
+        content = lessonsByID
+    }
+
+    func level(for lessonID: String) -> Level? {
+        levels.first { $0.lessons.contains { $0.id == lessonID } }
+    }
+
+    private struct Manifest: Decodable {
+        let levels: [Level]
+    }
+}
+
+struct LessonCard: Identifiable {
+    let lessonID: String
+    let card: Flashcard
+
+    var id: String { card.id }
+}

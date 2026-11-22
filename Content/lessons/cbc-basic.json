@@ -8,15 +8,143 @@
     },
     {
       "title": "Hb, Hämatokrit und Erythrozytenzahl",
-      "body": "Beispiel für Erwachsene aus dem Leistungsverzeichnis des Klinikums Ludwigshafen.\n\nHb · Männer 13,5–17,5 g/dl · Frauen 12,0–16,0 g/dl\nHämatokrit · Männer 40–53 % · Frauen 36–48 %\nErythrozyten · Männer 4,2–5,5 Mio./µl · Frauen 3,7–4,9 Mio./µl\n\nHb beschreibt die Hämoglobinkonzentration, der Hämatokrit den Volumenanteil der Erythrozyten. Die Erythrozytenzahl beantwortet, wie viele rote Zellen sich in einem Volumen befinden. 12 g/dl entsprechen 120 g/l.\n\nDas Referenzintervall beschreibt die Werte in der Referenzgruppe des Labors. Die Entscheidungsgrenze beantwortet eine bestimmte klinische Frage. Die WHO definiert bei 15- bis 65-Jährigen eine Anämie bei Hb <12,0 g/dl für nicht schwangere Frauen und <13,0 g/dl für Männer. In der Schwangerschaft und bei Kindern gelten eigene Grenzen."
+      "body": "Beispiel für Erwachsene aus dem Leistungsverzeichnis des Klinikums Ludwigshafen.\n\nHb · Männer 13,5–17,5 g/dl · Frauen 12,0–16,0 g/dl\nHämatokrit · Männer 40–53 % · Frauen 36–48 %\nErythrozyten · Männer 4,2–5,5 Mio./µl · Frauen 3,7–4,9 Mio./µl\n\nHb beschreibt die Hämoglobinkonzentration, der Hämatokrit den Volumenanteil der Erythrozyten. Die Erythrozytenzahl beantwortet, wie viele rote Zellen sich in einem Volumen befinden. 12 g/dl entsprechen 120 g/l.\n\nDas Referenzintervall beschreibt die Werte in der Referenzgruppe des Labors. Die Entscheidungsgrenze beantwortet eine bestimmte klinische Frage. Die WHO definiert bei 15- bis 65-Jährigen eine Anämie bei Hb <12,0 g/dl für nicht schwangere Frauen und <13,0 g/dl für Männer. In der Schwangerschaft und bei Kindern gelten eigene Grenzen.",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Was wird gemessen?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Hb ist die Hämoglobinkonzentration im Vollblut. Der Hämatokrit gibt den Volumenanteil der Erythrozyten an. Die Erythrozytenzahl gibt an, wie viele rote Zellen sich in einem Volumen befinden."
+        },
+        {
+          "kind": "heading",
+          "text": "Referenzwerte für Erwachsene"
+        },
+        {
+          "kind": "table",
+          "table": {
+            "columns": [
+              "Parameter",
+              "Männer",
+              "Frauen"
+            ],
+            "rows": [
+              [
+                "Hb\n(g/dl)",
+                "13,5–17,5",
+                "12,0–16,0"
+              ],
+              [
+                "Hämatokrit\n(%)",
+                "40–53",
+                "36–48"
+              ],
+              [
+                "Erythrozyten\n(Mio./µl)",
+                "4,2–5,5",
+                "3,7–4,9"
+              ]
+            ],
+            "caption": "Beispiel-Labor · Klinikum Ludwigshafen. Beachte das Referenzintervall auf dem jeweiligen Befund."
+          }
+        },
+        {
+          "kind": "note",
+          "title": "Referenzintervall und Anämiegrenze",
+          "text": "Die WHO definiert bei 15- bis 65-Jährigen eine Anämie bei Hb unter 12,0 g/dl für nicht schwangere Frauen und unter 13,0 g/dl für Männer. Schwangerschaft und Kindesalter haben eigene Grenzwerte. 12 g/dl entsprechen 120 g/l."
+        }
+      ]
     },
     {
       "title": "Hb erniedrigt · MCV einordnen",
-      "body": "Das MCV beschreibt die mittlere Zellgröße. MCH gibt die mittlere Hb-Menge pro Erythrozyt an, MCHC die mittlere Hb-Konzentration in den Erythrozyten. Im selben Beispiel-Labor liegen die Intervalle für MCV bei 80–96 fl, für MCH bei 28–33 pg und für MCHC bei 33–36 g/dl.\n\nMikrozytär · Häufige Überlegungen sind Eisenmangel und Thalassämie. Ferritin hilft bei der Prüfung auf Eisenmangel. Bei Entzündung kann es trotz Eisenmangels normal oder erhöht sein. Die Transferrinsättigung kann dann ergänzend helfen.\n\nNormozytär · Denk unter anderem an Entzündung, chronische Niereninsuffizienz oder Blutverlust. Retikulozyten helfen, die Antwort des Knochenmarks einzuordnen.\n\nMakrozytär · Denk unter anderem an Vitamin-B12- oder Folatmangel, Alkohol und medikamentöse Ursachen. MCV und Anamnese bestimmen, welche Ursachen du zuerst prüfst."
+      "body": "Das MCV beschreibt die mittlere Zellgröße. MCH gibt die mittlere Hb-Menge pro Erythrozyt an, MCHC die mittlere Hb-Konzentration in den Erythrozyten. Im selben Beispiel-Labor liegen die Intervalle für MCV bei 80–96 fl, für MCH bei 28–33 pg und für MCHC bei 33–36 g/dl.\n\nMikrozytär · Häufige Überlegungen sind Eisenmangel und Thalassämie. Ferritin hilft bei der Prüfung auf Eisenmangel. Bei Entzündung kann es trotz Eisenmangels normal oder erhöht sein. Die Transferrinsättigung kann dann ergänzend helfen.\n\nNormozytär · Denk unter anderem an Entzündung, chronische Niereninsuffizienz oder Blutverlust. Retikulozyten helfen, die Antwort des Knochenmarks einzuordnen.\n\nMakrozytär · Denk unter anderem an Vitamin-B12- oder Folatmangel, Alkohol und medikamentöse Ursachen. MCV und Anamnese bestimmen, welche Ursachen du zuerst prüfst.",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Erythrozytenindizes"
+        },
+        {
+          "kind": "table",
+          "table": {
+            "columns": [
+              "Index",
+              "Bedeutung",
+              "Intervall"
+            ],
+            "rows": [
+              [
+                "MCV",
+                "Mittlere Zellgröße",
+                "80–96 fl"
+              ],
+              [
+                "MCH",
+                "Hb-Menge je Erythrozyt",
+                "28–33 pg"
+              ],
+              [
+                "MCHC",
+                "Hb-Konzentration in den Erythrozyten",
+                "33–36 g/dl"
+              ]
+            ],
+            "caption": "Beispielintervalle · Klinikum Ludwigshafen"
+          }
+        },
+        {
+          "kind": "heading",
+          "text": "Mikrozytär"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Eisenmangel und Thalassämie sind mögliche Ursachen. Ferritin hilft bei der Abklärung eines Eisenmangels. Bei Entzündung kann es trotz Eisenmangels normal oder erhöht sein. Die Transferrinsättigung kann dann ergänzend helfen."
+        },
+        {
+          "kind": "heading",
+          "text": "Normozytär"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Denk unter anderem an Entzündung, chronische Niereninsuffizienz oder Blutverlust. Retikulozyten helfen, die Antwort des Knochenmarks einzuordnen."
+        },
+        {
+          "kind": "heading",
+          "text": "Makrozytär"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Denk unter anderem an Vitamin-B12- oder Folatmangel, Alkohol und medikamentöse Ursachen. MCV und Anamnese helfen dir, die weitere Abklärung zu priorisieren."
+        }
+      ]
     },
     {
       "title": "Hb erhöht · Volumen und Verlauf",
-      "body": "Bei Flüssigkeitsverlust kann weniger Plasmavolumen zu einem vorübergehend höheren Hb und Hämatokrit führen. Bei wiederholt erhöhten Werten in ausgeglichenem Volumenstatus kommen auch eine sekundäre Erythrozytose, etwa bei chronischer Hypoxie oder unter Testosteron, und eine Polycythaemia vera infrage. Verlauf, Volumenstatus, Sauerstoffversorgung und Medikation helfen bei der ersten Einordnung."
+      "body": "Bei Flüssigkeitsverlust kann weniger Plasmavolumen zu einem vorübergehend höheren Hb und Hämatokrit führen. Bei wiederholt erhöhten Werten in ausgeglichenem Volumenstatus kommen auch eine sekundäre Erythrozytose, etwa bei chronischer Hypoxie oder unter Testosteron, und eine Polycythaemia vera infrage. Verlauf, Volumenstatus, Sauerstoffversorgung und Medikation helfen bei der ersten Einordnung.",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Bei Flüssigkeitsverlust"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Weniger Plasmavolumen kann Hb und Hämatokrit vorübergehend erhöhen."
+        },
+        {
+          "kind": "heading",
+          "text": "Bei wiederholt erhöhten Werten"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Bei ausgeglichenem Volumenstatus kommen eine sekundäre Erythrozytose, etwa bei chronischer Hypoxie oder unter Testosteron, und eine Polycythaemia vera infrage."
+        },
+        {
+          "kind": "note",
+          "title": "Was bei der Einordnung hilft",
+          "text": "Vergleiche den Verlauf. Berücksichtige Volumenstatus, Sauerstoffversorgung und Medikation."
+        }
+      ]
     },
     {
       "title": "Leukozyten · Gesamtzahl und Zelltypen",
@@ -28,7 +156,50 @@
     },
     {
       "title": "Übungsbefund · Auffälligkeit vor Ursache",
-      "body": "Eine 35-jährige Patientin mit seit Monaten verstärkter Menstruation berichtet über Müdigkeit. Hb 9,8 g/dl, MCV 72 fl, Leukozyten 6,4 × 10⁹/l, Thrombozyten 485 × 10⁹/l.\n\nFormuliere zuerst den Befund. Das Hb und das MCV ergeben eine mikrozytäre Anämie. Der Thrombozytenwert liegt über dem Beispielintervall und kann zum reaktiven Bild passen. Die Anamnese macht Eisenmangel plausibel. Der Eisenstatus prüft diese Vermutung."
+      "body": "Eine 35-jährige Patientin mit seit Monaten verstärkter Menstruation berichtet über Müdigkeit. Hb 9,8 g/dl, MCV 72 fl, Leukozyten 6,4 × 10⁹/l, Thrombozyten 485 × 10⁹/l.\n\nFormuliere zuerst den Befund. Das Hb und das MCV ergeben eine mikrozytäre Anämie. Der Thrombozytenwert liegt über dem Beispielintervall und kann zum reaktiven Bild passen. Die Anamnese macht Eisenmangel plausibel. Der Eisenstatus prüft diese Vermutung.",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Eine 35-jährige Patientin mit seit Monaten verstärkter Menstruation berichtet über Müdigkeit."
+        },
+        {
+          "kind": "table",
+          "table": {
+            "columns": [
+              "Parameter",
+              "Messwert"
+            ],
+            "rows": [
+              [
+                "Hb",
+                "9,8 g/dl"
+              ],
+              [
+                "MCV",
+                "72 fl"
+              ],
+              [
+                "Leukozyten",
+                "6,4 × 10⁹/l"
+              ],
+              [
+                "Thrombozyten",
+                "485 × 10⁹/l"
+              ]
+            ],
+            "caption": "Fiktiver Übungsbefund"
+          }
+        },
+        {
+          "kind": "heading",
+          "text": "Wie würdest du den Befund beschreiben?"
+        },
+        {
+          "kind": "disclosure",
+          "title": "Einordnung anzeigen",
+          "text": "Hb und MCV sind erniedrigt. Das ergibt eine mikrozytäre Anämie.\n\nDie Thrombozyten liegen über dem Beispielintervall und können zu einer reaktiven Erhöhung passen.\n\nDie Blutungsanamnese macht Eisenmangel plausibel. Der Eisenstatus prüft diese Vermutung."
+        }
+      ]
     }
   ],
   "cards": [

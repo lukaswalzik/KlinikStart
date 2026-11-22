@@ -77,6 +77,19 @@ require(example.lessonCount == curriculum.content.count, "The distributed pack i
 require(example.curriculum.lessons.map(\.id) == curriculum.lessons.map(\.id),
         "The distributed pack contains the bundled plan in the same order.")
 
+let styledSection = sample.sections.first { $0.blocks?.contains { $0.kind == .table } == true }!
+let legacyJSON = try JSONEncoder().encode(Lesson.Section(title: styledSection.title, body: styledSection.body))
+let legacySection = try JSONDecoder().decode(Lesson.Section.self, from: legacyJSON)
+require(legacySection.blocks == nil, "Older content can be decoded without layout data.")
+require(legacySection.presentation(from: sample.sections)?.count == styledSection.blocks?.count,
+        "An existing import receives the bundled layout for identical text.")
+let customSection = Lesson.Section(title: styledSection.title, body: "Individually updated text")
+require(customSection.presentation(from: sample.sections) == nil,
+        "Individually changed text keeps its own presentation.")
+require(example.curriculum.content[sampleID]?.sections.contains { section in
+    section.blocks?.contains { $0.kind == .disclosure } == true
+} == true, "Formatted practice content survives an import.")
+
 let testLesson = Lesson(
     id: "cbc-differential",
     objective: "Test lesson",

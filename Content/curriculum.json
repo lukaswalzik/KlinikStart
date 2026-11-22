@@ -1,0 +1,159 @@
+{
+  "levels": [
+    {
+      "id": "labor-ekg", "title": "Labor und EKG", "weeks": "1–3",
+      "lessons": [
+        {"id": "cbc-basic", "title": "Kleines Blutbild · Probe, Referenzwerte und Befundmuster", "minutes": 15},
+        {"id": "cbc-differential", "title": "Differentialblutbild · absolute und relative Zellzahlen", "minutes": 12},
+        {"id": "anemia-indices", "title": "Anämie · MCV, Retikulozyten und nächste Diagnostik", "minutes": 15},
+        {"id": "cbc-platelets", "title": "Thrombozyten · auffällige Zahlen und Messartefakte", "minutes": 12},
+        {"id": "cbc-patterns", "title": "Übung · vollständige Blutbilder systematisch bewerten", "minutes": 15},
+        {"id": "sample-preanalytics", "title": "Laborprobe auswählen · EDTA, Citrat, Serum und Plasma", "minutes": 12},
+        {"id": "inflammation-markers", "title": "CRP und Entzündungswerte im Verlauf einordnen", "minutes": 12},
+        {"id": "renal-electrolytes", "title": "Natrium, Kalium und Kreatinin im Basislabor", "minutes": 15},
+        {"id": "liver-coagulation", "title": "Leberwerte · Zellschaden, Cholestase und Synthese", "minutes": 15},
+        {"id": "coagulation-lab", "title": "Gerinnung · Quick, INR, aPTT und typische Störfaktoren", "minutes": 15},
+        {"id": "ecg-basics", "title": "EKG · Ableitungen, Kalibrierung und Leseschema", "minutes": 12},
+        {"id": "ecg-rhythm", "title": "EKG · Frequenz, Regelmäßigkeit und Sinusrhythmus", "minutes": 12},
+        {"id": "ecg-interval-block", "title": "EKG · PQ, QTc und AV-Blockbilder", "minutes": 15},
+        {"id": "ecg-qrs", "title": "EKG · Lagetyp, QRS-Breite und Schenkelblöcke", "minutes": 15},
+        {"id": "ecg-st", "title": "EKG · ST-Strecke und T-Welle am Befund beurteilen", "minutes": 15}
+      ]
+    },
+    {
+      "id": "respiration-first-aid", "title": "Atmung, Sauerstoff und Erste Hilfe", "weeks": "4–5",
+      "lessons": [
+        {"id": "vitals", "title": "Vitalparameter im Zusammenhang lesen"},
+        {"id": "oximetry", "title": "Pulsoxymetrie · Messwert und Fehlerquellen beurteilen"},
+        {"id": "oxygen", "title": "Sauerstoffgabe · Indikation, Zielbereich und Applikationsform"},
+        {"id": "blood-gas", "title": "Blutgasanalyse · Probe, Werte und Lesereihenfolge"},
+        {"id": "acid-base", "title": "Säure-Basen-Störungen und Kompensation"},
+        {"id": "abcde", "title": "Erstbeurteilung mit ABCDE"},
+        {"id": "first-aid", "title": "Erste Hilfe bei Bewusstlosigkeit und Atemwegsverlegung"},
+        {"id": "bls-aed", "title": "Basisreanimation und AED"},
+        {"id": "shock-basics", "title": "Schockformen und Warnzeichen"},
+        {"id": "anaphylaxis", "title": "Anaphylaxie erkennen"}
+      ]
+    },
+    {
+      "id": "pharma-exam", "title": "Pharmakologie und Untersuchung", "weeks": "6–8",
+      "lessons": [
+        {"id": "prescribing", "title": "Verordnen und Medikationsabgleich · Risiken vor der ersten Gabe"},
+        {"id": "renal-dose", "title": "Dosisanpassung bei eingeschränkter Organfunktion"},
+        {"id": "fluids", "title": "Infusionen · Indikation, Flüssigkeitsbilanz und Verlaufskontrolle"},
+        {"id": "analgesics", "title": "Analgetika und Opioide"},
+        {"id": "anticoagulants", "title": "Antikoagulanzien und Thrombozytenhemmer"},
+        {"id": "antibiotics", "title": "Antibiotikaklassen und Resistenzgrundlagen"},
+        {"id": "cardiac-drugs", "title": "Diuretika und kardiovaskuläre Medikamente"},
+        {"id": "pulmonary-drugs", "title": "Inhalativa und Glukokortikoide"},
+        {"id": "diabetes-drugs", "title": "Insuline und andere Antidiabetika"},
+        {"id": "diagnostics-basics", "title": "Basisdiagnostik auswählen · Urinstatus und Bildgebung"},
+        {"id": "exam-history", "title": "Anamnese strukturieren und den Befund zusammenfassen"},
+        {"id": "exam-heart-lung", "title": "Herz und Lunge untersuchen"},
+        {"id": "exam-abdomen", "title": "Abdomen und Leisten untersuchen"},
+        {"id": "exam-neuro", "title": "Neurologische Kurzuntersuchung"},
+        {"id": "exam-limb", "title": "Extremitäten, Pulse und Ödeme beurteilen"}
+      ]
+    },
+    {
+      "id": "heart-lung-infection", "title": "Herz, Lunge und Infektionen", "weeks": "9–11",
+      "lessons": [
+        {"id": "hypertension", "title": "Arterielle Hypertonie"},
+        {"id": "heart-failure", "title": "Herzinsuffizienz und Dekompensation"},
+        {"id": "af", "title": "Vorhofflimmern und Vorhofflattern"},
+        {"id": "tachy-brady", "title": "Häufige Tachykardien und Bradykardien"},
+        {"id": "syncope", "title": "Synkope und Präsynkope"},
+        {"id": "acs", "title": "Akuter Brustschmerz · Koronarsyndrom und wichtige Differenzialdiagnosen"},
+        {"id": "asthma", "title": "Asthma und Asthmaanfall"},
+        {"id": "copd", "title": "COPD und Exazerbation"},
+        {"id": "pulmonary-embolism", "title": "Lungenembolie"},
+        {"id": "pleural", "title": "Pneumothorax und Pleuraerguss"},
+        {"id": "pneumonia", "title": "Pneumonie"},
+        {"id": "fever", "title": "Fieber und Infektfokus"},
+        {"id": "sepsis", "title": "Sepsis und septischer Schock"},
+        {"id": "uti", "title": "Harnwegsinfekt und Pyelonephritis"},
+        {"id": "microbiology", "title": "Blutkulturen, Proben und Befunde"}
+      ]
+    },
+    {
+      "id": "internal-medicine", "title": "Weitere Innere Medizin", "weeks": "12–14",
+      "lessons": [
+        {"id": "diabetes", "title": "Diabetes im klinischen Alltag"},
+        {"id": "hypoglycemia", "title": "Hypoglykämie"},
+        {"id": "diabetes-emergencies", "title": "Ketoazidose und hyperosmolarer Zustand"},
+        {"id": "thyroid", "title": "Schilddrüsenfunktionsstörungen"},
+        {"id": "calcium", "title": "Kalzium und Magnesium"},
+        {"id": "aki-ckd", "title": "Akute und chronische Nierenfunktionsstörung"},
+        {"id": "sodium", "title": "Natriumstörungen"},
+        {"id": "potassium", "title": "Kaliumstörungen"},
+        {"id": "anemia-workup", "title": "Häufige Anämieursachen und Basisabklärung"},
+        {"id": "platelets-coag", "title": "Thrombozytopenie, Gerinnung und Blutungsneigung"},
+        {"id": "gi-bleed", "title": "Gastrointestinale Blutung"},
+        {"id": "transfusion", "title": "Transfusionsgrundlagen"},
+        {"id": "diarrhea", "title": "Diarrhö und gastrointestinale Infekte"},
+        {"id": "liver", "title": "Leberzirrhose, Aszites und Ikterus"},
+        {"id": "pancreas-biliary", "title": "Pankreatitis und Gallenwegserkrankungen"}
+      ]
+    },
+    {
+      "id": "surgery-trauma", "title": "Chirurgie, Trauma und Gefäße", "weeks": "15–16",
+      "lessons": [
+        {"id": "acute-abdomen", "title": "Akutes Abdomen und Ileus"},
+        {"id": "appendicitis-diverticulitis", "title": "Appendizitis und Divertikulitis"},
+        {"id": "hernia", "title": "Hernien und Inkarzeration"},
+        {"id": "wounds", "title": "Wunden, Wundheilung und Wundinfekt"},
+        {"id": "postoperative", "title": "Postoperative Komplikationen"},
+        {"id": "trauma-basics", "title": "Trauma-Erstbeurteilung und Blutung"},
+        {"id": "fractures", "title": "Frakturen, Luxationen und Kompartmentsyndrom"},
+        {"id": "head-trauma", "title": "Schädel-Hirn-Trauma und Wirbelsäulenverletzung"},
+        {"id": "dvt", "title": "Tiefe Venenthrombose"},
+        {"id": "ischemia", "title": "PAVK, akute Ischämie und Aortennotfälle"}
+      ]
+    },
+    {
+      "id": "pediatrics", "title": "Pädiatrie", "weeks": "17–18",
+      "lessons": [
+        {"id": "pediatric-vitals", "title": "Altersabhängige Vitalwerte und klinischer Eindruck"},
+        {"id": "pediatric-fever", "title": "Fieber bei Säuglingen und Kindern · Alter und Allgemeinzustand"},
+        {"id": "pediatric-respiratory", "title": "Bronchiolitis, Pseudokrupp und kindliches Asthma"},
+        {"id": "pediatric-ent", "title": "Otitis und weitere häufige Atemwegsinfekte"},
+        {"id": "pediatric-rash", "title": "Häufige Exantheme und Warnzeichen"},
+        {"id": "pediatric-dehydration", "title": "Gastroenteritis und Dehydratation"},
+        {"id": "pediatric-neuro", "title": "Fieberkrampf und andere Krampfanfälle"},
+        {"id": "pediatric-abdomen", "title": "Bauchschmerz und chirurgische Ursachen"},
+        {"id": "pediatric-resuscitation", "title": "Pädiatrische Notfälle und Basisreanimation"},
+        {"id": "pediatric-medication", "title": "Gewichtsbezogene Verordnungen und Dosierfehler"}
+      ]
+    },
+    {
+      "id": "other-specialties", "title": "Neurologie und weitere Fächer", "weeks": "19–20",
+      "lessons": [
+        {"id": "stroke", "title": "Schlaganfall und TIA"},
+        {"id": "adult-seizures", "title": "Krampfanfall und Status epilepticus"},
+        {"id": "headache", "title": "Kopfschmerz und neurologische Warnzeichen"},
+        {"id": "geriatrics", "title": "Delir, Sturz und Polypharmazie"},
+        {"id": "psychiatry", "title": "Psychiatrische Akutsituationen"},
+        {"id": "urology", "title": "Harnverhalt, Nierenkolik und akutes Skrotum"},
+        {"id": "gynecology", "title": "Gynäkologische und geburtshilfliche Warnzeichen"},
+        {"id": "dermatology", "title": "Häufige Hautbefunde und dringliche Verläufe"},
+        {"id": "ent-eye", "title": "Häufige HNO- und Augenbeschwerden"},
+        {"id": "oncology-palliative", "title": "Onkologische Warnzeichen und palliative Grundlagen"}
+      ]
+    },
+    {
+      "id": "mixed-cases", "title": "Gemischte Fälle", "weeks": "21–22",
+      "lessons": [
+        {"id": "case-chest-pain", "title": "Fall · Brustschmerz mit unklarem EKG"},
+        {"id": "case-dyspnea", "title": "Fall · Akute Dyspnoe nach einer Operation"},
+        {"id": "case-shock", "title": "Fall · Fieber, unklarer Fokus und fallender Blutdruck"},
+        {"id": "case-electrolytes", "title": "Fall · Nierenfunktionsabfall, Elektrolytstörung und auffälliges EKG"},
+        {"id": "case-metabolic", "title": "Fall · Bewusstseinsstörung und Stoffwechselentgleisung"},
+        {"id": "case-bleeding", "title": "Fall · Blutung unter Antikoagulation"},
+        {"id": "case-abdomen", "title": "Fall · Akuter Bauchschmerz"},
+        {"id": "case-child", "title": "Fall · Fieber und Atemnot beim Kind"},
+        {"id": "case-neuro", "title": "Fall · Neue neurologische Ausfälle"},
+        {"id": "case-duty", "title": "Fall · Sturz und mehrere parallele Anrufe im Dienst"}
+      ]
+    }
+  ]
+}

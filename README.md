@@ -1,1 +1,32 @@
-# assistenzarzt-lernen
+# Assistenzarzt Lernen
+
+Native SwiftUI-App für das iPhone ab iOS 16.0. Der Lernpfad umfasst 110 geplante Einheiten in 22 Wochen. Zwei weitere Wochen sind als Puffer vorgesehen. „Kleines Blutbild“ ist als klinische Befundübung ausgearbeitet. Die weiteren Einheiten sind geplant. Der [Lernplan](Lernplan-Assistenzarzt.md) beschreibt die Wochenziele und den gemeinsamen Aufbau der Lektionen.
+
+## App ausprobieren
+
+`AssistenzarztLernen.xcodeproj` in Xcode öffnen, das Scheme `AssistenzarztLernen` und einen iPhone-Simulator wählen. Für einen Build als IPA auf einem Mac mit Xcode aus dem Projektordner starten:
+
+```bash
+bash Scripts/check-core.sh
+bash Scripts/build-ipa.sh
+```
+
+Die unsignierte IPA für die persönliche Installation liegt unter `build/AssistenzarztLernen.ipa`. Der Build prüft das Mindestbetriebssystem, die Architektur und die mitgelieferten Lerninhalte. Im Wurzelverzeichnis eines GitHub-Repositories kann der Workflow **iPhone-App bauen** manuell gestartet werden. Er veröffentlicht die IPA als Build-Artefakt des Workflows.
+
+Auf dem iPhone zuerst die Lektion öffnen und abschließen. Die Karten erscheinen danach in der Lektion und unter „Karten“. Nach dem Bewerten einer Karte die App neu öffnen und prüfen, ob der Abschluss und der Wiederholungstermin erhalten bleiben. „Im Chat vertiefen“ kopiert die bearbeiteten Fragen und öffnet bei hinterlegter Adresse den Projektchat. Den Link kannst du unter „Heute“ über das Zahnrad eintragen.
+
+Die Wiederholungen verwenden feste Regeln. „Nochmal“ plant die Karte nach zehn Minuten ein. „Schwer“ behält das bisherige Intervall bei, mindestens einen Tag. „Gewusst“ startet bei drei Tagen und verdoppelt anschließend das Intervall bis maximal 90 Tage. Lektionen, Karten und Lernstand sind offline verfügbar.
+
+## Inhalte am iPhone importieren
+
+Öffne **Heute → Zahnrad → Inhalte importieren** und wähle eine JSON-Datei aus „Dateien“. `Lerninhalte-Assistenzarzt.json` enthält den mitgelieferten Plan und die aktuelle Lektion zum kleinen Blutbild. Der Lernplan aus `Lernplan-Assistenzarzt.md` ist zum Lesen gedacht und in der JSON-Datei als strukturierte Daten enthalten.
+
+Der Import aktualisiert die enthaltenen Lektionen anhand ihrer IDs. Er speichert die Inhalte lokal, sodass du anschließend offline lernen kannst. App-Version 0.2.0 enthält bereits den aktualisierten Lernplan und das kleine Blutbild.
+
+## Lerninhalte vorbereiten
+
+`Content/curriculum.json` enthält die Reihenfolge und die dauerhaften IDs. Eine Lektion wird verfügbar, sobald ihre geprüfte JSON-Datei unter `Content/lessons/` liegt. Die Datei trägt den Namen der Lektion-ID. Karten-IDs bleiben bei Textkorrekturen stabil, damit vorhandene Wiederholungstermine erhalten bleiben.
+
+Für die Wiederholung unterstützen `cards` kurze Frage-Antwort-Paare. Bei `questions` beginnt `correctIndex` bei null. Die Quellen stehen als Titel und URL in `sources`. Der Core-Check prüft beim Build unter anderem doppelte IDs, die Zuordnung der Dateien zum Lernplan und gültige Antwortindizes.
+
+Eine Importdatei enthält `formatVersion: 1` und das Array `lessons` mit den vollständigen JSON-Objekten der hinzugefügten oder geänderten Lektionen. Wenn sich der Lernplan ändert, enthält sie zusätzlich `levels` aus `Content/curriculum.json`. Ein reines Plan-Update verwendet ein leeres `lessons`-Array.

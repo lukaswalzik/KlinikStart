@@ -25,12 +25,10 @@ struct LessonView: View {
             VStack(alignment: .leading, spacing: 18) {
                 introduction
                 ForEach(lesson.sections.indices, id: \.self) { index in
-                    let section = lesson.sections[index]
-                    VStack(alignment: .leading, spacing: 8) {
-                        Text(section.title).font(.headline)
-                        Text(section.body).lineSpacing(3)
-                    }
-                    .studyPanel()
+                    LessonSectionView(
+                        section: lesson.sections[index],
+                        bundledSections: model.bundledContent[lesson.id]?.sections ?? []
+                    )
                 }
                 completion
                 if !lesson.questions.isEmpty {

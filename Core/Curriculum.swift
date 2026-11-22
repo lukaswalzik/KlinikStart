@@ -24,6 +24,64 @@ struct Lesson: Codable {
     struct Section: Codable {
         let title: String
         let body: String
+        let blocks: [Block]?
+
+        init(title: String, body: String, blocks: [Block]? = nil) {
+            self.title = title
+            self.body = body
+            self.blocks = blocks
+        }
+
+        func presentation(from bundledSections: [Section]) -> [Block]? {
+            blocks ?? bundledSections.first { $0.title == title && $0.body == body }?.blocks
+        }
+    }
+
+    struct Block: Codable {
+        enum Kind: String, Codable {
+            case paragraph, heading, table, note, disclosure, image
+        }
+
+        let kind: Kind
+        let title: String?
+        let text: String?
+        let table: Table?
+        let image: Illustration?
+
+        var isValid: Bool {
+            switch kind {
+            case .paragraph, .heading:
+                return !(text ?? "").isEmpty
+            case .note, .disclosure:
+                return !(title ?? "").isEmpty && !(text ?? "").isEmpty
+            case .table:
+                return table?.isValid == true
+            case .image:
+                return image?.isValid == true
+            }
+        }
+    }
+
+    struct Table: Codable {
+        let columns: [String]
+        let rows: [[String]]
+        let caption: String?
+
+        var isValid: Bool {
+            columns.count >= 2 && !rows.isEmpty
+                && columns.allSatisfy { !$0.isEmpty }
+                && rows.allSatisfy { $0.count == columns.count }
+        }
+    }
+
+    struct Illustration: Codable {
+        let data: Data
+        let alt: String
+        let caption: String?
+
+        var isValid: Bool {
+            !data.isEmpty && !alt.isEmpty
+        }
     }
 
     struct Source: Codable {
@@ -87,6 +145,10 @@ struct Curriculum {
             guard knownIDs.contains(lesson.id),
                   lessonsByID[lesson.id] == nil,
                   !lesson.sections.isEmpty,
+                  lesson.sections.allSatisfy({ section in
+                      guard let blocks = section.blocks else { return true }
+                      return !blocks.isEmpty && blocks.allSatisfy { $0.isValid }
+                  }),
                   Set(lesson.questions.map(\.id)).count == lesson.questions.count,
                   lesson.questions.allSatisfy({ $0.options.count >= 2 && $0.options.indices.contains($0.correctIndex) }) else {
                 throw ContentError.invalidLesson(lesson.id)

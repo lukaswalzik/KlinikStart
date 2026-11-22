@@ -30,6 +30,7 @@ final class StudyModel: ObservableObject {
     @Published var showsSaveError = false
     private let storage: ProgressStorage
     private let contentStorage: ContentPackStorage?
+    private(set) var bundledContent: [String: Lesson] = [:]
 
     init() {
         let initialStorage = ProgressStorage(defaults: .standard)
@@ -45,6 +46,7 @@ final class StudyModel: ObservableObject {
             }
             let loadedCurriculum = try Curriculum(directory: directory)
             let savedProgress = try initialStorage.load()
+            bundledContent = loadedCurriculum.content
             do {
                 curriculum = try initialContentStorage?.load() ?? loadedCurriculum
             } catch {

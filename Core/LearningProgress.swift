@@ -9,7 +9,7 @@ struct LearningProgress: Codable {
     }
 
     func nextLesson(in curriculum: Curriculum) -> LessonReference? {
-        curriculum.lessons.first { !completedLessonIDs.contains($0.id) }
+        curriculum.lessons.first { !completedLessonIDs.contains($0.id) && curriculum.content[$0.id] != nil }
     }
 
     func unlockedCards(in curriculum: Curriculum) -> [LessonCard] {
@@ -47,7 +47,7 @@ enum ReviewRating: CaseIterable, Hashable {
     var title: String {
         switch self {
         case .again: return "Nochmal"
-        case .hard: return "Schwer"
+        case .hard: return "Unsicher"
         case .good: return "Gewusst"
         }
     }

@@ -38,4 +38,4 @@ Der Kernplan umfasst 22 Wochen mit je fünf kurzen Einheiten. Zwei weitere Woche
 | 22 · Priorisieren und übergeben | Blutung, akutes Abdomen, Kinder- und Neurofälle sowie parallele Anrufe im Dienst durchspielen. Dringlichkeit, erste Entscheidung und Übergabe als zusammenhängende Aufgabe üben. |
 | 23–24 · Puffer | Ausstehende Einheiten nachholen, schwache Karten wiederholen und schwierige Fälle erneut lösen. |
 
-Die Reihenfolge der 110 Einheiten steht in der App. „Kleines Blutbild“ enthält die ausgearbeitete Lektion nach diesem Aufbau. Die übrigen Einheiten sind mit ihrer Position im Lernpfad geplant.
+Der Lernpfad umfasst 110 geplante Einheiten sowie zwei kurze Einstiege zu Erythrozyten und Paracetamol. Das Startpaket enthält diese beiden Lektionen und die Einheit zum kleinen Blutbild mit Übungsfall. Weitere Einheiten lassen sich als JSON-Inhaltspaket ergänzen.

@@ -18,9 +18,19 @@ struct TodayView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 24) {
                 progressPanel
-                lessonPanel
                 TimelineView(.periodic(from: .now, by: 60)) { context in
                     upcomingReviews(at: context.date)
+                }
+                let drugs = curriculum.lessons.filter { curriculum.content[$0.id]?.topic == "pharmacology" }
+                if !drugs.isEmpty {
+                    NavigationLink {
+                        List(drugs) { ref in
+                            NavigationLink(ref.title, value: ref.id)
+                        }
+                        .navigationTitle("Pharmakologie")
+                    } label: {
+                        Label("Pharmakologie", systemImage: "pills").studyPanel()
+                    }
                 }
             }
             .padding(20)
@@ -41,57 +51,35 @@ struct TodayView: View {
 
     private var progressPanel: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Text("Dein Lernfortschritt")
-                .font(.subheadline.weight(.semibold))
-                .foregroundStyle(StudyColor.heroSecondary)
-            Text(percentage, format: .percent.precision(.fractionLength(0...1)))
-                .font(.system(.largeTitle, design: .rounded).bold())
-                .foregroundStyle(.white)
-            ProgressView(value: Double(completed), total: Double(curriculum.lessons.count))
+            if let next = model.progress.nextLesson(in: curriculum) {
+                Text(curriculum.level(for: next.id)?.title ?? "Lernpfad")
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(StudyColor.heroSecondary)
+                Text(next.title)
+                    .font(.largeTitle.bold())
+                    .foregroundStyle(.white)
+                if let minutes = next.minutes {
+                    Label("ca. \(minutes) Min.", systemImage: "clock")
+                        .foregroundStyle(StudyColor.heroSecondary)
+                }
+                NavigationLink("Lektion öffnen", value: next.id)
+                    .buttonStyle(.borderedProminent)
+                    .tint(.white)
+                    .foregroundStyle(StudyColor.hero)
+            } else {
+                Text("Alle verfügbaren Lektionen abgeschlossen")
+                    .font(.title2.bold()).foregroundStyle(.white)
+                Button("Zum Lernpfad", action: showPath)
+                    .foregroundStyle(.white)
+            }
+            ProgressView(value: percentage)
                 .tint(StudyColor.heroSecondary)
-                .accessibilityLabel("Fortschritt im Gesamtplan")
-            Text("\(completed) von \(curriculum.lessons.count) Einheiten abgeschlossen")
-                .font(.footnote)
-                .foregroundStyle(StudyColor.heroSecondary)
+            Text("\(completed) von \(curriculum.lessons.count) Einheiten im Gesamtplan")
+                .font(.footnote).foregroundStyle(StudyColor.heroSecondary)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(22)
         .background(StudyColor.hero, in: RoundedRectangle(cornerRadius: 22))
-    }
-
-    @ViewBuilder
-    private var lessonPanel: some View {
-        if let next = model.progress.nextLesson(in: curriculum) {
-            VStack(alignment: .leading, spacing: 10) {
-                Text("Als Nächstes")
-                    .font(.subheadline.weight(.semibold))
-                    .foregroundStyle(StudyColor.accent)
-                Text(next.title)
-                    .font(.title2.bold())
-                    .foregroundStyle(.primary)
-                if let lesson = curriculum.content[next.id] {
-                    Text(lesson.objective)
-                        .font(.subheadline)
-                        .foregroundStyle(.secondary)
-                    NavigationLink(value: next.id) {
-                        Label("Lektion öffnen", systemImage: "book")
-                    }
-                    .buttonStyle(.borderedProminent)
-                    .padding(.top, 4)
-                } else {
-                    Text("Diese Einheit ist im Lernplan vorgesehen. Der Inhalt ist in dieser Version noch offen.")
-                        .font(.subheadline)
-                        .foregroundStyle(.secondary)
-                    Button("Lernpfad ansehen", action: showPath)
-                        .buttonStyle(.bordered)
-                }
-            }
-            .studyPanel()
-        } else {
-            Label("Lernpfad abgeschlossen", systemImage: "checkmark.circle.fill")
-                .font(.headline)
-                .studyPanel()
-        }
     }
 
     private func upcomingReviews(at date: Date) -> some View {
@@ -220,5 +208,79 @@ struct PathView: View {
         .padding(.vertical, 5)
         .contentShape(Rectangle())
         .accessibilityElement(children: .combine)
+    }
+}
+
+struct CasesView: View {
+    let curriculum: Curriculum
+
+    private var available: [LessonReference] {
+        curriculum.lessons.filter { curriculum.content[$0.id]?.clinicalCase != nil }
+    }
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 14) {
+                if available.isEmpty {
+                    Text("Importiere ein Inhaltspaket mit einem Übungsfall.").studyPanel()
+                }
+                ForEach(available) { reference in
+                    if let clinicalCase = curriculum.content[reference.id]?.clinicalCase {
+                        NavigationLink {
+                            ClinicalCaseView(item: clinicalCase)
+                        } label: {
+                            VStack(alignment: .leading, spacing: 8) {
+                                Label(reference.title, systemImage: "book").font(.caption)
+                                Text(clinicalCase.title).font(.title2.bold()).foregroundStyle(.primary)
+                            }
+                            .studyPanel()
+                        }
+                    }
+                }
+            }
+            .padding(20)
+        }
+        .background(StudyColor.background)
+        .navigationTitle("Fälle")
+    }
+}
+
+private struct ClinicalCaseView: View {
+    let item: Lesson.ClinicalCase
+    @State private var selection: Int?
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 16) {
+                Text(item.title).font(.largeTitle.bold())
+                Text(item.opening).studyPanel()
+                ForEach(item.findings.indices, id: \.self) { index in
+                    let finding = item.findings[index]
+                    DisclosureGroup(finding.title) {
+                        Text(finding.text).padding(.top, 8)
+                    }
+                    .studyPanel()
+                }
+                Text(item.decision.prompt).font(.headline)
+                ForEach(item.decision.options.indices, id: \.self) { index in
+                    Button(item.decision.options[index]) { selection = index }
+                        .buttonStyle(.bordered)
+                        .disabled(selection != nil)
+                }
+                if let selection {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text(selection == item.decision.correctIndex ? "Richtig" : "Die passende Antwort")
+                            .font(.headline)
+                        Text(item.decision.options[item.decision.correctIndex]).bold()
+                        Text(item.decision.explanation)
+                    }
+                    .studyPanel()
+                }
+            }
+            .padding(20)
+        }
+        .background(StudyColor.background)
+        .navigationTitle("Übungsfall")
+        .navigationBarTitleDisplayMode(.inline)
     }
 }

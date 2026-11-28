@@ -91,12 +91,32 @@
         {
           "type": "table",
           "title": "Die 4 prognostischen Säulen der HFrEF („Fantastic Four“)",
-          "columns": ["Wirkstoffklasse", "Beispiele (Klinik-Start)", "Wichtige Kontrollen / Fallen"],
+          "columns": [
+            "Wirkstoffklasse",
+            "Beispiele (Klinik-Start)",
+            "Wichtige Kontrollen / Fallen"
+          ],
           "rows": [
-            ["ARNI / ACE-Hemmer", "Sacubitril/Valsartan 24/26 mg 1-0-1 oder Ramipril 2,5 mg 1-0-1", "36 h Washout nach ACE-I vor ARNI! Krea, K⁺, RR prüfen."],
-            ["Betablocker", "Bisoprolol 1,25 mg oder Metoprololsuccinat 23,75 mg 1-0-0", "Erst bei klinischer Rekompensation eindosieren; laufenden BB nur bei Schock/Bradykardie pausieren."],
-            ["MRA", "Spironolacton 25 mg oder Eplerenon 25 mg 1-0-0", "Kalium > 5,0 mmol/l oder eGFR < 30 ml/min beachten."],
-            ["SGLT2-Inhibitor", "Dapagliflozin 10 mg oder Empagliflozin 10 mg 1-0-0", "Auch ohne Diabetes & bei HFmrEF/HFpEF wirksam! Bei Sepsis/OP/Ketoazidose pausieren."]
+            [
+              "ARNI / ACE-Hemmer",
+              "Sacubitril/Valsartan 24/26 mg 1-0-1 oder Ramipril 2,5 mg 1-0-1",
+              "36 h Washout nach ACE-I vor ARNI! Krea, K⁺, RR prüfen."
+            ],
+            [
+              "Betablocker",
+              "Bisoprolol 1,25 mg oder Metoprololsuccinat 23,75 mg 1-0-0",
+              "Erst bei klinischer Rekompensation eindosieren; laufenden BB nur bei Schock/Bradykardie pausieren."
+            ],
+            [
+              "MRA",
+              "Spironolacton 25 mg oder Eplerenon 25 mg 1-0-0",
+              "Kalium > 5,0 mmol/l oder eGFR < 30 ml/min beachten."
+            ],
+            [
+              "SGLT2-Inhibitor",
+              "Dapagliflozin 10 mg oder Empagliflozin 10 mg 1-0-0",
+              "Auch ohne Diabetes & bei HFmrEF/HFpEF wirksam! Bei Sepsis/OP/Ketoazidose pausieren."
+            ]
           ]
         },
         {
@@ -117,13 +137,37 @@
         {
           "type": "table",
           "title": "Konkrete Blutdrucksenkung in der Klinik",
-          "columns": ["Situation", "Zielsenkung", "Mittel der Wahl (deutsche Klinik)"],
+          "columns": [
+            "Situation",
+            "Zielsenkung",
+            "Mittel der Wahl (deutsche Klinik)"
+          ],
           "rows": [
-            ["Hypertensive Entgleisung (asymptomatisch)", "Ruhig liegen (15–30 min), dann p.o. über 24–48 h senken", "Amlodipin 5–10 mg p.o., Captopril 12,5–25 mg p.o. oder Urapidil 30 mg p.o.; ggf. Hausmedikation anpassen"],
-            ["Hypertensiver Notfall (allgemein)", "Max. −20 bis −25 % des MAP in der 1. Stunde", "Urapidil 12,5–25 mg langsam i.v., dann ggf. Perfusor 5–40 mg/h"],
-            ["Lungenödem / ACS + Hypertonie", "Sofort RRsys < 140 mmHg anstreben", "Nitroglycerin 0,4–0,8 mg s.l. + Perfusor 1–5 mg/h + Furosemid i.v."],
-            ["Akute Aortendissektion", "Sofort RRsys < 120 mmHg UND HF < 60/min", "Erst Betablocker i.v. (Metoprolol 2,5–5 mg i.v. oder Esmolol), dann Urapidil"],
-            ["Ischämischer Schlaganfall", "Toleranz bis 220/120 mmHg (vor Lyse < 185/110 mmHg!)", "Urapidil 12,5 mg i.v. fraktioniert (nur bei Lyse oder > 220/120 mmHg)"]
+            [
+              "Hypertensive Entgleisung (asymptomatisch)",
+              "Ruhig liegen (15–30 min), dann p.o. über 24–48 h senken",
+              "Amlodipin 5–10 mg p.o., Captopril 12,5–25 mg p.o. oder Urapidil 30 mg p.o.; ggf. Hausmedikation anpassen"
+            ],
+            [
+              "Hypertensiver Notfall (allgemein)",
+              "Max. −20 bis −25 % des MAP in der 1. Stunde",
+              "Urapidil 12,5–25 mg langsam i.v., dann ggf. Perfusor 5–40 mg/h"
+            ],
+            [
+              "Lungenödem / ACS + Hypertonie",
+              "Sofort RRsys < 140 mmHg anstreben",
+              "Nitroglycerin 0,4–0,8 mg s.l. + Perfusor 1–5 mg/h + Furosemid i.v."
+            ],
+            [
+              "Akute Aortendissektion",
+              "Sofort RRsys < 120 mmHg UND HF < 60/min",
+              "Erst Betablocker i.v. (Metoprolol 2,5–5 mg i.v. oder Esmolol), dann Urapidil"
+            ],
+            [
+              "Ischämischer Schlaganfall",
+              "Toleranz bis 220/120 mmHg (vor Lyse < 185/110 mmHg!)",
+              "Urapidil 12,5 mg i.v. fraktioniert (nur bei Lyse oder > 220/120 mmHg)"
+            ]
           ]
         },
         {
@@ -140,8 +184,8 @@
       "prompt": "Ein 74-jähriger Patient mit HFrEF (Heimtherapie: Torasemid 20 mg/d p.o.) kommt mit akutem Lungenödem (SpO₂ 86 %, RR 185/100 mmHg, HF 96/min, warme Akren). Welche Kombination ist jetzt leitliniengerecht?",
       "options": [
         "Oberkörper hoch, O₂/NIV, Nitroglycerin 0,8 mg s.l. und Furosemid 40 mg i.v.",
-        "Flachlagerung, 1000 ml Vollelektrolytlösung und Bisoprolol 5 mg i.v.",
         "Sofortige Blutdrucksenkung mit Nifedipin 10 mg unretardiert s.l. und Abwarten der Diurese",
+        "Flachlagerung, 1000 ml Vollelektrolytlösung und Bisoprolol 5 mg i.v.",
         "HCT 25 mg p.o. als Monotherapie und Verzicht auf Sauerstoff wegen CO₂-Retention"
       ],
       "correctIndex": 0,
@@ -151,24 +195,24 @@
       "id": "heart-failure-htn-q2",
       "prompt": "Nachts um 01:00 Uhr misst die Pflege bei einem 69-jährigen Patienten (Aufnahme wegen Pneumonie) einen RR von 192/102 mmHg. Er hat keine Kopfschmerzen, keinen Thoraxschmerz, keine Dyspnoe und ist neurologisch unauffällig. Wie gehst du vor?",
       "options": [
-        "Sofort Urapidil 25 mg i.v. im Bolus spritzen und auf 120/70 mmHg senken",
         "Patienten kurz beruhigen, Schmerz/Harnverhalt ausschließen, RR nach 15–20 min kontrollieren und ggf. orale Antihypertensiva geben",
+        "Nitroglycerin-Perfusor mit 5 mg/h auf Normalstation starten",
         "Sofortige Verlegung auf die Intensivstation und cCT veranlassen",
-        "Nitroglycerin-Perfusor mit 5 mg/h auf Normalstation starten"
+        "Sofort Urapidil 25 mg i.v. im Bolus spritzen und auf 120/70 mmHg senken"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Ohne Endorganschaden liegt eine hypertensive Entgleisung vor. Immer erst Trigger (Schmerz, Harnverhalt, Angst, vergessene Hausmedikation) prüfen, nach Ruhe nachmessen und langsam oral senken – eine rasche i.v.-Senkung gefährdet die Organperfusion."
     },
     {
       "id": "heart-failure-htn-q3",
       "prompt": "Bei einem Patienten mit bekannter HFrEF unter Ramipril 5 mg 1-0-1 soll auf Sacubitril/Valsartan (ARNI) umgestellt werden. Was ist zwingend zu beachten?",
       "options": [
-        "Ramipril und Sacubitril/Valsartan für 3 Tage überlappend geben",
-        "Eine Washout-Phase von mindestens 36 Stunden nach der letzten Ramipril-Gabe einhalten",
+        "Sacubitril/Valsartan darf nur bei gleichzeitigem Diabetes mellitus verordnet werden",
         "Vor Umstellung muss der SGLT2-Hemmer dauerhaft abgesetzt werden",
-        "Sacubitril/Valsartan darf nur bei gleichzeitigem Diabetes mellitus verordnet werden"
+        "Eine Washout-Phase von mindestens 36 Stunden nach der letzten Ramipril-Gabe einhalten",
+        "Ramipril und Sacubitril/Valsartan für 3 Tage überlappend geben"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Wegen der drastisch erhöhten Gefahr eines lebensbedrohlichen Bradykinin-vermittelten Angioödems ist beim Wechsel von einem ACE-Hemmer auf Sacubitril/Valsartan zwingend eine 36-stündige Pause erforderlich (bei Wechsel von einem Sartan entfällt diese Pause)."
     }
   ],

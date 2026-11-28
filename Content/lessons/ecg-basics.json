@@ -56,23 +56,63 @@
         {
           "type": "table",
           "title": "Papierlauf & Umrechnung auf einen Blick",
-          "columns": ["Parameter", "25 mm/s (Standard internat. / RD)", "50 mm/s (oft Klinik-Standard)"],
+          "columns": [
+            "Parameter",
+            "25 mm/s (Standard internat. / RD)",
+            "50 mm/s (oft Klinik-Standard)"
+          ],
           "rows": [
-            ["1 kleines Kästchen (1 mm)", "40 ms (0,04 s)", "20 ms (0,02 s)"],
-            ["1 großes Kästchen (5 mm)", "200 ms (0,20 s)", "100 ms (0,10 s)"],
-            ["Frequenz-Faustregel", "300 / Anzahl großer Kästchen", "600 / Anzahl großer Kästchen"],
-            ["PQ-Norm (120–200 ms)", "3–5 kleine Kästchen", "6–10 kleine Kästchen"],
-            ["QRS-Norm (< 120 ms)", "< 3 kleine Kästchen", "< 6 kleine Kästchen"]
+            [
+              "1 kleines Kästchen (1 mm)",
+              "40 ms (0,04 s)",
+              "20 ms (0,02 s)"
+            ],
+            [
+              "1 großes Kästchen (5 mm)",
+              "200 ms (0,20 s)",
+              "100 ms (0,10 s)"
+            ],
+            [
+              "Frequenz-Faustregel",
+              "300 / Anzahl großer Kästchen",
+              "600 / Anzahl großer Kästchen"
+            ],
+            [
+              "PQ-Norm (120–200 ms)",
+              "3–5 kleine Kästchen",
+              "6–10 kleine Kästchen"
+            ],
+            [
+              "QRS-Norm (< 120 ms)",
+              "< 3 kleine Kästchen",
+              "< 6 kleine Kästchen"
+            ]
           ]
         },
         {
           "type": "table",
           "title": "Klinisch entscheidende EKG-Zeiten & Konsequenzen",
-          "columns": ["Intervall", "Normbereich", "Pathologisch & Sofortgedanke"],
+          "columns": [
+            "Intervall",
+            "Normbereich",
+            "Pathologisch & Sofortgedanke"
+          ],
           "rows": [
-            ["PQ-Zeit", "120–200 ms", "> 200 ms: AV-Block I° (Betablocker/Digitalis prüfen). < 120 ms + Delta-Welle: WPW-Syndrom."],
-            ["QRS-Breite", "< 120 ms (ideal < 100 ms)", "≥ 120 ms: Schenkelblock (LSB/RSB), ventrikulärer Rhythmus, Hyperkaliämie oder Intoxikation (Na-Kanalblocker)."],
-            ["QTc-Zeit", "♂ < 450 ms, ♀ < 460 ms", "> 480 ms kritisch, > 500 ms Torsade-Gefahr! Elektrolyte (K⁺, Mg²⁺, Ca²⁺) + Medikamentenliste prüfen."]
+            [
+              "PQ-Zeit",
+              "120–200 ms",
+              "> 200 ms: AV-Block I° (Betablocker/Digitalis prüfen). < 120 ms + Delta-Welle: WPW-Syndrom."
+            ],
+            [
+              "QRS-Breite",
+              "< 120 ms (ideal < 100 ms)",
+              "≥ 120 ms: Schenkelblock (LSB/RSB), ventrikulärer Rhythmus, Hyperkaliämie oder Intoxikation (Na-Kanalblocker)."
+            ],
+            [
+              "QTc-Zeit",
+              "♂ < 450 ms, ♀ < 460 ms",
+              "> 480 ms kritisch, > 500 ms Torsade-Gefahr! Elektrolyte (K⁺, Mg²⁺, Ca²⁺) + Medikamentenliste prüfen."
+            ]
           ]
         },
         {
@@ -94,13 +134,49 @@
         {
           "type": "table",
           "title": "Lagetyp-Schnellcheck (Ableitungen I, II, aVF)",
-          "columns": ["Lagetyp", "I", "II", "aVF", "Klinische Bedeutung"],
+          "columns": [
+            "Lagetyp",
+            "I",
+            "II",
+            "aVF",
+            "Klinische Bedeutung"
+          ],
           "rows": [
-            ["Überdrehter Linkstyp", "+", "–", "–", "Linksanteriorer Hemiblock (LAH), oft bei KHK/Hypertonie"],
-            ["Linkstyp", "+", "+", "–", "Häufig ab 50 J. physiologisch oder bei LV-Hypertrophie"],
-            ["Indifferenztyp", "+", "+", "+", "Normalbefund"],
-            ["Steiltyp", "+", "+", "+", "Schlanke/junge Patienten; aVL oft negativ"],
-            ["Rechtstyp", "–", "+/–", "+", "Red Flag beim Erwachsenen: LAE? COPD? Elektroden vertauscht?"]
+            [
+              "Überdrehter Linkstyp",
+              "+",
+              "–",
+              "–",
+              "Linksanteriorer Hemiblock (LAH), oft bei KHK/Hypertonie"
+            ],
+            [
+              "Linkstyp",
+              "+",
+              "+",
+              "–",
+              "Häufig ab 50 J. physiologisch oder bei LV-Hypertrophie"
+            ],
+            [
+              "Indifferenztyp",
+              "+",
+              "+",
+              "+",
+              "Normalbefund"
+            ],
+            [
+              "Steiltyp",
+              "+",
+              "+",
+              "+",
+              "Schlanke/junge Patienten; aVL oft negativ"
+            ],
+            [
+              "Rechtstyp",
+              "–",
+              "+/–",
+              "+",
+              "Red Flag beim Erwachsenen: LAE? COPD? Elektroden vertauscht?"
+            ]
           ]
         },
         {
@@ -135,12 +211,12 @@
       "id": "ecg-basics-q1",
       "prompt": "Auf Ihrer Station läuft das EKG mit 50 mm/s. Sie zählen zwischen zwei R-Zacken genau 5 große Kästchen (25 mm) bei regelmäßigem Rhythmus. Welche Herzfrequenz liegt vor?",
       "options": [
-        "60/min",
         "120/min",
         "75/min",
+        "60/min",
         "100/min"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Bei 50 mm/s gilt die Formel 600 / Anzahl großer Kästchen (5 mm). 600 / 5 = 120/min. Wer fälschlich mit 300 rechnet (gilt nur bei 25 mm/s), unterschätzt die Tachykardie um die Hälfte!"
     },
     {
@@ -148,10 +224,10 @@
       "prompt": "Sie sehen dieses Monitor-EKG (25 mm/s) bei einem 78-jährigen Patienten unter Bisoprolol 10 mg, der über leichten Schwindel beim Aufstehen klagt (RR 110/65 mmHg, wach, orientiert). Was ist Ihre korrekte Erstbefundung?",
       "ecgPreset": "brady",
       "options": [
-        "AV-Block III° mit ventrikulärem Ersatzrhythmus – sofortige Schrittmacheranlage",
+        "Normaler Sinusrhythmus – keine weiteren Maßnahmen nötig",
         "Sinusbradykardie (~44/min) – Betablocker-Überdosierung/Elektrolyte prüfen und Patienten engmaschig überwachen",
         "Vorhofflimmern mit langsamer Überleitung – sofortige Kardioversion",
-        "Normaler Sinusrhythmus – keine weiteren Maßnahmen nötig"
+        "AV-Block III° mit ventrikulärem Ersatzrhythmus – sofortige Schrittmacheranlage"
       ],
       "correctIndex": 1,
       "explanation": "Vor jedem schmalen QRS-Komplex steht eine regelmäßige P-Welle mit konstanter PQ-Zeit: Es handelt sich um eine Sinusbradykardie (~44/min). Bei noch stabilem RR stehen Ursachenklärung (Betablocker, K⁺, TSH, Ischämie), Pausieren bradykardisierender Medikation und Monitoring im Vordergrund."
@@ -160,12 +236,12 @@
       "id": "ecg-basics-q3",
       "prompt": "Bei einer 74-jährigen Patientin mit Delir unter Haloperidol i.v. und Ciprofloxacin messen Sie im Kontroll-EKG eine QTc-Zeit von 535 ms. Welches Risiko steht akut im Vordergrund und was tun Sie zuerst?",
       "options": [
-        "AV-Block III° – Atropin 0,5 mg i.v. bereitlegen",
         "Torsade-de-Pointes-Tachykardie – Auslöser sofort absetzen, Monitor anlegen, K⁺ (> 4,0 mmol/l) und Mg²⁺ hoch-normal einstellen",
         "Vorhofflattern – sofortige therapeutische Antikoagulation starten",
+        "AV-Block III° – Atropin 0,5 mg i.v. bereitlegen",
         "Akuter STEMI – unverzügliche Herzkatheter-Aktivierung"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Eine QTc > 500 ms birgt ein hohes Risiko für polymorphe Kammertachykardien (Torsade de Pointes). Sofortmaßnahmen: QTc-verlängernde Medikamente pausieren, Telemetrie/Monitor anlegen und Kalium sowie Magnesium (z. B. Magnesiumsulfat 2 g i.v.) optimieren."
     }
   ],

@@ -23,24 +23,80 @@
         {
           "type": "table",
           "title": "Klinische Einordnung am Patientenbett",
-          "columns": ["Merkmal", "Obere GI-Blutung (OGIB, ~85 %)", "Untere GI-Blutung (UGIB, ~15 %)"],
+          "columns": [
+            "Merkmal",
+            "Obere GI-Blutung (OGIB, ~85 %)",
+            "Untere GI-Blutung (UGIB, ~15 %)"
+          ],
           "rows": [
-            ["Anatomische Grenze", "Proximal des Lig. Treitz (Ösophagus, Magen, Duodenum)", "Distal des Lig. Treitz (Jejunum, Ileum, Kolon, Rektum)"],
-            ["Leitsymptom", "Hämatemesis (hellrot), Kaffeesatzerbrechen, Meläna (Teerstuhl – typischer Geruch!)", "Hämatochezie (hell- bis dunkelrotes Blut per anum); cave: massive OGIB macht auch Hämatochezie!"],
-            ["Häufigste Ursachen", "Ulcus ventriculi/duodeni (NSAR! H. pylori), Ösophagusvarizen (Zirrhose), Mallory-Weiss, Erosionen, Tumoren", "Divertikelblutung (Nr. 1, schmerzlos!), Angiodysplasien, Kolitis, Tumoren, Hämorrhoiden"],
-            ["Labor-Hinweis", "Harnstoff steigt oft disproportional zu Kreatinin (verdautes Blutprotein im Darm!)", "Harnstoff/Kreatinin-Verhältnis meist normal"]
+            [
+              "Anatomische Grenze",
+              "Proximal des Lig. Treitz (Ösophagus, Magen, Duodenum)",
+              "Distal des Lig. Treitz (Jejunum, Ileum, Kolon, Rektum)"
+            ],
+            [
+              "Leitsymptom",
+              "Hämatemesis (hellrot), Kaffeesatzerbrechen, Meläna (Teerstuhl – typischer Geruch!)",
+              "Hämatochezie (hell- bis dunkelrotes Blut per anum); cave: massive OGIB macht auch Hämatochezie!"
+            ],
+            [
+              "Häufigste Ursachen",
+              "Ulcus ventriculi/duodeni (NSAR! H. pylori), Ösophagusvarizen (Zirrhose), Mallory-Weiss, Erosionen, Tumoren",
+              "Divertikelblutung (Nr. 1, schmerzlos!), Angiodysplasien, Kolitis, Tumoren, Hämorrhoiden"
+            ],
+            [
+              "Labor-Hinweis",
+              "Harnstoff steigt oft disproportional zu Kreatinin (verdautes Blutprotein im Darm!)",
+              "Harnstoff/Kreatinin-Verhältnis meist normal"
+            ]
           ]
         },
         {
           "type": "lab",
           "title": "Typisches Labor bei akuter oberer GI-Blutung unter Marcumar",
           "labItems": [
-            { "name": "Hämoglobin (Hb)", "value": "8,1", "unit": "g/dl", "reference": "13,5–17,5", "status": "criticalLow" },
-            { "name": "Harnstoff", "value": "94", "unit": "mg/dl", "reference": "17–43", "status": "high" },
-            { "name": "Kreatinin", "value": "1,0", "unit": "mg/dl", "reference": "0,7–1,2", "status": "normal" },
-            { "name": "INR", "value": "4,2", "unit": "", "reference": "0,85–1,15", "status": "criticalHigh" },
-            { "name": "Thrombozyten", "value": "188", "unit": "/nl", "reference": "150–400", "status": "normal" },
-            { "name": "Laktat (vBGA)", "value": "3,4", "unit": "mmol/l", "reference": "< 2,0", "status": "high" }
+            {
+              "name": "Hämoglobin (Hb)",
+              "value": "8,1",
+              "unit": "g/dl",
+              "reference": "13,5–17,5",
+              "status": "criticalLow"
+            },
+            {
+              "name": "Harnstoff",
+              "value": "94",
+              "unit": "mg/dl",
+              "reference": "17–43",
+              "status": "high"
+            },
+            {
+              "name": "Kreatinin",
+              "value": "1,0",
+              "unit": "mg/dl",
+              "reference": "0,7–1,2",
+              "status": "normal"
+            },
+            {
+              "name": "INR",
+              "value": "4,2",
+              "unit": "",
+              "reference": "0,85–1,15",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Thrombozyten",
+              "value": "188",
+              "unit": "/nl",
+              "reference": "150–400",
+              "status": "normal"
+            },
+            {
+              "name": "Laktat (vBGA)",
+              "value": "3,4",
+              "unit": "mmol/l",
+              "reference": "< 2,0",
+              "status": "high"
+            }
           ],
           "caption": "Klassischer Hinweis auf eine obere GI-Blutung: Isoliert stark erhöhter Harnstoff bei normalem Kreatinin! Bei INR 4,2 und aktiver Blutung sofort PPSB + Vitamin K i.v.!"
         }
@@ -74,12 +130,32 @@
         {
           "type": "table",
           "title": "Wann muss der Endoskopie-Hintergrund nachts aus dem Bett?",
-          "columns": ["Situation", "Empfohlenes Zeitfenster", "Klinische Begründung"],
+          "columns": [
+            "Situation",
+            "Empfohlenes Zeitfenster",
+            "Klinische Begründung"
+          ],
           "rows": [
-            ["Hämodynamisch instabil trotz Volumengabe / aktive Hämatemesis", "Unverzüglich nach Kreislaufstabilisierung (sofort / < 6–12 h)", "Hohe Verblutungsgefahr – oft auf Intensivstation/mit Schutzintubation"],
-            ["V. a. Ösophagusvarizenblutung (Leberzirrhose)", "Frühzeitig ≤ 12 Stunden (nach Stabilisierung + Terlipressin + Antibiose)", "Gummibandligatur stoppt die Blutung definitiv"],
-            ["Hämodynamisch stabile nicht-variköse OGIB", "Frühelektiv innerhalb ≤ 24 Stunden", "Keine Mortalitätssenkung durch übereilte Nacht-ÖGD um 03:00 Uhr beim stabilen Patienten!"],
-            ["Stabile untere GI-Blutung (UGIB)", "Nach Darmvorbereitung (Koloskopie i. d. R. innerhalb 24–48 h); bei massiver UGIB: CT-Angiografie!", "CT-Angio findet arterielle Blutungsquelle ab ~0,5 ml/min → radiologische Embolisation"]
+            [
+              "Hämodynamisch instabil trotz Volumengabe / aktive Hämatemesis",
+              "Unverzüglich nach Kreislaufstabilisierung (sofort / < 6–12 h)",
+              "Hohe Verblutungsgefahr – oft auf Intensivstation/mit Schutzintubation"
+            ],
+            [
+              "V. a. Ösophagusvarizenblutung (Leberzirrhose)",
+              "Frühzeitig ≤ 12 Stunden (nach Stabilisierung + Terlipressin + Antibiose)",
+              "Gummibandligatur stoppt die Blutung definitiv"
+            ],
+            [
+              "Hämodynamisch stabile nicht-variköse OGIB",
+              "Frühelektiv innerhalb ≤ 24 Stunden",
+              "Keine Mortalitätssenkung durch übereilte Nacht-ÖGD um 03:00 Uhr beim stabilen Patienten!"
+            ],
+            [
+              "Stabile untere GI-Blutung (UGIB)",
+              "Nach Darmvorbereitung (Koloskopie i. d. R. innerhalb 24–48 h); bei massiver UGIB: CT-Angiografie!",
+              "CT-Angio findet arterielle Blutungsquelle ab ~0,5 ml/min → radiologische Embolisation"
+            ]
           ]
         },
         {
@@ -95,30 +171,54 @@
       "id": "gi-bleeding-q1",
       "prompt": "Ein 59-jähriger Patient mit bekannter alkoholtoxischer Leberzirrhose Child B erbricht schwallartig hellrotes Blut. RR 95/60 mmHg, HF 114/min, Hb in der vBGA 7,6 g/dl. Welche medikamentöse Kombination starten Sie sofort nach Anlage von 2 Zugängen?",
       "labItems": [
-        { "name": "Hämoglobin (vBGA)", "value": "7,6", "unit": "g/dl", "reference": "13,5–17,5", "status": "criticalLow" },
-        { "name": "Thrombozyten", "value": "68", "unit": "/nl", "reference": "150–400", "status": "low" },
-        { "name": "INR", "value": "1,7", "unit": "", "reference": "0,85–1,15", "status": "high" },
-        { "name": "Bilirubin", "value": "3,1", "unit": "mg/dl", "reference": "< 1,2", "status": "high" }
+        {
+          "name": "Hämoglobin (vBGA)",
+          "value": "7,6",
+          "unit": "g/dl",
+          "reference": "13,5–17,5",
+          "status": "criticalLow"
+        },
+        {
+          "name": "Thrombozyten",
+          "value": "68",
+          "unit": "/nl",
+          "reference": "150–400",
+          "status": "low"
+        },
+        {
+          "name": "INR",
+          "value": "1,7",
+          "unit": "",
+          "reference": "0,85–1,15",
+          "status": "high"
+        },
+        {
+          "name": "Bilirubin",
+          "value": "3,1",
+          "unit": "mg/dl",
+          "reference": "< 1,2",
+          "status": "high"
+        }
       ],
       "options": [
-        "Nur Pantoprazol 40 mg oral und 4 Erythrozytenkonzentrate bis Hb > 11 g/dl",
         "Terlipressin 2 mg i.v. + Ceftriaxon 1–2 g i.v. + Pantoprazol i.v. + vorsichtige Volumentherapie (restriktive Transfusion Ziel-Hb 7–8 g/dl) und ÖGD ≤ 12 h",
         "Sofort Tranexamsäure 3 g i.v. und Laktulose-Einlauf, keine Endoskopie nötig",
-        "Hochdosiert Furosemid i.v. zur Senkung des Pfortaderdrucks"
+        "Hochdosiert Furosemid i.v. zur Senkung des Pfortaderdrucks",
+        "Nur Pantoprazol 40 mg oral und 4 Erythrozytenkonzentrate bis Hb > 11 g/dl"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Bei V. a. Ösophagusvarizenblutung senken Terlipressin (splanchnische Vasokonstriktion → Pfortaderdruck↓) und prophylaktische Antibiose (Ceftriaxon i.v. gegen SBP/Sepsis) nachweislich Rezidivblutung und Mortalität! Wichtig: restriktiv transfundieren (Ziel-Hb 7–8 g/dl), sonst steigt der Pfortaderdruck wieder an."
     },
     {
       "id": "gi-bleeding-q2",
       "prompt": "Ein 73-jähriger Patient stellt sich mit zweimaligem Absetzen von Teerstuhl vor 3 Stunden vor. Aktuell HF 124/min, RR 88/54 mmHg, blass, kaltschweißig. Der erste venöse Hb beträgt 12,8 g/dl. Wie interpretieren Sie den Hb-Wert?",
       "options": [
-        "Bei Hb 12,8 g/dl liegt keine relevante Blutung vor – ambulante ÖGD beim Hausarzt",
         "Im Frühstadium einer akuten Blutung bleibt der Hb durch gleichmäßigen Verlust von Plasma und Erythrozyten zunächst falsch-normal! Die Schockzeichen (HF 124, RR 88) zeigen eine akut bedrohliche Blutung",
-        "Es muss sich um eine Hämolyse handeln",
-        "Teerstuhl beweist eine harmlose Hämorrhoidalblutung"
+        "Teerstuhl beweist eine harmlose Hämorrhoidalblutung",
+        "Bei Hb 12,8 g/dl liegt keine relevante Blutung vor – ambulante ÖGD beim Hausarzt",
+        "Es muss sich um eine Hämolyse handeln"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "In den ersten Stunden einer akuten Blutung verliert der Patient Vollblut – erst durch Flüssigkeitsverschiebung aus dem Interstitium und Infusionen fällt der Hb ab. Entscheidend für die Schwere sind immer Hämodynamik (HF, RR, Schockindex) und Laktat!"
     },
     {
@@ -126,11 +226,11 @@
       "prompt": "Ein 77-jähriger Patient unter Phenprocoumon (Marcumar) wegen Vorhofflimmern (kein mechanischer Klappenersatz) hat eine aktive Ulkusblutung mit Hb 7,2 g/dl und INR 4,8. Wie antagonisieren Sie die Gerinnung leitliniengerecht?",
       "options": [
         "Nur Marcumar pausieren und abwarten, bis der INR in 5 Tagen von selbst fällt",
-        "Nur Vitamin K 10 mg oral geben",
         "Sofort PPSB (25–50 IE/kg i.v.) + Vitamin K 10 mg langsam i.v.",
+        "Nur Vitamin K 10 mg oral geben",
         "Protamin i.v. spritzen"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanation": "Vitamin K allein wirkt erst nach 6–12 Stunden. Bei einer aktiven GI-Blutung unter Cumarinen ist die Kombination aus sofort wirksamem PPSB (Faktoren II, VII, IX, X) plus Vitamin K i.v. (nachhaltige Wirkung) Standard."
     }
   ],

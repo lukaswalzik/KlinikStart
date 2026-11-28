@@ -148,12 +148,12 @@
       "id": "ward-routine-q1",
       "prompt": "Ein 74-jähriger Patient wird am Freitagmittag nach einer stationären Therapie wegen dekompensierter Herzinsuffizienz entlassen. Dabei wurden Torasemid neu angesetzt, Ramipril hochdosiert und die alte NSAR-Dauermedikation (Ibuprofen) abgesetzt. Was darf im Entlassmanagement keinesfalls fehlen?",
       "options": [
-        "Aktualisierter Medikationsplan mit klarer Kennzeichnung der Änderungen, Überbrückungsmedikation/Entlassrezept fürs Wochenende sowie konkrete Empfehlung zur Hausarzt-Kontrolle von Kreatinin/Kalium in wenigen Tagen",
         "Entlassung ohne vorläufigen Arztbrief mit dem Hinweis, der endgültige Brief komme in 4 Wochen per Post",
+        "Aktualisierter Medikationsplan mit klarer Kennzeichnung der Änderungen, Überbrückungsmedikation/Entlassrezept fürs Wochenende sowie konkrete Empfehlung zur Hausarzt-Kontrolle von Kreatinin/Kalium in wenigen Tagen",
         "Verzicht auf ein Gespräch über die abgesetzte NSAR-Medikation, da der Patient das selbst im Kleingedruckten liest",
         "Mündliche Empfehlung, ab Montag wieder die alte Hausmedikation unverändert einzunehmen"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Sicheres Entlassmanagement vor einem Wochenende braucht zwingend einen vorläufigen Arztbrief mit klar markierten Medikationsänderungen, Überbrückung der neuen Medikamente (Entlassrezept/Mitgabe) und klare Kontrollhinweise (hier Nierenfunktion & Kalium nach Diuretikum/ACE-Hemmer-Anpassung)."
     },
     {
@@ -172,12 +172,12 @@
       "id": "ward-routine-q3",
       "prompt": "Du übergibst am Freitagnachmittag deine 16 Stationspatienten an den diensthabenden Kollegen. Welche Art der Übergabe ist am sichersten und hilfreichsten?",
       "options": [
-        "Fokussierte, schriftlich gestützte Übergabe nach I-PASS mit klarer Markierung der 'Watchlist'-Patienten, offenen To-dos (inkl. Uhrzeit), Therapiezielstatus und konkretem 'Wenn–Dann'-Plan",
+        "Übergabe von 8 offenen Routinerezepten und nicht diktierten Entlassbriefen an den Nachtdienst",
         "Ausführliches Vorlesen der kompletten Lebensgeschichte aller 16 Patienten inklusive unauffälliger Laborwerte der letzten Woche",
         "Kurzes 'Alle sind stabil, ruf mich an wenn was ist' ohne schriftliche Liste",
-        "Übergabe von 8 offenen Routinerezepten und nicht diktierten Entlassbriefen an den Nachtdienst"
+        "Fokussierte, schriftlich gestützte Übergabe nach I-PASS mit klarer Markierung der 'Watchlist'-Patienten, offenen To-dos (inkl. Uhrzeit), Therapiezielstatus und konkretem 'Wenn–Dann'-Plan"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Eine strukturierte I-PASS-Übergabe fokussiert sich auf die kritischen/instabilen Patienten, konkrete zeitgebundene Aufgaben, Therapiezielstatus und Wenn–Dann-Pläne. Das schützt Patienten vor Informationsverlust und überlastet den Diensthabenden nicht."
     }
   ],

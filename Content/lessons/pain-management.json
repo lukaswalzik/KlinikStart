@@ -23,12 +23,32 @@
         {
           "type": "table",
           "title": "Nicht-Opioide im deutschen Krankenhaus (Dosierung & Grenzen)",
-          "columns": ["Wirkstoff", "Klinik-Standarddosis & Max/24 h", "Stärken & Kontraindikationen"],
+          "columns": [
+            "Wirkstoff",
+            "Klinik-Standarddosis & Max/24 h",
+            "Stärken & Kontraindikationen"
+          ],
           "rows": [
-            ["Metamizol (Novalgin)", "500–1000 mg p.o. oder 1 g i.v. (Kurzinfusion ≥ 15 min) alle 6 h; max. 4 g/d", "Stark analgetisch + spasmolytisch (Koliken!) + antipyretisch; sicher bei Niere/Herz/Magen. Cave: Hypotonie bei schnellem i.v., Agranulozytose."],
-            ["Paracetamol", "1 g p.o. oder i.v. alle 6–8 h; max. 4 g/d (bei < 50 kg, Alkohol, Leberzirrhose max. 2 g/d!)", "Gut verträglich bei Niere/Magen/Herz; schwach antiphlogistisch. Cave: Lebertoxizität bei Überdosierung!"],
-            ["Ibuprofen", "400–600 mg p.o. alle 8 h; max. 1800–2400 mg/d (+ PPI-Schutz!)", "Stark bei entzündlichen/muskuloskelettalen Schmerzen. KI: eGFR < 60/AKI, Herzinsuffizienz, KHK, GI-Blutung, Antikoagulation."],
-            ["Parecoxib (COX-2 i.v.)", "40 mg i.v., dann 20–40 mg alle 12 h (max. 80 mg/d, kurzzeitig post-OP)", "Weniger GI-Blutung/Thrombozytenhemmung, aber GLEICHE kardiovaskuläre & renale KI wie Ibuprofen!"]
+            [
+              "Metamizol (Novalgin)",
+              "500–1000 mg p.o. oder 1 g i.v. (Kurzinfusion ≥ 15 min) alle 6 h; max. 4 g/d",
+              "Stark analgetisch + spasmolytisch (Koliken!) + antipyretisch; sicher bei Niere/Herz/Magen. Cave: Hypotonie bei schnellem i.v., Agranulozytose."
+            ],
+            [
+              "Paracetamol",
+              "1 g p.o. oder i.v. alle 6–8 h; max. 4 g/d (bei < 50 kg, Alkohol, Leberzirrhose max. 2 g/d!)",
+              "Gut verträglich bei Niere/Magen/Herz; schwach antiphlogistisch. Cave: Lebertoxizität bei Überdosierung!"
+            ],
+            [
+              "Ibuprofen",
+              "400–600 mg p.o. alle 8 h; max. 1800–2400 mg/d (+ PPI-Schutz!)",
+              "Stark bei entzündlichen/muskuloskelettalen Schmerzen. KI: eGFR < 60/AKI, Herzinsuffizienz, KHK, GI-Blutung, Antikoagulation."
+            ],
+            [
+              "Parecoxib (COX-2 i.v.)",
+              "40 mg i.v., dann 20–40 mg alle 12 h (max. 80 mg/d, kurzzeitig post-OP)",
+              "Weniger GI-Blutung/Thrombozytenhemmung, aber GLEICHE kardiovaskuläre & renale KI wie Ibuprofen!"
+            ]
           ]
         },
         {
@@ -49,14 +69,42 @@
         {
           "type": "table",
           "title": "Klinisch relevante Opioide & Äquivalenz (Orientierung)",
-          "columns": ["Opioid", "Klinik-Startdosis (Opioid-naiv)", "Praxis-Besonderheiten"],
+          "columns": [
+            "Opioid",
+            "Klinik-Startdosis (Opioid-naiv)",
+            "Praxis-Besonderheiten"
+          ],
           "rows": [
-            ["Tilidin/Naloxon ret. (Stufe 2)", "50/4 mg 1-0-1 p.o.", "Kaum Obstipation, gut bei Niereninsuffizienz; Prodrug (unwirksam bei schwerster Leberinsuffizienz)."],
-            ["Tramadol (Stufe 2)", "50–100 mg p.o./i.v. alle 6–8 h", "Häufig Übelkeit/Delir bei Älteren! Senkt Krampfschwelle; Serotonin-Syndrom mit SSRI!"],
-            ["Piritramid (Dipidolor, Stufe 3)", "3,75–7,5 mg langsam i.v. (in 10 ml NaCl) oder 7,5–15 mg s.c.", "Deutscher Standard-Akutopioid post-OP/ZNA! Weniger Übelkeit als Morphin, reine i.v./s.c.-Gabe."],
-            ["Morphin (Stufe 3)", "2–5 mg i.v. oder 10 mg p.o. ret. 1-0-1", "Referenzsubstanz (oral:i.v. ≈ 3:1); bei eGFR < 30 ml/min MEIDEN (M6G-Akkumulation!)."],
-            ["Oxycodon (Stufe 3)", "5–10 mg ret. 1-0-1 p.o. (oft mit Naloxon: Targin)", "Etwa 1,5–2× stärker als Morphin p.o.; gut steuerbar."],
-            ["Hydromorphon (Stufe 3)", "2–4 mg ret. 1-0-1 p.o. (oder 0,5–1 mg i.v./s.c.)", "5–7,5× stärker als Morphin! Sehr gut bei Niereninsuffizienz (wenig aktive Metaboliten)."]
+            [
+              "Tilidin/Naloxon ret. (Stufe 2)",
+              "50/4 mg 1-0-1 p.o.",
+              "Kaum Obstipation, gut bei Niereninsuffizienz; Prodrug (unwirksam bei schwerster Leberinsuffizienz)."
+            ],
+            [
+              "Tramadol (Stufe 2)",
+              "50–100 mg p.o./i.v. alle 6–8 h",
+              "Häufig Übelkeit/Delir bei Älteren! Senkt Krampfschwelle; Serotonin-Syndrom mit SSRI!"
+            ],
+            [
+              "Piritramid (Dipidolor, Stufe 3)",
+              "3,75–7,5 mg langsam i.v. (in 10 ml NaCl) oder 7,5–15 mg s.c.",
+              "Deutscher Standard-Akutopioid post-OP/ZNA! Weniger Übelkeit als Morphin, reine i.v./s.c.-Gabe."
+            ],
+            [
+              "Morphin (Stufe 3)",
+              "2–5 mg i.v. oder 10 mg p.o. ret. 1-0-1",
+              "Referenzsubstanz (oral:i.v. ≈ 3:1); bei eGFR < 30 ml/min MEIDEN (M6G-Akkumulation!)."
+            ],
+            [
+              "Oxycodon (Stufe 3)",
+              "5–10 mg ret. 1-0-1 p.o. (oft mit Naloxon: Targin)",
+              "Etwa 1,5–2× stärker als Morphin p.o.; gut steuerbar."
+            ],
+            [
+              "Hydromorphon (Stufe 3)",
+              "2–4 mg ret. 1-0-1 p.o. (oder 0,5–1 mg i.v./s.c.)",
+              "5–7,5× stärker als Morphin! Sehr gut bei Niereninsuffizienz (wenig aktive Metaboliten)."
+            ]
           ]
         },
         {
@@ -91,36 +139,36 @@
       "id": "pain-management-q1",
       "prompt": "Ein 68-jähriger Patient mit KHK und chronischer Niereninsuffizienz (eGFR 32 ml/min) klagt 6 Stunden nach Bauch-OP über starke Schmerzen (NRS 8/10). Welche Akutkombination ist am sinnvollsten?",
       "options": [
-        "Diclofenac 75 mg i.v. + Ibuprofen 800 mg p.o.",
-        "Metamizol 1 g als Kurzinfusion über 20 min PLUS Piritramid 3,75 mg fraktioniert langsam i.v. unter Überwachung",
         "Fentanyl-Pflaster 50 µg/h sofort aufkleben",
-        "Tramadol 200 mg als schnellen i.v.-Bolus"
+        "Tramadol 200 mg als schnellen i.v.-Bolus",
+        "Metamizol 1 g als Kurzinfusion über 20 min PLUS Piritramid 3,75 mg fraktioniert langsam i.v. unter Überwachung",
+        "Diclofenac 75 mg i.v. + Ibuprofen 800 mg p.o."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "NSAR/Diclofenac sind bei KHK und eGFR 32 ml/min kontraindiziert; Fentanyl-Pflaster sind für Akutschmerzen ungeeignet und bei Opioid-naiven gefährlich. Metamizol als Kurzinfusion plus titriertes Piritramid i.v. ist der sichere deutsche Klinikstandard."
     },
     {
       "id": "pain-management-q2",
       "prompt": "Ein 79-jähriger Patient unter neuer Oxycodon-Therapie wird nachts somnolent aufgefunden, Atemfrequenz 6/min, Stecknadelkopfpupillen, SpO₂ 84 %. Wie verabreichst du Naloxon korrekt?",
       "options": [
-        "Sofort 2 mg Naloxon unverdünnt im schnellen Bolus und danach auf Normalstation schlafen lassen",
-        "Atemweg sichern/O₂ geben und Naloxon verdünnt in kleinen Schritten (0,04–0,08 mg i.v. alle 2–3 min) bis zur suffizienten Atmung titrieren, danach weiter überwachen",
+        "Erst 1 Stunde abwarten, ob sich die Atmung spontan bessert",
         "Naloxon 0,4 mg oral geben",
-        "Erst 1 Stunde abwarten, ob sich die Atmung spontan bessert"
+        "Sofort 2 mg Naloxon unverdünnt im schnellen Bolus und danach auf Normalstation schlafen lassen",
+        "Atemweg sichern/O₂ geben und Naloxon verdünnt in kleinen Schritten (0,04–0,08 mg i.v. alle 2–3 min) bis zur suffizienten Atmung titrieren, danach weiter überwachen"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Titriertes Naloxon (0,04–0,08 mg i.v.) hebt die Atemdepression auf, ohne eine akute Schmerzexplosion oder ein Entzugs-Lungenödem auszulösen. Wegen der kurzen HWZ (30–60 min) ist eine engmaschige Nachüberwachung Pflicht!"
     },
     {
       "id": "pain-management-q3",
       "prompt": "Welche Begleitmaßnahme darf bei Einleitung einer dauerhaften Opioid-Therapie (z. B. Hydromorphon ret. 1-0-1) NIEMALS vergessen werden?",
       "options": [
-        "Dauerhafte prophylaktische Antibiotikagabe",
-        "Feste Obstipationsprophylaxe (z. B. Macrogol/Natriumpicosulfat) ab Tag 1",
+        "Tägliche Bestimmung des Metamizol-Spiegels",
         "Routinemäßige Gabe von Naloxon i.v. jeden Morgen",
-        "Tägliche Bestimmung des Metamizol-Spiegels"
+        "Feste Obstipationsprophylaxe (z. B. Macrogol/Natriumpicosulfat) ab Tag 1",
+        "Dauerhafte prophylaktische Antibiotikagabe"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Gegen Übelkeit und Sedierung unter Opioiden entwickelt sich meist nach wenigen Tagen eine Toleranz – gegen die Opioid-induzierte Obstipation jedoch NIE! Daher von Tag 1 an ein Laxans fest verordnen."
     }
   ],

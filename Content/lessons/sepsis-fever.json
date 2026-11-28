@@ -29,13 +29,55 @@
           "type": "lab",
           "title": "Typisches Sepsis-Labor (Organdysfunktion sofort ablesbar!)",
           "labItems": [
-            { "name": "Laktat (vBGA)", "value": "4,3", "unit": "mmol/l", "reference": "< 2,0", "status": "criticalHigh" },
-            { "name": "Procalcitonin (PCT)", "value": "14,8", "unit": "ng/ml", "reference": "< 0,5", "status": "criticalHigh" },
-            { "name": "CRP", "value": "218", "unit": "mg/l", "reference": "< 5", "status": "criticalHigh" },
-            { "name": "Leukozyten", "value": "19,4", "unit": "/nl", "reference": "4,0–10,0", "status": "high" },
-            { "name": "Thrombozyten", "value": "92", "unit": "/nl", "reference": "150–400", "status": "low" },
-            { "name": "Kreatinin", "value": "2,1", "unit": "mg/dl", "reference": "0,7–1,2", "status": "high" },
-            { "name": "Bilirubin gesamt", "value": "2,4", "unit": "mg/dl", "reference": "< 1,2", "status": "high" }
+            {
+              "name": "Laktat (vBGA)",
+              "value": "4,3",
+              "unit": "mmol/l",
+              "reference": "< 2,0",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Procalcitonin (PCT)",
+              "value": "14,8",
+              "unit": "ng/ml",
+              "reference": "< 0,5",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "CRP",
+              "value": "218",
+              "unit": "mg/l",
+              "reference": "< 5",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Leukozyten",
+              "value": "19,4",
+              "unit": "/nl",
+              "reference": "4,0–10,0",
+              "status": "high"
+            },
+            {
+              "name": "Thrombozyten",
+              "value": "92",
+              "unit": "/nl",
+              "reference": "150–400",
+              "status": "low"
+            },
+            {
+              "name": "Kreatinin",
+              "value": "2,1",
+              "unit": "mg/dl",
+              "reference": "0,7–1,2",
+              "status": "high"
+            },
+            {
+              "name": "Bilirubin gesamt",
+              "value": "2,4",
+              "unit": "mg/dl",
+              "reference": "< 1,2",
+              "status": "high"
+            }
           ],
           "caption": "SOFA-Punkte auf einen Blick: Thrombozyten < 100 (+2), Kreatinin > 2,0 (+2), Bilirubin > 2,0 (+2) + Laktat 4,3 mmol/l → schwere Sepsis mit Multiorganbeteiligung!"
         },
@@ -52,13 +94,37 @@
         {
           "type": "table",
           "title": "Die 5 Pflichtmaßnahmen innerhalb von 60 Minuten",
-          "columns": ["Maßnahme", "Konkrete Umsetzung am Bett", "Klinischer Merksatz"],
+          "columns": [
+            "Maßnahme",
+            "Konkrete Umsetzung am Bett",
+            "Klinischer Merksatz"
+          ],
           "rows": [
-            ["1. Laktat messen", "Sofort venöse/arterielle BGA abnehmen", "Bei Laktat > 2 mmol/l nach 2–4 h kontrollieren (Ziel: Laktat-Clearance / Abfall!)"],
-            ["2. Blutkulturen abnehmen", "Mind. 2 Paar (2× aerob + 2× anaerob, je 20 ml) aus 2 getrennten Venenpunktionen nach Hautdesinfektion (Einwirkzeit!)", "IMMER vor Antibiose – darf die Antibiotikagabe aber niemals relevant verzögern! Zusätzliche Fokus-Kulturen (Urin, Sputum, Wunde) sichern."],
-            ["3. Breitspektrum-Antibiose i.v.", "Sofort gewichts-/fokusgerecht starten (z. B. Piperacillin/Tazobactam 4,5 g i.v. oder Meropenem 1–2 g i.v.)", "Jede Stunde Verzögerung im septischen Schock erhöht die Sterblichkeit signifikant! Erste Dosis immer voll dosieren (auch bei Niereninsuffizienz!)."],
-            ["4. Volumentherapie", "Balancierte Vollelektrolytlösung (z. B. Jonosteril/Ringer-Acetat; kein NaCl 0,9 % in großen Mengen!)", "Bei Hypotonie / Laktat ≥ 4: zügig starten (ca. 30 ml/kg innerhalb 3 h in Boli à 500 ml) – nach jedem Bolus Lunge & Kreislauf re-evaluieren!"],
-            ["5. Vasopressoren", "Noradrenalin-Perfusor (initial notfalls kurzzeitig über sicheren großlumigen peripheren Zugang, dann ZVK)", "Ziel-MAP ≥ 65 mmHg! Nicht erst 5 Liter infundieren, bevor Noradrenalin gestartet wird → Intensivstation früh informieren!"]
+            [
+              "1. Laktat messen",
+              "Sofort venöse/arterielle BGA abnehmen",
+              "Bei Laktat > 2 mmol/l nach 2–4 h kontrollieren (Ziel: Laktat-Clearance / Abfall!)"
+            ],
+            [
+              "2. Blutkulturen abnehmen",
+              "Mind. 2 Paar (2× aerob + 2× anaerob, je 20 ml) aus 2 getrennten Venenpunktionen nach Hautdesinfektion (Einwirkzeit!)",
+              "IMMER vor Antibiose – darf die Antibiotikagabe aber niemals relevant verzögern! Zusätzliche Fokus-Kulturen (Urin, Sputum, Wunde) sichern."
+            ],
+            [
+              "3. Breitspektrum-Antibiose i.v.",
+              "Sofort gewichts-/fokusgerecht starten (z. B. Piperacillin/Tazobactam 4,5 g i.v. oder Meropenem 1–2 g i.v.)",
+              "Jede Stunde Verzögerung im septischen Schock erhöht die Sterblichkeit signifikant! Erste Dosis immer voll dosieren (auch bei Niereninsuffizienz!)."
+            ],
+            [
+              "4. Volumentherapie",
+              "Balancierte Vollelektrolytlösung (z. B. Jonosteril/Ringer-Acetat; kein NaCl 0,9 % in großen Mengen!)",
+              "Bei Hypotonie / Laktat ≥ 4: zügig starten (ca. 30 ml/kg innerhalb 3 h in Boli à 500 ml) – nach jedem Bolus Lunge & Kreislauf re-evaluieren!"
+            ],
+            [
+              "5. Vasopressoren",
+              "Noradrenalin-Perfusor (initial notfalls kurzzeitig über sicheren großlumigen peripheren Zugang, dann ZVK)",
+              "Ziel-MAP ≥ 65 mmHg! Nicht erst 5 Liter infundieren, bevor Noradrenalin gestartet wird → Intensivstation früh informieren!"
+            ]
           ]
         },
         {
@@ -74,13 +140,37 @@
         {
           "type": "table",
           "title": "Häufige Erstregimes bei schwerer Infektion / Sepsis (Hausstandard prüfen!)",
-          "columns": ["Vermuteter Fokus", "Typische kalkulierte i.v.-Therapie", "Worauf besonders achten?"],
+          "columns": [
+            "Vermuteter Fokus",
+            "Typische kalkulierte i.v.-Therapie",
+            "Worauf besonders achten?"
+          ],
           "rows": [
-            ["Unklarer Fokus / schwere Sepsis", "Piperacillin/Tazobactam 4,5 g i.v. (oder Meropenem 1 g i.v. bei ESBL-Risiko/Schock)", "Bei V. a. MRSA (bekannter Träger/Katheter) + Vancomycin/Linezolid erwägen"],
-            ["Ambulante schwere Pneumonie (CAP)", "Ampicillin/Sulbactam 3 g oder Ceftriaxon 2 g + Makrolid (z. B. Clarithromycin 500 mg)", "Makrolid deckt atypische Erreger (Legionellen!) ab; bei nosokomialer Pneumonie (HAP) Pseudomonas abdecken (Pip/Tazo)"],
-            ["Urosepsis", "Ceftriaxon 2 g (ambulant) bzw. Piperacillin/Tazobactam 4,5 g (nosokomial/Katheter)", "IMMER Nierensonografie zum Ausschluss eines Harnstaus! Alten DK wechseln!"],
-            ["Abdominelle Sepsis / Cholangitis", "Piperacillin/Tazobactam 4,5 g oder Ceftriaxon 2 g + Metronidazol 500 mg", "Anaerobier-Abdeckung obligat! Chirurgie/ERCP zur Fokussanierung früh einbinden"],
-            ["Bakterielle Meningitis", "Ceftriaxon 2 g + Ampicillin 2 g (Listerien!) + Dexamethason 10 mg i.v.", "Dexamethason direkt vor/mit der 1. Antibiotikagabe; bei Neuro-Defizit/Immunsuppression CT vor LP, aber Antibiose SOFORT!"]
+            [
+              "Unklarer Fokus / schwere Sepsis",
+              "Piperacillin/Tazobactam 4,5 g i.v. (oder Meropenem 1 g i.v. bei ESBL-Risiko/Schock)",
+              "Bei V. a. MRSA (bekannter Träger/Katheter) + Vancomycin/Linezolid erwägen"
+            ],
+            [
+              "Ambulante schwere Pneumonie (CAP)",
+              "Ampicillin/Sulbactam 3 g oder Ceftriaxon 2 g + Makrolid (z. B. Clarithromycin 500 mg)",
+              "Makrolid deckt atypische Erreger (Legionellen!) ab; bei nosokomialer Pneumonie (HAP) Pseudomonas abdecken (Pip/Tazo)"
+            ],
+            [
+              "Urosepsis",
+              "Ceftriaxon 2 g (ambulant) bzw. Piperacillin/Tazobactam 4,5 g (nosokomial/Katheter)",
+              "IMMER Nierensonografie zum Ausschluss eines Harnstaus! Alten DK wechseln!"
+            ],
+            [
+              "Abdominelle Sepsis / Cholangitis",
+              "Piperacillin/Tazobactam 4,5 g oder Ceftriaxon 2 g + Metronidazol 500 mg",
+              "Anaerobier-Abdeckung obligat! Chirurgie/ERCP zur Fokussanierung früh einbinden"
+            ],
+            [
+              "Bakterielle Meningitis",
+              "Ceftriaxon 2 g + Ampicillin 2 g (Listerien!) + Dexamethason 10 mg i.v.",
+              "Dexamethason direkt vor/mit der 1. Antibiotikagabe; bei Neuro-Defizit/Immunsuppression CT vor LP, aber Antibiose SOFORT!"
+            ]
           ]
         }
       ]
@@ -101,27 +191,45 @@
       "id": "sepsis-fever-q1",
       "prompt": "Eine 81-jährige Patientin mit Dauerkatheter kommt mit 35,8 °C, neuer Verwirrtheit, AF 26/min und RR 84/50 mmHg. Die vBGA zeigt Laktat 4,5 mmol/l, Urinstix massiv positiv für Leukozyten/Nitrit. Die Pflege fragt, ob sie zuerst ein Nieren-Sono abwarten soll, bevor Antibiotika laufen. Was ordnen Sie an?",
       "labItems": [
-        { "name": "Laktat (vBGA)", "value": "4,5", "unit": "mmol/l", "reference": "< 2,0", "status": "criticalHigh" },
-        { "name": "Kreatinin", "value": "2,4", "unit": "mg/dl", "reference": "0,7–1,2", "status": "high" },
-        { "name": "PCT", "value": "19,2", "unit": "ng/ml", "reference": "< 0,5", "status": "criticalHigh" }
+        {
+          "name": "Laktat (vBGA)",
+          "value": "4,5",
+          "unit": "mmol/l",
+          "reference": "< 2,0",
+          "status": "criticalHigh"
+        },
+        {
+          "name": "Kreatinin",
+          "value": "2,4",
+          "unit": "mg/dl",
+          "reference": "0,7–1,2",
+          "status": "high"
+        },
+        {
+          "name": "PCT",
+          "value": "19,2",
+          "unit": "ng/ml",
+          "reference": "< 0,5",
+          "status": "criticalHigh"
+        }
       ],
       "options": [
         "Zuerst Nieren-Sono und Urinkultur-Ergebnis abwarten, dann gezielt behandeln",
+        "Kein Sepsis-Verdacht, da kein Fieber vorliegt",
         "Sofort 2 Paar Blutkulturen + Urinkultur abnehmen, dann umgehend volle Erstdosis Piperacillin/Tazobactam 4,5 g i.v. + balancierte Vollelektrolytlösung starten und parallel zeitnah Nierensonografie (Harnstau?) + ICU-Anmeldung durchführen",
-        "Wegen Kreatinin 2,4 mg/dl nur ein Viertel der Antibiotikadosis geben",
-        "Kein Sepsis-Verdacht, da kein Fieber vorliegt"
+        "Wegen Kreatinin 2,4 mg/dl nur ein Viertel der Antibiotikadosis geben"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Es liegt eine klassische Urosepsis mit Hypothermie und Schock vor! Im 1-Stunden-Bundle laufen nach Blutkulturabnahme sofort die volle Erstdosis eines Breitspektrum-Antibiotikums (wegen Dauerkatheter/nosokomialem Keimspektrum z. B. Pip/Tazo) und Volumen; zeitnah muss eine Nierensonografie zum Ausschluss einer obstruktiven Pyelonephritis (Harnstau → DJ-Schiene) erfolgen."
     },
     {
       "id": "sepsis-fever-q2",
       "prompt": "Ein 67-jähriger Mann mit schwerer Pneumonie und septischem Schock hat nach 1500 ml Vollelektrolytlösung weiterhin RR 78/44 mmHg (MAP 55 mmHg) und Laktat 5,1 mmol/l. Welcher Vasopressor ist das Mittel der 1. Wahl und welchen Ziel-MAP streben Sie an?",
       "options": [
-        "Dobutamin, Ziel-MAP ≥ 85 mmHg",
+        "Atropin 1 mg i.v., Ziel-MAP ≥ 75 mmHg",
         "Noradrenalin, Ziel-MAP ≥ 65 mmHg",
-        "Akrinor i.v. als Bolus, Ziel-MAP ≥ 50 mmHg",
-        "Atropin 1 mg i.v., Ziel-MAP ≥ 75 mmHg"
+        "Dobutamin, Ziel-MAP ≥ 85 mmHg",
+        "Akrinor i.v. als Bolus, Ziel-MAP ≥ 50 mmHg"
       ],
       "correctIndex": 1,
       "explanation": "Noradrenalin ist laut S3-Leitlinie und Surviving Sepsis Campaign der Vasopressor der 1. Wahl im septischen Schock. Der Standard-Ziel-MAP beträgt ≥ 65 mmHg."
@@ -130,12 +238,12 @@
       "id": "sepsis-fever-q3",
       "prompt": "Was ist bei der Abnahme von Blutkulturen in der Sepsis-Diagnostik entscheidend?",
       "options": [
-        "Eine einzelne aerobe Flasche reicht aus, um Kosten zu sparen",
-        "Blutkulturen erst 2 Stunden nach der ersten Antibiotikagabe abnehmen",
         "Mindestens 2 Paar (2× aerob + 2× anaerob) unter strenger Hautdesinfektion VOR der ersten Antibiotikagabe abnehmen, ohne die Therapie relevant zu verzögern",
-        "Blutkulturen ausschließlich aus einem seit 5 Tagen liegenden peripheren Zugang abnehmen"
+        "Eine einzelne aerobe Flasche reicht aus, um Kosten zu sparen",
+        "Blutkulturen ausschließlich aus einem seit 5 Tagen liegenden peripheren Zugang abnehmen",
+        "Blutkulturen erst 2 Stunden nach der ersten Antibiotikagabe abnehmen"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "Mindestens 2 Paar (aerob + anaerob, optimale Füllmenge 8–10 ml pro Flasche) aus sauber desinfizierten peripheren Venenpunktionen erhöhen die Sensitivität drastisch und erlauben die spätere gezielte Deeskalation."
     }
   ],

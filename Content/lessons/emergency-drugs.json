@@ -23,18 +23,62 @@
         {
           "type": "table",
           "title": "Notfallmedikamente für Dienst & Reanimation (Erwachsene)",
-          "columns": ["Medikament", "Indikation", "Exakte Dosis & Applikation"],
+          "columns": [
+            "Medikament",
+            "Indikation",
+            "Exakte Dosis & Applikation"
+          ],
           "rows": [
-            ["Adrenalin (Suprarenin 1 mg/1 ml)", "Reanimation (CPR)", "1 mg i.v./i.o. alle 3–5 min (+ 20 ml NaCl-Flush); bei VF/pVT erst nach 3. Schock!"],
-            ["Adrenalin (Suprarenin 1 mg/1 ml)", "Anaphylaxie (Grad II–IV)", "0,5 mg (= 0,5 ml unverdünnt) i.m. in den M. vastus lateralis (ggf. nach 5 min wiederholen)!"],
-            ["Amiodaron (Cordarex 150 mg/3 ml)", "CPR (VF/pVT) vs. stabile VT", "CPR: 300 mg i.v. nach 3. Schock (150 mg nach 5.). Mit Puls: 300 mg in 250 ml G5% über 20–60 min"],
-            ["Atropin (0,5 mg/1 ml)", "Symptomatische Bradykardie", "0,5 mg i.v., wiederholbar alle 3–5 min bis max. 3 mg"],
-            ["Nitroglycerin (Nitrolingual)", "Akutes Lungenödem / ACS + Hypertonie", "1–2 Hübe (0,4–0,8 mg) s.l., wenn RRsys > 100–110 mmHg (KI: PDE-5-Hemmer, RV-Infarkt)"],
-            ["Furosemid (Lasix)", "Akutes Lungenödem / Überwässerung", "20–40 mg i.v. (bei oraler Vormedikation 1–2× orale Tagesdosis i.v.)"],
-            ["Urapidil (Ebrantil)", "Hypertensiver Notfall", "12,5–25 mg langsam i.v. (Wiederholung nach 5 min, ggf. Perfusor 5–40 mg/h)"],
-            ["Lorazepam (Tavor)", "Status epilepticus (> 5 min)", "2–4 mg langsam i.v. (max. 2 mg/min); ohne Zugang: Midazolam 10 mg i.m. oder intranasal"],
-            ["Glukose 20 % / 40 %", "Schwere Hypoglykämie", "40–80 ml G20 % (oder 20–40 ml G40 % langsam über sicheren Zugang) i.v. → 8–16 g Glukose"],
-            ["Calciumgluconat 10 %", "Hyperkaliämie mit EKG-Veränderung", "10 ml (= 1 Amp.) langsam i.v. über 3–5 min am Monitor"]
+            [
+              "Adrenalin (Suprarenin 1 mg/1 ml)",
+              "Reanimation (CPR)",
+              "1 mg i.v./i.o. alle 3–5 min (+ 20 ml NaCl-Flush); bei VF/pVT erst nach 3. Schock!"
+            ],
+            [
+              "Adrenalin (Suprarenin 1 mg/1 ml)",
+              "Anaphylaxie (Grad II–IV)",
+              "0,5 mg (= 0,5 ml unverdünnt) i.m. in den M. vastus lateralis (ggf. nach 5 min wiederholen)!"
+            ],
+            [
+              "Amiodaron (Cordarex 150 mg/3 ml)",
+              "CPR (VF/pVT) vs. stabile VT",
+              "CPR: 300 mg i.v. nach 3. Schock (150 mg nach 5.). Mit Puls: 300 mg in 250 ml G5% über 20–60 min"
+            ],
+            [
+              "Atropin (0,5 mg/1 ml)",
+              "Symptomatische Bradykardie",
+              "0,5 mg i.v., wiederholbar alle 3–5 min bis max. 3 mg"
+            ],
+            [
+              "Nitroglycerin (Nitrolingual)",
+              "Akutes Lungenödem / ACS + Hypertonie",
+              "1–2 Hübe (0,4–0,8 mg) s.l., wenn RRsys > 100–110 mmHg (KI: PDE-5-Hemmer, RV-Infarkt)"
+            ],
+            [
+              "Furosemid (Lasix)",
+              "Akutes Lungenödem / Überwässerung",
+              "20–40 mg i.v. (bei oraler Vormedikation 1–2× orale Tagesdosis i.v.)"
+            ],
+            [
+              "Urapidil (Ebrantil)",
+              "Hypertensiver Notfall",
+              "12,5–25 mg langsam i.v. (Wiederholung nach 5 min, ggf. Perfusor 5–40 mg/h)"
+            ],
+            [
+              "Lorazepam (Tavor)",
+              "Status epilepticus (> 5 min)",
+              "2–4 mg langsam i.v. (max. 2 mg/min); ohne Zugang: Midazolam 10 mg i.m. oder intranasal"
+            ],
+            [
+              "Glukose 20 % / 40 %",
+              "Schwere Hypoglykämie",
+              "40–80 ml G20 % (oder 20–40 ml G40 % langsam über sicheren Zugang) i.v. → 8–16 g Glukose"
+            ],
+            [
+              "Calciumgluconat 10 %",
+              "Hyperkaliämie mit EKG-Veränderung",
+              "10 ml (= 1 Amp.) langsam i.v. über 3–5 min am Monitor"
+            ]
           ]
         }
       ]
@@ -100,11 +144,11 @@
       "prompt": "Du reanimierst einen Patienten im Kammerflimmern. Zwei Schocks waren erfolglos, der dritte Schock wird gerade abgegeben und die Kompressionen laufen weiter. Welche Medikation ordnest du gemäß ERC-Leitlinie jetzt an?",
       "options": [
         "Atropin 3 mg i.v. + Calciumgluconat 10 ml i.v.",
-        "Adrenalin 1 mg i.v. UND Amiodaron 300 mg i.v. (jeweils mit NaCl-Flush)",
         "Nur Amiodaron 300 mg über 60 Minuten in G5%",
+        "Adrenalin 1 mg i.v. UND Amiodaron 300 mg i.v. (jeweils mit NaCl-Flush)",
         "Urapidil 25 mg i.v."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Bei schockbaren Rhythmen (VF/pVT) werden gemäß ERC-Leitlinie nach dem 3. Schock 1 mg Adrenalin i.v. und 300 mg Amiodaron i.v. als Bolus verabreicht (nach dem 5. Schock ggf. weitere 150 mg Amiodaron)."
     },
     {
@@ -112,11 +156,11 @@
       "prompt": "Ein Patient krampft auf Station seit 6 Minuten generalisiert tonisch-klonisch und hat keinen venösen Zugang. Welches Vorgehen entspricht der S2k-Leitlinie Status epilepticus?",
       "options": [
         "Zuerst 10 Minuten lang versuchen, einen ZVK zu legen",
+        "Phenobarbital als erste Wahl spritzen",
         "Sofort Midazolam 10 mg intramuskulär (oder intranasal/bukkal) verabreichen, Sauerstoff geben und Verletzungsschutz sichern",
-        "Lorazepam 0,5 mg oral zwischen die Zähne schieben",
-        "Phenobarbital als erste Wahl spritzen"
+        "Lorazepam 0,5 mg oral zwischen die Zähne schieben"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Ab 5 Minuten Krampfdauer liegt ein Status epilepticus vor. Ohne sicheren i.v.-Zugang ist Midazolam 10 mg i.m. (RAMPART-Studie!) oder intranasal ebenso schnell und wirksam wie Lorazepam i.v. – niemals Zeit mit vergeblicher Venensuche verlieren!"
     }
   ],

@@ -29,23 +29,75 @@
           "type": "lab",
           "title": "Typisches Muster: Eisenmangelanämie (mikrozytär, hypochrom)",
           "labItems": [
-            { "name": "Hämoglobin (Hb)", "value": "7,9", "unit": "g/dl", "reference": "12,0–16,0", "status": "criticalLow" },
-            { "name": "MCV", "value": "71", "unit": "fl", "reference": "80–96", "status": "low" },
-            { "name": "MCH", "value": "23", "unit": "pg", "reference": "28–33", "status": "low" },
-            { "name": "Ferritin", "value": "6", "unit": "ng/ml", "reference": "15–150", "status": "low" },
-            { "name": "Retikulozyten", "value": "35", "unit": "/nl", "reference": "30–100", "status": "normal" },
-            { "name": "Thrombozyten", "value": "485", "unit": "/nl", "reference": "150–400", "status": "high" }
+            {
+              "name": "Hämoglobin (Hb)",
+              "value": "7,9",
+              "unit": "g/dl",
+              "reference": "12,0–16,0",
+              "status": "criticalLow"
+            },
+            {
+              "name": "MCV",
+              "value": "71",
+              "unit": "fl",
+              "reference": "80–96",
+              "status": "low"
+            },
+            {
+              "name": "MCH",
+              "value": "23",
+              "unit": "pg",
+              "reference": "28–33",
+              "status": "low"
+            },
+            {
+              "name": "Ferritin",
+              "value": "6",
+              "unit": "ng/ml",
+              "reference": "15–150",
+              "status": "low"
+            },
+            {
+              "name": "Retikulozyten",
+              "value": "35",
+              "unit": "/nl",
+              "reference": "30–100",
+              "status": "normal"
+            },
+            {
+              "name": "Thrombozyten",
+              "value": "485",
+              "unit": "/nl",
+              "reference": "150–400",
+              "status": "high"
+            }
           ],
           "caption": "Klassische Befundkonstellation: Mikrozytäre hypochrome Anämie mit niedrigem Ferritin und reaktiver Thrombozytose. Bei Männern und postmenopausalen Frauen gilt: Eisenmangel = GI-Blutung/Tumor bis zum Beweis des Gegenteils (ÖGD + Koloskopie!)."
         },
         {
           "type": "table",
           "title": "Anämie-Einteilung nach MCV & sinnvolles Nachfordern",
-          "columns": ["Typ (MCV)", "Häufigste Ursachen", "Gezielte Diagnostik"],
+          "columns": [
+            "Typ (MCV)",
+            "Häufigste Ursachen",
+            "Gezielte Diagnostik"
+          ],
           "rows": [
-            ["Mikrozytär (< 80 fl)", "Eisenmangel (Nr. 1!), chron. Entzündung (ACD), Thalassämie", "Ferritin, Transferrinsättigung (TSAT), CRP; bei normalem Ferritin: Hämoglobin-Elektrophorese"],
-            ["Normozytär (80–96 fl)", "Akute Blutung, renale Anämie, ACD, Hämolyse, Knochenmark", "Retikulozyten (RPI)! Hoch → Blutung/Hämolyse (LDH, Haptoglobin, Bilirubin). Niedrig → Niere/Entzündung/KM"],
-            ["Makrozytär (> 96 fl)", "Vitamin-B12- oder Folsäuremangel, Alkohol, MDS, Hypothyreose", "Vit. B12, Holotranscobalamin, Folsäure, TSH, GGT, Blutausstrich (hypersegmentierte Neutrophile)"]
+            [
+              "Mikrozytär (< 80 fl)",
+              "Eisenmangel (Nr. 1!), chron. Entzündung (ACD), Thalassämie",
+              "Ferritin, Transferrinsättigung (TSAT), CRP; bei normalem Ferritin: Hämoglobin-Elektrophorese"
+            ],
+            [
+              "Normozytär (80–96 fl)",
+              "Akute Blutung, renale Anämie, ACD, Hämolyse, Knochenmark",
+              "Retikulozyten (RPI)! Hoch → Blutung/Hämolyse (LDH, Haptoglobin, Bilirubin). Niedrig → Niere/Entzündung/KM"
+            ],
+            [
+              "Makrozytär (> 96 fl)",
+              "Vitamin-B12- oder Folsäuremangel, Alkohol, MDS, Hypothyreose",
+              "Vit. B12, Holotranscobalamin, Folsäure, TSH, GGT, Blutausstrich (hypersegmentierte Neutrophile)"
+            ]
           ]
         },
         {
@@ -62,12 +114,48 @@
           "type": "lab",
           "title": "Alarm-Konstellation: Hämolyse + Thrombozytopenie (V. a. TMA/TTP)",
           "labItems": [
-            { "name": "Hämoglobin (Hb)", "value": "7,4", "unit": "g/dl", "reference": "13,5–17,5", "status": "criticalLow" },
-            { "name": "Thrombozyten", "value": "24", "unit": "/nl", "reference": "150–400", "status": "criticalLow" },
-            { "name": "LDH", "value": "1240", "unit": "U/l", "reference": "< 250", "status": "criticalHigh" },
-            { "name": "Haptoglobin", "value": "< 0,1", "unit": "g/l", "reference": "0,3–2,0", "status": "low" },
-            { "name": "Ind. Bilirubin", "value": "3,4", "unit": "mg/dl", "reference": "< 1,0", "status": "high" },
-            { "name": "Retikulozyten", "value": "195", "unit": "/nl", "reference": "30–100", "status": "high" }
+            {
+              "name": "Hämoglobin (Hb)",
+              "value": "7,4",
+              "unit": "g/dl",
+              "reference": "13,5–17,5",
+              "status": "criticalLow"
+            },
+            {
+              "name": "Thrombozyten",
+              "value": "24",
+              "unit": "/nl",
+              "reference": "150–400",
+              "status": "criticalLow"
+            },
+            {
+              "name": "LDH",
+              "value": "1240",
+              "unit": "U/l",
+              "reference": "< 250",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Haptoglobin",
+              "value": "< 0,1",
+              "unit": "g/l",
+              "reference": "0,3–2,0",
+              "status": "low"
+            },
+            {
+              "name": "Ind. Bilirubin",
+              "value": "3,4",
+              "unit": "mg/dl",
+              "reference": "< 1,0",
+              "status": "high"
+            },
+            {
+              "name": "Retikulozyten",
+              "value": "195",
+              "unit": "/nl",
+              "reference": "30–100",
+              "status": "high"
+            }
           ],
           "caption": "LDH stark erhöht + Haptoglobin verbraucht + Retikulozyten hoch = sichere Hämolyse. Sofort manuellen Blutausstrich (Fragmentozyten?) und Coombs-Test (DAT) anfordern!"
         },
@@ -89,12 +177,32 @@
         {
           "type": "table",
           "title": "Leukozyten- und Thrombozyten-Veränderungen pragmatisch deuten",
-          "columns": ["Befund", "Typische Ursachen im Klinikalltag", "Konkrete Erstmaßnahme"],
+          "columns": [
+            "Befund",
+            "Typische Ursachen im Klinikalltag",
+            "Konkrete Erstmaßnahme"
+          ],
           "rows": [
-            ["Neutrophile Leukozytose + Linksverschiebung", "Bakterielle Infektion, aber auch Steroide (Prednisolon!), Stress, Blutung", "CRP/PCT & Klinik korrelieren; Steroid-Leukozytose hat meist normales CRP/PCT"],
-            ["Neutropenie (< 1,5/nl; schwer < 0,5/nl)", "Chemotherapie, Metamizol-Agranulozytose (!), Carbimazol, Sepsis", "Auslöser (v. a. Metamizol!) sofort absetzen! Bei Fieber sofort empirische Antibiose i.v."],
-            ["Isolierte Thrombozytopenie ohne Blutung", "EDTA-Pseudothrombozytopenie, ITP, Leberzirrhose/Hypersplenismus", "Zitrat- oder ThromboExact-Röhrchen abnehmen + Haut/Schleimhäute (Petechien?) prüfen"],
-            ["Thrombozytenabfall > 50 % unter Heparin", "Heparin-induzierte Thrombozytopenie Typ II (HIT II, meist Tag 5–10)", "4T-Score berechnen; bei mittlerer/hoher Wahrscheinlichkeit Heparin SOFORT stoppen + Ersatzantikoagulation"]
+            [
+              "Neutrophile Leukozytose + Linksverschiebung",
+              "Bakterielle Infektion, aber auch Steroide (Prednisolon!), Stress, Blutung",
+              "CRP/PCT & Klinik korrelieren; Steroid-Leukozytose hat meist normales CRP/PCT"
+            ],
+            [
+              "Neutropenie (< 1,5/nl; schwer < 0,5/nl)",
+              "Chemotherapie, Metamizol-Agranulozytose (!), Carbimazol, Sepsis",
+              "Auslöser (v. a. Metamizol!) sofort absetzen! Bei Fieber sofort empirische Antibiose i.v."
+            ],
+            [
+              "Isolierte Thrombozytopenie ohne Blutung",
+              "EDTA-Pseudothrombozytopenie, ITP, Leberzirrhose/Hypersplenismus",
+              "Zitrat- oder ThromboExact-Röhrchen abnehmen + Haut/Schleimhäute (Petechien?) prüfen"
+            ],
+            [
+              "Thrombozytenabfall > 50 % unter Heparin",
+              "Heparin-induzierte Thrombozytopenie Typ II (HIT II, meist Tag 5–10)",
+              "4T-Score berechnen; bei mittlerer/hoher Wahrscheinlichkeit Heparin SOFORT stoppen + Ersatzantikoagulation"
+            ]
           ]
         },
         {
@@ -120,46 +228,82 @@
       "id": "blood-count-q1",
       "prompt": "Bei einem 54-jährigen, beschwerdefreien Patienten zur präoperativen Vorbereitung zeigt das EDTA-Blutbild überraschend 19/nl Thrombozyten bei normalem Hb und normalen Leukozyten. Petechien oder Hämatome fehlen komplett. Was tun Sie zuerst?",
       "labItems": [
-        { "name": "Hämoglobin", "value": "14,6", "unit": "g/dl", "reference": "13,5–17,5", "status": "normal" },
-        { "name": "Leukozyten", "value": "6,8", "unit": "/nl", "reference": "4,0–10,0", "status": "normal" },
-        { "name": "Thrombozyten (EDTA)", "value": "19", "unit": "/nl", "reference": "150–400", "status": "criticalLow" }
+        {
+          "name": "Hämoglobin",
+          "value": "14,6",
+          "unit": "g/dl",
+          "reference": "13,5–17,5",
+          "status": "normal"
+        },
+        {
+          "name": "Leukozyten",
+          "value": "6,8",
+          "unit": "/nl",
+          "reference": "4,0–10,0",
+          "status": "normal"
+        },
+        {
+          "name": "Thrombozyten (EDTA)",
+          "value": "19",
+          "unit": "/nl",
+          "reference": "150–400",
+          "status": "criticalLow"
+        }
       ],
       "options": [
-        "Sofort 2 Thrombozytenkonzentrate transfundieren",
-        "Kontroll-Blutbild aus Zitrat- oder ThromboExact-Röhrchen abnehmen und Ausstrich auf Aggregate prüfen",
         "Hochdosiert Prednisolon 100 mg i.v. wegen V. a. ITP starten",
-        "Sofort eine Knochenmarkpunktion anmelden"
+        "Sofort eine Knochenmarkpunktion anmelden",
+        "Sofort 2 Thrombozytenkonzentrate transfundieren",
+        "Kontroll-Blutbild aus Zitrat- oder ThromboExact-Röhrchen abnehmen und Ausstrich auf Aggregate prüfen"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Eine schwer erniedrigte Thrombozytenzahl ohne jegliche Blutungszeichen bei unauffälligem übrigen Blutbild ist hochverdächtig auf eine EDTA-induzierte Pseudothrombozytopenie. Die schnelle Kontrolle im Zitrat-/ThromboExact-Röhrchen klärt das Artefakt sofort auf."
     },
     {
       "id": "blood-count-q2",
       "prompt": "Ein 62-jähriger Patient kommt 9 Tage nach Chemotherapie mit 38,6 °C Fieber in die Notaufnahme. Das Blutbild zeigt 0,7/nl Leukozyten (0,2/nl Granulozyten). Blutdruck 105/65 mmHg, HF 108/min. Welche Maßnahme hat höchste zeitliche Priorität?",
       "labItems": [
-        { "name": "Leukozyten", "value": "0,7", "unit": "/nl", "reference": "4,0–10,0", "status": "criticalLow" },
-        { "name": "Neutrophile", "value": "0,2", "unit": "/nl", "reference": "1,8–7,7", "status": "criticalLow" },
-        { "name": "CRP", "value": "68", "unit": "mg/l", "reference": "< 5", "status": "high" }
+        {
+          "name": "Leukozyten",
+          "value": "0,7",
+          "unit": "/nl",
+          "reference": "4,0–10,0",
+          "status": "criticalLow"
+        },
+        {
+          "name": "Neutrophile",
+          "value": "0,2",
+          "unit": "/nl",
+          "reference": "1,8–7,7",
+          "status": "criticalLow"
+        },
+        {
+          "name": "CRP",
+          "value": "68",
+          "unit": "mg/l",
+          "reference": "< 5",
+          "status": "high"
+        }
       ],
       "options": [
-        "Zuerst Röntgen-Thorax, Urinstatus und Abdomensonografie abwarten, dann gezielt antibiotisch behandeln",
-        "Paracetamol 1 g i.v. geben und Fieberverlauf über 6 Stunden beobachten",
         "Unverzüglich 2 Paar Blutkulturen abnehmen und innerhalb von 60 min eine pseudomonaswirksame Breitspektrum-Antibiose i.v. (z. B. Piperacillin/Tazobactam) starten",
-        "Sofort G-CSF s.c. spritzen und den Patienten ambulant weiterbetreuen"
+        "Paracetamol 1 g i.v. geben und Fieberverlauf über 6 Stunden beobachten",
+        "Sofort G-CSF s.c. spritzen und den Patienten ambulant weiterbetreuen",
+        "Zuerst Röntgen-Thorax, Urinstatus und Abdomensonografie abwarten, dann gezielt antibiotisch behandeln"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "Fieber in schwerer Neutropenie (< 0,5/nl) ist ein akut lebensbedrohlicher Notfall. Nach rascher Abnahme von Blutkulturen muss innerhalb von 60 Minuten („Golden Hour“) eine empirische pseudomonaswirksame i.v.-Antibiose (z. B. Piperacillin/Tazobactam oder Meropenem) laufen."
     },
     {
       "id": "blood-count-q3",
       "prompt": "Bei einem 71-jährigen Mann wird im Rahmen der Abklärung von Müdigkeit eine mikrozytäre, hypochrome Anämie (Hb 9,2 g/dl, MCV 73 fl, Ferritin 8 ng/ml) festgestellt. Welche weiterführende Abklärung ist obligat?",
       "options": [
-        "Lediglich orale Eisensubstitution und Kontrolle in 6 Monaten",
         "Ausschluss einer gastrointestinalen Blutungsquelle bzw. Neoplasie mittels ÖGD und Koloskopie",
-        "Sofortige Vitamin-B12-Injektion i.m.",
-        "Ausschluss einer Hämolyse mittels Knochenmarkpunktion"
+        "Lediglich orale Eisensubstitution und Kontrolle in 6 Monaten",
+        "Ausschluss einer Hämolyse mittels Knochenmarkpunktion",
+        "Sofortige Vitamin-B12-Injektion i.m."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Eine Eisenmangelanämie beim Mann (und bei postmenopausalen Frauen) gilt bis zum Beweis des Gegenteils als Folge einer chronischen gastrointestinalen Blutung (z. B. Kolonkarzinom, Ulkus, Angiodysplasien). Eine bidirektionale Endoskopie (ÖGD + Koloskopie) ist zwingend indiziert."
     }
   ],

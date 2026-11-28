@@ -80,12 +80,32 @@
         {
           "type": "table",
           "title": "DKA-Therapieprotokoll (DDG-Leitlinie, IMC/ICU)",
-          "columns": ["Säule", "Konkrete Anordnung", "Ziel / Sicherheitsgrenze"],
+          "columns": [
+            "Säule",
+            "Konkrete Anordnung",
+            "Ziel / Sicherheitsgrenze"
+          ],
           "rows": [
-            ["1. Volumen (sofort)", "1000 ml balancierte VEL (oder NaCl 0,9 %) in der 1. Stunde, dann 250–500 ml/h nach Volumenstatus", "Gesamtdefizit oft 4–6 l (bei HHS 8–10 l); Herzinsuffizienz beachten"],
-            ["2. Kalium (vor/mit Insulin)", "K⁺ < 3,3: Insulin pausieren, 20–40 mmol KCl/h! K⁺ 3,3–5,2: 20–30 mmol KCl pro Liter Infusion. K⁺ > 5,2: kein K⁺, stündlich prüfen", "Ziel-Kalium 4,0–5,0 mmol/l"],
-            ["3. Insulin i.v.", "Normalinsulin-Perfusor 0,05–0,1 IE/kg/h (kein Bolus nötig bei DKA!)", "BZ-Abfall max. 50–75 mg/dl pro Stunde (Hirnödem-Schutz!)"],
-            ["4. Glukose-Zugabe", "Sobald BZ < 250 mg/dl: G5% oder G10% parallel infundieren und Insulin weiterlaufen lassen!", "Insulin erst beenden, wenn Azidose & Ketone behoben (pH > 7,3, HCO₃⁻ > 18) – 1–2 h überlappend s.c.-Basalinsulin geben!"]
+            [
+              "1. Volumen (sofort)",
+              "1000 ml balancierte VEL (oder NaCl 0,9 %) in der 1. Stunde, dann 250–500 ml/h nach Volumenstatus",
+              "Gesamtdefizit oft 4–6 l (bei HHS 8–10 l); Herzinsuffizienz beachten"
+            ],
+            [
+              "2. Kalium (vor/mit Insulin)",
+              "K⁺ < 3,3: Insulin pausieren, 20–40 mmol KCl/h! K⁺ 3,3–5,2: 20–30 mmol KCl pro Liter Infusion. K⁺ > 5,2: kein K⁺, stündlich prüfen",
+              "Ziel-Kalium 4,0–5,0 mmol/l"
+            ],
+            [
+              "3. Insulin i.v.",
+              "Normalinsulin-Perfusor 0,05–0,1 IE/kg/h (kein Bolus nötig bei DKA!)",
+              "BZ-Abfall max. 50–75 mg/dl pro Stunde (Hirnödem-Schutz!)"
+            ],
+            [
+              "4. Glukose-Zugabe",
+              "Sobald BZ < 250 mg/dl: G5% oder G10% parallel infundieren und Insulin weiterlaufen lassen!",
+              "Insulin erst beenden, wenn Azidose & Ketone behoben (pH > 7,3, HCO₃⁻ > 18) – 1–2 h überlappend s.c.-Basalinsulin geben!"
+            ]
           ]
         },
         {
@@ -126,36 +146,36 @@
       "id": "diabetes-endocrine-q1",
       "prompt": "Bei einem 28-jährigen Patienten mit Typ-1-Diabetes zeigt das Aufnahmelabor eine schwere DKA (pH 7,12, BZ 490 mg/dl, Ketone 5,8 mmol/l, Serum-Kalium 3,1 mmol/l). Was ordnest du ZUERST an?",
       "options": [
+        "Subkutanes Basalinsulin 30 IE spritzen und BZ in 4 Stunden messen",
         "Sofort 20 IE Normalinsulin im Bolus i.v. spritzen",
-        "Vollelektrolytlösung + Kaliumsubstitution (20–40 mmol KCl/h) beginnen und Insulin-Perfusor erst starten, wenn Kalium ≥ 3,3–3,5 mmol/l erreicht",
         "Natriumbikarbonat 200 ml i.v. als alleinige Erstmaßnahme",
-        "Subkutanes Basalinsulin 30 IE spritzen und BZ in 4 Stunden messen"
+        "Vollelektrolytlösung + Kaliumsubstitution (20–40 mmol KCl/h) beginnen und Insulin-Perfusor erst starten, wenn Kalium ≥ 3,3–3,5 mmol/l erreicht"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Bei Kalium < 3,3 mmol/l ist der sofortige Insulinstart kontraindiziert, da der intrazelluläre Kaliumshift eine tödliche Hypokaliämie auslöst. Zuerst Volumen und Kalium zuführen, dann den Insulin-Perfusor (ohne Bolus, 0,05–0,1 IE/kg/h) starten."
     },
     {
       "id": "diabetes-endocrine-q2",
       "prompt": "Ein 62-jähriger Patient mit Typ-2-Diabetes (Medikation: Metformin + Empagliflozin) wird nach einer Bauch-OP übel und tachypnoeisch. BZ ist 175 mg/dl, die BGA zeigt pH 7,21, HCO₃⁻ 12 mmol/l, Laktat 1,5 mmol/l. Woran musst du sofort denken?",
       "options": [
-        "Eine DKA ist wegen des BZ < 250 mg/dl sicher ausgeschlossen",
-        "Euglykämische diabetische Ketoazidose unter SGLT2-Hemmer – sofort Ketone bestimmen und DKA-Therapie einleiten",
         "Reine Laktatazidose durch Metformin",
-        "Hypoglykämischer Schock"
+        "Hypoglykämischer Schock",
+        "Euglykämische diabetische Ketoazidose unter SGLT2-Hemmer – sofort Ketone bestimmen und DKA-Therapie einleiten",
+        "Eine DKA ist wegen des BZ < 250 mg/dl sicher ausgeschlossen"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "SGLT2-Hemmer können perioperativ, bei Infekten oder Nahrungskarenz eine euglykämische Ketoazidose mit BZ < 200 mg/dl auslösen. Das normale Laktat schließt eine Laktatazidose als Hauptursache aus – sofort Ketone bestimmen und SGLT2-Hemmer pausieren!"
     },
     {
       "id": "diabetes-endocrine-q3",
       "prompt": "Welches Medikament ist bei einer thyreotoxischen Krise zur Fiebersenkung KONTRAINDIZIERT?",
       "options": [
-        "Paracetamol 1 g i.v.",
-        "Acetylsalicylsäure (ASS)",
+        "Hydrocortison 100 mg i.v.",
         "Physikalische Kühlung mit Wadenwickeln",
-        "Hydrocortison 100 mg i.v."
+        "Acetylsalicylsäure (ASS)",
+        "Paracetamol 1 g i.v."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Salicylate (ASS) verdrängen Schilddrüsenhormone (T4/T3) aus ihrer Plasmaproteinbindung und erhöhen so das freie, biologisch aktive Hormon – sie verschlimmern eine thyreotoxische Krise!"
     }
   ],

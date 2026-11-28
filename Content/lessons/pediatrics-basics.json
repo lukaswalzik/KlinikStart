@@ -176,36 +176,36 @@
       "id": "pediatrics-basics-q1",
       "prompt": "Eine Mutter bringt ihren 6 Wochen alten Säugling nachts um 03:00 Uhr in die Notaufnahme, weil er seit 2 Stunden 38,4 °C rektal fiebert und etwas unruhiger trinkt. Die Untersuchung zeigt noch keine eindeutige Fokusquelle. Was ist das korrekte Vorgehen?",
       "options": [
-        "Sofortige pädiatrische Vorstellung und stationäre Aufnahme zur Sepsis-/Infektabklärung (Labor, Urin, Blutkulturen, ggf. LP und kalkulierte i.v.-Antibiose)",
+        "Lediglich Nasentropfen verordnen, da 38,4 °C bei Säuglingen unbedenklich ist",
         "Entlassung mit Paracetamol-Zäpfchen und hausärztlicher Kontrolle in 2 Tagen",
         "Gabe von ASS 100 mg zur Fiebersenkung und Abwarten zu Hause",
-        "Lediglich Nasentropfen verordnen, da 38,4 °C bei Säuglingen unbedenklich ist"
+        "Sofortige pädiatrische Vorstellung und stationäre Aufnahme zur Sepsis-/Infektabklärung (Labor, Urin, Blutkulturen, ggf. LP und kalkulierte i.v.-Antibiose)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Fieber ≥38,0 °C (rektal) bei einem Säugling <3 Monate gilt immer als potenzieller Notfall (signifikantes Risiko für schwere bakterielle Infektionen wie Sepsis, Meningitis oder Pyelonephritis trotz noch unauffälliger Frühklinik) und erfordert eine sofortige pädiatrische stationäre Abklärung."
     },
     {
       "id": "pediatrics-basics-q2",
       "prompt": "Ein 2-jähriges Kind kommt um Mitternacht mit laut bellendem Husten, Heiserkeit und deutlichem inspiratorischem Stridor bereits in Ruhe sowie jugulären Einziehungen. Temperatur 37,9 °C, kein Speichelfluss. Was ist die leitliniengerechte Akuttherapie?",
       "options": [
-        "Kind beruhigt auf dem Arm der Eltern lassen, Prednisolon 100 mg rektal (oder Dexamethason p.o.) UND Adrenalin-Inhalation mit anschließender mindestens 2–4-stündiger Überwachung",
         "Sofortige Racheninspektion mit Holzspatel und Beginn von Amoxicillin p.o.",
-        "Alleinige Entlassung mit kühler Nachtluft ohne Medikamente",
-        "Gabe von Hustensaft (Codein) zur Unterdrückung des bellenden Hustens"
+        "Kind beruhigt auf dem Arm der Eltern lassen, Prednisolon 100 mg rektal (oder Dexamethason p.o.) UND Adrenalin-Inhalation mit anschließender mindestens 2–4-stündiger Überwachung",
+        "Gabe von Hustensaft (Codein) zur Unterdrückung des bellenden Hustens",
+        "Alleinige Entlassung mit kühler Nachtluft ohne Medikamente"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Es liegt ein mittelschwerer bis schwerer Pseudokrupp (Ruhestridor + Einziehungen) vor. Basistherapie ist ein systemisches Glukokortikoid (z. B. Prednisolon 100 mg Supp.) plus bei Ruhestridor Adrenalin-Inhalation zur sofortigen Abschwellung – gefolgt von mind. 2–4 h Überwachung wegen möglicher Rebound-Schwellung."
     },
     {
       "id": "pediatrics-basics-q3",
       "prompt": "Ein 4-jähriges Kind kommt mit 39,8 °C Fieber, Apathie und mehreren kleinen dunkelroten Hautflecken am Rumpf, die sich beim Aufdrücken eines durchsichtigen Trinkglases NICHT wegdrücken lassen. Was ist deine sofortige Verdachtsdiagnose und Priorität?",
       "options": [
-        "V. a. Meningokokkensepsis → sofort ABCDE/Schocktherapie, Blutkulturen und unverzügliche i.v.-Gabe von Ceftriaxon (+ Isolation)",
         "Harmloses Dreitagefieber (Exanthema subitum) → ambulante Kontrolle morgen",
+        "Scharlach → orales Penicillin V nach Hause mitgeben",
         "Urtikaria → Gabe eines oralen Antihistaminikums und Entlassung",
-        "Scharlach → orales Penicillin V nach Hause mitgeben"
+        "V. a. Meningokokkensepsis → sofort ABCDE/Schocktherapie, Blutkulturen und unverzügliche i.v.-Gabe von Ceftriaxon (+ Isolation)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Nicht wegdrückbare Petechien (positiver Glastest) bei einem fiebernden, kranken Kind sind bis zum Beweis des Gegenteils eine lebensbedrohliche Meningokokkensepsis! Hier zählt jede Minute: sofort Pädiatrie/Intensiv alarmieren, i.v./i.o.-Zugang, Ceftriaxon i.v. und Volumentherapie."
     }
   ],

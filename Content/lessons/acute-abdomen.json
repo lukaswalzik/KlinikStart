@@ -192,36 +192,36 @@
         }
       ],
       "options": [
-        "Sofortige CT-Angiografie des Abdomens und chirurgisches/gefäßchirurgisches Konsil bei V. a. akute Mesenterialischämie",
         "Stationäre Aufnahme zur Verlaufskontrolle mit Spasmolytika und Kontrolle des Laktats am nächsten Morgen",
         "Ösophagogastroduodenoskopie (ÖGD) zum Ausschluss einer akuten Gastritis",
+        "Sofortige CT-Angiografie des Abdomens und chirurgisches/gefäßchirurgisches Konsil bei V. a. akute Mesenterialischämie",
         "Entlassung mit Pantoprazol und ambulanter Koloskopie, da kein Peritonismus vorliegt"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Die Diskrepanz zwischen vernichtendem Bauchschmerz und noch weichem Abdomen bei VHF (pausierte Antikoagulation) und Laktatanstieg ist das Lehrbuchbild der akuten Mesenterialischämie. Jede Verzögerung führt zur Darmnekrose; sofortige CT-Angiografie (arteriell + portalvenös) und chirurgische Vorstellung sind lebensrettend."
     },
     {
       "id": "acute-abdomen-q2",
       "prompt": "Eine 26-jährige Patientin kommt mit akuten rechtsseitigen Unterbauchschmerzen, Übelkeit und leichtem Schwindel in die ZNA. RR 100/65 mmHg, HF 108/min, lokaler Druckschmerz im rechten Unterbauch. Welche Diagnostik darf vor der chirurgischen Entscheidung keinesfalls fehlen?",
       "options": [
-        "Sofortiger Schwangerschaftstest (Urin-/Serum-β-HCG) zum Ausschluss einer Extrauteringravidität",
         "CT-Abdomen mit intravenösem und oralem Kontrastmittel als erste Maßnahme",
         "Verzicht auf jegliche Analgesie bis zur operativen Laparoskopie",
-        "Routine-Koloskopie innerhalb von 24 Stunden"
+        "Routine-Koloskopie innerhalb von 24 Stunden",
+        "Sofortiger Schwangerschaftstest (Urin-/Serum-β-HCG) zum Ausschluss einer Extrauteringravidität"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Bei jeder Frau im gebärfähigen Alter mit Unterbauchschmerzen (insbesondere bei Tachykardie/Hypotonie) muss sofort ein β-HCG-Test erfolgen, um eine lebensbedrohliche rupturierte Extrauteringravidität auszuschließen."
     },
     {
       "id": "acute-abdomen-q3",
       "prompt": "Ein 58-jähriger Patient mit Z. n. Sigmaresektion vor 3 Jahren stellt sich mit krampfartigen Bauchschmerzen, rezidivierendem galligem Erbrechen und seit 24 Stunden fehlendem Stuhl- und Windabgang vor. Auskultatorisch hörst du hochgestellte, klingende Darmgeräusche. Welche Erstmaßnahme ist neben Volumen/Elektrolyten und CT-Abdomen am wichtigsten?",
       "options": [
-        "Anlage einer nasogastralen Magensonde zur Dekompression und Aspirationsprophylaxe sowie Nüchternheit",
-        "Orale Gabe von Macrogol und Lactulose zur Anregung der Darmpassage",
+        "Entlassung mit ambulanter Abdomensonografie in 3 Tagen",
         "Sofortige Gabe von Loperamid zur Beruhigung der hochgestellten Darmgeräusche",
-        "Entlassung mit ambulanter Abdomensonografie in 3 Tagen"
+        "Anlage einer nasogastralen Magensonde zur Dekompression und Aspirationsprophylaxe sowie Nüchternheit",
+        "Orale Gabe von Macrogol und Lactulose zur Anregung der Darmpassage"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Beim mechanischen Ileus (häufig Bridenileus nach Vor-OP) droht Erbrechen mit Aspiration sowie Darmischämie. Sofortige Nüchternheit, Magensonde zur Entlastung, Volumen-/Elektrolytausgleich, CT-Abdomen (Strangulationszeichen?) und chirurgische Mitbeurteilung sind essenziell. Laxanzien sind absolut kontraindiziert."
     }
   ],

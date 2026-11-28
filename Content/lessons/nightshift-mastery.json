@@ -116,24 +116,24 @@
       "id": "nightshift-mastery-q1",
       "prompt": "Um 02:45 Uhr erhältst du innerhalb von 2 Minuten vier Anrufe. Welchen Patienten MUSST du als allererstes persönlich aufsuchen?",
       "options": [
+        "Station D: Abgegangene Venenverweilkanüle bei einem stabilen Patienten, der erst um 08:00 Uhr seine nächste Antibiose braucht",
         "Station A: 67-jähriger Mann mit neu aufgetretenem drückendem Brustschmerz, Kaltschweißigkeit und RR 95/60 mmHg",
-        "Station B: 54-jähriger Patient mit Wunsch nach einer Schlaftablette",
         "Station C: 72-jährige Patientin mit asymptomatischem Blutdruck von 184/96 mmHg (Wohlbefinden, keine Beschwerden)",
-        "Station D: Abgegangene Venenverweilkanüle bei einem stabilen Patienten, der erst um 08:00 Uhr seine nächste Antibiose braucht"
+        "Station B: 54-jähriger Patient mit Wunsch nach einer Schlaftablette"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Akuter Brustschmerz + Kaltschweißigkeit + grenzwertige Hypotonie ist ein hochgradiger Verdacht auf ACS/STEMI, Lungenembolie oder Aortendissektion (akute ABCDE-Bedrohung → Prio 1, sofort hin und parallel EKG/Monitor/Zugang anstoßen!)."
     },
     {
       "id": "nightshift-mastery-q2",
       "prompt": "Die Pflege ruft um 03:30 Uhr an: 'Frau M. (81 J., Z. n. Hüft-OP gestern) ist plötzlich total verwirrt, unruhig und will aus dem Bett klettern. Kann ich ihr 5 mg Haloperidol oder Lorazepam geben?' Was ist dein bestes Vorgehen?",
       "options": [
-        "Sofort Vitalwerte (inkl. SpO₂, RR, HF, Temp) und Blutzucker messen lassen und selbst hingehen, um Hypoxie, Hypoglykämie, Sepsis, Schmerz/Harnverhalt oder Blutung auszuschließen, bevor irgendetwas sediert wird",
         "Telefonisch 2 mg Lorazepam i.v. anordnen, damit die Station wieder Ruhe hat",
+        "Auf die reguläre Morgenvisite um 08:00 Uhr vertrösten",
         "Patientin ohne Untersuchung sofort fixieren lassen",
-        "Auf die reguläre Morgenvisite um 08:00 Uhr vertrösten"
+        "Sofort Vitalwerte (inkl. SpO₂, RR, HF, Temp) und Blutzucker messen lassen und selbst hingehen, um Hypoxie, Hypoglykämie, Sepsis, Schmerz/Harnverhalt oder Blutung auszuschließen, bevor irgendetwas sediert wird"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Akute Verwirrtheit im Nachtdienst ist ein häufiges Erstsymptom lebensbedrohlicher Zustände (Hypoxie, Lungenembolie, Hypoglykämie, Sepsis, Nachblutung, Harnverhalt!). Niemals blind sedieren – immer erst Vitalwerte/BZ prüfen und persönlich beurteilen."
     },
     {
@@ -141,12 +141,12 @@
       "prompt": "Du wirst um 04:10 Uhr zu einem 70-jährigen Patienten mit akutem Herzrasen, Schwindel und RR 80/50 mmHg gerufen. Der Monitor zeigt dieses EKG. Welche Handlung ist sofort indiziert?",
       "ecgPreset": "vtach",
       "options": [
+        "Patienten beruhigen und ein Glas kaltes Wasser trinken lassen",
         "Hämodynamisch instabile Kammertachykardie (VT) → sofort Notfallteam/OA/Intensiv alarmieren, Defibrillator anlegen und sofortige synchronisierte elektrische Kardioversion (unter Kurznarkose/Analgosedierung) vorbereiten",
         "Orale Gabe von 25 mg Metoprolol und Kontrolle in 1 Stunde",
-        "Vagusmanöver (Valsalva) und Abwarten bis zum Morgen",
-        "Patienten beruhigen und ein Glas kaltes Wasser trinken lassen"
+        "Vagusmanöver (Valsalva) und Abwarten bis zum Morgen"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Eine regelmäßige Breitkomplextachykardie (165/min) mit Hypotonie (RR 80/50) und Schwindel ist eine hämodynamisch instabile Kammertachykardie (VT). Sofort Notfallteam/OA/Anästhesie alarmieren und unverzügliche synchronisierte elektrische Kardioversion durchführen!"
     }
   ],

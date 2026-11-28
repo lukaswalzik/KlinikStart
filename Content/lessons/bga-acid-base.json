@@ -23,14 +23,42 @@
         {
           "type": "table",
           "title": "Normwerte der arteriellen BGA (muss im Schlaf sitzen)",
-          "columns": ["Parameter", "Normwert (arteriell)", "Klinischer Schnellblick"],
+          "columns": [
+            "Parameter",
+            "Normwert (arteriell)",
+            "Klinischer Schnellblick"
+          ],
           "rows": [
-            ["pH", "7,35 – 7,45", "< 7,35 = Azidämie · > 7,45 = Alkalämie"],
-            ["pCO₂", "35 – 45 mmHg", "Respiratorische Komponente (Lunge/Ventilation)"],
-            ["HCO₃⁻ (aktuell/std.)", "22 – 26 mmol/l", "Metabolische Komponente (Niere/Stoffwechsel)"],
-            ["Base Excess (BE)", "–2 bis +2 mmol/l", "< –2 = Basendefizit (met. Azidose) · > +2 = Basenüberschuss"],
-            ["pO₂", "75 – 100 mmHg (altersabhängig)", "< 60 mmHg = respiratorische Partialinsuffizienz (Hypoxämie)"],
-            ["Laktat", "< 2,0 mmol/l", "> 2,0 Warnzeichen · > 4,0 schwerer Schock/Ischämie"]
+            [
+              "pH",
+              "7,35 – 7,45",
+              "< 7,35 = Azidämie · > 7,45 = Alkalämie"
+            ],
+            [
+              "pCO₂",
+              "35 – 45 mmHg",
+              "Respiratorische Komponente (Lunge/Ventilation)"
+            ],
+            [
+              "HCO₃⁻ (aktuell/std.)",
+              "22 – 26 mmol/l",
+              "Metabolische Komponente (Niere/Stoffwechsel)"
+            ],
+            [
+              "Base Excess (BE)",
+              "–2 bis +2 mmol/l",
+              "< –2 = Basendefizit (met. Azidose) · > +2 = Basenüberschuss"
+            ],
+            [
+              "pO₂",
+              "75 – 100 mmHg (altersabhängig)",
+              "< 60 mmHg = respiratorische Partialinsuffizienz (Hypoxämie)"
+            ],
+            [
+              "Laktat",
+              "< 2,0 mmol/l",
+              "> 2,0 Warnzeichen · > 4,0 schwerer Schock/Ischämie"
+            ]
           ]
         },
         {
@@ -47,13 +75,55 @@
           "type": "lab",
           "title": "Beispiel 1: Diabetische Ketoazidose (High-Anion-Gap metabolische Azidose)",
           "labItems": [
-            { "name": "pH (venös)", "value": "7,12", "unit": "", "reference": "7,32–7,42", "status": "criticalLow" },
-            { "name": "pCO₂", "value": "22", "unit": "mmHg", "reference": "38–50", "status": "low" },
-            { "name": "HCO₃⁻", "value": "7,0", "unit": "mmol/l", "reference": "22–26", "status": "criticalLow" },
-            { "name": "Natrium (Na⁺)", "value": "134", "unit": "mmol/l", "reference": "135–145", "status": "low" },
-            { "name": "Chlorid (Cl⁻)", "value": "101", "unit": "mmol/l", "reference": "98–107", "status": "normal" },
-            { "name": "Glukose", "value": "462", "unit": "mg/dl", "reference": "70–100", "status": "criticalHigh" },
-            { "name": "Kalium (K⁺)", "value": "5,4", "unit": "mmol/l", "reference": "3,5–5,1", "status": "high" }
+            {
+              "name": "pH (venös)",
+              "value": "7,12",
+              "unit": "",
+              "reference": "7,32–7,42",
+              "status": "criticalLow"
+            },
+            {
+              "name": "pCO₂",
+              "value": "22",
+              "unit": "mmHg",
+              "reference": "38–50",
+              "status": "low"
+            },
+            {
+              "name": "HCO₃⁻",
+              "value": "7,0",
+              "unit": "mmol/l",
+              "reference": "22–26",
+              "status": "criticalLow"
+            },
+            {
+              "name": "Natrium (Na⁺)",
+              "value": "134",
+              "unit": "mmol/l",
+              "reference": "135–145",
+              "status": "low"
+            },
+            {
+              "name": "Chlorid (Cl⁻)",
+              "value": "101",
+              "unit": "mmol/l",
+              "reference": "98–107",
+              "status": "normal"
+            },
+            {
+              "name": "Glukose",
+              "value": "462",
+              "unit": "mg/dl",
+              "reference": "70–100",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Kalium (K⁺)",
+              "value": "5,4",
+              "unit": "mmol/l",
+              "reference": "3,5–5,1",
+              "status": "high"
+            }
           ],
           "caption": "Anionenlücke = 134 – (101 + 7) = 26 mmol/l (stark erhöht!). Respiratorisch über Kußmaul-Atmung (pCO₂ 22 mmHg, Winter-Formel: 1,5 × 7 + 8 = 18,5 ± 2) teilkompensiert. Cave: Trotz K⁺ 5,4 besteht ein massives Gesamtkörper-Kaliumdefizit!"
         }
@@ -65,10 +135,22 @@
         {
           "type": "table",
           "title": "Metabolische Azidose: Erhöhte vs. normale Anionenlücke",
-          "columns": ["Typ", "Anionenlücke", "Typische klinische Ursachen"],
+          "columns": [
+            "Typ",
+            "Anionenlücke",
+            "Typische klinische Ursachen"
+          ],
           "rows": [
-            ["High-Anion-Gap (HAGMA)", "> 12 mmol/l (unmessbare Säuren hinzugekommen)", "KUSMAUL / GOLDMARK: Ketoazidose (DKA, Alkohol, Hunger), Urämie, Salicylate/Methanol/Ethylen-Glykol, Laktatazidose (Sepsis, Schock, Metformin, Ischämie)"],
-            ["Normal-Anion-Gap (NAGMA, hyperchlorämisch)", "8–12 mmol/l (Bikarbonatverlust oder Cl⁻-Überschuss)", "Schwere Diarrhö (HCO₃⁻-Verlust im Stuhl), renal-tubuläre Azidose (RTA), massive Infusion von NaCl 0,9 %"]
+            [
+              "High-Anion-Gap (HAGMA)",
+              "> 12 mmol/l (unmessbare Säuren hinzugekommen)",
+              "KUSMAUL / GOLDMARK: Ketoazidose (DKA, Alkohol, Hunger), Urämie, Salicylate/Methanol/Ethylen-Glykol, Laktatazidose (Sepsis, Schock, Metformin, Ischämie)"
+            ],
+            [
+              "Normal-Anion-Gap (NAGMA, hyperchlorämisch)",
+              "8–12 mmol/l (Bikarbonatverlust oder Cl⁻-Überschuss)",
+              "Schwere Diarrhö (HCO₃⁻-Verlust im Stuhl), renal-tubuläre Azidose (RTA), massive Infusion von NaCl 0,9 %"
+            ]
           ]
         },
         {
@@ -85,11 +167,41 @@
           "type": "lab",
           "title": "Beispiel 2: Dekompensierte COPD (akut-auf-chronische respiratorische Azidose)",
           "labItems": [
-            { "name": "pH (arteriell)", "value": "7,24", "unit": "", "reference": "7,35–7,45", "status": "criticalLow" },
-            { "name": "pCO₂", "value": "74", "unit": "mmHg", "reference": "35–45", "status": "criticalHigh" },
-            { "name": "pO₂", "value": "54", "unit": "mmHg", "reference": "75–100", "status": "low" },
-            { "name": "HCO₃⁻", "value": "31", "unit": "mmol/l", "reference": "22–26", "status": "high" },
-            { "name": "SaO₂", "value": "84", "unit": "%", "reference": "95–99", "status": "low" }
+            {
+              "name": "pH (arteriell)",
+              "value": "7,24",
+              "unit": "",
+              "reference": "7,35–7,45",
+              "status": "criticalLow"
+            },
+            {
+              "name": "pCO₂",
+              "value": "74",
+              "unit": "mmHg",
+              "reference": "35–45",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "pO₂",
+              "value": "54",
+              "unit": "mmHg",
+              "reference": "75–100",
+              "status": "low"
+            },
+            {
+              "name": "HCO₃⁻",
+              "value": "31",
+              "unit": "mmol/l",
+              "reference": "22–26",
+              "status": "high"
+            },
+            {
+              "name": "SaO₂",
+              "value": "84",
+              "unit": "%",
+              "reference": "95–99",
+              "status": "low"
+            }
           ],
           "caption": "Hohes HCO₃⁻ (31 mmol/l) verrät die chronische renale Kompensation einer bekannten COPD – der pH von 7,24 zeigt aber die akute Dekompensation! Ziel-SpO₂ 88–92 % und rascher Start einer nicht-invasiven Beatmung (NIV)."
         },
@@ -125,35 +237,89 @@
       "id": "bga-acid-base-q1",
       "prompt": "Ein 71-jähriger Patient mit heftigsten, diffusen Bauchschmerzen bei erstaunlich weichem Bauch und bekanntem Vorhofflimmern (Marcumar vor 2 Wochen abgesetzt) hat folgende venöse BGA. Welche Diagnose müssen Sie SOFORT ausschließen?",
       "labItems": [
-        { "name": "pH (venös)", "value": "7,26", "unit": "", "reference": "7,32–7,42", "status": "criticalLow" },
-        { "name": "pCO₂", "value": "30", "unit": "mmHg", "reference": "38–50", "status": "low" },
-        { "name": "HCO₃⁻", "value": "13", "unit": "mmol/l", "reference": "22–26", "status": "criticalLow" },
-        { "name": "Laktat", "value": "6,8", "unit": "mmol/l", "reference": "< 2,0", "status": "criticalHigh" },
-        { "name": "Glukose", "value": "118", "unit": "mg/dl", "reference": "70–100", "status": "normal" }
+        {
+          "name": "pH (venös)",
+          "value": "7,26",
+          "unit": "",
+          "reference": "7,32–7,42",
+          "status": "criticalLow"
+        },
+        {
+          "name": "pCO₂",
+          "value": "30",
+          "unit": "mmHg",
+          "reference": "38–50",
+          "status": "low"
+        },
+        {
+          "name": "HCO₃⁻",
+          "value": "13",
+          "unit": "mmol/l",
+          "reference": "22–26",
+          "status": "criticalLow"
+        },
+        {
+          "name": "Laktat",
+          "value": "6,8",
+          "unit": "mmol/l",
+          "reference": "< 2,0",
+          "status": "criticalHigh"
+        },
+        {
+          "name": "Glukose",
+          "value": "118",
+          "unit": "mg/dl",
+          "reference": "70–100",
+          "status": "normal"
+        }
       ],
       "options": [
-        "Hyperventilationssyndrom mit respiratorischer Alkalose",
-        "Akute Mesenterialischämie mit schwerer Laktatazidose – sofort CT-Angiografie Abdomen und Chirurgie hinzuziehen",
+        "Chronische kompensierte COPD-Exazerbation",
         "Diabetische Ketoazidose – sofort Insulinperfusor starten",
-        "Chronische kompensierte COPD-Exazerbation"
+        "Hyperventilationssyndrom mit respiratorischer Alkalose",
+        "Akute Mesenterialischämie mit schwerer Laktatazidose – sofort CT-Angiografie Abdomen und Chirurgie hinzuziehen"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Heftigste Bauchschmerzen bei (noch) weichem Abdomen + Vorhofflimmern ohne Antikoagulation + schwere Laktatazidose (pH 7,26, Laktat 6,8 mmol/l) ist der klassische Hochrisiko-Verdacht auf eine akute Mesenterialischämie! Jede Stunde zählt: Sofort KM-CT-Angiografie Abdomen + Viszeral-/Gefäßchirurgie!"
     },
     {
       "id": "bga-acid-base-q2",
       "prompt": "Eine 68-jährige COPD-Patientin kommt mit zunehmender Atemnot. Unter 6 l/min O₂ per Maske wird sie plötzlich schläfrig. Die arterielle BGA zeigt pH 7,23, pCO₂ 78 mmHg, pO₂ 95 mmHg, HCO₃⁻ 32 mmol/l. Welche Kombination ist jetzt korrekt?",
       "labItems": [
-        { "name": "pH (arteriell)", "value": "7,23", "unit": "", "reference": "7,35–7,45", "status": "criticalLow" },
-        { "name": "pCO₂", "value": "78", "unit": "mmHg", "reference": "35–45", "status": "criticalHigh" },
-        { "name": "pO₂", "value": "95", "unit": "mmHg", "reference": "75–100", "status": "normal" },
-        { "name": "HCO₃⁻", "value": "32", "unit": "mmol/l", "reference": "22–26", "status": "high" }
+        {
+          "name": "pH (arteriell)",
+          "value": "7,23",
+          "unit": "",
+          "reference": "7,35–7,45",
+          "status": "criticalLow"
+        },
+        {
+          "name": "pCO₂",
+          "value": "78",
+          "unit": "mmHg",
+          "reference": "35–45",
+          "status": "criticalHigh"
+        },
+        {
+          "name": "pO₂",
+          "value": "95",
+          "unit": "mmHg",
+          "reference": "75–100",
+          "status": "normal"
+        },
+        {
+          "name": "HCO₃⁻",
+          "value": "32",
+          "unit": "mmol/l",
+          "reference": "22–26",
+          "status": "high"
+        }
       ],
       "options": [
-        "Sauerstoff sofort komplett abnehmen und abwarten",
+        "Natriumbikarbonat 8,4 % 200 ml i.v. zum Ausgleich des pH geben",
         "Sauerstoff auf 12 l/min erhöhen, um den CO₂-Abtransport zu beschleunigen",
         "O₂ kontrolliert reduzieren (Ziel-SpO₂ 88–92 %), rasch NIV-Beatmung initiieren und nach 30–60 min BGA kontrollieren (bei weiterer Eintrübung Intubation)",
-        "Natriumbikarbonat 8,4 % 200 ml i.v. zum Ausgleich des pH geben"
+        "Sauerstoff sofort komplett abnehmen und abwarten"
       ],
       "correctIndex": 2,
       "explanation": "Überhöhte O₂-Gabe bei COPD verstärkt das V/Q-Mismatch und die Hyperkapnie. Den Sauerstoff aber niemals komplett wegnehmen (Hypoxie tötet schneller!), sondern auf SpO₂ 88–92 % titrieren und bei pH < 7,35 rasch eine nicht-invasive Beatmung (NIV) beginnen."
@@ -162,12 +328,12 @@
       "id": "bga-acid-base-q3",
       "prompt": "Berechnen Sie die Anionenlücke aus folgenden Werten: Na⁺ 140 mmol/l, Cl⁻ 102 mmol/l, HCO₃⁻ 12 mmol/l, K⁺ 4,2 mmol/l. Wie ordnen Sie den Befund ein?",
       "options": [
-        "Anionenlücke 26 mmol/l → deutlich erhöhte Anionenlücke (HAGMA)",
-        "Anionenlücke 10 mmol/l → normale Anionenlücke (NAGMA)",
         "Anionenlücke 30 mmol/l → metabolische Alkalose",
-        "Anionenlücke 14 mmol/l → reine respiratorische Azidose"
+        "Anionenlücke 10 mmol/l → normale Anionenlücke (NAGMA)",
+        "Anionenlücke 14 mmol/l → reine respiratorische Azidose",
+        "Anionenlücke 26 mmol/l → deutlich erhöhte Anionenlücke (HAGMA)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "AL = Na⁺ – (Cl⁻ + HCO₃⁻) = 140 – (102 + 12) = 26 mmol/l (Norm 8–12 mmol/l). Eine stark erhöhte Anionenlücke spricht für akkumulierte Säuren (Laktat, Ketone, Urämie, Intoxikation)."
     }
   ],

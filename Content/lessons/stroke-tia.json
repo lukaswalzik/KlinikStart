@@ -158,36 +158,36 @@
       "id": "stroke-tia-q1",
       "prompt": "Ein 68-jähriger Mann wird 90 Minuten nach plötzlichem Beginn einer linksseitigen Hemiparese und Dysarthrie gebracht (NIHSS 10). BZ 118 mg/dL, keine Antikoagulation, natives cCT zeigt keine Blutung, CTA zeigt einen M1-Verschluss rechts. RR 196/108 mmHg. Was ist der nächste korrekte Schritt?",
       "options": [
+        "Blutdruck erst einmal permissiv bei 196/108 mmHg belassen und trotzdem sofort lysieren",
         "Vorsichtige i.v.-Blutdrucksenkung unter 185/110 mmHg (z. B. Urapidil), sofortiger Start der i.v.-Thrombolyse und unverzügliche Anmeldung zur mechanischen Thrombektomie",
         "Auf die Lyse verzichten, weil der Blutdruck >185/110 mmHg liegt, und nur ASS 100 mg geben",
-        "Blutdruck erst einmal permissiv bei 196/108 mmHg belassen und trotzdem sofort lysieren",
         "Auf das MRT am nächsten Tag warten, um die Infarktgröße zu bestimmen"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Vor Start einer systemischen Thrombolyse muss der Blutdruck auf <185/110 mmHg gesenkt werden (z. B. Urapidil titriert). Bei M1-Verschluss im 4,5-h-Fenster erfolgen sowohl sofortige i.v.-Lyse als auch mechanische Thrombektomie ohne Verzögerung."
     },
     {
       "id": "stroke-tia-q2",
       "prompt": "Eine 79-jährige Diabetikerin wird mit plötzlicher Aphasie und rechtsseitiger Armschwäche in die ZNA gebracht (Beginn vor 40 Minuten). Welche Messung muss unmittelbar nach dem ABCDE-Check am Patientenbett erfolgen?",
       "options": [
-        "Kapillärer Blutzucker (POCT), um eine Hypoglykämie als reversibles Stroke-Mimic sofort auszuschließen",
-        "HbA1c-Bestimmung aus dem Zentrallabor",
         "Lumbalpunktion zum Ausschluss einer Meningitis",
-        "Sofortige Gabe von 300 mg ASS oral noch vor dem CT"
+        "Kapillärer Blutzucker (POCT), um eine Hypoglykämie als reversibles Stroke-Mimic sofort auszuschließen",
+        "Sofortige Gabe von 300 mg ASS oral noch vor dem CT",
+        "HbA1c-Bestimmung aus dem Zentrallabor"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Eine Hypoglykämie kann fokal-neurologische Defizite wie eine Hemiparese oder Aphasie vollständig imitieren und ist durch i.v.-Glukose sofort behebbar. Orales ASS darf vor Blutungsausschluss (cCT) und Schlucktest niemals gegeben werden."
     },
     {
       "id": "stroke-tia-q3",
       "prompt": "Ein 64-jähriger Patient berichtet über eine 15-minütige schmerzlose Erblindung des linken Auges (Amaurosis fugax) und kurzzeitige Sprachstörung vor 3 Stunden. Bei Ankunft in der ZNA ist er neurologisch komplett unauffällig. Wie gehst du vor?",
       "options": [
-        "Stationäre Aufnahme (Stroke Unit) zur raschen zerebralen Bildgebung, Karotis-Duplex, EKG-Monitoring und Sekundärprophylaxe",
-        "Entlassung mit Empfehlung zur hausärztlichen Blutdruckkontrolle in 2 Wochen, da die Symptome weg sind",
         "Sofortige systemische Thrombolyse mit Alteplase",
-        "Nur augenärztliche Brillenkontrolle ambulant"
+        "Entlassung mit Empfehlung zur hausärztlichen Blutdruckkontrolle in 2 Wochen, da die Symptome weg sind",
+        "Nur augenärztliche Brillenkontrolle ambulant",
+        "Stationäre Aufnahme (Stroke Unit) zur raschen zerebralen Bildgebung, Karotis-Duplex, EKG-Monitoring und Sekundärprophylaxe"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Eine frische TIA (insbesondere mit Amaurosis fugax/Sprachstörung → V. a. symptomatische Karotisstenose oder Kardioembolie) hat das höchste Schlaganfallrisiko in den ersten 48 Stunden und erfordert sofortige strukturierte Abklärung."
     }
   ],

@@ -28,13 +28,37 @@
         {
           "type": "table",
           "title": "ABCDE am Patientenbett: Prüfen → Sofort handeln",
-          "columns": ["Buchstabe", "Was prüfe ich in 15 Sekunden?", "Typische Sofortmaßnahmen"],
+          "columns": [
+            "Buchstabe",
+            "Was prüfe ich in 15 Sekunden?",
+            "Typische Sofortmaßnahmen"
+          ],
           "rows": [
-            ["A – Airway", "Spricht der Patient klar? Stridor, Gurgeln, Zungenrückfall, Schwellung?", "Ansprechen, Kopf überstrecken/Esmarch-Handgriff, Absaugen, Guedel/Wendl-Tubus, bei Stridor/Anaphylaxie Adrenalin!"],
-            ["B – Breathing", "AF zählen (!), SpO₂, Atemarbeit/Zyanose, Auskultation (beidseits belüftet? Rasselgeräusche? Giemen?), Perkussion", "Oberkörper hochlagern, O₂-Gabe (Maske/Reservoir bei Kritischen; COPD-Ziel 88–92 %), Inhalation, ggf. BGA & Rö-Thorax/Sono"],
-            ["C – Circulation", "Puls (Frequenz, regelmäßig, kräftig?), RR, Rekapillarisierungszeit (Rekap > 2 s!), Hautfarbe/Marmorierung, Halsvenen", "Monitor + 12-Kanal-EKG, 2 großlumige Zugänge (18G/16G), Labor + BGA + Kreuzblut, ggf. 500 ml Vollelektrolytlösung als Bolus"],
-            ["D – Disability", "AVPU / GCS, Pupillen (isokor, lichtreagibel?), Blutzucker (BZ!), fokal-neurologische Defizite (FAST), Medikamente/Opiate", "IMMER BZ messen (Don't ever forget glucose!), bei Hypoglykämie Glukose i.v., bei Opiatintoxikation Naloxon, bei Krampf Lorazepam"],
-            ["E – Exposure", "Temperatur, Ganzkörper-Check (Exanthem/Urtikaria, Blutungsquelle, Abdomen, Beinschwellung/TVT, Wunden/Katheter), Wärmeerhalt", "Temperatur senken/wärmen, Kurve & Medikationsplan prüfen, Patienten nicht auskühlen lassen"]
+            [
+              "A – Airway",
+              "Spricht der Patient klar? Stridor, Gurgeln, Zungenrückfall, Schwellung?",
+              "Ansprechen, Kopf überstrecken/Esmarch-Handgriff, Absaugen, Guedel/Wendl-Tubus, bei Stridor/Anaphylaxie Adrenalin!"
+            ],
+            [
+              "B – Breathing",
+              "AF zählen (!), SpO₂, Atemarbeit/Zyanose, Auskultation (beidseits belüftet? Rasselgeräusche? Giemen?), Perkussion",
+              "Oberkörper hochlagern, O₂-Gabe (Maske/Reservoir bei Kritischen; COPD-Ziel 88–92 %), Inhalation, ggf. BGA & Rö-Thorax/Sono"
+            ],
+            [
+              "C – Circulation",
+              "Puls (Frequenz, regelmäßig, kräftig?), RR, Rekapillarisierungszeit (Rekap > 2 s!), Hautfarbe/Marmorierung, Halsvenen",
+              "Monitor + 12-Kanal-EKG, 2 großlumige Zugänge (18G/16G), Labor + BGA + Kreuzblut, ggf. 500 ml Vollelektrolytlösung als Bolus"
+            ],
+            [
+              "D – Disability",
+              "AVPU / GCS, Pupillen (isokor, lichtreagibel?), Blutzucker (BZ!), fokal-neurologische Defizite (FAST), Medikamente/Opiate",
+              "IMMER BZ messen (Don't ever forget glucose!), bei Hypoglykämie Glukose i.v., bei Opiatintoxikation Naloxon, bei Krampf Lorazepam"
+            ],
+            [
+              "E – Exposure",
+              "Temperatur, Ganzkörper-Check (Exanthem/Urtikaria, Blutungsquelle, Abdomen, Beinschwellung/TVT, Wunden/Katheter), Wärmeerhalt",
+              "Temperatur senken/wärmen, Kurve & Medikationsplan prüfen, Patienten nicht auskühlen lassen"
+            ]
           ]
         },
         {
@@ -50,14 +74,42 @@
         {
           "type": "table",
           "title": "Kritische Grenzwerte (NEWS2-Orientierung für den Dienst)",
-          "columns": ["Vitalparameter", "Normalbereich", "Alarmschwelle (sofort handeln!)"],
+          "columns": [
+            "Vitalparameter",
+            "Normalbereich",
+            "Alarmschwelle (sofort handeln!)"
+          ],
           "rows": [
-            ["Atemfrequenz (AF)", "12–20/min", "≤ 8/min oder ≥ 25/min (bereits ≥ 22/min = qSOFA-Punkt!)"],
-            ["SpO₂", "95–99 % (COPD: 88–92 %)", "< 92 % (oder akuter O₂-Bedarf-Anstieg)"],
-            ["Blutdruck (RRsys)", "110–140 mmHg", "< 90 mmHg (oder MAP < 65 mmHg oder Abfall > 40 mmHg vom Ausgangs-RR!)"],
-            ["Herzfrequenz (HF)", "60–90/min", "< 40/min oder > 130/min"],
-            ["Bewusstsein", "Wach & orientiert (A in AVPU)", "Jede NEUE Verwirrtheit, Somnolenz oder GCS-Abfall ≥ 2 Punkte"],
-            ["Temperatur", "36,1–38,0 °C", "< 35,5 °C (Hypothermie bei Sepsis!) oder > 39,0 °C"]
+            [
+              "Atemfrequenz (AF)",
+              "12–20/min",
+              "≤ 8/min oder ≥ 25/min (bereits ≥ 22/min = qSOFA-Punkt!)"
+            ],
+            [
+              "SpO₂",
+              "95–99 % (COPD: 88–92 %)",
+              "< 92 % (oder akuter O₂-Bedarf-Anstieg)"
+            ],
+            [
+              "Blutdruck (RRsys)",
+              "110–140 mmHg",
+              "< 90 mmHg (oder MAP < 65 mmHg oder Abfall > 40 mmHg vom Ausgangs-RR!)"
+            ],
+            [
+              "Herzfrequenz (HF)",
+              "60–90/min",
+              "< 40/min oder > 130/min"
+            ],
+            [
+              "Bewusstsein",
+              "Wach & orientiert (A in AVPU)",
+              "Jede NEUE Verwirrtheit, Somnolenz oder GCS-Abfall ≥ 2 Punkte"
+            ],
+            [
+              "Temperatur",
+              "36,1–38,0 °C",
+              "< 35,5 °C (Hypothermie bei Sepsis!) oder > 39,0 °C"
+            ]
           ]
         },
         {
@@ -77,13 +129,37 @@
         {
           "type": "table",
           "title": "Das ISBAR-Schema für Telefonate, Konsile & Schichtübergaben",
-          "columns": ["Schritt", "Inhalt", "Beispielsatz im Nachtdienst"],
+          "columns": [
+            "Schritt",
+            "Inhalt",
+            "Beispielsatz im Nachtdienst"
+          ],
           "rows": [
-            ["I – Identify", "Wer ruft an, von wo, um welchen Patienten geht es?", "„Hallo Herr Dr. Berg, hier Lukas vom Nachtdienst Innere, Station 3B, ich rufe wegen Herrn Becker (72 J., Zi. 12) an.“"],
-            ["S – Situation", "Was ist JETZT das akute Problem? (1 Satz!)", "„Der Patient ist vor 15 Minuten akut tachypnoeisch und hypoton geworden, RR 82/48, HF 124, SpO₂ 89 % unter 4 l O₂.“"],
-            ["B – Background", "Relevante Aufnahmediagnose, Vorerkrankungen, aktuelle Befunde/Medikamente", "„Aufnahme gestern wegen Harnwegsinfekt unter Ceftriaxon; bekannte KHK, keine Antikoagulation. Temp 38,9 °C, Rekap 4 s, Laktat in der vBGA 4,4 mmol/l.“"],
-            ["A – Assessment", "Ihre Arbeitsdiagnose / Einschätzung", "„Ich gehe aktuell von einem beginnenden septischen Schock bei Urosepsis aus.“"],
-            ["R – Recommendation", "Was haben Sie schon getan und was brauchen Sie konkret?", "„2 Zugänge liegen, Blutkulturen sind abgenommen, 1000 ml Vollelektrolyt laufen, ich habe auf Piperacillin/Tazo eskaliert. Können Sie bitte direkt auf 3B kommen, damit wir über Noradrenalin und Verlegung auf die Intensivstation entscheiden?“"]
+            [
+              "I – Identify",
+              "Wer ruft an, von wo, um welchen Patienten geht es?",
+              "„Hallo Herr Dr. Berg, hier Lukas vom Nachtdienst Innere, Station 3B, ich rufe wegen Herrn Becker (72 J., Zi. 12) an.“"
+            ],
+            [
+              "S – Situation",
+              "Was ist JETZT das akute Problem? (1 Satz!)",
+              "„Der Patient ist vor 15 Minuten akut tachypnoeisch und hypoton geworden, RR 82/48, HF 124, SpO₂ 89 % unter 4 l O₂.“"
+            ],
+            [
+              "B – Background",
+              "Relevante Aufnahmediagnose, Vorerkrankungen, aktuelle Befunde/Medikamente",
+              "„Aufnahme gestern wegen Harnwegsinfekt unter Ceftriaxon; bekannte KHK, keine Antikoagulation. Temp 38,9 °C, Rekap 4 s, Laktat in der vBGA 4,4 mmol/l.“"
+            ],
+            [
+              "A – Assessment",
+              "Ihre Arbeitsdiagnose / Einschätzung",
+              "„Ich gehe aktuell von einem beginnenden septischen Schock bei Urosepsis aus.“"
+            ],
+            [
+              "R – Recommendation",
+              "Was haben Sie schon getan und was brauchen Sie konkret?",
+              "„2 Zugänge liegen, Blutkulturen sind abgenommen, 1000 ml Vollelektrolyt laufen, ich habe auf Piperacillin/Tazo eskaliert. Können Sie bitte direkt auf 3B kommen, damit wir über Noradrenalin und Verlegung auf die Intensivstation entscheiden?“"
+            ]
           ]
         },
         {
@@ -99,22 +175,22 @@
       "id": "abcde-handover-q1",
       "prompt": "Sie werden nachts zu einem 66-jährigen Patienten nach Hüft-OP gerufen, der plötzlich unruhig und kaltschweißig ist. Vitalwerte: RR 104/65 mmHg, HF 122/min, AF 28/min, SpO₂ 87 % bei Raumluft, Temp 37,2 °C. Welcher Parameter bzw. Befund zeigt die akute Lebensgefahr am deutlichsten?",
       "options": [
+        "Erst den morgendlichen Laborlauf abwarten, bevor man Sauerstoff gibt",
         "Es besteht keine akute Gefahr, da der systolische Blutdruck noch über 100 mmHg liegt",
-        "Die Kombination aus Tachypnoe (AF 28/min), Hypoxämie (SpO₂ 87 %) und Schockindex > 1,1 (HF 122 / RR 104) zeigt einen hochkritischen Patienten (z. B. LAE oder Blutung)",
         "Lediglich eine milde Angstattacke, da kein Fieber vorliegt",
-        "Erst den morgendlichen Laborlauf abwarten, bevor man Sauerstoff gibt"
+        "Die Kombination aus Tachypnoe (AF 28/min), Hypoxämie (SpO₂ 87 %) und Schockindex > 1,1 (HF 122 / RR 104) zeigt einen hochkritischen Patienten (z. B. LAE oder Blutung)"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Ein Schockindex (HF/RRsys) von 122/104 = 1,17, eine Atemfrequenz von 28/min und SpO₂ 87 % sind massive Alarmzeichen (hoher NEWS2-Score). Ein noch dreistelliger Blutdruck darf niemals beruhigen! Sofort O₂ geben, ABCDE abarbeiten, EKG/BGA schreiben und Oberarzt informieren."
     },
     {
       "id": "abcde-handover-q2",
       "prompt": "Bei einem nicht ansprechbaren Patienten (GCS 7) auf Station hören Sie beim Betreten des Zimmers lautes Gurgeln und Schnarchen aus dem Mund-Rachen-Raum. Was ist nach dem ABCDE-Schema Ihr allererster Schritt?",
       "options": [
-        "Zuerst den Blutzucker am Finger messen (D)",
+        "Zuerst die Patientenakte nach Vorerkrankungen durchsuchen",
         "Zuerst einen venösen Zugang legen und Blut abnehmen (C)",
         "Sofort Atemweg sichern (A): Esmarch-Handgriff/Kopf überstrecken, Mund-Rachen-Raum absaugen, O₂ anlegen und Notfallteam/Anästhesie alarmieren",
-        "Zuerst die Patientenakte nach Vorerkrankungen durchsuchen"
+        "Zuerst den Blutzucker am Finger messen (D)"
       ],
       "correctIndex": 2,
       "explanation": "„Treat first what kills first“: Ein verlegter Atemweg (A) mit Gurgeln und GCS 7 tötet innerhalb von Minuten durch Hypoxie/Aspiration. Erst wenn A gesichert und Hilfe alarmiert ist, folgen B, C und D (inkl. BZ-Check)."
@@ -123,12 +199,12 @@
       "id": "abcde-handover-q3",
       "prompt": "Welcher Bestandteil des ISBAR-Schemas wird von Berufseinsteigern am häufigsten vergessen, macht das Telefonat mit dem Oberarzt aber am effektivsten?",
       "options": [
+        "Die Vorgeschichte seit der Kindheit chronologisch zu erzählen",
         "Alle normalen Laborwerte der letzten 5 Tage vorzulesen",
-        "A (Assessment) & R (Recommendation): Eine eigene kurze Einschätzung und eine konkrete Bitte bzw. Handlungsempfehlung auszusprechen",
         "Das vollständige Geburtsdatum und die Krankenkasse des Patienten zu nennen",
-        "Die Vorgeschichte seit der Kindheit chronologisch zu erzählen"
+        "A (Assessment) & R (Recommendation): Eine eigene kurze Einschätzung und eine konkrete Bitte bzw. Handlungsempfehlung auszusprechen"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Oberärzte brauchen schnell eine klare Einordnung (Assessment: „Ich denke an eine Urosepsis mit Schock“) und eine konkrete Bitte (Recommendation: „Können Sie bitte sofort kommen / soll ich auf ICU anmelden?“). Das vermeidet Missverständnisse und spart wertvolle Minuten."
     }
   ],

@@ -28,27 +28,91 @@
         {
           "type": "table",
           "title": "Merkhilfe AEIOU-TIPS: Keine reversible Ursache übersehen",
-          "columns": ["Buchstabe", "Ursachen", "Schnell-Check im Dienst"],
+          "columns": [
+            "Buchstabe",
+            "Ursachen",
+            "Schnell-Check im Dienst"
+          ],
           "rows": [
-            ["A – Alkohol / Azidose", "Intoxikation, Alkoholentzug (Delirium tremens!), Laktat-/Ketoazidose", "vBGA, Fremdanamnese, Foetor, Tremor/Schwitzen (bei Alkohol: IMMER Thiamin 100–200 mg i.v. VOR Glukose!)"],
-            ["E – Elektrolyte / Endokrin / Enzephalopathie", "Hyponatriämie, Hyperkalzämie, hepatische (NH₃) oder urämische Enzephalopathie, Thyreotoxikose", "vBGA + Basislabor (Na⁺, Ca²⁺, Krea, Leberwerte, TSH)"],
-            ["I – Insulin (Hypo-/Hyperglykämie)", "Hypoglykämie (< 60 mg/dl), DKA, HHS", "SOFORT Blutzucker messen! Bei < 60 mg/dl: Glukose 40 % 20–40 ml i.v."],
-            ["O – Oxygen / Opiate", "Hypoxämie, CO₂-Narkose (COPD!), CO-Intoxikation, Opiate", "SpO₂, AF zählen, Pupillen (Miosis?), BGA (pCO₂ & CO-Hb!)"],
-            ["U – Urämie / Urin (Harnverhalt!)", "Akutes Nierenversagen; beim alten Patienten extrem häufig: schmerzhafter Harnverhalt!", "Kreatinin + kurzer Blasen-Scan / Ultraschall Unterbauch!"],
-            ["T – Trauma / Temperatur / Toxine", "Subduralhämatom (auch nach Bagatellsturz unter Marcumar/DOAK!), Hypo-/Hyperthermie, Anticholinergika", "Kopf abtasten, Temp messen, cCT großzügig bei Antikoagulation, Medikationsliste prüfen"],
-            ["I – Infektion", "Sepsis (v. a. Harnwegsinfekt, Pneumonie!), Meningitis/Enzephalitis", "Temp, CRP/PCT, Urinstix, Nackensteifigkeit (Meningismus?)"],
-            ["P – Psychogen / Porphyrie", "Ausschlussdiagnose!", "Erst nach sicherem Ausschluss aller organischen Ursachen!"],
-            ["S – Schlaganfall / Status epilepticus", "Ischämie, ICB, SAB, non-konvulsiver Status epilepticus / Postiktalphase", "FAST, Pupillen, Zungenbiss/Einnässen, cCT, ggf. EEG"]
+            [
+              "A – Alkohol / Azidose",
+              "Intoxikation, Alkoholentzug (Delirium tremens!), Laktat-/Ketoazidose",
+              "vBGA, Fremdanamnese, Foetor, Tremor/Schwitzen (bei Alkohol: IMMER Thiamin 100–200 mg i.v. VOR Glukose!)"
+            ],
+            [
+              "E – Elektrolyte / Endokrin / Enzephalopathie",
+              "Hyponatriämie, Hyperkalzämie, hepatische (NH₃) oder urämische Enzephalopathie, Thyreotoxikose",
+              "vBGA + Basislabor (Na⁺, Ca²⁺, Krea, Leberwerte, TSH)"
+            ],
+            [
+              "I – Insulin (Hypo-/Hyperglykämie)",
+              "Hypoglykämie (< 60 mg/dl), DKA, HHS",
+              "SOFORT Blutzucker messen! Bei < 60 mg/dl: Glukose 40 % 20–40 ml i.v."
+            ],
+            [
+              "O – Oxygen / Opiate",
+              "Hypoxämie, CO₂-Narkose (COPD!), CO-Intoxikation, Opiate",
+              "SpO₂, AF zählen, Pupillen (Miosis?), BGA (pCO₂ & CO-Hb!)"
+            ],
+            [
+              "U – Urämie / Urin (Harnverhalt!)",
+              "Akutes Nierenversagen; beim alten Patienten extrem häufig: schmerzhafter Harnverhalt!",
+              "Kreatinin + kurzer Blasen-Scan / Ultraschall Unterbauch!"
+            ],
+            [
+              "T – Trauma / Temperatur / Toxine",
+              "Subduralhämatom (auch nach Bagatellsturz unter Marcumar/DOAK!), Hypo-/Hyperthermie, Anticholinergika",
+              "Kopf abtasten, Temp messen, cCT großzügig bei Antikoagulation, Medikationsliste prüfen"
+            ],
+            [
+              "I – Infektion",
+              "Sepsis (v. a. Harnwegsinfekt, Pneumonie!), Meningitis/Enzephalitis",
+              "Temp, CRP/PCT, Urinstix, Nackensteifigkeit (Meningismus?)"
+            ],
+            [
+              "P – Psychogen / Porphyrie",
+              "Ausschlussdiagnose!",
+              "Erst nach sicherem Ausschluss aller organischen Ursachen!"
+            ],
+            [
+              "S – Schlaganfall / Status epilepticus",
+              "Ischämie, ICB, SAB, non-konvulsiver Status epilepticus / Postiktalphase",
+              "FAST, Pupillen, Zungenbiss/Einnässen, cCT, ggf. EEG"
+            ]
           ]
         },
         {
           "type": "lab",
           "title": "Klassischer Überraschungsbefund beim „plötzlich verwirrten“ Patienten",
           "labItems": [
-            { "name": "Glukose (BZ-Stix)", "value": "38", "unit": "mg/dl", "reference": "70–100", "status": "criticalLow" },
-            { "name": "Natrium (Na⁺)", "value": "139", "unit": "mmol/l", "reference": "135–145", "status": "normal" },
-            { "name": "pCO₂ (vBGA)", "value": "41", "unit": "mmHg", "reference": "38–50", "status": "normal" },
-            { "name": "Laktat", "value": "1,6", "unit": "mmol/l", "reference": "< 2,0", "status": "normal" }
+            {
+              "name": "Glukose (BZ-Stix)",
+              "value": "38",
+              "unit": "mg/dl",
+              "reference": "70–100",
+              "status": "criticalLow"
+            },
+            {
+              "name": "Natrium (Na⁺)",
+              "value": "139",
+              "unit": "mmol/l",
+              "reference": "135–145",
+              "status": "normal"
+            },
+            {
+              "name": "pCO₂ (vBGA)",
+              "value": "41",
+              "unit": "mmHg",
+              "reference": "38–50",
+              "status": "normal"
+            },
+            {
+              "name": "Laktat",
+              "value": "1,6",
+              "unit": "mmol/l",
+              "reference": "< 2,0",
+              "status": "normal"
+            }
           ],
           "caption": "Schwere Hypoglykämie (38 mg/dl) – kann sowohl Koma als auch aggressive Verwirrtheit oder eine Halbseitenlähmung (Stroke-Mimic!) auslösen. Nach 20–40 ml Glukose 40 % i.v. klart der Patient binnen Minuten komplett auf (danach BZ-Kontrolle + Ursache klären, cave Sulfonylharnstoffe/Insulin!)."
         }
@@ -60,11 +124,27 @@
         {
           "type": "table",
           "title": "Glasgow Coma Scale (GCS, 3–15 Punkte) kompakt",
-          "columns": ["Bereich", "Punkte (höchste → niedrigste Reaktion)", "Praxis-Merke"],
+          "columns": [
+            "Bereich",
+            "Punkte (höchste → niedrigste Reaktion)",
+            "Praxis-Merke"
+          ],
           "rows": [
-            ["Augen öffnen (E, 1–4)", "4 spontan · 3 auf Ansprache · 2 auf Schmerzreiz · 1 kein Öffnen", "Immer den besten Wert dokumentieren (z. B. E3 V4 M6 = GCS 13)"],
-            ["Verbale Antwort (V, 1–5)", "5 orientiert · 4 verwirrt · 3 unzusammenhängende Worte · 2 unverständliche Laute · 1 keine", "Bei Intubation „V1t“ vermerken"],
-            ["Motorische Antwort (M, 1–6)", "6 nach Aufforderung · 5 gezielte Abwehr · 4 ungezielt/Wegziehen · 3 Beugesynergismen · 2 Strecksynergismen · 1 keine", "Motorik ist der prognostisch wichtigste Teil! Schmerzreiz z. B. am Nagelbett oder Trapezius"]
+            [
+              "Augen öffnen (E, 1–4)",
+              "4 spontan · 3 auf Ansprache · 2 auf Schmerzreiz · 1 kein Öffnen",
+              "Immer den besten Wert dokumentieren (z. B. E3 V4 M6 = GCS 13)"
+            ],
+            [
+              "Verbale Antwort (V, 1–5)",
+              "5 orientiert · 4 verwirrt · 3 unzusammenhängende Worte · 2 unverständliche Laute · 1 keine",
+              "Bei Intubation „V1t“ vermerken"
+            ],
+            [
+              "Motorische Antwort (M, 1–6)",
+              "6 nach Aufforderung · 5 gezielte Abwehr · 4 ungezielt/Wegziehen · 3 Beugesynergismen · 2 Strecksynergismen · 1 keine",
+              "Motorik ist der prognostisch wichtigste Teil! Schmerzreiz z. B. am Nagelbett oder Trapezius"
+            ]
           ]
         },
         {
@@ -120,21 +200,21 @@
       "id": "altered-mental-status-q1",
       "prompt": "Nachts um 02:00 Uhr ruft die Pflege an: Ein 82-jähriger Patient (Tag 2 nach Hüft-OP, kein Alkoholabusus) ist plötzlich agitiert, verwirrt und zieht an seinen Kabeln. Was ist Ihr ALLERERSTER Schritt?",
       "options": [
+        "Sofort Haloperidol 10 mg i.v. ohne EKG-Kontrolle spritzen",
         "Telefonisch Lorazepam 2 mg i.v. anordnen und weiterschlafen",
         "Persönlich ans Bett gehen, ABCDE + Vitalwerte inkl. SpO₂, Blutzucker und Temperatur prüfen und nach reversiblen Auslösern (Hypoxie, Harnverhalt, Schmerz, Infekt) suchen",
-        "Sofort Haloperidol 10 mg i.v. ohne EKG-Kontrolle spritzen",
         "Den Patienten ohne Untersuchung fixieren lassen"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Akute Verwirrtheit/Agitation ist eine Ausschlussdiagnose für akut lebensbedrohliche oder leicht behebbare Störungen (Hypoxie, Hypoglykämie, Harnverhalt, Schmerz, Sepsis, Blutung). Niemals blind telefonisch sedieren – erst selbst untersuchen!"
     },
     {
       "id": "altered-mental-status-q2",
       "prompt": "Ein 76-jähriger Patient mit bekanntem Morbus Parkinson entwickelt im Rahmen einer Pneumonie ein agitiertes Delir mit optischen Halluzinationen und Eigengefährdung. Hypoxie, Hypoglykämie und Harnverhalt sind ausgeschlossen. Welches Medikament ist hier STRENG ZU VERMEIDEN?",
       "options": [
-        "Paracetamol gegen begleitende Schmerzen",
-        "Haloperidol (hochpotentes typisches Antipsychotikum)",
         "Niedrigdosiertes Quetiapin nach QTc-Prüfung",
+        "Haloperidol (hochpotentes typisches Antipsychotikum)",
+        "Paracetamol gegen begleitende Schmerzen",
         "Nicht-medikamentöse Reorientierung und Infektbehandlung"
       ],
       "correctIndex": 1,
@@ -144,10 +224,10 @@
       "id": "altered-mental-status-q3",
       "prompt": "Ein 54-jähriger Patient mit bekanntem chronischem Alkoholabusus wird 48 Stunden nach stationärer Aufnahme zittrig, stark schwitzend, tachykard (HF 122/min), desorientiert und sieht „Käfer an der Wand“. Welche Kombination ist die Therapie der 1. Wahl?",
       "options": [
-        "Ausschließlich Pipamperon 20 mg oral",
-        "Benzodiazepine (z. B. Lorazepam oder Diazepam symptomgesteuert) PLUS hochdosiert Thiamin (Vitamin B1, 100–200 mg i.v.) + engmaschiges Monitoring",
         "Glukose 40 % i.v. allein ohne Vitamin B1",
-        "Naloxon 0,4 mg i.v."
+        "Benzodiazepine (z. B. Lorazepam oder Diazepam symptomgesteuert) PLUS hochdosiert Thiamin (Vitamin B1, 100–200 mg i.v.) + engmaschiges Monitoring",
+        "Naloxon 0,4 mg i.v.",
+        "Ausschließlich Pipamperon 20 mg oral"
       ],
       "correctIndex": 1,
       "explanation": "Es liegt ein klassisches Alkoholentzugsdelir (Delirium tremens) mit vegetativer Entgleisung vor. Im Gegensatz zum geriatrischen Delir sind hier Benzodiazepine (GABA-Agonismus) die lebensrettende Therapie der 1. Wahl – immer kombiniert mit Thiamin i.v. (vor jeder Glukosegabe!) zur Prophylaxe der Wernicke-Enzephalopathie."

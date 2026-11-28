@@ -109,12 +109,32 @@
         {
           "type": "table",
           "title": "Evidenzbasierte Akuttherapie (S3-Leitlinie & WATERFALL-Studie)",
-          "columns": ["Baustein", "Aktueller Standard", "Veralteter Mythos (vermeiden!)"],
+          "columns": [
+            "Baustein",
+            "Aktueller Standard",
+            "Veralteter Mythos (vermeiden!)"
+          ],
           "rows": [
-            ["Volumentherapie", "Ringer-Laktat moderat: 1,5 ml/kg/h (ggf. initial 10 ml/kg Bolus nur bei Hypovolämie); engmaschige Reevaluation alle 6–8 h", "Aggressive Flüssigkeitsgabe (> 4–6 l/d) erhöht Lungenödem & Mortalität!"],
-            ["Analgesie", "Konsequent nach Bedarf: Metamizol 1 g i.v. + Piritramid 3,75–7,5 mg i.v. (oder Morphin/Oxycodon)", "Mythos „Morphin macht Sphinkter-Oddi-Spasmus“ ist klinisch widerlegt!"],
-            ["Ernährung", "Früher oraler Kostaufbau (fettarm/weich) innerhalb von 24–48 h, sobald Schmerz/Übelkeit es zulassen", "Tagelange Nahrungskarenz („Nulldiät“) schädigt die Darmbarriere!"],
-            ["Antibiotika / ERCP", "Antibiotika NUR bei nachgewiesener Infektion (z. B. Cholangitis, infizierte Nekrose). Notfall-ERCP (< 24 h) NUR bei akuter Cholangitis!", "Prophylaktische Antibiose bei steriler Pankreatitis ist schädlich."]
+            [
+              "Volumentherapie",
+              "Ringer-Laktat moderat: 1,5 ml/kg/h (ggf. initial 10 ml/kg Bolus nur bei Hypovolämie); engmaschige Reevaluation alle 6–8 h",
+              "Aggressive Flüssigkeitsgabe (> 4–6 l/d) erhöht Lungenödem & Mortalität!"
+            ],
+            [
+              "Analgesie",
+              "Konsequent nach Bedarf: Metamizol 1 g i.v. + Piritramid 3,75–7,5 mg i.v. (oder Morphin/Oxycodon)",
+              "Mythos „Morphin macht Sphinkter-Oddi-Spasmus“ ist klinisch widerlegt!"
+            ],
+            [
+              "Ernährung",
+              "Früher oraler Kostaufbau (fettarm/weich) innerhalb von 24–48 h, sobald Schmerz/Übelkeit es zulassen",
+              "Tagelange Nahrungskarenz („Nulldiät“) schädigt die Darmbarriere!"
+            ],
+            [
+              "Antibiotika / ERCP",
+              "Antibiotika NUR bei nachgewiesener Infektion (z. B. Cholangitis, infizierte Nekrose). Notfall-ERCP (< 24 h) NUR bei akuter Cholangitis!",
+              "Prophylaktische Antibiose bei steriler Pankreatitis ist schädlich."
+            ]
           ]
         },
         {
@@ -130,12 +150,12 @@
       "id": "liver-pancreas-q1",
       "prompt": "Bei einem 61-jährigen Patienten mit Leberzirrhose und Aszites ergibt die Aufnahmepunktion 480 neutrophile Granulozyten/µl im Aszites (kein Bauchschmerz, Kreatinin 1,4 mg/dl, ambulant aufgenommen). Welche Therapie leitest du sofort ein?",
       "options": [
-        "Zunächst 48 Stunden auf das Ergebnis der Asziteskultur warten",
-        "Ceftriaxon 2 g i.v. 1×/d PLUS Humanalbumin (Tag 1: 1,5 g/kg, Tag 3: 1,0 g/kg)",
+        "Sofortige explorative Laparotomie veranlassen",
         "Spironolacton auf 400 mg/d steigern ohne Antibiotikum",
-        "Sofortige explorative Laparotomie veranlassen"
+        "Zunächst 48 Stunden auf das Ergebnis der Asziteskultur warten",
+        "Ceftriaxon 2 g i.v. 1×/d PLUS Humanalbumin (Tag 1: 1,5 g/kg, Tag 3: 1,0 g/kg)"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Bei > 250 PMN/µl im Aszites ist eine SBP bewiesen. Unabhängig von der Klinik oder Kultur wird sofort empirisch behandelt (ambulant: Ceftriaxon 2 g i.v.) und Humanalbumin zur Prävention eines hepatorenalen Syndroms gegeben."
     },
     {
@@ -154,12 +174,12 @@
       "id": "liver-pancreas-q3",
       "prompt": "Ein Patient mit Leberzirrhose entwickelt auf Station eine hepatische Enzephalopathie Grad II mit Flapping Tremor. Welche Maßnahme gehört NICHT zum leitliniengerechten Vorgehen?",
       "options": [
-        "Aktive Suche nach Auslösern (Aszitespunktion, Infektsuche, GI-Blutung, Elektrolyte)",
-        "Lactulose p.o. mit Ziel 2–3 weiche Stühle pro Tag",
         "Strikte eiweißfreie Diät über mindestens 2 Wochen",
-        "Absetzen sedierender Medikamente wie Benzodiazepine"
+        "Absetzen sedierender Medikamente wie Benzodiazepine",
+        "Aktive Suche nach Auslösern (Aszitespunktion, Infektsuche, GI-Blutung, Elektrolyte)",
+        "Lactulose p.o. mit Ziel 2–3 weiche Stühle pro Tag"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "Eine Eiweißrestriktion bei Leberzirrhose ist obsolet und verschlechtert durch Sarkopenie/Katabolie sogar die Ammoniak-Entgiftung im Muskel. Empfohlen sind 1,2–1,5 g Protein/kg KG/Tag!"
     }
   ],

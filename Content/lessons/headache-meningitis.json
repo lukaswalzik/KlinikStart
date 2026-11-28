@@ -189,12 +189,12 @@
       "id": "headache-meningitis-q1",
       "prompt": "Ein 51-jähriger Patient stellt sich mit Fieber (39,6 °C), heftigen Kopfschmerzen, Nackensteife und neu aufgetretener Bewusstseinstrübung (GCS 11) vor. Du ordnest ein cCT vor der Lumbalpunktion an. Wann startest du die medikamentöse Therapie?",
       "options": [
+        "Zunächst nur Paracetamol 1 g i.v. und Beobachtung für 3 Stunden",
         "Sofort nach Blutkultur-Abnahme und noch VOR dem cCT: Dexamethason 10 mg i.v. + Ceftriaxon 2 g i.v. + Ampicillin 2 g i.v.",
-        "Erst nach Auswertung des cCT und vollständiger Liquormikroskopie",
         "Erst nach Eingang der Blutkulturergebnisse nach 24 Stunden",
-        "Zunächst nur Paracetamol 1 g i.v. und Beobachtung für 3 Stunden"
+        "Erst nach Auswertung des cCT und vollständiger Liquormikroskopie"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Bei klinischem Verdacht auf bakterielle Meningitis und Indikation für ein cCT vor LP (hier GCS 11!) darf die Therapie niemals durch die Bildgebung verzögert werden: Blutkulturen abnehmen, sofort Dexamethason 10 mg i.v. + Ceftriaxon 2 g i.v. + Ampicillin 2 g i.v. starten, dann cCT und LP."
     },
     {
@@ -240,8 +240,8 @@
       "options": [
         "Typische Konstellation einer viralen Meningitis (lymphozytäre Pleozytose, normales Laktat, normale Glukose)",
         "Sicherer Nachweis einer foudroyanten bakteriellen Pneumokokken-Meningitis",
-        "Normaler, völlig unauffälliger Liquorbefund ohne Entzündungszeichen",
-        "Beweis für eine Subarachnoidalblutung"
+        "Beweis für eine Subarachnoidalblutung",
+        "Normaler, völlig unauffälliger Liquorbefund ohne Entzündungszeichen"
       ],
       "correctIndex": 0,
       "explanation": "Moderate lymphozytäre Pleozytose (140/µL), normales Laktat (<2,1 mmol/L), normale Glukose (Quotient 0,64) und nur leicht erhöhtes Eiweiß sind klassisch für eine virale Meningitis (z. B. Enteroviren). Bei Enzephalitis-Zeichen (Verwirrtheit/fokale Ausfälle) trotzdem Aciclovir bis HSV-PCR negativ!"
@@ -250,12 +250,12 @@
       "id": "headache-meningitis-q3",
       "prompt": "Eine 71-jährige Frau stellt sich wegen seit 10 Tagen bestehender neuer, starker rechtsseitiger Schläfenkopfschmerzen, Schmerzen beim Kauen und heute morgen zweimaligem kurzzeitigem 'Schleiersehen' rechts vor. CRP 92 mg/L, BSG 88 mm/h. Was tust du sofort?",
       "options": [
-        "Sofortige hochdosierte i.v.-Glukokortikoidtherapie (z. B. Methylprednisolon 500–1.000 mg i.v.) bei V. a. Riesenzellarteriitis mit drohender Erblindung – ohne auf eine Biopsie zu warten",
-        "Abwarten und Termin zur Temporalarterien-Biopsie in 2 Wochen vereinbaren, erst danach Steroide",
         "Therapie mit Sumatriptan 50 mg p.o. bei V. a. Erstmanifestation einer Migräne",
-        "Entlassung mit Ibuprofen 400 mg bei Bedarf"
+        "Entlassung mit Ibuprofen 400 mg bei Bedarf",
+        "Abwarten und Termin zur Temporalarterien-Biopsie in 2 Wochen vereinbaren, erst danach Steroide",
+        "Sofortige hochdosierte i.v.-Glukokortikoidtherapie (z. B. Methylprednisolon 500–1.000 mg i.v.) bei V. a. Riesenzellarteriitis mit drohender Erblindung – ohne auf eine Biopsie zu warten"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Alter >50, neuer Schläfenkopfschmerz, Kauschmerz (Claudicatio masticatoria), Sehstörungen (drohender ischämischer Visusverlust!) und hohe Entzündungswerte sind pathognomonisch für eine Riesenzellarteriitis. Sofort hochdosierte Steroide i.v. retten das Augenlicht; die Diagnostik (Duplex/Biopsie) folgt zeitnah nach Therapiestart."
     }
   ],

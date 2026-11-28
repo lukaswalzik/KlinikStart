@@ -204,12 +204,12 @@
         }
       ],
       "options": [
-        "HELLP-Syndrom → sofortige gynäkologische/geburtshilfliche Übernahme (Kreißsaal), Magnesiumsulfat i.v., vorsichtige RR-Senkung (Urapidil) und Entbindungsplanung",
+        "Sofortige Gabe von Ramipril 10 mg p.o. zur Blutdrucksenkung",
         "Harmlose Schwangerschaftsgastritis → Pantoprazol p.o. und Entlassung nach Hause",
         "Unkomplizierte Gallenkolik → Ibuprofen 600 mg p.o. und Wiedervorstellung bei Beschwerden",
-        "Sofortige Gabe von Ramipril 10 mg p.o. zur Blutdrucksenkung"
+        "HELLP-Syndrom → sofortige gynäkologische/geburtshilfliche Übernahme (Kreißsaal), Magnesiumsulfat i.v., vorsichtige RR-Senkung (Urapidil) und Entbindungsplanung"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Hämolyse (LDH↑, Haptoglobin↓), Transaminasenanstieg und Thrombozytopenie (<100/nL) bei rechtsseitigem Oberbauchschmerz in der 35. SSW sichern das HELLP-Syndrom. Sofortige Stabilisierung (Magnesiumsulfat, Urapidil) und geburtshilfliche Übernahme zur zeitnahen Entbindung sind lebensrettend. ACE-Hemmer und NSAR im 3. Trimenon sind streng kontraindiziert."
     },
     {
@@ -217,9 +217,9 @@
       "prompt": "Eine 29-jährige Schwangere (33. SSW, bekannte Präeklampsie) erleidet in der Notaufnahme plötzlich einen generalisierten tonisch-klonischen Krampfanfall (Eklampsie). Welches Medikament ist Mittel der ERSTEN Wahl zur Durchbrechung und Rezidivprophylaxe?",
       "options": [
         "Magnesiumsulfat i.v. (4–6 g Bolus über 15–20 min, dann 1–2 g/h Perfusor)",
-        "Valproat 40 mg/kg i.v.",
+        "Ibuprofen 800 mg i.v.",
         "Phenytoin i.v. als Monotherapie",
-        "Ibuprofen 800 mg i.v."
+        "Valproat 40 mg/kg i.v."
       ],
       "correctIndex": 0,
       "explanation": "Bei der Eklampsie ist Magnesiumsulfat i.v. nach nationalen und internationalen Leitlinien eindeutig Mittel der ersten Wahl (überlegen gegenüber Benzodiazepinen/Phenytoin zur Rezidivprophylaxe). Unter Magnesium-Therapie stets Atemfrequenz, Patellarsehnenreflex und Diurese überwachen (Antidot: Kalziumglukonat)."
@@ -228,12 +228,12 @@
       "id": "obgyn-emergencies-q3",
       "prompt": "Eine Schwangere in der 32. SSW stellt sich nachts mit starken Rückenschmerzen vor. Welches Schmerzmittel ist in der 32. SSW streng zu VERMEIDEN?",
       "options": [
-        "Ibuprofen / Diclofenac (NSAR – Risiko des vorzeitigen Verschlusses des Ductus arteriosus Botalli und Oligohydramnion)",
         "Paracetamol in üblicher Dosierung über 1–2 Tage",
         "Lokale Wärmeanwendung und physikalische Entlastung",
-        "Physiotherapeutische Lagerung in Linksseitenlage"
+        "Physiotherapeutische Lagerung in Linksseitenlage",
+        "Ibuprofen / Diclofenac (NSAR – Risiko des vorzeitigen Verschlusses des Ductus arteriosus Botalli und Oligohydramnion)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "NSAR (Ibuprofen, Diclofenac, Naproxen) sind ab der 28. SSW (3. Trimenon) streng kontraindiziert, da sie den fetalen Ductus arteriosus Botalli vorzeitig verschließen und die fetale Nierenfunktion (Oligohydramnion) schädigen können."
     }
   ],

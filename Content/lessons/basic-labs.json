@@ -24,23 +24,73 @@
           "type": "lab",
           "title": "Typisches Notaufnahme-Labor bei Exsikkose + Medikamenten-Trias (ACE-Hemmer, Diuretikum, NSAR)",
           "labItems": [
-            { "name": "Natrium (Na⁺)", "value": "124", "unit": "mmol/l", "reference": "135–145", "status": "low" },
-            { "name": "Kalium (K⁺)", "value": "6,3", "unit": "mmol/l", "reference": "3,5–5,1", "status": "criticalHigh" },
-            { "name": "Kreatinin", "value": "2,9", "unit": "mg/dl", "reference": "0,7–1,2", "status": "criticalHigh" },
-            { "name": "Harnstoff", "value": "112", "unit": "mg/dl", "reference": "17–43", "status": "high" },
-            { "name": "eGFR (CKD-EPI)", "value": "19", "unit": "ml/min", "reference": "> 60", "status": "criticalLow" }
+            {
+              "name": "Natrium (Na⁺)",
+              "value": "124",
+              "unit": "mmol/l",
+              "reference": "135–145",
+              "status": "low"
+            },
+            {
+              "name": "Kalium (K⁺)",
+              "value": "6,3",
+              "unit": "mmol/l",
+              "reference": "3,5–5,1",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Kreatinin",
+              "value": "2,9",
+              "unit": "mg/dl",
+              "reference": "0,7–1,2",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Harnstoff",
+              "value": "112",
+              "unit": "mg/dl",
+              "reference": "17–43",
+              "status": "high"
+            },
+            {
+              "name": "eGFR (CKD-EPI)",
+              "value": "19",
+              "unit": "ml/min",
+              "reference": "> 60",
+              "status": "criticalLow"
+            }
           ],
           "caption": "Klassisches akutes Nierenversagen (AKI) unter „Triple Whammy“ (NSAR + ACE-Hemmer/Sartan + Diuretikum) mit gefährlicher Hyperkaliämie → sofort EKG schreiben, BGA-Kontrolle, Nephrotoxika & K⁺-Sparer pausieren, Volumenstatus prüfen."
         },
         {
           "type": "table",
           "title": "Elektrolyt-Entgleisungen: Erste Schritte im Dienst",
-          "columns": ["Störung", "Kritischer Bereich", "Sofort-Check & Erstmaßnahme"],
+          "columns": [
+            "Störung",
+            "Kritischer Bereich",
+            "Sofort-Check & Erstmaßnahme"
+          ],
           "rows": [
-            ["Hyperkaliämie", "K⁺ > 6,0 mmol/l (oder EKG-Zeichen)", "1. EKG sofort! 2. BGA gegen Pseudohyperkaliämie (Hämolyse). 3. Bei EKG-Zeichen: Calciumgluconat 10 % 10 ml i.v., dann Insulin/Glukose + Salbutamol."],
-            ["Hypokaliämie", "K⁺ < 3,0 mmol/l", "EKG (QT-Verlängerung, U-Welle)! Oral bevorzugen (z. B. Kalinor), i.v. peripher max. 20 mmol/h (nie unverdünnt als Bolus!). Mg²⁺ mitprüfen!"],
-            ["Hyponatriämie", "Na⁺ < 125 mmol/l", "1. Blutzucker prüfen (Pseudohyponatriämie bei Hyperglykämie!). 2. Volumenstatus + Urin-Na⁺/Osmolalität. 3. Bei Krampf/Koma: 150 ml NaCl 3 % über 20 min. Sonst max. +6–8 mmol/l/24 h!"],
-            ["Hyperkalzämie", "Ca²⁺ (korrigiert/ionisiert) > 3,0 mmol/l", "Immer Albumin-korrigiert oder ionisiert (BGA) prüfen! Erstmaßnahme: großzügig Vollelektrolytlösung/NaCl 0,9 % i.v., Ursache klären (Malignom vs. pHPT)."]
+            [
+              "Hyperkaliämie",
+              "K⁺ > 6,0 mmol/l (oder EKG-Zeichen)",
+              "1. EKG sofort! 2. BGA gegen Pseudohyperkaliämie (Hämolyse). 3. Bei EKG-Zeichen: Calciumgluconat 10 % 10 ml i.v., dann Insulin/Glukose + Salbutamol."
+            ],
+            [
+              "Hypokaliämie",
+              "K⁺ < 3,0 mmol/l",
+              "EKG (QT-Verlängerung, U-Welle)! Oral bevorzugen (z. B. Kalinor), i.v. peripher max. 20 mmol/h (nie unverdünnt als Bolus!). Mg²⁺ mitprüfen!"
+            ],
+            [
+              "Hyponatriämie",
+              "Na⁺ < 125 mmol/l",
+              "1. Blutzucker prüfen (Pseudohyponatriämie bei Hyperglykämie!). 2. Volumenstatus + Urin-Na⁺/Osmolalität. 3. Bei Krampf/Koma: 150 ml NaCl 3 % über 20 min. Sonst max. +6–8 mmol/l/24 h!"
+            ],
+            [
+              "Hyperkalzämie",
+              "Ca²⁺ (korrigiert/ionisiert) > 3,0 mmol/l",
+              "Immer Albumin-korrigiert oder ionisiert (BGA) prüfen! Erstmaßnahme: großzügig Vollelektrolytlösung/NaCl 0,9 % i.v., Ursache klären (Malignom vs. pHPT)."
+            ]
           ]
         },
         {
@@ -65,11 +115,27 @@
         {
           "type": "table",
           "title": "Leberwerte: Welches Schädigungsmuster liegt vor?",
-          "columns": ["Muster", "Leitparameter", "Typische Ursachen im Klinikalltag"],
+          "columns": [
+            "Muster",
+            "Leitparameter",
+            "Typische Ursachen im Klinikalltag"
+          ],
           "rows": [
-            ["Hepatozellulär", "GOT (AST) ↑↑, GPT (ALT) ↑↑", "Virale/toxische Hepatitis (Paracetamol!), ischämische Schockleber, Alkohol (AST/ALT > 2)"],
-            ["Cholestatisch", "AP ↑↑, Gamma-GT ↑↑, dir. Bilirubin ↑", "Choledocholithiasis (Sono: DHC erweitert?), Pankreaskopftumor, medikamentös-toxisch"],
-            ["Synthesestörung", "Quick/INR ↓ (INR ↑), Albumin ↓, Cholinesterase ↓", "Leberzirrhose, akutes Leberversagen (wichtiger für die Prognose als die Höhe der Transaminasen!)"]
+            [
+              "Hepatozellulär",
+              "GOT (AST) ↑↑, GPT (ALT) ↑↑",
+              "Virale/toxische Hepatitis (Paracetamol!), ischämische Schockleber, Alkohol (AST/ALT > 2)"
+            ],
+            [
+              "Cholestatisch",
+              "AP ↑↑, Gamma-GT ↑↑, dir. Bilirubin ↑",
+              "Choledocholithiasis (Sono: DHC erweitert?), Pankreaskopftumor, medikamentös-toxisch"
+            ],
+            [
+              "Synthesestörung",
+              "Quick/INR ↓ (INR ↑), Albumin ↓, Cholinesterase ↓",
+              "Leberzirrhose, akutes Leberversagen (wichtiger für die Prognose als die Höhe der Transaminasen!)"
+            ]
           ]
         },
         {
@@ -85,12 +151,32 @@
         {
           "type": "table",
           "title": "Welcher Gerinnungstest bildet welches Medikament ab?",
-          "columns": ["Parameter", "Was wird erfasst?", "Klinische Konsequenz / Fallstrick"],
+          "columns": [
+            "Parameter",
+            "Was wird erfasst?",
+            "Klinische Konsequenz / Fallstrick"
+          ],
           "rows": [
-            ["Quick / INR", "Extrinsisches System (Faktor VII, X, V, II); Vitamin-K-Antagonisten (Marcumar), Lebersynthese", "Marcumar-Ziel meist INR 2,0–3,0. Bei schwerer Blutung + INR↑: PPSB + Vit. K i.v."],
-            ["aPTT", "Intrinsisches System (Faktor VIII, IX, XI, XII); unfraktioniertes Heparin (UFH), Lupusantikoagulans", "Steuerung von UFH-Perfusor (oft 1,5–2,5-fach). Isolierte aPTT-Verlängerung ohne Blutung: an Lupusantikoagulans oder Faktor-XII-Mangel denken."],
-            ["Anti-Xa / dTT", "Niedermolekulare Heparine (NMH), Faktor-Xa-DOAKs (Apixaban, Rivaroxaban, Edoxaban) / Dabigatran (dTT)", "Quick & aPTT schließen DOAK-Wirkung NICHT aus! Vor Lyse/OP spezifische Spiegel (Anti-Xa bzw. Thrombinzeit) bestimmen."],
-            ["Fibrinogen & D-Dimere", "Substrat der Gerinnung / Fibrinolyse-Marker", "D-Dimere: Hoher negativer prädiktiver Wert (LAE/TVT-Ausschluss bei geringer Wahrscheinlichkeit), unspezifisch erhöht bei Infekt/OP/Tumor/Alter. Fibrinogen < 1,5 g/l bei Blutung → Substitution!"]
+            [
+              "Quick / INR",
+              "Extrinsisches System (Faktor VII, X, V, II); Vitamin-K-Antagonisten (Marcumar), Lebersynthese",
+              "Marcumar-Ziel meist INR 2,0–3,0. Bei schwerer Blutung + INR↑: PPSB + Vit. K i.v."
+            ],
+            [
+              "aPTT",
+              "Intrinsisches System (Faktor VIII, IX, XI, XII); unfraktioniertes Heparin (UFH), Lupusantikoagulans",
+              "Steuerung von UFH-Perfusor (oft 1,5–2,5-fach). Isolierte aPTT-Verlängerung ohne Blutung: an Lupusantikoagulans oder Faktor-XII-Mangel denken."
+            ],
+            [
+              "Anti-Xa / dTT",
+              "Niedermolekulare Heparine (NMH), Faktor-Xa-DOAKs (Apixaban, Rivaroxaban, Edoxaban) / Dabigatran (dTT)",
+              "Quick & aPTT schließen DOAK-Wirkung NICHT aus! Vor Lyse/OP spezifische Spiegel (Anti-Xa bzw. Thrombinzeit) bestimmen."
+            ],
+            [
+              "Fibrinogen & D-Dimere",
+              "Substrat der Gerinnung / Fibrinolyse-Marker",
+              "D-Dimere: Hoher negativer prädiktiver Wert (LAE/TVT-Ausschluss bei geringer Wahrscheinlichkeit), unspezifisch erhöht bei Infekt/OP/Tumor/Alter. Fibrinogen < 1,5 g/l bei Blutung → Substitution!"
+            ]
           ]
         },
         {
@@ -116,46 +202,82 @@
       "id": "basic-labs-q1",
       "prompt": "Eine 78-jährige Patientin wird wegen allgemeiner Schwäche seit 5 Tagen aufgenommen. Sie ist wach, leicht verlangsamt, krampft nicht. Im Labor fällt Na⁺ 116 mmol/l auf (unter HCT). Was ist das wichtigste Sicherheitslimit bei der Korrektur?",
       "labItems": [
-        { "name": "Natrium (Na⁺)", "value": "116", "unit": "mmol/l", "reference": "135–145", "status": "criticalLow" },
-        { "name": "Kalium (K⁺)", "value": "3,4", "unit": "mmol/l", "reference": "3,5–5,1", "status": "low" },
-        { "name": "Glukose", "value": "104", "unit": "mg/dl", "reference": "70–100", "status": "normal" }
+        {
+          "name": "Natrium (Na⁺)",
+          "value": "116",
+          "unit": "mmol/l",
+          "reference": "135–145",
+          "status": "criticalLow"
+        },
+        {
+          "name": "Kalium (K⁺)",
+          "value": "3,4",
+          "unit": "mmol/l",
+          "reference": "3,5–5,1",
+          "status": "low"
+        },
+        {
+          "name": "Glukose",
+          "value": "104",
+          "unit": "mg/dl",
+          "reference": "70–100",
+          "status": "normal"
+        }
       ],
       "options": [
-        "Natrium innerhalb von 6 Stunden auf mindestens 135 mmol/l anheben",
         "Anstieg strikt auf max. 6–8 mmol/l pro 24 h begrenzen (Obergrenze 10 mmol/l), um eine osmotische Demyelinisierung zu verhindern",
-        "Sofort 500 ml NaCl 3 % als schnellen Bolus infundieren",
-        "Keine Kontrolle erforderlich, da HCT-bedingte Hyponatriämien selbstlimitierend sind"
+        "Natrium innerhalb von 6 Stunden auf mindestens 135 mmol/l anheben",
+        "Keine Kontrolle erforderlich, da HCT-bedingte Hyponatriämien selbstlimitierend sind",
+        "Sofort 500 ml NaCl 3 % als schnellen Bolus infundieren"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Bei einer chronischen Hyponatriämie (> 48 h) ohne schwere Notfallsymptomatik (Krampfanfall, Koma) führt eine zu rasche Anhebung zum Risiko eines osmotischen Demyelinisierungssyndroms (zentrale pontine Myelinolyse). Ziel: max. 6–8 mmol/l Anstieg in 24 h, engmaschige Na⁺-Kontrollen alle 4–6 h!"
     },
     {
       "id": "basic-labs-q2",
       "prompt": "Ein 74-jähriger Patient mit bekannter KHK stürzt und entwickelt ein großes Muskelhämatom am Oberschenkel. Quick 84 %, INR 1,1, aPTT 32 s. Die Ehefrau erwähnt, dass er morgens noch „seine Blutverdünner-Tablette Eliquis“ genommen hat. Wie bewerten Sie die Gerinnung?",
       "labItems": [
-        { "name": "Quick", "value": "84", "unit": "%", "reference": "70–120", "status": "normal" },
-        { "name": "INR", "value": "1,1", "unit": "", "reference": "0,85–1,15", "status": "normal" },
-        { "name": "aPTT", "value": "32", "unit": "s", "reference": "25–37", "status": "normal" }
+        {
+          "name": "Quick",
+          "value": "84",
+          "unit": "%",
+          "reference": "70–120",
+          "status": "normal"
+        },
+        {
+          "name": "INR",
+          "value": "1,1",
+          "unit": "",
+          "reference": "0,85–1,15",
+          "status": "normal"
+        },
+        {
+          "name": "aPTT",
+          "value": "32",
+          "unit": "s",
+          "reference": "25–37",
+          "status": "normal"
+        }
       ],
       "options": [
+        "Apixaban verlängert ausschließlich die aPTT – bei normaler aPTT ist keine Wirkung vorhanden",
         "Normale Gerinnung – der Patient hat das Medikament offenbar nicht eingenommen",
         "Apixaban (Eliquis) wird durch Quick/INR und aPTT nicht zuverlässig abgebildet – es besteht weiterhin volle therapeutische Antikoagulation; zur Spiegelbestimmung ist ein kalibrierter Anti-Xa-Test nötig",
-        "Apixaban verlängert ausschließlich die aPTT – bei normaler aPTT ist keine Wirkung vorhanden",
         "Sofort Vitamin K 10 mg i.v. als spezifisches Antidot verabreichen"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Faktor-Xa-Inhibitoren wie Apixaban zeigen oft normale oder nur minimal veränderte Routine-Gerinnungswerte. Ein normaler Quick schließt eine volle DOAK-Wirkung nicht aus! Vitamin K wirkt nur bei Cumarinen (Marcumar), nicht bei DOAKs."
     },
     {
       "id": "basic-labs-q3",
       "prompt": "Ein 69-jähriger Diabetiker wird mit akuter Gastroenteritis aufgenommen: Kreatinin ist von 1,0 auf 2,8 mg/dl gestiegen (eGFR 21 ml/min). Welche Hausmedikation MÜSSEN Sie sofort pausieren?",
       "options": [
-        "Metformin, Ramipril (ACE-Hemmer), HCT und Ibuprofen",
-        "Nur Paracetamol, alle anderen Medikamente weiterführen",
+        "Pantoprazol und Simvastatin",
         "Insulin und ASS 100 mg",
-        "Pantoprazol und Simvastatin"
+        "Nur Paracetamol, alle anderen Medikamente weiterführen",
+        "Metformin, Ramipril (ACE-Hemmer), HCT und Ibuprofen"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Bei akutem Nierenversagen (AKI) gelten die „Sick-Day-Rules“: Metformin sofort pausieren (Laktatazidose-Gefahr bei eGFR < 30 ml/min!), ebenso nephrotoxische/hämodynamisch wirksame Medikamente wie NSAR (Ibuprofen), ACE-Hemmer/Sartane und Diuretika."
     }
   ],

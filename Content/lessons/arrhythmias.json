@@ -28,12 +28,32 @@
         {
           "type": "table",
           "title": "Systematische EKG-Einordnung stabiler Tachykardien",
-          "columns": ["QRS-Breite & Rhythmik", "Hauptdiagnose", "Akuttherapie (stabil)"],
+          "columns": [
+            "QRS-Breite & Rhythmik",
+            "Hauptdiagnose",
+            "Akuttherapie (stabil)"
+          ],
           "rows": [
-            ["Schmal (< 120 ms), unregelmäßig", "Vorhofflimmern (Tachyarrhythmia absoluta)", "Frequenzkontrolle: Metoprolol 2,5–5 mg i.v. (EF erhalten) oder Amiodaron 300 mg i.v. (HFrEF); K⁺/Mg²⁺ ausgleichen"],
-            ["Schmal (< 120 ms), regelmäßig", "SVT (AVNRT/AVRT) oder Vorhofflattern (2:1)", "Modifiziertes Valsalva → Adenosin 6 mg (dann 12 mg) schnell i.v. + 20 ml NaCl-Flush"],
-            ["Breit (≥ 120 ms), regelmäßig", "Monomorphe VT (oder SVT mit Schenkelblock)", "Wie VT behandeln! Amiodaron 300 mg i.v. über 20–60 min oder synchronisierte Kardioversion"],
-            ["Breit (≥ 120 ms), unregelmäßig", "Torsades de pointes oder WPW-VHF", "Torsades: Magnesiumsulfat 2 g i.v. über 10 min! Bei Instabilität Defibrillation"]
+            [
+              "Schmal (< 120 ms), unregelmäßig",
+              "Vorhofflimmern (Tachyarrhythmia absoluta)",
+              "Frequenzkontrolle: Metoprolol 2,5–5 mg i.v. (EF erhalten) oder Amiodaron 300 mg i.v. (HFrEF); K⁺/Mg²⁺ ausgleichen"
+            ],
+            [
+              "Schmal (< 120 ms), regelmäßig",
+              "SVT (AVNRT/AVRT) oder Vorhofflattern (2:1)",
+              "Modifiziertes Valsalva → Adenosin 6 mg (dann 12 mg) schnell i.v. + 20 ml NaCl-Flush"
+            ],
+            [
+              "Breit (≥ 120 ms), regelmäßig",
+              "Monomorphe VT (oder SVT mit Schenkelblock)",
+              "Wie VT behandeln! Amiodaron 300 mg i.v. über 20–60 min oder synchronisierte Kardioversion"
+            ],
+            [
+              "Breit (≥ 120 ms), unregelmäßig",
+              "Torsades de pointes oder WPW-VHF",
+              "Torsades: Magnesiumsulfat 2 g i.v. über 10 min! Bei Instabilität Defibrillation"
+            ]
           ]
         }
       ]
@@ -108,12 +128,12 @@
       "prompt": "Eine 54-jährige Patientin stellt sich mit plötzlich aufgetretenem Herzrasen vor (RR 125/80 mmHg, kein Thoraxschmerz, kein Asthma). Das EKG zeigt folgendes Bild. Ein modifiziertes Valsalva-Manöver bleibt erfolglos. Was ist der nächste Schritt?",
       "ecgPreset": "svt",
       "options": [
+        "Amiodaron 300 mg i.v. als Bolus über 30 Sekunden",
         "Adenosin 6 mg schnell i.v. über großen Zugang mit sofortigem 20-ml-NaCl-Flush unter EKG-Aufzeichnung",
         "Sofortige unsynchronisierte Defibrillation mit 200 Joule",
-        "Amiodaron 300 mg i.v. als Bolus über 30 Sekunden",
         "Atropin 0,5 mg i.v."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Es liegt eine hämodynamisch stabile regelmäßige Schmalkomplextachykardie (SVT) vor. Nach erfolglosem Vagomanöver ist Adenosin 6 mg (ggf. 12 mg) im schnellen Bolus mit NaCl-Flush Mittel der ersten Wahl."
     },
     {
@@ -122,11 +142,11 @@
       "ecgPreset": "vtach",
       "options": [
         "Orale Aufsättigung mit Bisoprolol 5 mg",
+        "Zunächst 24 Stunden warten und ein Langzeit-EKG veranlassen",
         "Sofortige synchronisierte elektrische Kardioversion in Kurznarkose",
-        "Verapamil 5 mg langsam i.v.",
-        "Zunächst 24 Stunden warten und ein Langzeit-EKG veranlassen"
+        "Verapamil 5 mg langsam i.v."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Eine hämodynamisch instabile Kammertachykardie (Schock, Bewusstseinstrübung) ist eine absolute Indikation für die sofortige synchronisierte elektrische Kardioversion. Verapamil ist bei VT streng kontraindiziert (Gefahr des kardiogenen Schocks/Kammerflimmerns)."
     },
     {
@@ -134,9 +154,9 @@
       "prompt": "Ein 79-jähriger Patient kommt nach Synkope in die Notaufnahme (HF 36/min, RR 88/50 mmHg, Schwindel). Das EKG zeigt einen AV-Block III°. Nach 1 mg Atropin i.v. steigt die Herzfrequenz nicht an. Was ist am sinnvollsten?",
       "ecgPreset": "avblock3",
       "options": [
-        "Sofort Metoprolol 5 mg i.v. zur Rhythmusstabilisierung",
-        "Transkutanes Pacing vorbereiten/starten (mit Analgosedierung) bzw. Katecholamin-Perfusor und sofortige Kardiologie-Konsultation zur Schrittmacheranlage",
         "Adenosin 12 mg i.v. zum Durchbrechen des Blocks",
+        "Transkutanes Pacing vorbereiten/starten (mit Analgosedierung) bzw. Katecholamin-Perfusor und sofortige Kardiologie-Konsultation zur Schrittmacheranlage",
+        "Sofort Metoprolol 5 mg i.v. zur Rhythmusstabilisierung",
         "Entlassung mit Empfehlung zum ambulanten Langzeit-EKG"
       ],
       "correctIndex": 1,

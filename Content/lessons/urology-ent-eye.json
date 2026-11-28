@@ -172,36 +172,36 @@
       "id": "urology-ent-eye-q1",
       "prompt": "Eine 58-jährige Patientin stellt sich mit rechtsseitigen Flankenschmerzen, Schüttelfrost und 39,3 °C Fieber vor. In der Abdomensonografie zeigt sich eine ausgeprägte Harnstauungsniere II–III° rechts. Was ist das korrekte Vorgehen?",
       "options": [
+        "Ausschließlich Analgesie und 3 Liter Vollelektrolytlösung zur 'Ausschwemmung' des Steins",
         "Blut- und Urinkulturen abnehmen, sofortige i.v.-Breitspektrum-Antibiose starten UND notfallmäßige urologische Harnableitung (DJ-Schiene oder Nephrostomie) veranlassen",
         "Orale Antibiose mit Fosfomycin und ambulante urologische Vorstellung in 3 Tagen",
-        "Ausschließlich Analgesie und 3 Liter Vollelektrolytlösung zur 'Ausschwemmung' des Steins",
         "Zunächst 24 Stunden abwarten, ob die Antibiose allein das Fieber senkt"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Eine infizierte Harnstauungsniere (obstruktive Urosepsis) ist ein lebensbedrohlicher urologischer Notfall. Antibiotika gelangen kaum ins gestaute Nierenbecken – die sofortige mechanische Entlastung (DJ-Katheter oder perkutane Nephrostomie) zusätzlich zu Blutkulturen und i.v.-Antibiose ist zwingend!"
     },
     {
       "id": "urology-ent-eye-q2",
       "prompt": "Ein Bauarbeiter kommt nach einem Unfall mit Zementstaub/Kalkspritzern im linken Auge schmerzgeplagt in die ZNA. Er kann das Auge vor Schmerzen kaum öffnen. Was tust du als ALLERERSTES?",
       "options": [
-        "Sofortige ausgiebige Augenspülung über mindestens 15–30 Minuten (ggf. nach 1–2 Tropfen topischem Lokalanästhetikum zum Lidöffnen) und Entfernung sichtbarer Kalkpartikel",
         "Erst ausführliche Visusprüfung an der Sehtafel und vollständige Anamnese erheben",
         "Salbenverband anlegen und den Patienten ungespült zum Augenarzt schicken",
+        "Sofortige ausgiebige Augenspülung über mindestens 15–30 Minuten (ggf. nach 1–2 Tropfen topischem Lokalanästhetikum zum Lidöffnen) und Entfernung sichtbarer Kalkpartikel",
         "Cortison-Augentropfen einträufeln ohne vorherige Spülung"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Laugenverätzungen (wie Zement/Kalk) dringen durch Kolliquationsnekrose extrem rasch tief in die Hornhaut ein. Sofortiges, anhaltendes Spülen (mind. 15–30 min) noch vor jeder anderen Diagnostik rettet das Auge!"
     },
     {
       "id": "urology-ent-eye-q3",
       "prompt": "Eine 69-jährige Patientin kommt nachts wegen stärkster rechtsseitiger Stirnkopfschmerzen, Übelkeit mit Erbrechen und verschwommenem Sehen ('farbige Ringe um Lampen'). Das rechte Auge ist stark gerötet, die Pupille mittelweit und lichtstarr, der Bulbus fühlt sich im Seitenvergleich steinhart an. Was ist die Verdachtsdiagnose?",
       "options": [
-        "Akuter Glaukomanfall → sofortige augenärztliche Notfallvorstellung und Drucksenkung (z. B. Acetazolamid i.v. nach Rücksprache)",
         "Harmlose allergische Konjunktivitis → Augentropfen und Entlassung",
+        "Akuter Glaukomanfall → sofortige augenärztliche Notfallvorstellung und Drucksenkung (z. B. Acetazolamid i.v. nach Rücksprache)",
         "Migräne mit Aura → Gabe von Sumatriptan und Abdunkeln",
         "Akute Gastritis → Pantoprazol i.v. und Entlassung"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Rotes Auge + stärkster Kopf-/Augenschmerz + Übelkeit/Erbrechen + Halos + mittelweite lichtstarre Pupille + steinharter Bulbus sind das Lehrbuchbild des akuten Glaukomanfalls (Winkelblockglaukom). Unbehandelt droht rasche Erblindung durch Sehnervenschädigung."
     }
   ],

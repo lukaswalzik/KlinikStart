@@ -146,9 +146,9 @@
       "prompt": "Ein 79-jähriger Patient mit weit fortgeschrittener Herzinsuffizienz und palliativer Therapiezielvereinbarung (DNR/DNI) leidet nachts unter starker quälender Ruhedyspnoe (AF 28/min, SpO₂ 91 %) und großer Angst. Er ist opioidnaiv und hat eine gute Nierenfunktion. Was ist die beste medikamentöse Erstmaßnahme?",
       "options": [
         "Morphin 2,5–5 mg s.c. (oder 2 mg langsam i.v.) gegen die Dyspnoe, ggf. ergänzt durch Lorazepam 0,5–1 mg sublingual bei starker Angst",
-        "Verzicht auf Opioide aus Sorge vor Atemdepression und ausschließliche Gabe von 15 L/min Sauerstoff",
+        "Anhängen von 1.000 ml Vollelektrolytlösung i.v. über 1 Stunde",
         "Sofortige Intubation trotz dokumentierter DNI-Verfügung",
-        "Anhängen von 1.000 ml Vollelektrolytlösung i.v. über 1 Stunde"
+        "Verzicht auf Opioide aus Sorge vor Atemdepression und ausschließliche Gabe von 15 L/min Sauerstoff"
       ],
       "correctIndex": 0,
       "explanation": "Opioide (hier Morphin in niedriger Einstiegsdosis, bei schwerer Niereninsuffizienz Hydromorphon) sind das wirksamste und sicherste Mittel der ersten Wahl gegen palliative Dyspnoe; ein niedrig dosiertes Benzodiazepin ergänzt bei ausgeprägter Angst/Panik. Volumen würde die Dyspnoe verschlechtern."
@@ -169,12 +169,12 @@
       "id": "palliative-ethics-q3",
       "prompt": "Eine 84-jährige, aktuell bewusstlose Patientin hat vor 2 Jahren eine eindeutige, handschriftlich unterschriebene Patientenverfügung verfasst, in der sie für den Fall einer weit fortgeschrittenen, unheilbaren Krebserkrankung jede maschinelle Beatmung und Reanimation ablehnt. Diese Situation ist nun eingetreten. Ihr Sohn (ohne Vorsorgevollmacht) fordert jedoch lautstark eine sofortige Intubation. Was gilt rechtlich?",
       "options": [
-        "Die eindeutige, auf die aktuelle Situation zutreffende Patientenverfügung ist bindend – eine Intubation gegen ihren schriftlich festgelegten Willen darf nicht erfolgen; einfühlsames Gespräch mit dem Sohn führen",
         "Der Sohn darf als naher Angehöriger die Patientenverfügung seiner Mutter jederzeit außer Kraft setzen",
-        "Eine Patientenverfügung gilt nur, wenn sie nicht älter als 6 Monate ist",
-        "Im Zweifel muss immer zuerst intubiert werden, egal was in der Patientenverfügung steht"
+        "Im Zweifel muss immer zuerst intubiert werden, egal was in der Patientenverfügung steht",
+        "Die eindeutige, auf die aktuelle Situation zutreffende Patientenverfügung ist bindend – eine Intubation gegen ihren schriftlich festgelegten Willen darf nicht erfolgen; einfühlsames Gespräch mit dem Sohn führen",
+        "Eine Patientenverfügung gilt nur, wenn sie nicht älter als 6 Monate ist"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Nach § 1827 BGB ist eine wirksame Patientenverfügung, die konkret auf die aktuelle Behandlungs- und Lebenssituation zutrifft, unmittelbar verbindlich – weder Ärzte noch Angehörige dürfen sie überstimmen. Zugleich braucht der Sohn eine empathische ärztliche Erklärung und Begleitung."
     }
   ],

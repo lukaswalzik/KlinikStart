@@ -28,12 +28,37 @@
         {
           "type": "table",
           "title": "Differenzialdiagnose & Akuttherapie der 4 Schockformen",
-          "columns": ["Schockform", "Klinisches Bild", "Typische Ursachen", "Ersttherapie-Fokus"],
+          "columns": [
+            "Schockform",
+            "Klinisches Bild",
+            "Typische Ursachen",
+            "Ersttherapie-Fokus"
+          ],
           "rows": [
-            ["Hypovolämisch", "Kalt, blass, Rekap > 3 s, Halsvenen flach, Lunge trocken", "Blutung (GI, Trauma, Aortenruptur), schwere Exsikkose/Verbrennung", "Blutung stoppen! 2 große Zugänge, balancierte VEL rasch + früh Blutprodukte (1:1:1 bei Massivblutung)"],
-            ["Distributiv", "Anfangs oft warm & rosig (später auch kalt!), niedrige Diastole, weiter Pulsdruck", "Sepsis, Anaphylaxie, neurogener Schock (Querschnitt)", "Ursache (Antibiose / Adrenalin i.m.!), Volumen + frühzeitig Noradrenalin (MAP ≥ 65)"],
-            ["Kardiogen", "Kalt, kaltschweißig, Halsvenen gestaut, feuchte RGs (Lungenödem)", "Großer STEMI, akute Klappenruptur, Myokarditis, maligne Arrhythmie", "Ursache sofort beheben (HKL/Kardioversion)! KEIN blindes Volumen! Noradrenalin + ggf. Dobutamin + ICU"],
-            ["Obstruktiv", "Kalt, Halsvenen MASSIV gestaut, Lunge oft trocken (oder einseitig leer)", "Spannungspneumothorax, massive LAE, Perikardtamponade", "Mechanische Blockade sofort lösen: Entlastungspunktion / Thrombolyse / Perikardiozentese!"]
+            [
+              "Hypovolämisch",
+              "Kalt, blass, Rekap > 3 s, Halsvenen flach, Lunge trocken",
+              "Blutung (GI, Trauma, Aortenruptur), schwere Exsikkose/Verbrennung",
+              "Blutung stoppen! 2 große Zugänge, balancierte VEL rasch + früh Blutprodukte (1:1:1 bei Massivblutung)"
+            ],
+            [
+              "Distributiv",
+              "Anfangs oft warm & rosig (später auch kalt!), niedrige Diastole, weiter Pulsdruck",
+              "Sepsis, Anaphylaxie, neurogener Schock (Querschnitt)",
+              "Ursache (Antibiose / Adrenalin i.m.!), Volumen + frühzeitig Noradrenalin (MAP ≥ 65)"
+            ],
+            [
+              "Kardiogen",
+              "Kalt, kaltschweißig, Halsvenen gestaut, feuchte RGs (Lungenödem)",
+              "Großer STEMI, akute Klappenruptur, Myokarditis, maligne Arrhythmie",
+              "Ursache sofort beheben (HKL/Kardioversion)! KEIN blindes Volumen! Noradrenalin + ggf. Dobutamin + ICU"
+            ],
+            [
+              "Obstruktiv",
+              "Kalt, Halsvenen MASSIV gestaut, Lunge oft trocken (oder einseitig leer)",
+              "Spannungspneumothorax, massive LAE, Perikardtamponade",
+              "Mechanische Blockade sofort lösen: Entlastungspunktion / Thrombolyse / Perikardiozentese!"
+            ]
           ]
         },
         {
@@ -49,12 +74,32 @@
         {
           "type": "table",
           "title": "Stadieneinteilung der Anaphylaxie (Ring & Messmer) & sofortige Konsequenz",
-          "columns": ["Grad", "Symptome", "Leitliniengerechte Soforttherapie (AWMF S2k)"],
+          "columns": [
+            "Grad",
+            "Symptome",
+            "Leitliniengerechte Soforttherapie (AWMF S2k)"
+          ],
           "rows": [
-            ["Grad I", "Nur Haut/Schleimhaut: Juckreiz, Flush, Urtikaria, mildes Angioödem", "Auslöser sofort stoppen! H1-Blocker (z. B. Dimetinden 4 mg i.v.) + Prednisolon 100–250 mg i.v., engmaschig beobachten (Progress zu Grad II?)"],
-            ["Grad II", "Zusätzlich Magen-Darm (Krämpfe, Erbrechen) ODER beginnende Dyspnoe/Tachykardie/RR-Abfall", "SOFORT Adrenalin 0,5 mg i.m. (Oberschenkel-Außenseite)! O₂, Lagerung, Vollelektrolytlösung, dann H1-Blocker + Kortison"],
-            ["Grad III", "Schock (RR < 90), Bronchospasmus, Larynxödem/Stridor, Bewusstseinsstörung", "SOFORT Adrenalin 0,5 mg i.m. (ggf. alle 5–10 min wiederholen!), 100 % O₂, 1000 ml VEL im Schuss, bei Stridor Adrenalin inhalativ, Anästhesie/ICU!"],
-            ["Grad IV", "Atem- und/oder Herz-Kreislauf-Stillstand", "Sofortige Reanimation (CPR) + Adrenalin 1 mg i.v. nach ERC-Algorithmus!"]
+            [
+              "Grad I",
+              "Nur Haut/Schleimhaut: Juckreiz, Flush, Urtikaria, mildes Angioödem",
+              "Auslöser sofort stoppen! H1-Blocker (z. B. Dimetinden 4 mg i.v.) + Prednisolon 100–250 mg i.v., engmaschig beobachten (Progress zu Grad II?)"
+            ],
+            [
+              "Grad II",
+              "Zusätzlich Magen-Darm (Krämpfe, Erbrechen) ODER beginnende Dyspnoe/Tachykardie/RR-Abfall",
+              "SOFORT Adrenalin 0,5 mg i.m. (Oberschenkel-Außenseite)! O₂, Lagerung, Vollelektrolytlösung, dann H1-Blocker + Kortison"
+            ],
+            [
+              "Grad III",
+              "Schock (RR < 90), Bronchospasmus, Larynxödem/Stridor, Bewusstseinsstörung",
+              "SOFORT Adrenalin 0,5 mg i.m. (ggf. alle 5–10 min wiederholen!), 100 % O₂, 1000 ml VEL im Schuss, bei Stridor Adrenalin inhalativ, Anästhesie/ICU!"
+            ],
+            [
+              "Grad IV",
+              "Atem- und/oder Herz-Kreislauf-Stillstand",
+              "Sofortige Reanimation (CPR) + Adrenalin 1 mg i.v. nach ERC-Algorithmus!"
+            ]
           ]
         },
         {
@@ -91,12 +136,12 @@
       "id": "shock-anaphylaxis-q1",
       "prompt": "5 Minuten nach Gabe von Ampicillin/Sulbactam i.v. entwickelt eine 38-jährige Patientin generalisierte Quaddeln, Hustenreiz, Giemen und einen Blutdruck von 78/45 mmHg (HF 128/min). Was verabreichen Sie nach sofortigem Stoppen der Infusion als ALLERERSTES?",
       "options": [
-        "Prednisolon 250 mg i.v. und Dimetinden 4 mg i.v., dann 15 Minuten abwarten",
-        "Adrenalin 0,5 mg (1:1000 unverdünnt) tief i.m. in die Oberschenkel-Außenseite (M. vastus lateralis)",
+        "Furosemid 40 mg i.v. gegen die Schwellung",
         "Adrenalin 1 mg unverdünnt schnell i.v. als Bolus",
-        "Furosemid 40 mg i.v. gegen die Schwellung"
+        "Prednisolon 250 mg i.v. und Dimetinden 4 mg i.v., dann 15 Minuten abwarten",
+        "Adrenalin 0,5 mg (1:1000 unverdünnt) tief i.m. in die Oberschenkel-Außenseite (M. vastus lateralis)"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Bei einer Anaphylaxie Grad II/III ist Adrenalin 0,5 mg i.m. in den M. vastus lateralis die sofortige Therapie der 1. Wahl. Unverdünntes 1 mg Adrenalin i.v. beim wachen Patienten (ohne Herzstillstand!) verursacht lebensbedrohliche Arrhythmien und hypertensive Krisen; Kortison/Antihistaminika wirken viel zu langsam."
     },
     {
@@ -104,23 +149,23 @@
       "prompt": "Ein 69-jähriger Patient kommt nach Thoraxtrauma kaltschweißig in den Schockraum: RR 72/48 mmHg, HF 134/min, prall gestaute Halsvenen, leise Herztöne, beidseits vesikuläres Atemgeräusch. Welche Schockform liegt vor und was zeigt der Bedside-Ultraschall vermutlich?",
       "options": [
         "Distributiver Schock – hyperdynamisches Herz und kollabierte V. cava inferior",
+        "Neurogener Schock – Bradykardie und warme Haut",
         "Obstruktiver Schock bei Perikardtamponade – großer Perikarderguss mit diastolischem Kollaps des rechten Ventrikels",
-        "Hypovolämischer Schock – leere Halsvenen und leere Herzkammern",
-        "Neurogener Schock – Bradykardie und warme Haut"
+        "Hypovolämischer Schock – leere Halsvenen und leere Herzkammern"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Hypotonie + gestaute Halsvenen + leise Herztöne = Beck-Trias der Perikardtamponade (obstruktiver Schock). Bei beidseits erhaltenem Atemgeräusch ist ein Spannungspneumothorax unwahrscheinlicher – das FAST-/Bedside-Echo sichert die Tamponade in Sekunden (Therapie: Perikardiozentese / Chirurgie)."
     },
     {
       "id": "shock-anaphylaxis-q3",
       "prompt": "Ein 55-jähriger Patient mit schwerer Anaphylaxie nach Wespenstich bessert sich nach Adrenalin 0,5 mg i.m., 1000 ml Vollelektrolytlösung, Dimetinden und Prednisolon rasch (RR 125/75 mmHg, beschwerdefrei). Nach 90 Minuten möchte er sofort nach Hause gehen. Wie beraten Sie ihn?",
       "options": [
-        "Sofortige Entlassung ist unbedenklich, da er beschwerdefrei ist",
-        "Stationäre Überwachung für mindestens 12–24 Stunden dringend empfehlen, da in bis zu 10–20 % der Fälle eine potenziell lebensbedrohliche biphasische Reaktion auftreten kann",
         "Nur eine weitere Tablette Cetirizin mitgeben und entlassen",
-        "Nochmals vorsorglich 1 mg Adrenalin i.v. spritzen und dann entlassen"
+        "Nochmals vorsorglich 1 mg Adrenalin i.v. spritzen und dann entlassen",
+        "Sofortige Entlassung ist unbedenklich, da er beschwerdefrei ist",
+        "Stationäre Überwachung für mindestens 12–24 Stunden dringend empfehlen, da in bis zu 10–20 % der Fälle eine potenziell lebensbedrohliche biphasische Reaktion auftreten kann"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Nach einer schweren Anaphylaxie (Grad II/III) können ohne erneuten Allergenkontakt nach 4–12 Stunden (selten bis 24 h) erneut schwere Symptome auftreten (biphasische Anaphylaxie). Deshalb gilt laut Leitlinie eine Überwachungspflicht von 12–24 h sowie die Verordnung eines Notfallsets bei Entlassung."
     }
   ],

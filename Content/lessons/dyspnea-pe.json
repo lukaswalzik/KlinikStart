@@ -23,13 +23,37 @@
         {
           "type": "table",
           "title": "Die 5 häufigsten akuten Dyspnoe-Notfälle am Bett unterscheiden",
-          "columns": ["Diagnose", "Auskultation & Blickdiagnose", "Erstmaßnahmen in den ersten 10 min"],
+          "columns": [
+            "Diagnose",
+            "Auskultation & Blickdiagnose",
+            "Erstmaßnahmen in den ersten 10 min"
+          ],
           "rows": [
-            ["Lungenembolie (LAE)", "Lunge meist frei! Tachykardie, Tachypnoe, evtl. einseitige Beinschwellung (TVT)", "O₂, Wells-Score, EKG, BGA, D-Dimere/CT-PA, bei hohem Verdacht sofort Antikoagulation"],
-            ["Akutes Lungenödem (kardial)", "Feuchte Rasselgeräusche bds., Orthopnoe, evtl. schaumiger Auswurf, oft RR hoch", "Oberkörper hoch/Beine tief, O₂ + frühzeitig NIV (CPAP), Nitro s.l./Perfusor (wenn RR > 110), Furosemid 40 mg i.v., ggf. Morphin 2–3 mg"],
-            ["COPD-Exazerbation / Asthma", "Giemen, Brummen, verlängertes Exspirium, Lippenbremse, Atemhilfsmuskulatur", "O₂ (COPD: Ziel 88–92 %!), Salbutamol + Ipratropium inhalativ, Prednisolon 40–50 mg i.v./p.o., bei Azidose (pH < 7,35) NIV!"],
-            ["Spannungspneumothorax", "Einseitig kein Atemgeräusch, hypersonor, Halsvenen gestaut, rascher Schock", "Sofortige Entlastungspunktion (kein Rö-Thorax abwarten!), dann Thoraxdrainage"],
-            ["Pneumonie / Pleuraerguss", "Fokale RGs / Bronchialatmen bzw. einseitig abgeschwächt + gedämpft, Fieber", "O₂, Sono-Pleura / Rö-Thorax, Blutkulturen + rasche Antibiose, ggf. Entlastungspunktion"]
+            [
+              "Lungenembolie (LAE)",
+              "Lunge meist frei! Tachykardie, Tachypnoe, evtl. einseitige Beinschwellung (TVT)",
+              "O₂, Wells-Score, EKG, BGA, D-Dimere/CT-PA, bei hohem Verdacht sofort Antikoagulation"
+            ],
+            [
+              "Akutes Lungenödem (kardial)",
+              "Feuchte Rasselgeräusche bds., Orthopnoe, evtl. schaumiger Auswurf, oft RR hoch",
+              "Oberkörper hoch/Beine tief, O₂ + frühzeitig NIV (CPAP), Nitro s.l./Perfusor (wenn RR > 110), Furosemid 40 mg i.v., ggf. Morphin 2–3 mg"
+            ],
+            [
+              "COPD-Exazerbation / Asthma",
+              "Giemen, Brummen, verlängertes Exspirium, Lippenbremse, Atemhilfsmuskulatur",
+              "O₂ (COPD: Ziel 88–92 %!), Salbutamol + Ipratropium inhalativ, Prednisolon 40–50 mg i.v./p.o., bei Azidose (pH < 7,35) NIV!"
+            ],
+            [
+              "Spannungspneumothorax",
+              "Einseitig kein Atemgeräusch, hypersonor, Halsvenen gestaut, rascher Schock",
+              "Sofortige Entlastungspunktion (kein Rö-Thorax abwarten!), dann Thoraxdrainage"
+            ],
+            [
+              "Pneumonie / Pleuraerguss",
+              "Fokale RGs / Bronchialatmen bzw. einseitig abgeschwächt + gedämpft, Fieber",
+              "O₂, Sono-Pleura / Rö-Thorax, Blutkulturen + rasche Antibiose, ggf. Entlastungspunktion"
+            ]
           ]
         },
         {
@@ -45,15 +69,39 @@
         {
           "type": "table",
           "title": "Vereinfachter Wells-Score für Lungenembolie (klinische Wahrscheinlichkeit)",
-          "columns": ["Kriterium", "Punkte"],
+          "columns": [
+            "Kriterium",
+            "Punkte"
+          ],
           "rows": [
-            ["Klinische Zeichen einer tiefen Beinvenenthrombose (TVT)", "+3,0"],
-            ["Andere Diagnose weniger wahrscheinlich als LAE", "+3,0"],
-            ["Herzfrequenz > 100/min", "+1,5"],
-            ["Immobilisation ≥ 3 Tage oder OP in den letzten 4 Wochen", "+1,5"],
-            ["Frühere TVT oder LAE", "+1,5"],
-            ["Hämoptysen", "+1,0"],
-            ["Aktive Tumorerkrankung (oder Therapie < 6 Monate)", "+1,0"]
+            [
+              "Klinische Zeichen einer tiefen Beinvenenthrombose (TVT)",
+              "+3,0"
+            ],
+            [
+              "Andere Diagnose weniger wahrscheinlich als LAE",
+              "+3,0"
+            ],
+            [
+              "Herzfrequenz > 100/min",
+              "+1,5"
+            ],
+            [
+              "Immobilisation ≥ 3 Tage oder OP in den letzten 4 Wochen",
+              "+1,5"
+            ],
+            [
+              "Frühere TVT oder LAE",
+              "+1,5"
+            ],
+            [
+              "Hämoptysen",
+              "+1,0"
+            ],
+            [
+              "Aktive Tumorerkrankung (oder Therapie < 6 Monate)",
+              "+1,0"
+            ]
           ]
         },
         {
@@ -69,11 +117,41 @@
           "type": "lab",
           "title": "Typisches Labor & BGA bei intermediär-hoher Lungenembolie",
           "labItems": [
-            { "name": "D-Dimere", "value": "3420", "unit": "µg/l", "reference": "< 500 (altersadapt.)", "status": "criticalHigh" },
-            { "name": "hs-Troponin T", "value": "48", "unit": "ng/l", "reference": "< 14", "status": "high" },
-            { "name": "NT-proBNP", "value": "1850", "unit": "pg/ml", "reference": "< 300", "status": "high" },
-            { "name": "pO₂ (arteriell)", "value": "58", "unit": "mmHg", "reference": "75–100", "status": "low" },
-            { "name": "pCO₂ (arteriell)", "value": "29", "unit": "mmHg", "reference": "35–45", "status": "low" }
+            {
+              "name": "D-Dimere",
+              "value": "3420",
+              "unit": "µg/l",
+              "reference": "< 500 (altersadapt.)",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "hs-Troponin T",
+              "value": "48",
+              "unit": "ng/l",
+              "reference": "< 14",
+              "status": "high"
+            },
+            {
+              "name": "NT-proBNP",
+              "value": "1850",
+              "unit": "pg/ml",
+              "reference": "< 300",
+              "status": "high"
+            },
+            {
+              "name": "pO₂ (arteriell)",
+              "value": "58",
+              "unit": "mmHg",
+              "reference": "75–100",
+              "status": "low"
+            },
+            {
+              "name": "pCO₂ (arteriell)",
+              "value": "29",
+              "unit": "mmHg",
+              "reference": "35–45",
+              "status": "low"
+            }
           ],
           "caption": "Klassische respiratorische Partialinsuffizienz mit Hypokapnie (Hyperventilation) + Troponin/NT-proBNP erhöht = myokardiale Rechtsherzbelastung! Diese Patienten (Intermediate-High Risk) gehören zwingend auf Monitor/IMC wegen plötzlicher Dekompensationsgefahr!"
         }
@@ -85,12 +163,32 @@
         {
           "type": "table",
           "title": "ESC-Risikogruppen der LAE & direktes Management",
-          "columns": ["Risikogruppe", "Kriterien", "Therapie & Überwachungsort"],
+          "columns": [
+            "Risikogruppe",
+            "Kriterien",
+            "Therapie & Überwachungsort"
+          ],
           "rows": [
-            ["High Risk (massiv)", "Schock oder persistierende Hypotonie (RRsys < 90 mmHg)", "Intensivstation! Sofort UFH i.v. + systemische Thrombolyse (Alteplase 100 mg/2 h), ggf. PERT/Katheterthrombektomie"],
-            ["Intermediate-High Risk", "Normoton, aber sPESI ≥ 1 + RV-Dysfunktion (CT/Echo) UND Troponin↑", "Monitor/IMC! Therapeutische Antikoagulation (NMH/UFH), engmaschig auf Schock überwachen (Rescue-Lyse bereit)"],
-            ["Intermediate-Low Risk", "Normoton, sPESI ≥ 1, nur eines (oder keines) von RV-Dysfunktion / Troponin↑", "Normalstation! Therapeutische Antikoagulation (z. B. Apixaban 2×10 mg/7 d, Rivaroxaban 2×15 mg/21 d oder NMH)"],
-            ["Low Risk", "Normoton, sPESI = 0, keine RV-Belastung", "DOAK starten (Apixaban/Rivaroxaban); ggf. frühzeitige Entlassung / ambulante Führung möglich"]
+            [
+              "High Risk (massiv)",
+              "Schock oder persistierende Hypotonie (RRsys < 90 mmHg)",
+              "Intensivstation! Sofort UFH i.v. + systemische Thrombolyse (Alteplase 100 mg/2 h), ggf. PERT/Katheterthrombektomie"
+            ],
+            [
+              "Intermediate-High Risk",
+              "Normoton, aber sPESI ≥ 1 + RV-Dysfunktion (CT/Echo) UND Troponin↑",
+              "Monitor/IMC! Therapeutische Antikoagulation (NMH/UFH), engmaschig auf Schock überwachen (Rescue-Lyse bereit)"
+            ],
+            [
+              "Intermediate-Low Risk",
+              "Normoton, sPESI ≥ 1, nur eines (oder keines) von RV-Dysfunktion / Troponin↑",
+              "Normalstation! Therapeutische Antikoagulation (z. B. Apixaban 2×10 mg/7 d, Rivaroxaban 2×15 mg/21 d oder NMH)"
+            ],
+            [
+              "Low Risk",
+              "Normoton, sPESI = 0, keine RV-Belastung",
+              "DOAK starten (Apixaban/Rivaroxaban); ggf. frühzeitige Entlassung / ambulante Führung möglich"
+            ]
           ]
         },
         {
@@ -122,39 +220,45 @@
       "id": "dyspnea-pe-q1",
       "prompt": "Eine 74-jährige Patientin ohne OP/Immobilisation und ohne TVT-Zeichen (Wells-Score 1,5) stellt sich mit leichter atemabhängiger Brustenge vor. Vitalwerte stabil (HF 82, SpO₂ 97 %). Das Labor meldet D-Dimere 640 µg/l. Wie gehen Sie nach ESC-Leitlinie vor?",
       "labItems": [
-        { "name": "D-Dimere", "value": "640", "unit": "µg/l", "reference": "< 500 (Standard)", "status": "high" }
+        {
+          "name": "D-Dimere",
+          "value": "640",
+          "unit": "µg/l",
+          "reference": "< 500 (Standard)",
+          "status": "high"
+        }
       ],
       "options": [
-        "Sofort CT-PA anmelden, da D-Dimere > 500 µg/l sind",
         "LAE ist sicher ausgeschlossen: Der altersadaptierte D-Dimer-Grenzwert liegt bei 74 × 10 = 740 µg/l; bei niedrigem Wells-Score ist keine CT-PA nötig",
+        "Trotz negativem Risiko 6 Monate Apixaban verordnen",
         "Sofort systemische Thrombolyse einleiten",
-        "Trotz negativem Risiko 6 Monate Apixaban verordnen"
+        "Sofort CT-PA anmelden, da D-Dimere > 500 µg/l sind"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Ab einem Alter von 50 Jahren gilt der altersadaptierte D-Dimer-Cutoff (Alter × 10 µg/l). Bei 74 Jahren liegt der Grenzwert bei 740 µg/l – 640 µg/l schließt bei niedriger/mittlerer klinischer Wahrscheinlichkeit (Wells ≤ 4) eine LAE sicher aus und erspart unnötige Strahlen- und Kontrastmittelbelastung."
     },
     {
       "id": "dyspnea-pe-q2",
       "prompt": "Ein 76-jähriger Patient mit bekannter Herzinsuffizienz sitzt aufrecht im Bett, ist schwer dyspnoeisch (AF 32/min), kaltschweißig, RR 195/105 mmHg, SpO₂ 84 %, feuchte Rasselgeräusche bis in die Spitzen bds. Welche Kombination ist die wirksamste Ersttherapie?",
       "options": [
+        "Nur Furosemid 20 mg oral geben und in 4 Stunden kontrollieren",
         "Flach lagern, 1000 ml Vollelektrolytlösung schnell infundieren und Betablocker i.v. geben",
         "Oberkörper hoch, O₂ + frühzeitige nicht-invasive Beatmung (NIV/CPAP), Nitroglycerin (s.l., dann Perfusor zur Nachlast-/Vorlastsenkung) und Furosemid 40 mg i.v.",
-        "Nur Furosemid 20 mg oral geben und in 4 Stunden kontrollieren",
         "Sofort Salbutamol inhalativ und 250 mg Prednisolon i.v."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Es liegt ein akutes hypertensives kardiogenes Lungenödem vor („Flash Pulmonary Edema“). Die rascheste Entlastung bringen NIV/CPAP (drückt Ödem zurück, senkt Atemarbeit) und Vasodilatation mit Nitro (bei hohem RR!) plus Furosemid i.v."
     },
     {
       "id": "dyspnea-pe-q3",
       "prompt": "Ein 59-jähriger Patient mit gesicherter zentraler Lungenembolie entwickelt in der ZNA einen Blutdruckabfall auf 76/45 mmHg bei HF 132/min und SpO₂ 86 % trotz 12 l O₂. Keine Blutungs-Kontraindikationen. Was ist die leitliniengerechte Therapie?",
       "options": [
-        "Apixaban 10 mg oral schlucken lassen und auf Normalstation verlegen",
-        "2500 ml NaCl 0,9 % als raschen Bolus infundieren und abwarten",
         "Sofortige systemische Thrombolyse (z. B. Alteplase i.v.) + UFH + vorsichtige Kreislaufstabilisierung (Noradrenalin) auf der Intensivstation",
-        "Nur Kompressionsstrümpfe anziehen und NMH in prophylaktischer Dosis geben"
+        "Apixaban 10 mg oral schlucken lassen und auf Normalstation verlegen",
+        "Nur Kompressionsstrümpfe anziehen und NMH in prophylaktischer Dosis geben",
+        "2500 ml NaCl 0,9 % als raschen Bolus infundieren und abwarten"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "LAE mit anhaltender Hypotonie/Schock (RRsys < 90 mmHg) ist eine High-Risk-Lungenembolie mit hoher Akutletalität. Indikation zur sofortigen systemischen Thrombolyse (sofern keine absoluten Kontraindikationen) plus UFH und Intensivtherapie."
     }
   ],

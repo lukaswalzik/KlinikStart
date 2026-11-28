@@ -29,12 +29,37 @@
         {
           "type": "table",
           "title": "Infarktlokalisation & entscheidende Zusatzableitungen",
-          "columns": ["Lokalisation", "ST-Hebungen in", "Gefäß (typisch)", "Klinischer Merksatz"],
+          "columns": [
+            "Lokalisation",
+            "ST-Hebungen in",
+            "Gefäß (typisch)",
+            "Klinischer Merksatz"
+          ],
           "rows": [
-            ["Vorderwand (anterior)", "V1–V4", "RIVA (LAD)", "Hohes Risiko für kardiogenen Schock & Kammerflimmern"],
-            ["Lateral", "I, aVL, V5–V6", "RCX / Diagonalast", "Oft diskret – aVL genau ansehen"],
-            ["Inferior (Hinterwand)", "II, III, aVF", "RCA (meist) / RCX", "Immer V3R/V4R (RV-Infarkt! Cave Nitro!) & V7–V9 schreiben"],
-            ["Posterior", "ST-Senkung V1–V3 + hohes R", "RCX / RCA", "V7–V9 zeigen ST-Hebung ≥ 0,05 mV → STEMI-Äquivalent!"]
+            [
+              "Vorderwand (anterior)",
+              "V1–V4",
+              "RIVA (LAD)",
+              "Hohes Risiko für kardiogenen Schock & Kammerflimmern"
+            ],
+            [
+              "Lateral",
+              "I, aVL, V5–V6",
+              "RCX / Diagonalast",
+              "Oft diskret – aVL genau ansehen"
+            ],
+            [
+              "Inferior (Hinterwand)",
+              "II, III, aVF",
+              "RCA (meist) / RCX",
+              "Immer V3R/V4R (RV-Infarkt! Cave Nitro!) & V7–V9 schreiben"
+            ],
+            [
+              "Posterior",
+              "ST-Senkung V1–V3 + hohes R",
+              "RCX / RCA",
+              "V7–V9 zeigen ST-Hebung ≥ 0,05 mV → STEMI-Äquivalent!"
+            ]
           ]
         },
         {
@@ -74,11 +99,27 @@
         {
           "type": "table",
           "title": "Akuttherapie der Tachykardien (stabiler vs. instabiler Patient)",
-          "columns": ["Rhythmus", "Instabil (Schock, Synkope, Ischämie)", "Stabil (Erstlinientherapie)"],
+          "columns": [
+            "Rhythmus",
+            "Instabil (Schock, Synkope, Ischämie)",
+            "Stabil (Erstlinientherapie)"
+          ],
           "rows": [
-            ["VHF (unregelmäßig, schmal)", "Synchronisierte Kardioversion (z. B. 120–150 J biphasisch)", "Frequenzkontrolle: Metoprolol 2,5–5 mg i.v. (bei erhaltener EF) oder Amiodaron; Antikoagulation/CHA₂DS₂-VA prüfen"],
-            ["SVT (regelmäßig, schmal)", "Synchronisierte Kardioversion (50–100 J)", "Modifiziertes Valsalva-Manöver → Adenosin 6 mg → 12 mg → 12 mg i.v. (großlumig + NaCl-Flush, Defi bereit!)"],
-            ["VT (regelmäßig, breit)", "Sofortige synchronisierte Kardioversion (120–150 J); pulslos = Defibrillation!", "Amiodaron 300 mg i.v. über 20–30 min (oder Kardioversion in Kurznarkose); K⁺/Mg²⁺ ausgleichen"]
+            [
+              "VHF (unregelmäßig, schmal)",
+              "Synchronisierte Kardioversion (z. B. 120–150 J biphasisch)",
+              "Frequenzkontrolle: Metoprolol 2,5–5 mg i.v. (bei erhaltener EF) oder Amiodaron; Antikoagulation/CHA₂DS₂-VA prüfen"
+            ],
+            [
+              "SVT (regelmäßig, schmal)",
+              "Synchronisierte Kardioversion (50–100 J)",
+              "Modifiziertes Valsalva-Manöver → Adenosin 6 mg → 12 mg → 12 mg i.v. (großlumig + NaCl-Flush, Defi bereit!)"
+            ],
+            [
+              "VT (regelmäßig, breit)",
+              "Sofortige synchronisierte Kardioversion (120–150 J); pulslos = Defibrillation!",
+              "Amiodaron 300 mg i.v. über 20–30 min (oder Kardioversion in Kurznarkose); K⁺/Mg²⁺ ausgleichen"
+            ]
           ]
         }
       ]
@@ -132,12 +173,12 @@
       "prompt": "Ein 67-jähriger Patient mit bekannter KHK klagt auf Station plötzlich über Herzrasen und Schwindel. RR 78/50 mmHg, kaltschweißig. Sie sehen dieses Monitor-EKG. Was ist Ihre sofortige Maßnahme?",
       "ecgPreset": "vtach",
       "options": [
-        "Adenosin 6 mg i.v. als raschen Bolus spritzen",
         "Metoprolol 5 mg i.v. langsam verabreichen",
         "Sofortige synchronisierte Elektrokardioversion nach Kurznarkose (Notfallteam/Defi)",
+        "Adenosin 6 mg i.v. als raschen Bolus spritzen",
         "Abwarten und in 15 Minuten ein 12-Kanal-EKG wiederholen"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanation": "Es liegt eine regelmäßige Breitkomplextachykardie (VT) bei hämodynamischer Instabilität (RR 78/50 mmHg, Schockzeichen) vor. Therapie der Wahl ist die sofortige synchronisierte Elektrokardioversion. Adenosin oder Betablocker verzögern die Rettung und können den Schock verschlechtern."
     },
     {
@@ -145,12 +186,12 @@
       "prompt": "Ein 72-jähriger Patient mit Niereninsuffizienz zeigt dieses EKG. Die venöse BGA meldet Kalium 7,2 mmol/l. Welches Medikament geben Sie als ALLERERSTES i.v.?",
       "ecgPreset": "hyperkalemia",
       "options": [
-        "Furosemid 40 mg i.v.",
         "Calciumgluconat 10 % 10 ml langsam i.v.",
+        "Furosemid 40 mg i.v.",
         "Amiodaron 300 mg i.v.",
         "Natriumbikarbonat 8,4 % 100 ml i.v."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Bei Hyperkaliämie mit EKG-Veränderungen (Zelt-T, QRS-Verbreiterung) hat der sofortige Membranschutz höchste Priorität: Calciumgluconat 10 % 10 ml i.v. stabilisiert das Myokard innerhalb von 1–3 Minuten. Erst danach folgen Shift (Insulin/Glukose, Salbutamol) und Elimination."
     },
     {
@@ -158,12 +199,12 @@
       "prompt": "Eine 81-jährige Patientin wird nach einer Synkope eingeliefert. RR 85/50 mmHg, schläfrig. Das EKG zeigt dieses Bild. Was liegt vor und was bereiten Sie parallel zum Oberarzt-Ruf sofort vor?",
       "ecgPreset": "avblock3",
       "options": [
+        "Vorhofflimmern mit bradykarder Überleitung – sofortige Lysetherapie",
         "Sinusbradykardie – orale Gabe von Theophyllin",
         "AV-Block II° Typ Wenckebach – lediglich Betablocker pausieren",
-        "AV-Block III° – Defibrillator mit Pacing-Pads aufkleben (transkutanes Pacing) und Kardiologie für Schrittmacher informieren",
-        "Vorhofflimmern mit bradykarder Überleitung – sofortige Lysetherapie"
+        "AV-Block III° – Defibrillator mit Pacing-Pads aufkleben (transkutanes Pacing) und Kardiologie für Schrittmacher informieren"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanation": "P-Wellen und breite QRS-Komplexe laufen völlig unabhängig voneinander (AV-Block III°). Bei symptomatischer Hypotonie droht die Asystolie: Sofort Pacing-Pads aufkleben (transkutanes Pacing bereithalten), ggf. Adrenalin-Perfusor und dringliche Schrittmacherversorgung organisieren."
     }
   ],

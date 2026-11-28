@@ -28,12 +28,32 @@
         {
           "type": "table",
           "title": "Kalkulierte Antibiotikatherapie der CAP (deutsche S3-Leitlinie)",
-          "columns": ["Schweregrad", "Standardtherapie (1. Wahl)", "Hinweise für die Praxis"],
+          "columns": [
+            "Schweregrad",
+            "Standardtherapie (1. Wahl)",
+            "Hinweise für die Praxis"
+          ],
           "rows": [
-            ["Leicht, ohne Komorbidität (ambulant)", "Amoxicillin 1 g 1-1-1 p.o. (5 Tage)", "Bei Penicillinallergie: Doxycyclin 200 mg d1, dann 100 mg/d oder Clarithromycin"],
-            ["Leicht, mit Komorbidität", "Amoxicillin/Clavulansäure 875/125 mg 1-0-1 p.o.", "Alternativ Moxifloxacin nur bei Unverträglichkeit"],
-            ["Mittelschwer (Normalstation)", "Ampicillin/Sulbactam 3 g 1-1-1 i.v. (oder Ceftriaxon 2 g 1-0-0 i.v.) ± Makrolid", "Vor Start 2× Blutkulturen + Urin-Antigentest (Legionellen/Pneumokokken bei Bedarf); Makrolid nach 3 d bei gutem Verlauf absetzen"],
-            ["Schwer (IMC/ICU, Sepsis)", "Piperacillin/Tazobactam 4,5 g 1-1-1 i.v. (oder Ceftriaxon 2 g) + Clarithromycin 500 mg 1-0-1 i.v.", "Pseudomonas-Risiko prüfen! Therapiedauer meist 5–7 Tage nach klinischer Stabilisierung"]
+            [
+              "Leicht, ohne Komorbidität (ambulant)",
+              "Amoxicillin 1 g 1-1-1 p.o. (5 Tage)",
+              "Bei Penicillinallergie: Doxycyclin 200 mg d1, dann 100 mg/d oder Clarithromycin"
+            ],
+            [
+              "Leicht, mit Komorbidität",
+              "Amoxicillin/Clavulansäure 875/125 mg 1-0-1 p.o.",
+              "Alternativ Moxifloxacin nur bei Unverträglichkeit"
+            ],
+            [
+              "Mittelschwer (Normalstation)",
+              "Ampicillin/Sulbactam 3 g 1-1-1 i.v. (oder Ceftriaxon 2 g 1-0-0 i.v.) ± Makrolid",
+              "Vor Start 2× Blutkulturen + Urin-Antigentest (Legionellen/Pneumokokken bei Bedarf); Makrolid nach 3 d bei gutem Verlauf absetzen"
+            ],
+            [
+              "Schwer (IMC/ICU, Sepsis)",
+              "Piperacillin/Tazobactam 4,5 g 1-1-1 i.v. (oder Ceftriaxon 2 g) + Clarithromycin 500 mg 1-0-1 i.v.",
+              "Pseudomonas-Risiko prüfen! Therapiedauer meist 5–7 Tage nach klinischer Stabilisierung"
+            ]
           ]
         },
         {
@@ -162,22 +182,22 @@
         }
       ],
       "options": [
-        "Sauerstoff auf 10 l/min über Reservoir-Maske erhöhen",
-        "O₂ auf Ziel-SpO₂ 88–92 % reduzieren, Bronchodilatation + Prednisolon geben und sofort NIV einleiten",
+        "Abwarten und BGA in 6 Stunden kontrollieren",
         "Natriumbikarbonat 8,4 % 100 ml i.v. zur Azidosekorrektur spritzen",
-        "Abwarten und BGA in 6 Stunden kontrollieren"
+        "Sauerstoff auf 10 l/min über Reservoir-Maske erhöhen",
+        "O₂ auf Ziel-SpO₂ 88–92 % reduzieren, Bronchodilatation + Prednisolon geben und sofort NIV einleiten"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Die Hyperoxie (PaO₂ 94 mmHg!) bei COPD hat die Hyperkapnie verschärft. Bei pH < 7,35 und PaCO₂ > 45 mmHg ist die sofortige NIV (BiPAP) bei kontrollierter O₂-Titration (SpO₂ 88–92 %) die lebensrettende Therapie; Bikarbonat würde das CO₂ weiter erhöhen."
     },
     {
       "id": "respiratory-diseases-q2",
       "prompt": "Eine 29-jährige Asthmatikerin sitzt nach 40 Minuten schwerer Dyspnoe erschöpft auf der Trage, AF 32/min, Atemgeräusch kaum noch hörbar („Silent Chest“). Die BGA zeigt pH 7,36 und PaCO₂ 44 mmHg. Wie bewertest du diesen Befund?",
       "options": [
-        "Entwarnung, da pH und PaCO₂ im Normbereich liegen",
+        "Indikation zur sofortigen Gabe von Lorazepam 2 mg i.v.",
         "Hochgradiges Warnsignal für drohende Atemerschöpfung – sofort Magnesium i.v. und Intensiv/Anästhesie alarmieren",
         "Typischer Befund einer psychogenen Hyperventilation – Beruhigung genügt",
-        "Indikation zur sofortigen Gabe von Lorazepam 2 mg i.v."
+        "Entwarnung, da pH und PaCO₂ im Normbereich liegen"
       ],
       "correctIndex": 1,
       "explanation": "Ein „normaler“ PaCO₂ trotz schwerer Tachypnoe und „Silent Chest“ zeigt eine akut dekompensierende Atempumpe an. Sedativa wie Benzodiazepine sind ohne Atemwegssicherung absolut kontraindiziert!"
@@ -186,12 +206,12 @@
       "id": "respiratory-diseases-q3",
       "prompt": "Ein 72-jähriger Patient mit ambulant erworbener Pneumonie (CRB-65 = 2, SpO₂ 88 %, kein Pseudomonas-Risiko, keine Allergien) wird auf Normalstation aufgenommen. Welche kalkulierte Initialtherapie entspricht der deutschen S3-Leitlinie?",
       "options": [
-        "Ciprofloxacin 500 mg p.o. 1-0-1 als Monotherapie",
         "Ampicillin/Sulbactam 3 g i.v. 1-1-1 (ggf. plus Makrolid) nach Abnahme von Blutkulturen",
-        "Vancomycin 1 g i.v. 1-0-1 als Monotherapie",
-        "Prednisolon 40 mg p.o. ohne Antibiotikum"
+        "Prednisolon 40 mg p.o. ohne Antibiotikum",
+        "Ciprofloxacin 500 mg p.o. 1-0-1 als Monotherapie",
+        "Vancomycin 1 g i.v. 1-0-1 als Monotherapie"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Bei mittelschwerer stationärer CAP ist ein Aminopenicillin/BLI (Ampicillin/Sulbactam 3 g 3×/d i.v.) oder ein Cephalosporin Gr. 3a (Ceftriaxon 2 g 1×/d i.v.), optional kombiniert mit einem Makrolid, Standard. Ciprofloxacin hat eine Pneumokokkenlücke!"
     }
   ],

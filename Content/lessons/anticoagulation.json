@@ -23,14 +23,42 @@
         {
           "type": "table",
           "title": "Klinische Steuerung der wichtigsten Antikoagulanzien",
-          "columns": ["Substanz", "Therapeutische Standarddosis", "Monitoring & Nieren-Grenze"],
+          "columns": [
+            "Substanz",
+            "Therapeutische Standarddosis",
+            "Monitoring & Nieren-Grenze"
+          ],
           "rows": [
-            ["Enoxaparin (NMH)", "Prophylaxe: 40 mg s.c. 1×/d; Therapeutisch: 1 mg/kg s.c. alle 12 h", "Bei eGFR < 30 ml/min anpassen (Prophylaxe 20 mg, therapeutisch 1×/d + Anti-Xa) oder auf UFH wechseln"],
-            ["UFH (Heparin-Perfusor)", "Bolus 5.000 IE (bzw. 80 IE/kg), dann ca. 18 IE/kg/h (ca. 1000–1200 IE/h)", "Steuerung über aPTT (Ziel meist 1,5–2,5-fach, ~50–70 s) alle 6 h; eGFR-unabhängig!"],
-            ["Apixaban (Eliquis)", "VHF: 5 mg 1-0-1 (Reduktion 2,5 mg 1-0-1 bei ≥ 2 von: ≥ 80 J., ≤ 60 kg, Krea ≥ 1,5)", "Geringste renale Elimination (~27 %); nutzbar bis CrCl 15 ml/min"],
-            ["Rivaroxaban (Xarelto)", "VHF: 20 mg 1×/d (CrCl 15–49: 15 mg 1×/d) – IMMER zu einer Mahlzeit!", "Ohne Essen sinkt Resorption der 15/20-mg-Dosis um > 30 %!"],
-            ["Dabigatran (Pradaxa)", "VHF: 150 mg 1-0-1 (≥ 80 J. / Verapamil: 110 mg 1-0-1)", "80 % renal! Kontraindiziert ab CrCl < 30 ml/min; spezifisches Antidot Idarucizumab!"],
-            ["Phenprocoumon (Marcumar)", "Nach INR-Ziel (meist 2,0–3,0; mechan. Mitralklappe 2,5–3,5)", "Einzige zugelassene orale Antikoagulation bei mechanischen Herzklappen & mittel-/schwerer Mitralstenose!"]
+            [
+              "Enoxaparin (NMH)",
+              "Prophylaxe: 40 mg s.c. 1×/d; Therapeutisch: 1 mg/kg s.c. alle 12 h",
+              "Bei eGFR < 30 ml/min anpassen (Prophylaxe 20 mg, therapeutisch 1×/d + Anti-Xa) oder auf UFH wechseln"
+            ],
+            [
+              "UFH (Heparin-Perfusor)",
+              "Bolus 5.000 IE (bzw. 80 IE/kg), dann ca. 18 IE/kg/h (ca. 1000–1200 IE/h)",
+              "Steuerung über aPTT (Ziel meist 1,5–2,5-fach, ~50–70 s) alle 6 h; eGFR-unabhängig!"
+            ],
+            [
+              "Apixaban (Eliquis)",
+              "VHF: 5 mg 1-0-1 (Reduktion 2,5 mg 1-0-1 bei ≥ 2 von: ≥ 80 J., ≤ 60 kg, Krea ≥ 1,5)",
+              "Geringste renale Elimination (~27 %); nutzbar bis CrCl 15 ml/min"
+            ],
+            [
+              "Rivaroxaban (Xarelto)",
+              "VHF: 20 mg 1×/d (CrCl 15–49: 15 mg 1×/d) – IMMER zu einer Mahlzeit!",
+              "Ohne Essen sinkt Resorption der 15/20-mg-Dosis um > 30 %!"
+            ],
+            [
+              "Dabigatran (Pradaxa)",
+              "VHF: 150 mg 1-0-1 (≥ 80 J. / Verapamil: 110 mg 1-0-1)",
+              "80 % renal! Kontraindiziert ab CrCl < 30 ml/min; spezifisches Antidot Idarucizumab!"
+            ],
+            [
+              "Phenprocoumon (Marcumar)",
+              "Nach INR-Ziel (meist 2,0–3,0; mechan. Mitralklappe 2,5–3,5)",
+              "Einzige zugelassene orale Antikoagulation bei mechanischen Herzklappen & mittel-/schwerer Mitralstenose!"
+            ]
           ]
         },
         {
@@ -88,12 +116,32 @@
         {
           "type": "table",
           "title": "Spezifische & unspezifische Antagonisierung bei schwerer Blutung",
-          "columns": ["Antikoagulans", "Lebensbedrohliche / ZNS-Blutung", "Wichtige Details"],
+          "columns": [
+            "Antikoagulans",
+            "Lebensbedrohliche / ZNS-Blutung",
+            "Wichtige Details"
+          ],
           "rows": [
-            ["Phenprocoumon (Marcumar)", "PPSB 25–50 IE/kg langsam i.v. + Vitamin K 10 mg langsam i.v. (Kurzinfusion)", "INR-Kontrolle 15–30 min nach PPSB (Ziel < 1,3–1,5); wegen langer Marcumar-HWZ Vitamin K ggf. wiederholen"],
-            ["Dabigatran (Pradaxa)", "Idarucizumab (Praxbind) 2 × 2,5 g (= 5 g) i.v.", "Wirkt sofort innerhalb von Minuten, vollständig spezifisch!"],
-            ["Apixaban / Rivaroxaban / Edoxaban", "4-Faktoren-PPSB 25–50 IE/kg i.v. ODER Andexanet alfa (v. a. Apixaban/Rivaroxaban bei ICB/lebensbedrohlich)", "Einnahme < 2–4 h zurückliegend? Aktivkohle 50 g p.o. erwägen! Tranexamsäure 1 g i.v. als Adjuvans"],
-            ["UFH (Heparin)", "Protamin i.v.: 1 mg (100 IE) Protamin neutralisiert ca. 100 IE UFH der letzten 2–3 h", "Langsam i.v. (Anaphylaxie-/Hypotoniegefahr!); bei NMH neutralisiert Protamin nur ca. 60 %"]
+            [
+              "Phenprocoumon (Marcumar)",
+              "PPSB 25–50 IE/kg langsam i.v. + Vitamin K 10 mg langsam i.v. (Kurzinfusion)",
+              "INR-Kontrolle 15–30 min nach PPSB (Ziel < 1,3–1,5); wegen langer Marcumar-HWZ Vitamin K ggf. wiederholen"
+            ],
+            [
+              "Dabigatran (Pradaxa)",
+              "Idarucizumab (Praxbind) 2 × 2,5 g (= 5 g) i.v.",
+              "Wirkt sofort innerhalb von Minuten, vollständig spezifisch!"
+            ],
+            [
+              "Apixaban / Rivaroxaban / Edoxaban",
+              "4-Faktoren-PPSB 25–50 IE/kg i.v. ODER Andexanet alfa (v. a. Apixaban/Rivaroxaban bei ICB/lebensbedrohlich)",
+              "Einnahme < 2–4 h zurückliegend? Aktivkohle 50 g p.o. erwägen! Tranexamsäure 1 g i.v. als Adjuvans"
+            ],
+            [
+              "UFH (Heparin)",
+              "Protamin i.v.: 1 mg (100 IE) Protamin neutralisiert ca. 100 IE UFH der letzten 2–3 h",
+              "Langsam i.v. (Anaphylaxie-/Hypotoniegefahr!); bei NMH neutralisiert Protamin nur ca. 60 %"
+            ]
           ]
         }
       ]
@@ -137,8 +185,8 @@
       "options": [
         "Nur Vitamin K 10 mg p.o. geben und INR in 12 Stunden kontrollieren",
         "Sofort 4-Faktoren-PPSB (25–50 IE/kg i.v.) PLUS Vitamin K 10 mg langsam i.v. verabreichen",
-        "Protamin 5.000 IE i.v. spritzen",
-        "Idarucizumab 5 g i.v. geben"
+        "Idarucizumab 5 g i.v. geben",
+        "Protamin 5.000 IE i.v. spritzen"
       ],
       "correctIndex": 1,
       "explanation": "Bei intrazerebraler Blutung unter Marcumar muss die Gerinnung binnen Minuten normalisiert werden – das schafft nur PPSB i.v., kombiniert mit Vitamin K i.v. für den nachhaltigen Effekt. Protamin wirkt nur bei Heparin, Idarucizumab nur bei Dabigatran."
@@ -149,8 +197,8 @@
       "options": [
         "Bei jedem Patienten über 70 Jahre",
         "Wenn mindestens 2 von 3 Kriterien erfüllt sind: Alter ≥ 80 Jahre, Gewicht ≤ 60 kg, Kreatinin ≥ 1,5 mg/dl (oder CrCl 15–29 ml/min)",
-        "Immer bei gleichzeitiger Einnahme von Pantoprazol",
-        "Sobald der Blutdruck über 140/90 mmHg liegt"
+        "Sobald der Blutdruck über 140/90 mmHg liegt",
+        "Immer bei gleichzeitiger Einnahme von Pantoprazol"
       ],
       "correctIndex": 1,
       "explanation": "Unberechtigte Unterdosierung von DOAKs ist einer der häufigsten Klinikfehler und erhöht das Schlaganfallrisiko! Apixaban wird erst bei ≥ 2 der 3 Kriterien (≥ 80 J., ≤ 60 kg, Krea ≥ 1,5 mg/dl) oder schwerer CKD (CrCl 15–29 ml/min) auf 2,5 mg 2×/d reduziert."
@@ -159,12 +207,12 @@
       "id": "anticoagulation-q3",
       "prompt": "Am 7. Tag nach Hüft-OP unter UFH-Prophylaxe fallen die Thrombozyten eines Patienten von 260/nl auf 95/nl ab, gleichzeitig schwillt der linke Unterschenkel an. Was tust du sofort?",
       "options": [
-        "Sofort 2 Thrombozytenkonzentrate transfundieren und auf Enoxaparin wechseln",
         "Dringender Verdacht auf HIT Typ II: alle Heparine sofort stoppen, PF4-AK abnehmen und therapeutisch auf Argatroban oder Danaparoid umstellen",
         "UFH-Dosis verdoppeln wegen der Beinschwellung",
+        "Sofort 2 Thrombozytenkonzentrate transfundieren und auf Enoxaparin wechseln",
         "Thrombozyten erst in 5 Tagen erneut kontrollieren"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Ein Thrombozytensturz > 50 % um Tag 5–10 plus neue Thrombose ist hochgradig verdächtig auf eine HIT Typ II. Auch NMH (Enoxaparin) kreuzreagiert und ist kontraindiziert! Sofort auf ein Heparin-freies Antikoagulans (Argatroban/Danaparoid) umstellen und keine Thrombozyten geben (Öl ins Feuer!)."
     }
   ],

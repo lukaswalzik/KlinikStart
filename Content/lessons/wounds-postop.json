@@ -184,36 +184,36 @@
       "id": "wounds-postop-q1",
       "prompt": "Ein 34-jähriger Mann stellt sich 2 Stunden nach einem tiefen Hundebiss am rechten Unterarm vor. Die pDMS ist intakt, der letzte dokumentierte Tetanus-Impfschutz liegt 7 Jahre zurück (Grundimmunisierung vollständig). Was ist das korrekte Vorgehen?",
       "options": [
-        "Wundspülung, Débridement, KEIN dichter Primärverschluss, Amoxicillin/Clavulansäure p.o. sowie Td/Tdap-Auffrischung (ohne TIG)",
         "Dichte Einzelknopfnaht nach Desinfektion, keine Antibiose, keine Tetanus-Impfung erforderlich",
+        "Wundspülung, Débridement, KEIN dichter Primärverschluss, Amoxicillin/Clavulansäure p.o. sowie Td/Tdap-Auffrischung (ohne TIG)",
         "Dichte Naht, Ciprofloxacin-Monotherapie und Tetanus-Immunglobulin (TIG) plus Aktivimpfung",
         "Ausschließlich Betaisodona-Salbenverband und Wiedervorstellung in 1 Woche"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Hundebisswunden haben ein hohes Infektionsrisiko (Pasteurella, Staphylokokken, Anaerobier) und werden an Extremitäten nicht dicht primär verschlossen. Standardantibiose ist Amoxicillin/Clavulansäure. Bei verschmutzter/Biss-Wunde und letzter Impfung vor 5–10 Jahren (vollständige Grundimmunisierung) ist eine alleinige Td/Tdap-Auffrischung ohne TIG indiziert."
     },
     {
       "id": "wounds-postop-q2",
       "prompt": "Am 6. postoperativen Tag nach Sigmaresektion entwickelt ein 67-jähriger Patient eine neue Sinustachykardie (112/min), Temperaturen von 38,4 °C, ein geblähtes Abdomen mit Druckschmerz und einen erneuten CRP-Anstieg von 75 auf 210 mg/L. Was ist die wahrscheinlichste gefährliche Komplikation?",
       "options": [
-        "Anastomoseninsuffizienz mit sekundärer Peritonitis/Abszess",
-        "Harmloses postoperatives Resorptionsfieber",
         "Postoperative Atelektase ohne weiteren Abklärungsbedarf",
+        "Harmloses postoperatives Resorptionsfieber",
+        "Anastomoseninsuffizienz mit sekundärer Peritonitis/Abszess",
         "Lokale Pflasterallergie"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Zwischen Tag 5 und 7 nach kolorektaler OP ist ein sekundärer CRP-Anstieg mit Tachykardie, Fieber und Bauchsymptomatik hochverdächtig auf eine Anastomoseninsuffizienz. Sofortige chirurgische Evaluation und CT-Abdomen (ggf. mit rektaler Kontrastierung) sind erforderlich."
     },
     {
       "id": "wounds-postop-q3",
       "prompt": "Nach einer Thyreoidektomie vor 4 Stunden ruft dich die Pflege zu einer Patientin mit akut zunehmendem Druckgefühl am Hals, sichtbarer Schwellung unter dem Verband und inspiratorischem Stridor. Welche Maßnahme hat höchste Priorität?",
       "options": [
-        "Sofortige Alarmierung von Anästhesie/Chirurgie und bei akuter Erstickungsgefahr sofortige Eröffnung der Halsnaht am Bett zur Dekompression",
         "Gabe von 250 mg Prednisolon i.v. und Abwarten für 30 Minuten",
         "Anforderung eines elektiven Hals-CT für den nächsten Morgen",
+        "Sofortige Alarmierung von Anästhesie/Chirurgie und bei akuter Erstickungsgefahr sofortige Eröffnung der Halsnaht am Bett zur Dekompression",
         "Anlegen eines engen Druckverbandes um den Hals"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Eine Nachblutung nach Schilddrüsen-OP komprimiert rasch die Trachea (venöse Stauung + direkte Kompression). Ein enger Druckverband verschlimmert die Atemwegsverlegung! Sofort Notfallteam rufen und bei drohender Asphyxie Wundnaht/Fasziennaht am Bett eröffnen."
     }
   ],

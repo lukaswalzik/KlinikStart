@@ -172,12 +172,12 @@
       "id": "seizure-status-q1",
       "prompt": "Du wirst auf Station zu einer 61-jährigen Patientin gerufen, die seit 6 Minuten generalisiert tonisch-klonisch krampft. Ein i.v.-Zugang liegt noch nicht, die Venen sind unter der motorischen Unruhe nicht sicher punktierbar. Was ist die beste sofortige medikamentöse Maßnahme (Stufe 1)?",
       "options": [
-        "Midazolam 10 mg intramuskulär (z. B. in den M. vastus lateralis) sofort applizieren",
         "Warten, bis ein ZVK gelegt wurde, um Lorazepam zentral zu verabreichen",
+        "Midazolam 10 mg intramuskulär (z. B. in den M. vastus lateralis) sofort applizieren",
         "10 Minuten auf einen spontanen Anfallsstopp warten",
         "Orale Gabe von 1.000 mg Levetiracetam als Tablette"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Liegt kein sicherer i.v.-Zugang vor, ist Midazolam 10 mg i.m. (alternativ intranasal/bukkal) nach DGN-Leitlinie Mittel der ersten Wahl der Stufe 1 – es wirkt schnell, zuverlässig und vermeidet lebensbedrohliche Verzögerungen durch schwierige Venenpunktionen."
     },
     {
@@ -186,8 +186,8 @@
       "options": [
         "Levetiracetam 60 mg/kg i.v. (max. 4.500 mg) als Kurzinfusion über 10 Minuten",
         "Levetiracetam 250 mg i.v. als Einmaldosis",
-        "Paracetamol 1 g i.v. zur Krampfschwellenerhöhung",
-        "Weitere 12 mg Lorazepam i.v. ohne Antikonvulsivum der Stufe 2"
+        "Weitere 12 mg Lorazepam i.v. ohne Antikonvulsivum der Stufe 2",
+        "Paracetamol 1 g i.v. zur Krampfschwellenerhöhung"
       ],
       "correctIndex": 0,
       "explanation": "In Stufe 2 (etablierter Status epilepticus) wird ein gewichtsadaptiert hochdosiertes i.v.-Antikonvulsivum gegeben: z. B. Levetiracetam 60 mg/kg (max. 4.500 mg), Valproat 40 mg/kg oder Fosphenytoin/Lacosamid. Zu niedrige Standard-Erhaltungsdosen (250–500 mg) sind im Status unwirksam."
@@ -219,12 +219,12 @@
         }
       ],
       "options": [
-        "Kontrollierte Gabe von 100–150 ml hypertoner NaCl 3 %-Lösung i.v. über 20 min zur raschen Anhebung um ca. 4–6 mmol/L (dann strenges Ausgleichslimit ≤8–10 mmol/L in 24 h)",
-        "Sofortige Normalisierung des Natriums auf 140 mmol/L innerhalb von 4 Stunden",
+        "Ausschließlich dauerhafte Einstellung auf Carbamazepin ohne Elektrolytkorrektur",
         "Gabe von 2 Litern Glukose 5 %-Infusion",
-        "Ausschließlich dauerhafte Einstellung auf Carbamazepin ohne Elektrolytkorrektur"
+        "Kontrollierte Gabe von 100–150 ml hypertoner NaCl 3 %-Lösung i.v. über 20 min zur raschen Anhebung um ca. 4–6 mmol/L (dann strenges Ausgleichslimit ≤8–10 mmol/L in 24 h)",
+        "Sofortige Normalisierung des Natriums auf 140 mmol/L innerhalb von 4 Stunden"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Bei schwer symptomatischer Hyponatriämie (Krampfanfall/Koma) droht ein Hirnödem: Sofort 100–150 ml NaCl 3 % über 20 min anheben (Ziel +4–6 mmol/L akut), danach engmaschig kontrollieren und das Tageslimit (max. 8–10 mmol/L in 24 h) nicht überschreiten (Gefahr der osmotischen Demyelinisierung)."
     }
   ],

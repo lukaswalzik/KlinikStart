@@ -23,12 +23,32 @@
         {
           "type": "table",
           "title": "Infusionslösungen im klinischen Vergleich",
-          "columns": ["Lösung", "Zusammensetzung (ca.)", "Klinische Indikation / Falle"],
+          "columns": [
+            "Lösung",
+            "Zusammensetzung (ca.)",
+            "Klinische Indikation / Falle"
+          ],
           "rows": [
-            ["Balancierte VEL (Jonosteril / Sterofundin / Ringer-Laktat)", "Na⁺ ~137–140, Cl⁻ ~106–110, K⁺ 4, Puffer (Acetat/Laktat)", "Standard für fast jede Volumentherapie (Sepsis, Pankreatitis, Exsikkose, OP). Auch bei moderater Hyperkaliämie oft besser als NaCl 0,9 %!"],
-            ["NaCl 0,9 % („physiologisch“)", "Na⁺ 154, Cl⁻ 154 mmol/l (unphysiologisch hoher Chloridgehalt!)", "Fast nur noch als Trägerlösung für Medikamente (z. B. Ceftriaxon/EK-Spülung), bei schwerer Hypochlorämie (Erbrechen) oder schwerem SHT."],
-            ["Glukose 5 % (G5%)", "Elektrolytfreies Wasser + 50 g Glukose/l", "Reiner Wasserersatz bei Hypernatriämie oder Trägerlösung (z. B. Amiodaron). KEIN Volumenersatz (verteilt sich intrazellulär → Hirnödemgefahr!)."],
-            ["Humanalbumin 20 %", "Hyperonkotisches Kolloid", "Klare Indikationen: SBP (Tag 1/3), Großvolumen-Parazentese (> 5 l), hepatorenales Syndrom – nicht als Standard-Volumenersatz!"]
+            [
+              "Balancierte VEL (Jonosteril / Sterofundin / Ringer-Laktat)",
+              "Na⁺ ~137–140, Cl⁻ ~106–110, K⁺ 4, Puffer (Acetat/Laktat)",
+              "Standard für fast jede Volumentherapie (Sepsis, Pankreatitis, Exsikkose, OP). Auch bei moderater Hyperkaliämie oft besser als NaCl 0,9 %!"
+            ],
+            [
+              "NaCl 0,9 % („physiologisch“)",
+              "Na⁺ 154, Cl⁻ 154 mmol/l (unphysiologisch hoher Chloridgehalt!)",
+              "Fast nur noch als Trägerlösung für Medikamente (z. B. Ceftriaxon/EK-Spülung), bei schwerer Hypochlorämie (Erbrechen) oder schwerem SHT."
+            ],
+            [
+              "Glukose 5 % (G5%)",
+              "Elektrolytfreies Wasser + 50 g Glukose/l",
+              "Reiner Wasserersatz bei Hypernatriämie oder Trägerlösung (z. B. Amiodaron). KEIN Volumenersatz (verteilt sich intrazellulär → Hirnödemgefahr!)."
+            ],
+            [
+              "Humanalbumin 20 %",
+              "Hyperonkotisches Kolloid",
+              "Klare Indikationen: SBP (Tag 1/3), Großvolumen-Parazentese (> 5 l), hepatorenales Syndrom – nicht als Standard-Volumenersatz!"
+            ]
           ]
         },
         {
@@ -44,12 +64,32 @@
         {
           "type": "table",
           "title": "Hb-Trigger für Erythrozytenkonzentrate (EK) bei stabilen Patienten",
-          "columns": ["Hb-Bereich", "Klinische Empfehlung (BÄK)", "Erwarteter Anstieg / Strategie"],
+          "columns": [
+            "Hb-Bereich",
+            "Klinische Empfehlung (BÄK)",
+            "Erwarteter Anstieg / Strategie"
+          ],
           "rows": [
-            ["< 7,0 g/dl (< 4,3 mmol/l)", "In der Regel klare Transfusionsindikation (bei chronischer Eisen-/B12-Anämie ohne Klinik ggf. kausal therapieren!)", "1 EK hebt den Hb bei 70 kg um ca. 1,0 g/dl (≈ 0,6 mmol/l)"],
-            ["7,0–8,0 g/dl", "Transfusion bei klinischer Anämiesymptomatik (Tachykardie, Dyspnoe, Schwindel) oder kardiovaskulärer Vorerkrankung", "„Single-Unit-Policy“: 1 EK geben, dann Klinik + Hb prüfen!"],
-            ["8,0–9,0 g/dl", "Nur bei akutem Koronarsyndrom (ACS), aktiver Blutung oder deutlicher myokardialer Ischämie", "Bei stabilem Patienten ohne Ischämie KEINE Transfusion!"],
-            ["> 10,0 g/dl", "Keine Transfusionsindikation (außer akute Massivblutung vor Hb-Abfall)", "Achtung: Akuter Blutverlust zeigt sich initial NICHT im Hb – Klinik/RR entscheidet!"]
+            [
+              "< 7,0 g/dl (< 4,3 mmol/l)",
+              "In der Regel klare Transfusionsindikation (bei chronischer Eisen-/B12-Anämie ohne Klinik ggf. kausal therapieren!)",
+              "1 EK hebt den Hb bei 70 kg um ca. 1,0 g/dl (≈ 0,6 mmol/l)"
+            ],
+            [
+              "7,0–8,0 g/dl",
+              "Transfusion bei klinischer Anämiesymptomatik (Tachykardie, Dyspnoe, Schwindel) oder kardiovaskulärer Vorerkrankung",
+              "„Single-Unit-Policy“: 1 EK geben, dann Klinik + Hb prüfen!"
+            ],
+            [
+              "8,0–9,0 g/dl",
+              "Nur bei akutem Koronarsyndrom (ACS), aktiver Blutung oder deutlicher myokardialer Ischämie",
+              "Bei stabilem Patienten ohne Ischämie KEINE Transfusion!"
+            ],
+            [
+              "> 10,0 g/dl",
+              "Keine Transfusionsindikation (außer akute Massivblutung vor Hb-Abfall)",
+              "Achtung: Akuter Blutverlust zeigt sich initial NICHT im Hb – Klinik/RR entscheidet!"
+            ]
           ]
         },
         {
@@ -87,36 +127,36 @@
       "id": "fluids-transfusion-q1",
       "prompt": "Warum bevorzugen aktuelle Leitlinien bei Sepsis und größeren Volumengaben balancierte Vollelektrolytlösungen (z. B. Jonosteril/Ringer-Acetat) gegenüber NaCl 0,9 %?",
       "options": [
-        "NaCl 0,9 % enthält zu viel Kalium",
-        "Große Mengen NaCl 0,9 % (154 mmol/l Chlorid) verursachen eine hyperchlorämische metabolische Azidose und erhöhen das Risiko für akutes Nierenversagen",
+        "NaCl 0,9 % darf nicht über periphere Venenkanülen laufen",
         "Balancierte Lösungen enthalten Erythrozyten",
-        "NaCl 0,9 % darf nicht über periphere Venenkanülen laufen"
+        "NaCl 0,9 % enthält zu viel Kalium",
+        "Große Mengen NaCl 0,9 % (154 mmol/l Chlorid) verursachen eine hyperchlorämische metabolische Azidose und erhöhen das Risiko für akutes Nierenversagen"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "NaCl 0,9 % ist mit 154 mmol/l Chlorid stark hyperchlorämisch (Plasma ~100 mmol/l). Größere Mengen führen zu renaler Vasokonstriktion, AKI und hyperchlorämischer Azidose."
     },
     {
       "id": "fluids-transfusion-q2",
       "prompt": "Bei einem 72-jährigen Patienten mit stabiler KHK und Hb 7,6 g/dl nach OP (Schwindel, HF 112/min) ist die Indikation zur EK-Transfusion gestellt. Wer darf den AB0-Bedside-Test durchführen?",
       "options": [
-        "Die Pflegekraft im Stationszimmer vorab",
         "Der transfundierende Arzt selbst unmittelbar am Patientenbett direkt vor der Transfusion",
-        "Das Labor bereits am Vortag bei der Blutgruppenbestimmung",
-        "Der Bedside-Test entfällt, wenn bereits eine gültige Kreuzprobe vorliegt"
+        "Der Bedside-Test entfällt, wenn bereits eine gültige Kreuzprobe vorliegt",
+        "Die Pflegekraft im Stationszimmer vorab",
+        "Das Labor bereits am Vortag bei der Blutgruppenbestimmung"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Nach deutschem Transfusionsrecht (Richtlinie Hämotherapie) ist der AB0-Identitätstest (Bedside-Test) unmittelbar vor Transfusion am Bett eine nicht delegierbare ärztliche Pflicht des transfundierenden Arztes (Ausnahme nur unter unmittelbarer Aufsicht)."
     },
     {
       "id": "fluids-transfusion-q3",
       "prompt": "Zehn Minuten nach Start einer EK-Transfusion bekommt der Patient plötzlich Schüttelfrost, Fieber 38,8 °C, Rückenschmerzen und einen Blutdruckabfall auf 85/50 mmHg. Was ist deine ERSTE Maßnahme?",
       "options": [
-        "Transfusion langsamer laufen lassen und Paracetamol 1 g geben",
         "Transfusion SOFORT stoppen, venösen Zugang mit NaCl 0,9 % offen halten, Vitalwerte/Kreislauf stabilisieren und Blutbank/Transfusionsreaktions-Protokoll starten",
+        "Die Konserve sofort im Müll entsorgen",
         "Furosemid 40 mg i.v. spritzen und das EK zu Ende laufen lassen",
-        "Die Konserve sofort im Müll entsorgen"
+        "Transfusion langsamer laufen lassen und Paracetamol 1 g geben"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Schüttelfrost, Rückenschmerzen und Hypotonie sind klassische Zeichen einer akuten hämolytischen Transfusionsreaktion! Sofort stoppen, Zugang offen halten, Kreislauf stabilisieren und die Konserve (niemals wegwerfen!) plus neue Patienten-Blutproben an die Blutbank senden."
     }
   ],

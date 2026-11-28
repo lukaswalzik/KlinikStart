@@ -23,13 +23,37 @@
         {
           "type": "table",
           "title": "Lebensbedrohliche Differenzialdiagnosen sofort abklären",
-          "columns": ["Diagnose", "Typische Klinik & Red Flags", "Entscheidender Ersttest"],
+          "columns": [
+            "Diagnose",
+            "Typische Klinik & Red Flags",
+            "Entscheidender Ersttest"
+          ],
           "rows": [
-            ["Akutes Koronarsyndrom (ACS)", "Retrosternaler Druck/Enge, Ausstrahlung Arm/Kiefer/Epigastrium, Kaltschweißigkeit, Übelkeit", "12-Kanal-EKG (≤ 10 min!) + hs-Troponin (0h/1h)"],
-            ["Lungenembolie (LAE)", "Atemabhängiger Schmerz, Dyspnoe, Tachykardie, Synkope, Immobilisation/OP/Tumor", "Wells-Score, D-Dimere / CT-PA, BGA, Echo (RV-Belastung)"],
-            ["Akute Aortendissektion", "Plötzlicher, maximaler „zerreißender“ Schmerz (Brust → Rücken), RR-Seitendifferenz, neurolog. Ausfall", "RR an BEIDEN Armen, fokussierter Echo-Check, sofort CT-Angiografie!"],
-            ["Spannungspneumothorax", "Plötzlicher einseitiger Schmerz + schwere Dyspnoe, fehlendes Atemgeräusch, Hypersonor, Halsvenenstauung, Schock", "Klinische Diagnose (+ Lungensono: fehlendes Lungengleiten) → sofort entlasten!"],
-            ["Ösophagusruptur (Boerhaave)", "Heftigster retrosternaler Schmerz nach massivem Erbrechen, Hautemphysem am Hals, rasch septisch", "CT-Thorax (Pneumomediastinum / Pleuraerguss) + Chirurgie"]
+            [
+              "Akutes Koronarsyndrom (ACS)",
+              "Retrosternaler Druck/Enge, Ausstrahlung Arm/Kiefer/Epigastrium, Kaltschweißigkeit, Übelkeit",
+              "12-Kanal-EKG (≤ 10 min!) + hs-Troponin (0h/1h)"
+            ],
+            [
+              "Lungenembolie (LAE)",
+              "Atemabhängiger Schmerz, Dyspnoe, Tachykardie, Synkope, Immobilisation/OP/Tumor",
+              "Wells-Score, D-Dimere / CT-PA, BGA, Echo (RV-Belastung)"
+            ],
+            [
+              "Akute Aortendissektion",
+              "Plötzlicher, maximaler „zerreißender“ Schmerz (Brust → Rücken), RR-Seitendifferenz, neurolog. Ausfall",
+              "RR an BEIDEN Armen, fokussierter Echo-Check, sofort CT-Angiografie!"
+            ],
+            [
+              "Spannungspneumothorax",
+              "Plötzlicher einseitiger Schmerz + schwere Dyspnoe, fehlendes Atemgeräusch, Hypersonor, Halsvenenstauung, Schock",
+              "Klinische Diagnose (+ Lungensono: fehlendes Lungengleiten) → sofort entlasten!"
+            ],
+            [
+              "Ösophagusruptur (Boerhaave)",
+              "Heftigster retrosternaler Schmerz nach massivem Erbrechen, Hautemphysem am Hals, rasch septisch",
+              "CT-Thorax (Pneumomediastinum / Pleuraerguss) + Chirurgie"
+            ]
           ]
         },
         {
@@ -52,11 +76,41 @@
           "type": "lab",
           "title": "Typischer NSTEMI-Befund im ESC 0h/1h-Algorithmus",
           "labItems": [
-            { "name": "hs-Troponin T (0 h)", "value": "38", "unit": "ng/l", "reference": "< 14", "status": "high" },
-            { "name": "hs-Troponin T (1 h)", "value": "94", "unit": "ng/l", "reference": "< 14", "status": "criticalHigh" },
-            { "name": "CK", "value": "245", "unit": "U/l", "reference": "< 190", "status": "high" },
-            { "name": "Kreatinin", "value": "1,1", "unit": "mg/dl", "reference": "0,7–1,2", "status": "normal" },
-            { "name": "Hämoglobin", "value": "14,2", "unit": "g/dl", "reference": "13,5–17,5", "status": "normal" }
+            {
+              "name": "hs-Troponin T (0 h)",
+              "value": "38",
+              "unit": "ng/l",
+              "reference": "< 14",
+              "status": "high"
+            },
+            {
+              "name": "hs-Troponin T (1 h)",
+              "value": "94",
+              "unit": "ng/l",
+              "reference": "< 14",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "CK",
+              "value": "245",
+              "unit": "U/l",
+              "reference": "< 190",
+              "status": "high"
+            },
+            {
+              "name": "Kreatinin",
+              "value": "1,1",
+              "unit": "mg/dl",
+              "reference": "0,7–1,2",
+              "status": "normal"
+            },
+            {
+              "name": "Hämoglobin",
+              "value": "14,2",
+              "unit": "g/dl",
+              "reference": "13,5–17,5",
+              "status": "normal"
+            }
           ],
           "caption": "Deutliche akute Dynamik (Delta +56 ng/l in 1 h) + ischämische Klinik = gesicherter NSTEMI (Rule-in). Ein stabil leicht erhöhtes Troponin ohne Dynamik (z. B. 28 → 29 ng/l bei Niereninsuffizienz oder Herzinsuffizienz) spricht dagegen für einen chronischen Myokardschaden!"
         },
@@ -83,11 +137,27 @@
         {
           "type": "table",
           "title": "Zeitfenster für die Herzkatheter-Untersuchung (ESC 2023)",
-          "columns": ["Risikogruppe", "Kriterien", "Zielzeit Koronarangiografie"],
+          "columns": [
+            "Risikogruppe",
+            "Kriterien",
+            "Zielzeit Koronarangiografie"
+          ],
           "rows": [
-            ["STEMI", "Persistierende ST-Hebungen / Posterior-STEMI / Sgarbossa-LSB", "Sofort! (≤ 90 min ab Diagnose; ≤ 60 min im PCI-Zentrum)"],
-            ["Very-High-Risk NSTEMI", "Schock, therapieresistente Angina, maligne Arrhythmie, akute Herzinsuffizienz, mechanische Komplikation", "Sofort (< 2 Stunden, wie STEMI!)"],
-            ["High-Risk NSTEMI", "Gesicherter NSTEMI (dynamisches hs-Troponin), dynamische ST/T-Veränderungen, GRACE-Score > 140", "Früh-invasiv (< 24 Stunden)"]
+            [
+              "STEMI",
+              "Persistierende ST-Hebungen / Posterior-STEMI / Sgarbossa-LSB",
+              "Sofort! (≤ 90 min ab Diagnose; ≤ 60 min im PCI-Zentrum)"
+            ],
+            [
+              "Very-High-Risk NSTEMI",
+              "Schock, therapieresistente Angina, maligne Arrhythmie, akute Herzinsuffizienz, mechanische Komplikation",
+              "Sofort (< 2 Stunden, wie STEMI!)"
+            ],
+            [
+              "High-Risk NSTEMI",
+              "Gesicherter NSTEMI (dynamisches hs-Troponin), dynamische ST/T-Veränderungen, GRACE-Score > 140",
+              "Früh-invasiv (< 24 Stunden)"
+            ]
           ]
         }
       ]
@@ -110,11 +180,11 @@
       "ecgPreset": "stemi",
       "options": [
         "Zuerst das 0h- und 1h-hs-Troponin abwarten, um den Infarkt zu sichern",
-        "Sofort 10 l/min Sauerstoff über Maske geben und 300 mg Clopidogrel verabreichen, dann auf Station verlegen",
         "Sofort Herzkatheterlabor (PCI) aktivieren, Monitor/Defi bereithalten, ASS 250 mg i.v. + Heparin i.v. verabreichen (kein O₂ bei SpO₂ 97 % nötig)",
+        "Sofort 10 l/min Sauerstoff über Maske geben und 300 mg Clopidogrel verabreichen, dann auf Station verlegen",
         "Belastungs-EKG für den nächsten Morgen anmelden"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanation": "Es liegt ein akuter STEMI vor: Niemals auf Troponin warten („Time is muscle“)! Sofort HKL alarmieren, Monitor/Defi bereitstellen, ASS + Heparin geben. Bei SpO₂ ≥ 90 % ist routinemäßige Sauerstoffgabe nicht indiziert."
     },
     {
@@ -133,12 +203,12 @@
       "id": "chest-pain-acs-q3",
       "prompt": "Ein 54-jähriger Patient mit arterieller Hypertonie wird mit plötzlich aufgetretenem, vernichtendem, „zerreißendem“ Schmerz zwischen den Schulterblättern eingeliefert. RR rechts 185/100 mmHg, RR links 140/80 mmHg, EKG unspezifisch. Was tun Sie?",
       "options": [
+        "Systemische Thrombolyse einleiten",
         "Sofort ASS 250 mg i.v. und Heparin 5000 IE i.v. wegen V. a. NSTEMI geben",
         "Kein ASS/Heparin! Sofortige CT-Angiografie der Aorta (Ausschluss akute Aortendissektion), vorsichtige RR-/HF-Senkung (z. B. Betablocker i.v.) und Herz-/Gefäßchirurgie alarmieren",
-        "Zuerst Pantoprazol 40 mg i.v. geben und den Verlauf 2 Stunden beobachten",
-        "Systemische Thrombolyse einleiten"
+        "Zuerst Pantoprazol 40 mg i.v. geben und den Verlauf 2 Stunden beobachten"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Vernichtender Schmerz zwischen den Schulterblättern + RR-Seitendifferenz > 20 mmHg ist klassisch für eine akute Aortendissektion. ASS, Heparin oder Lyse sind streng kontraindiziert! Sofort CT-Angiografie, Schmerz-/Blutdruckkontrolle (Ziel-HF < 60/min, RRsys 100–120 mmHg) und Chirurgie."
     }
   ],

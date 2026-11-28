@@ -28,13 +28,37 @@
         {
           "type": "table",
           "title": "Häufige Klinikmedikamente bei eGFR < 30 ml/min",
-          "columns": ["Medikament", "Risiko bei AKI / CKD IV", "Konkretes Vorgehen"],
+          "columns": [
+            "Medikament",
+            "Risiko bei AKI / CKD IV",
+            "Konkretes Vorgehen"
+          ],
           "rows": [
-            ["Metformin", "Laktatazidose (selten, aber letal!)", "Kontraindiziert ab eGFR < 30 ml/min sowie akut bei Sepsis, Hypoxie, KM-Gabe bei eGFR < 30 oder AKI pausieren"],
-            ["Enoxaparin (Clexane)", "Akkumulation → schwere Blutung", "Prophylaxe 20 mg statt 40 mg; therapeutisch auf 1×/d 1 mg/kg reduzieren oder auf UFH/Tinzaparin umstellen"],
-            ["Piperacillin/Tazobactam", "ZNS-Toxizität (Myoklonien/Krampfanfall)", "1. Dosis immer voll (4,5 g!), ab eGFR < 20 ml/min auf 4,5 g alle 12 h anpassen"],
-            ["Morphin", "Aktive Metaboliten (M6G) akkumulieren → Atemdepression!", "Bei eGFR < 30 ml/min meiden → Hydromorphon, Fentanyl oder Buprenorphin bevorzugen"],
-            ["Allopurinol / Gabapentin / Pregabalin", "Schwere Hautreaktionen / Sedierung, Stürze", "Konsequent dosisreduzieren! Gabapentin/Pregabalin machen bei AKI akute Verwirrtheit"]
+            [
+              "Metformin",
+              "Laktatazidose (selten, aber letal!)",
+              "Kontraindiziert ab eGFR < 30 ml/min sowie akut bei Sepsis, Hypoxie, KM-Gabe bei eGFR < 30 oder AKI pausieren"
+            ],
+            [
+              "Enoxaparin (Clexane)",
+              "Akkumulation → schwere Blutung",
+              "Prophylaxe 20 mg statt 40 mg; therapeutisch auf 1×/d 1 mg/kg reduzieren oder auf UFH/Tinzaparin umstellen"
+            ],
+            [
+              "Piperacillin/Tazobactam",
+              "ZNS-Toxizität (Myoklonien/Krampfanfall)",
+              "1. Dosis immer voll (4,5 g!), ab eGFR < 20 ml/min auf 4,5 g alle 12 h anpassen"
+            ],
+            [
+              "Morphin",
+              "Aktive Metaboliten (M6G) akkumulieren → Atemdepression!",
+              "Bei eGFR < 30 ml/min meiden → Hydromorphon, Fentanyl oder Buprenorphin bevorzugen"
+            ],
+            [
+              "Allopurinol / Gabapentin / Pregabalin",
+              "Schwere Hautreaktionen / Sedierung, Stürze",
+              "Konsequent dosisreduzieren! Gabapentin/Pregabalin machen bei AKI akute Verwirrtheit"
+            ]
           ]
         },
         {
@@ -100,12 +124,27 @@
         {
           "type": "table",
           "title": "Praxis-Matrix: Was pausiere ich – was gebe ich weiter?",
-          "columns": ["Sofort pausieren bei AKI / Exsikkose / OP", "NIEMALS abrupt absetzen!"],
+          "columns": [
+            "Sofort pausieren bei AKI / Exsikkose / OP",
+            "NIEMALS abrupt absetzen!"
+          ],
           "rows": [
-            ["Metformin (24–48 h vor großer OP / bei AKI)", "Betablocker (Rebound-Tachykardie/Ischämie!)"],
-            ["SGLT2-Hemmer (mind. 48–72 h vor OP wegen euglykämischer DKA!)", "Dauer-Kortikosteroide (> 5–7,5 mg Prednisolon-Äquiv. > 3 Wochen → Stressdosis Hydrocortison!)"],
-            ["NSAR (Nephrotoxizität, Ulkus, Blutung)", "Antiepileptika & Parkinson-Medikamente (L-Dopa!)"],
-            ["ACE-Hemmer/Sartane & Diuretika (bei Hypovolämie/OP-Tag)", "Immunsuppressiva nach Organtransplantation (immer Rücksprache Transplant-Zentrum!)"]
+            [
+              "Metformin (24–48 h vor großer OP / bei AKI)",
+              "Betablocker (Rebound-Tachykardie/Ischämie!)"
+            ],
+            [
+              "SGLT2-Hemmer (mind. 48–72 h vor OP wegen euglykämischer DKA!)",
+              "Dauer-Kortikosteroide (> 5–7,5 mg Prednisolon-Äquiv. > 3 Wochen → Stressdosis Hydrocortison!)"
+            ],
+            [
+              "NSAR (Nephrotoxizität, Ulkus, Blutung)",
+              "Antiepileptika & Parkinson-Medikamente (L-Dopa!)"
+            ],
+            [
+              "ACE-Hemmer/Sartane & Diuretika (bei Hypovolämie/OP-Tag)",
+              "Immunsuppressiva nach Organtransplantation (immer Rücksprache Transplant-Zentrum!)"
+            ]
           ]
         },
         {
@@ -121,36 +160,36 @@
       "id": "safe-prescribing-q1",
       "prompt": "Eine 80-jährige Patientin (eGFR 24 ml/min) wird wegen akuter Exsikkose bei Gastroenteritis aufgenommen. Welche Medikamente aus ihrer Hausmedikation (Ramipril, Metformin, Bisoprolol, Empagliflozin, Ibuprofen) solltest du jetzt akut pausieren?",
       "options": [
+        "Alle fünf Medikamente dauerhaft absetzen",
         "Nur Bisoprolol",
         "Ramipril, Metformin, Empagliflozin und Ibuprofen (Bisoprolol bei stabilem RR/HF fortführen)",
-        "Alle fünf Medikamente dauerhaft absetzen",
         "Nur Ibuprofen – alle anderen weitergeben"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Nach den „Sick-Day-Rules“ werden bei Exsikkose/AKI nephrotoxische und kumulierende Medikamente (ACE-I, Metformin, SGLT2-Hemmer, NSAR) pausiert. Betablocker werden wegen der Rebound-Gefahr nur bei Schock/Bradykardie pausiert."
     },
     {
       "id": "safe-prescribing-q2",
       "prompt": "Ein Patient mit schwerer Niereninsuffizienz (eGFR 18 ml/min) benötigt ein starkes Opioid zur Schmerztherapie. Welches Opioid ist wegen Akkumulation aktiver Metaboliten hier am UNGÜNSTIGSTEN?",
       "options": [
-        "Hydromorphon",
         "Fentanyl",
-        "Morphin",
-        "Buprenorphin"
+        "Buprenorphin",
+        "Hydromorphon",
+        "Morphin"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanation": "Morphin wird zu Morphin-6-Glucuronid (M6G) metabolisiert, das stark analgetisch/atemdepressiv wirkt und renal eliminiert wird. Bei eGFR < 30 ml/min droht schwere Akkumulation; Hydromorphon, Fentanyl oder Buprenorphin sind deutlich sicherer."
     },
     {
       "id": "safe-prescribing-q3",
       "prompt": "Ein Patient nimmt dauerhaft Citalopram 40 mg/d und Amiodaron 200 mg/d ein (Ausgangs-QTc 485 ms). Er entwickelt eine Pneumonie und Übelkeit. Welche Kombination birgt das HÖCHSTE Risiko für Torsades de pointes?",
       "options": [
+        "Doxycyclin + Metoclopramid niedrigdosiert",
         "Ampicillin/Sulbactam + Dimenhydrinat",
-        "Clarithromycin + Ondansetron + Haloperidol bei gleichzeitigem Kalium von 3,1 mmol/l",
         "Ceftriaxon + Pantoprazol",
-        "Doxycyclin + Metoclopramid niedrigdosiert"
+        "Clarithromycin + Ondansetron + Haloperidol bei gleichzeitigem Kalium von 3,1 mmol/l"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Clarithromycin (zusätzlich CYP3A4-Inhibitor!), Ondansetron und Haloperidol verlängern alle die QTc-Zeit additiv; zusammen mit Hypokaliämie (3,1 mmol/l), Citalopram und Amiodaron entsteht ein maximales Torsades-Risiko."
     }
   ],

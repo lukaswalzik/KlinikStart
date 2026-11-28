@@ -49,13 +49,37 @@
         {
           "type": "table",
           "title": "Notfall-Stufentherapie der schweren Hyperkaliämie",
-          "columns": ["Prinzip", "Medikament & Dosierung", "Wirkeintritt / Hinweis"],
+          "columns": [
+            "Prinzip",
+            "Medikament & Dosierung",
+            "Wirkeintritt / Hinweis"
+          ],
           "rows": [
-            ["1. Membranstabilisierung", "Calciumgluconat 10 %: 10 ml (1 Amp.) langsam i.v. über 3–5 min", "1–3 min! Senkt K⁺ NICHT, schützt aber das Herz für 30–60 min; bei persistierendem EKG-Befund wiederholbar."],
-            ["2. Intrazellulärer Shift", "10 IE Normalinsulin i.v. + 25–50 g Glukose (z. B. 250 ml G10% oder 125 ml G20%) über 15–30 min", "15–30 min (Senkung ~0,5–1,2 mmol/l). BZ nach 30, 60, 120 min kontrollieren (Hypoglykämie-Gefahr bei AKI!)"],
-            ["2b. Shift additiv", "Salbutamol 10–20 mg vernebelt (höhere Dosis als bei Asthma!)", "15–30 min (additiv ~0,5 mmol/l). Vorsicht bei Tachyarrhythmie/ACS."],
-            ["2c. Shift bei Azidose", "Natriumbikarbonat 8,4 % 50–100 ml i.v. NUR bei relevanter metabolischer Azidose", "Wirkt nur bei pH < 7,25 verlässlich; Volumenbelastung beachten."],
-            ["3. Echte Elimination", "Furosemid 40–80 mg i.v. (wenn Diurese vorhanden), Kaliumbinder (z. B. Natrium-Zirkonium-Cyclosilicat / Patiromer) oder Dialyse", "Senkt Gesamtkörper-Kalium; immer K⁺-haltige Infusionen & Spironolacton/ACE-I stoppen!"]
+            [
+              "1. Membranstabilisierung",
+              "Calciumgluconat 10 %: 10 ml (1 Amp.) langsam i.v. über 3–5 min",
+              "1–3 min! Senkt K⁺ NICHT, schützt aber das Herz für 30–60 min; bei persistierendem EKG-Befund wiederholbar."
+            ],
+            [
+              "2. Intrazellulärer Shift",
+              "10 IE Normalinsulin i.v. + 25–50 g Glukose (z. B. 250 ml G10% oder 125 ml G20%) über 15–30 min",
+              "15–30 min (Senkung ~0,5–1,2 mmol/l). BZ nach 30, 60, 120 min kontrollieren (Hypoglykämie-Gefahr bei AKI!)"
+            ],
+            [
+              "2b. Shift additiv",
+              "Salbutamol 10–20 mg vernebelt (höhere Dosis als bei Asthma!)",
+              "15–30 min (additiv ~0,5 mmol/l). Vorsicht bei Tachyarrhythmie/ACS."
+            ],
+            [
+              "2c. Shift bei Azidose",
+              "Natriumbikarbonat 8,4 % 50–100 ml i.v. NUR bei relevanter metabolischer Azidose",
+              "Wirkt nur bei pH < 7,25 verlässlich; Volumenbelastung beachten."
+            ],
+            [
+              "3. Echte Elimination",
+              "Furosemid 40–80 mg i.v. (wenn Diurese vorhanden), Kaliumbinder (z. B. Natrium-Zirkonium-Cyclosilicat / Patiromer) oder Dialyse",
+              "Senkt Gesamtkörper-Kalium; immer K⁺-haltige Infusionen & Spironolacton/ACE-I stoppen!"
+            ]
           ]
         },
         {
@@ -122,22 +146,22 @@
       "prompt": "Ein Patient mit akutem Nierenversagen hat ein Kalium von 7,1 mmol/l in der BGA. Der Monitor zeigt dieses EKG. Welche Maßnahme erfolgt als ALLERERSTES?",
       "ecgPreset": "hyperkalemia",
       "options": [
-        "Calciumgluconat 10 % 10 ml langsam i.v. über 3–5 Minuten",
-        "Oralen Kaliumbinder (Patiromer) verabreichen und in 4 Stunden kontrollieren",
+        "Metoprolol 5 mg i.v. zum Schutz vor Herzrhythmusstörungen",
         "NaCl 0,9 % 1000 ml im Schuss",
-        "Metoprolol 5 mg i.v. zum Schutz vor Herzrhythmusstörungen"
+        "Oralen Kaliumbinder (Patiromer) verabreichen und in 4 Stunden kontrollieren",
+        "Calciumgluconat 10 % 10 ml langsam i.v. über 3–5 Minuten"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Bei EKG-Veränderungen durch Hyperkaliämie steht die sofortige myokardiale Membranstabilisierung mit Calciumgluconat 10 % 10 ml langsam i.v. (Wirkeintritt 1–3 min) an erster Stelle, direkt gefolgt von Insulin-Glukose/Salbutamol und Elimination."
     },
     {
       "id": "kidney-electrolytes-q2",
       "prompt": "Eine 78-jährige Patientin unter HCT und Citalopram wird wegen leichter Gangunsicherheit aufgenommen; das Serum-Natrium liegt seit mindestens 5 Tagen bei 117 mmol/l. Sie ist wach und orientiert. Was ist beim Ausgleich entscheidend?",
       "options": [
-        "Rasche Korrektur auf 135 mmol/l innerhalb von 12 Stunden mittels NaCl 3 %",
+        "Furosemid 80 mg i.v. als Bolus geben",
         "Auslösende Medikamente (HCT, ggf. SSRI) pausieren und Natrium-Anstieg streng auf max. 8 mmol/l pro 24 Stunden begrenzen",
-        "Sofort 4 Liter Ringer-Lösung in 6 Stunden infundieren",
-        "Furosemid 80 mg i.v. als Bolus geben"
+        "Rasche Korrektur auf 135 mmol/l innerhalb von 12 Stunden mittels NaCl 3 %",
+        "Sofort 4 Liter Ringer-Lösung in 6 Stunden infundieren"
       ],
       "correctIndex": 1,
       "explanation": "Bei chronischer, mild symptomatischer Hyponatriämie droht bei zu schneller Korrektur (> 8–10 mmol/l/24 h) eine irreversible osmotische Demyelinisierung (ODS). Daher Ursache abstellen, vorsichtig therapieren und engmaschig (alle 4–6 h) Na⁺ sowie Urinvolumen überwachen."
@@ -146,12 +170,12 @@
       "id": "kidney-electrolytes-q3",
       "prompt": "Welcher Befund ist KEINE klassische Notfall-Dialyseindikation nach dem „AEIOU“-Schema?",
       "options": [
-        "Therapierefraktäre Hyperkaliämie > 6,5 mmol/l mit EKG-Veränderungen",
-        "Therapierefraktäres Lungenödem bei Anurie",
+        "Isolierter Kreatininwert von 4,2 mg/dl bei erhaltener Diurese, normalem Kalium und stabiler BGA",
         "Urämische Perikarditis oder Enzephalopathie",
-        "Isolierter Kreatininwert von 4,2 mg/dl bei erhaltener Diurese, normalem Kalium und stabiler BGA"
+        "Therapierefraktäres Lungenödem bei Anurie",
+        "Therapierefraktäre Hyperkaliämie > 6,5 mmol/l mit EKG-Veränderungen"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanation": "Der isolierte Kreatininwert allein ist keine Notfall-Dialyseindikation. Entscheidend sind lebensbedrohliche Komplikationen: Azidose, Elektrolyte (K⁺), Intoxikationen, Overload (Lungenödem) und Urämie-Symptome (Perikarditis, Enzephalopathie)."
     }
   ],

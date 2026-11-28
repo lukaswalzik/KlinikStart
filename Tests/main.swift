@@ -15,7 +15,7 @@ let sampleID = "cbc-basic"
 let now = Date(timeIntervalSince1970: 1_800_000_000)
 
 var progress = LearningProgress()
-require(curriculum.lessons.count == 112, "The curriculum includes two introductory units.")
+require(curriculum.levels.count == 24 && curriculum.lessons.count == 118, "The plan spans 24 weeks including two review weeks.")
 require(progress.nextLesson(in: curriculum)?.id == "ery-basics", "The path starts with erythrocytes.")
 require(progress.unlockedCards(in: curriculum).isEmpty, "New cards start locked.")
 require(!progress.complete("unknown-lesson", in: curriculum), "Unknown lessons cannot be completed.")
@@ -91,7 +91,7 @@ require(example.curriculum.content[sampleID]?.sections.contains { section in
 } == true, "Formatted practice content survives an import.")
 
 let testLesson = Lesson(
-    id: "cbc-differential",
+    id: "uti",
     objective: "Test lesson",
     sections: [.init(title: "Test", body: "Import fixture")],
     cards: [.init(id: "import-test-card", prompt: "Test question", answer: "Test answer")],
@@ -133,7 +133,7 @@ do {
     // Duplicate input is rejected before merging.
 }
 let conflictingLesson = Lesson(
-    id: "anemia-indices",
+    id: "thyroid",
     objective: "Conflicting card",
     sections: testLesson.sections,
     cards: testLesson.cards,
@@ -169,6 +169,21 @@ require(revised.curriculum.content[sampleID]?.clinicalCase == nil
         "A replacement can remove a case while stable card IDs retain their review history.")
 
 let refreshed = try importStorage.installStarter(curriculum, updating: revised.curriculum)
-require(refreshed.curriculum.content["cbc-differential"]?.objective == testLesson.objective
+require(refreshed.curriculum.content["uti"]?.objective == testLesson.objective
         && refreshed.curriculum.content[sampleID]?.clinicalCase != nil,
         "Refreshing the starter restores its case and keeps other imported lessons.")
+
+require(curriculum.levels.prefix(5).allSatisfy { level in
+    !level.lessons.isEmpty && level.lessons.allSatisfy { curriculum.content[$0.id] != nil }
+}, "All topics in the first five weeks must be learnable.")
+require(example.curriculum.levels.allSatisfy { $0.goal != nil && $0.practice != nil },
+        "The import pack includes each week's outcome and practice.")
+let customRef = LessonReference(id: "local-topic", title: "Eigene Lektion", minutes: 5)
+let legacyLevel = Level(id: "labor-ekg", title: "Alter Plan", weeks: "1–3",
+                        lessons: [customRef] + originalLevel.lessons)
+let legacy = try Curriculum(levels: [legacyLevel], includedLessons: [sample])
+let migrated = try importStorage.installStarter(curriculum, updating: legacy)
+require(migrated.curriculum.levels.first?.id == originalLevel.id
+        && migrated.curriculum.levels.last?.lessons.map(\.id) == [customRef.id]
+        && migrated.curriculum.lessons.count == curriculum.lessons.count + 1,
+        "A legacy snapshot adopts the weekly order and keeps additional imported topics.")

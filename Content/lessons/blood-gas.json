@@ -1,0 +1,53 @@
+{
+  "id": "blood-gas",
+  "objective": "Du liest Probenart, pH, CO₂, Bikarbonat und Oxygenierung in einer festen Reihenfolge.",
+  "sections": [
+    {
+      "title": "Welche Probe?",
+      "body": "Arterielles heparinisiertes Vollblut erlaubt die Beurteilung des arteriellen Sauerstoffpartialdrucks. Im venösen Blut ist pO₂ nach der Sauerstoffentnahme im Gewebe niedriger. Dokumentiere Probenart, Sauerstoffgabe und Zeitpunkt."
+    },
+    {
+      "title": "Die Werte sortieren",
+      "body": "pH beschreibt die aktuelle Säurelage, pCO₂ die respiratorische und HCO₃⁻ die metabolische Komponente. Beispiel Klinikum Stuttgart, arteriell: pH 7,36–7,44 und pCO₂ 34–45 mmHg. Für Oxygenierung auch Alter und inspirierte O₂-Konzentration beachten."
+    },
+    {
+      "title": "Übungsbefund",
+      "body": "Arterieller pH 7,27, pCO₂ 60 mmHg, HCO₃⁻ 27 mmol/l. Es besteht eine Azidämie mit respiratorischer Komponente. Atemfrequenz, Atemtiefe, Atemarbeit, Vigilanz und Verlauf bestimmen die Dringlichkeit."
+    }
+  ],
+  "cards": [
+    {
+      "id": "blood-gas-probe",
+      "prompt": "Welches Material eignet sich zur direkten Beurteilung des PaO₂?",
+      "answer": "Arterielles Blut, unter bekannter Sauerstoffzufuhr."
+    },
+    {
+      "id": "blood-gas-co2",
+      "prompt": "Was spricht bei tiefem pH für eine respiratorische Komponente?",
+      "answer": "Ein erhöhter arterieller CO₂-Partialdruck."
+    }
+  ],
+  "questions": [
+    {
+      "id": "blood-gas-mc",
+      "prompt": "Ein venöser pO₂ ist niedrig. Welche Folgerung ist zulässig?",
+      "options": [
+        "Arterielle Hypoxämie ist damit bewiesen",
+        "Zur arteriellen Oxygenierung sind weitere Angaben bzw. eine geeignete Messung nötig",
+        "Sofort maximale Sauerstoffgabe allein wegen des venösen Werts"
+      ],
+      "correctIndex": 1,
+      "explanation": "Venöse und arterielle Sauerstoffpartialdrücke sind unterschiedlich."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Analysenverzeichnis | Klinische Chemie und Laboratoriumsmedizin | Klinikum Stuttgart",
+      "url": "https://www.klinikum-stuttgart.de/medizin-pflege/klinische-chemie-laboratoriumsmedizin/analysenverzeichnis?analyt_letter=b&cHash=fd87567e20fa7d07c956453a4fced969&item=55"
+    },
+    {
+      "title": "Säure-Basen-Störungen - Nephrologie - MSD Manual Profi-Ausgabe",
+      "url": "https://www.msdmanuals.com/de/profi/nephrologie/s%C3%A4ure-basen-regulation-und-st%C3%B6rungen/s%C3%A4ure-basen-st%C3%B6rungen"
+    }
+  ]
+}

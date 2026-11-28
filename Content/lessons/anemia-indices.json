@@ -1,0 +1,62 @@
+{
+  "id": "anemia-indices",
+  "objective": "Du nutzt MCV und Retikulozyten, um den nächsten diagnostischen Schritt bei Anämie zu begründen.",
+  "sections": [
+    {
+      "title": "Die Größe der Zellen",
+      "body": "Das MCV ist das mittlere Volumen eines Erythrozyten im EDTA-Blutbild. Beispiel Ulm: 80–96 fl. Ein erniedrigtes Hb mit niedrigem MCV beschreibt eine mikrozytäre Anämie. Das Muster allein beweist die Ursache noch nicht."
+    },
+    {
+      "title": "Wie reagiert das Knochenmark?",
+      "body": "Retikulozyten sind junge rote Zellen. Eine passend erhöhte Produktion ist etwa nach Blutverlust oder bei Hämolyse möglich. Beurteile absolute Zahl und Anämiegrad. Ein scheinbar normaler Prozentsatz kann bei wenigen Erythrozyten eine unzureichende Antwort verbergen."
+    },
+    {
+      "title": "Ein Muster weiterverfolgen",
+      "body": "Bei Mikrozytose nach Blutverlust und Eisenstatus fragen. Niedriges Ferritin stützt Eisenmangel. Bei Entzündung kann Ferritin trotz Mangels normal oder erhöht sein. Vorwerte und ergänzende Parameter wie Transferrinsättigung helfen weiter."
+    }
+  ],
+  "cards": [
+    {
+      "id": "anemia-indices-mcv",
+      "prompt": "Welche Eigenschaft eines Erythrozyten bildet MCV ab?",
+      "answer": "Sein mittleres Zellvolumen in Femtolitern."
+    },
+    {
+      "id": "anemia-indices-ret",
+      "prompt": "Was sagt eine erhöhte absolute Retikulozytenzahl bei Anämie aus?",
+      "answer": "Sie spricht für eine gesteigerte Knochenmarkantwort; Blutverlust und Hämolyse sind mögliche Anlässe."
+    },
+    {
+      "id": "anemia-indices-ferritin",
+      "prompt": "Warum kann Ferritin bei Infekt einen Eisenmangel verdecken?",
+      "answer": "Ferritin kann als Akutphaseprotein ansteigen."
+    }
+  ],
+  "questions": [
+    {
+      "id": "anemia-indices-mc",
+      "prompt": "Hb niedrig, MCV 71 fl, Ferritin erniedrigt. Welche Deutung ist am besten gestützt?",
+      "options": [
+        "Isolierter Vitamin-B12-Mangel",
+        "Mikrozytäre Anämie mit Hinweis auf Eisenmangel",
+        "Gesicherte Hämolyse"
+      ],
+      "correctIndex": 1,
+      "explanation": "MCV beschreibt das Größenmuster, das niedrige Ferritin spricht für leere Eisenspeicher. Anschließend die Ursache des Mangels klären."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Leistungsverzeichnis Kleines Blutbild und maschinelle Differenzierung FB-PÄ 6 BB OE",
+      "url": "https://www.uniklinik-ulm.de/fileadmin/default/09_Sonstige/Klinische-Chemie/Seiteninhalte/Seiteninhalte_B/Kleines_Blutbild_und_maschinelle_Differenzierung_FB-PAE_6_BB_OE.pdf"
+    },
+    {
+      "title": "Diagnose",
+      "url": "https://www.msdmanuals.com/de/profi/h%C3%A4matologie-und-onkologie/untersuchung-des-an%C3%A4mischen-patienten/diagnose"
+    },
+    {
+      "title": "Ferritin | Gesundheitsinformation.de",
+      "url": "https://www.gesundheitsinformation.de/ferritin.html"
+    }
+  ]
+}

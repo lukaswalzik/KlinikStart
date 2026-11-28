@@ -1,0 +1,49 @@
+{
+  "id": "exam-heart-lung",
+  "objective": "Du beschreibst Atemarbeit, Auskultation und Perfusion bei Luftnot.",
+  "sections": [
+    {
+      "title": "Schon an der Tür",
+      "body": "Achte auf Sprechfähigkeit, Atemfrequenz, Einsatz der Atemhilfsmuskulatur und Bewusstsein. Frage nach Beginn und Verlauf. Bei schwerer Atemnot rasch Unterstützung anfordern und strukturiert erstbeurteilen."
+    },
+    {
+      "title": "Vergleich beider Seiten",
+      "body": "Betrachte die Thoraxbewegung und höre die Lunge beidseits in gleicher Höhe ab. Lokalisiere Giemen, Rasselgeräusche oder ein abgeschwächtes Atemgeräusch. Ein einzelnes Geräusch kann mehrere Ursachen haben."
+    },
+    {
+      "title": "Den Kreislauf ergänzen",
+      "body": "Pulse, Blutdruck, Hauttemperatur und Rekapillarisierung prüfen. Herzfrequenz und Rhythmus auskultieren, nach Geräuschen und Ödemen suchen. Dokumentiere die auffällige Seite, den Verlauf und die aktuellen Vitalwerte."
+    }
+  ],
+  "cards": [
+    {
+      "id": "exam-heart-lung-blick",
+      "prompt": "Welche zwei Beobachtungen zeigen erhöhte Atemarbeit schon vor der Auskultation?",
+      "answer": "Beispielsweise Einsatz der Atemhilfsmuskulatur und Sprechen nur in kurzen Wortgruppen."
+    },
+    {
+      "id": "exam-heart-lung-seiten",
+      "prompt": "Wie vergleichst du die Lungenfelder beim Abhören?",
+      "answer": "Abwechselnd rechts und links auf gleicher Höhe."
+    }
+  ],
+  "questions": [
+    {
+      "id": "exam-heart-lung-mc",
+      "prompt": "Neu aufgetretene Luftnot mit einseitig kaum hörbarem Atemgeräusch. Was hat Priorität?",
+      "options": [
+        "Reine Routinedokumentation",
+        "Sofortige klinische Beurteilung von Atmung, Kreislauf und möglichen zeitkritischen Ursachen",
+        "Erst ambulante Lungenfunktion planen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Der neue Seitenunterschied kann bei akutem Beginn einen dringlichen Befund anzeigen."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The ABCDE Approach | Resuscitation Council UK",
+      "url": "https://www.resus.org.uk/library/abcde-approach"
+    }
+  ]
+}

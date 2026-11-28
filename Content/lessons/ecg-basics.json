@@ -1,0 +1,54 @@
+{
+  "id": "ecg-basics",
+  "objective": "Du übersetzt Kästchen in Zeit und Spannung und liest ein EKG in fester Reihenfolge.",
+  "sections": [
+    {
+      "title": "Vor dem Ausmessen",
+      "body": "Prüfe Person, Zeitpunkt, Vollständigkeit und Signalqualität. Die zwölf Ableitungen zeigen elektrische Aktivität aus verschiedenen Richtungen. Ableitung und Kalibrierung stehen auf dem Ausdruck."
+    },
+    {
+      "title": "Die beiden Achsen",
+      "body": "Horizontal läuft die Zeit. Bei 25 mm/s dauert 1 mm 40 ms, bei 50 mm/s 20 ms. Vertikal wird Spannung gemessen. Bei 10 mm/mV entspricht 1 mm genau 0,1 mV."
+    },
+    {
+      "title": "Immer dieselbe Reihenfolge",
+      "body": "Frequenz und Regelmäßigkeit, P-Wellen und Beziehung zum QRS, Achse, Intervalle und QRS-Breite, dann ST-Strecke und T-Wellen prüfen. Zum Schluss mit Symptomen und Vor-EKG verbinden."
+    }
+  ],
+  "cards": [
+    {
+      "id": "ecg-basics-zeit",
+      "prompt": "Wie viel Zeit repräsentieren fünf kleine Kästchen bei 25 mm/s?",
+      "answer": "5 mm entsprechen 200 ms."
+    },
+    {
+      "id": "ecg-basics-spannung",
+      "prompt": "Wie viel Spannung sind 5 mm bei 10 mm/mV?",
+      "answer": "0,5 mV."
+    },
+    {
+      "id": "ecg-basics-tempo",
+      "prompt": "Wie ändert sich die Dauer eines Kästchens bei 50 statt 25 mm/s?",
+      "answer": "Sie halbiert sich auf 20 ms pro Millimeter."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ecg-basics-mc",
+      "prompt": "Der QRS misst 4 mm bei 50 mm/s. Wie lange dauert er?",
+      "options": [
+        "80 ms",
+        "160 ms",
+        "200 ms"
+      ],
+      "correctIndex": 0,
+      "explanation": "4 × 20 ms = 80 ms. Der Papierlauf gehört zur Messung."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Elektrokardiographie",
+      "url": "https://www.msdmanuals.com/de/profi/herz-kreislauf-krankheiten/kardiovaskul%C3%A4re-tests-und-verfahren/elektrokardiographie"
+    }
+  ]
+}

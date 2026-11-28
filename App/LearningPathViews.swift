@@ -113,8 +113,16 @@ struct PathView: View {
     var body: some View {
         ScrollView {
             LazyVStack(spacing: 14) {
-                ForEach(Array(curriculum.levels.enumerated()), id: \.element.id) { index, level in
-                    levelPanel(level, number: index + 1)
+                if curriculum.levels.contains(where: { $0.goal != nil }) {
+                    VStack(alignment: .leading, spacing: 6) {
+                        Text("Deine Lernwoche").font(.headline)
+                        Text("An drei Tagen neue Themen, an einem Tag einen Fall und an einem Tag Wiederholung. Plane jeweils 20–30 Minuten ein.")
+                            .font(.subheadline).foregroundStyle(.secondary)
+                    }
+                    .studyPanel()
+                }
+                ForEach(curriculum.levels) { level in
+                    levelPanel(level)
                 }
             }
             .padding(20)
@@ -130,7 +138,7 @@ struct PathView: View {
         }
     }
 
-    private func levelPanel(_ level: Level, number: Int) -> some View {
+    private func levelPanel(_ level: Level) -> some View {
         let completed = model.progress.completedCount(in: level.lessons)
         let isExpanded = expandedLevels.contains(level.id)
         return VStack(alignment: .leading, spacing: 12) {
@@ -143,13 +151,13 @@ struct PathView: View {
             } label: {
                 HStack(spacing: 12) {
                     VStack(alignment: .leading, spacing: 4) {
-                        Text("Level \(number) · Woche \(level.weeks)")
+                        Text("Woche \(level.weeks)")
                             .font(.caption.weight(.semibold))
                             .foregroundStyle(StudyColor.accent)
                         Text(level.title)
                             .font(.headline)
                             .foregroundStyle(.primary)
-                        Text("\(completed) von \(level.lessons.count) abgeschlossen")
+                        Text(level.lessons.isEmpty ? "Wiederholung und Puffer" : "\(completed)/\(level.lessons.count) abgeschlossen · \(level.lessons.filter { curriculum.content[$0.id] != nil }.count) verfügbar")
                             .font(.caption)
                             .foregroundStyle(.secondary)
                     }
@@ -164,6 +172,13 @@ struct PathView: View {
             .accessibilityHint(isExpanded ? "Lektionen einklappen" : "Lektionen anzeigen")
 
             if isExpanded {
+                if let goal = level.goal {
+                    Text(goal).font(.subheadline)
+                }
+                if let practice = level.practice {
+                    Label(practice, systemImage: "stethoscope")
+                        .font(.subheadline).foregroundStyle(.secondary)
+                }
                 ForEach(level.lessons) { reference in
                     Divider()
                     if curriculum.content[reference.id] != nil {

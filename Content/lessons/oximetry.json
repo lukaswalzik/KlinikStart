@@ -1,0 +1,53 @@
+{
+  "id": "oximetry",
+  "objective": "Du erkennst, was SpO₂ erfasst und wann ein Messwert überprüft werden muss.",
+  "sections": [
+    {
+      "title": "Was misst der Clip?",
+      "body": "Die Pulsoxymetrie schätzt die arterielle Sauerstoffsättigung optisch am pulsierenden Blut ab. Sie misst weder den CO₂-Partialdruck noch die Hämoglobinkonzentration."
+    },
+    {
+      "title": "Signalqualität prüfen",
+      "body": "Bewegung, kalte schlecht durchblutete Finger und Nagellack können die Messung beeinflussen. Hautpigmentierung kann die Genauigkeit beeinflussen, insbesondere bei niedrigen Sättigungen. Prüfe Signalqualität, Puls und klinischen Eindruck gemeinsam."
+    },
+    {
+      "title": "Wenn Zahl und Patient auseinanderpassen",
+      "body": "Bei Atemnot oder Somnolenz trotz scheinbar guter SpO₂ Atmung und Kreislauf direkt untersuchen. Bei Verdacht auf Hypoventilation hilft eine Blutgasanalyse. Unter Sauerstoff kann die Sättigung zunächst erhalten bleiben, obwohl CO₂ ansteigt."
+    }
+  ],
+  "cards": [
+    {
+      "id": "oximetry-co2",
+      "prompt": "Welche für die Ventilation wichtige Größe misst das Pulsoximeter nicht?",
+      "answer": "Den arteriellen CO₂-Partialdruck."
+    },
+    {
+      "id": "oximetry-plausibel",
+      "prompt": "Wie prüfst du einen schwankenden Wert bei kalter Hand?",
+      "answer": "Signalqualität und Puls prüfen, Sensorposition korrigieren oder andere geeignete Messstelle wählen und klinisch beurteilen."
+    }
+  ],
+  "questions": [
+    {
+      "id": "oximetry-mc",
+      "prompt": "SpO₂ 97 % unter O₂, der Patient wird schläfrig und atmet flach. Was ist möglich?",
+      "options": [
+        "CO₂-Anstieg trotz guter SpO₂",
+        "Normale Ventilation ist gesichert",
+        "Ein Hb-Abfall lässt sich so ausschließen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Oxygenierung und Ventilation sind unterschiedliche Funktionen."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ARTDP Feb. 2, 2024 FDA Executive Summary",
+      "url": "https://www.fda.gov/media/175828/download"
+    },
+    {
+      "title": "The ABCDE Approach | Resuscitation Council UK",
+      "url": "https://www.resus.org.uk/library/abcde-approach"
+    }
+  ]
+}

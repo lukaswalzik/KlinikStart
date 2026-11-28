@@ -208,7 +208,7 @@ struct SettingsView: View {
                 } label: {
                     Label("Inhalte importieren", systemImage: "square.and.arrow.down")
                 }
-                Button("Mitgelieferte Lektionen laden") { confirmsStarterContent = true }
+                Button("Wochenplan und Kurspaket laden") { confirmsStarterContent = true }
             } header: {
                 Text("Lerninhalte")
             } footer: {
@@ -246,7 +246,7 @@ struct SettingsView: View {
         .navigationTitle("Einstellungen")
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { draft = storedChatURL }
-        .confirmationDialog("Mitgelieferte Lektionen laden?", isPresented: $confirmsStarterContent, titleVisibility: .visible) {
+        .confirmationDialog("Wochenplan und Kurspaket laden?", isPresented: $confirmsStarterContent, titleVisibility: .visible) {
             Button("Startpaket laden") {
                 do {
                     let count = try model.installStarterContent()
@@ -256,7 +256,7 @@ struct SettingsView: View {
                 }
             }
         } message: {
-            Text("Die mitgelieferten Fassungen ersetzen Lektionen mit gleicher Kennung. Weitere Lektionen und dein Lernstand bleiben erhalten.")
+            Text("Der Kurs übernimmt die mitgelieferte Reihenfolge und ersetzt die enthaltenen Lektionen. Eigene zusätzliche Themen und dein Lernstand bleiben erhalten.")
         }
         .fileImporter(isPresented: $showsContentImporter, allowedContentTypes: [.json], onCompletion: importFile)
         .alert(item: $importResult) { result in

@@ -39,26 +39,15 @@ struct ContentPackStorage {
     }
 
     func installStarter(_ bundledCurriculum: Curriculum, updating curriculum: Curriculum) throws -> (curriculum: Curriculum, lessonCount: Int) {
-        // Add missing references while keeping custom levels and their relative order.
-        var levels = curriculum.levels
-        var known = Set(curriculum.lessons.map(\.id))
-        for bundledLevel in bundledCurriculum.levels {
-            let additions = bundledLevel.lessons.filter {
-                bundledCurriculum.content[$0.id] != nil && known.insert($0.id).inserted
-            }
-            guard !additions.isEmpty else { continue }
-            if let index = levels.firstIndex(where: { $0.id == bundledLevel.id }) {
-                let current = levels[index]
-                var refs = current.lessons
-                for ref in additions {
-                    let later = bundledLevel.lessons.drop(while: { $0.id != ref.id }).dropFirst()
-                    let position = later.compactMap { next in refs.firstIndex { $0.id == next.id } }.first
-                    refs.insert(ref, at: position ?? refs.endIndex)
-                }
-                levels[index] = Level(id: current.id, title: current.title, weeks: current.weeks, lessons: refs)
+        var levels = bundledCurriculum.levels
+        let officialIDs = Set(bundledCurriculum.lessons.map(\.id))
+        for var level in curriculum.levels {
+            level.lessons.removeAll { officialIDs.contains($0.id) }
+            guard !level.lessons.isEmpty else { continue }
+            if let index = levels.firstIndex(where: { $0.id == level.id }) {
+                levels[index].lessons.append(contentsOf: level.lessons)
             } else {
-                levels.append(Level(id: bundledLevel.id, title: bundledLevel.title,
-                                    weeks: bundledLevel.weeks, lessons: additions))
+                levels.append(level)
             }
         }
         let pack = ContentPack(formatVersion: 1, levels: levels, lessons: Array(bundledCurriculum.content.values))

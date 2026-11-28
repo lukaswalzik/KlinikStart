@@ -1,0 +1,55 @@
+{
+  "id": "ibuprofen",
+  "objective": "Du ordnest Ibuprofen als NSAR ein und kannst für ein konkretes orales Akutpräparat Dosis und Risiken benennen.",
+  "sections": [
+    {
+      "title": "Indikation und Wirkung",
+      "body": "Ibuprofen hemmt Cyclooxygenasen und damit die Prostaglandinsynthese. Es wirkt schmerzlindernd, fiebersenkend und entzündungshemmend. Das besprochene orale Akutpräparat ist für leichte bis mäßig starke Schmerzen und Fieber vorgesehen."
+    },
+    {
+      "title": "Dosis am konkreten Präparat",
+      "body": "Beispiel: 70 kg schwerer Erwachsener ohne Risikofaktoren, IBU-ratiopharm 400 mg akut oral. Einzeldosis 200–400 mg, Abstand mindestens sechs Stunden, maximal 1.200 mg in 24 Stunden für diese Anwendung. Die niedrigste wirksame Dosis möglichst kurz einsetzen."
+    },
+    {
+      "title": "Was vor der Gabe wichtig ist",
+      "body": "Nach Ulzera oder gastrointestinalen Blutungen, Nierenfunktion, Dehydratation, Antikoagulation und weiteren NSAR fragen. Bei aktiver oder wiederholt aufgetretener Ulkuskrankheit, schwerer Niereninsuffizienz oder im letzten Schwangerschaftsdrittel ist das Präparat kontraindiziert."
+    }
+  ],
+  "cards": [
+    {
+      "id": "ibuprofen-gruppe",
+      "prompt": "Zu welcher Wirkstoffgruppe gehört Ibuprofen?",
+      "answer": "Nichtsteroidale Antirheumatika (NSAR)."
+    },
+    {
+      "id": "ibuprofen-dosis",
+      "prompt": "Welche orale Einzeldosis gilt für IBU 400 akut bei einem gesunden Erwachsenen von 70 kg?",
+      "answer": "200–400 mg."
+    },
+    {
+      "id": "ibuprofen-grenze",
+      "prompt": "Welche Grenzen gelten für das besprochene 400-mg-Akutpräparat beim Erwachsenen?",
+      "answer": "Mindestens sechs Stunden zwischen Einnahmen und höchstens 1.200 mg in 24 Stunden."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ibuprofen-mc",
+      "prompt": "Welche Begleitmedikation verlangt bei Ibuprofen besondere Prüfung des Blutungsrisikos?",
+      "options": [
+        "Ein topisches Emolliens",
+        "Ein orales Antikoagulans",
+        "Isotonische Nasentropfen"
+      ],
+      "correctIndex": 1,
+      "explanation": "NSAR können gastrointestinale Blutungen begünstigen. Antikoagulation erhöht die Relevanz dieses Risikos."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fachinformation: IBU-ratiopharm® 400 mg akut Schmerztabletten",
+      "url": "https://www.ratiopharm.de/assets/products/de/label/IBU-ratiopharm%20400%20mg%20akut%20Schmerztabletten%20-%2011.pdf"
+    }
+  ],
+  "topic": "pharmacology"
+}

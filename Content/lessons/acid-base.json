@@ -1,0 +1,77 @@
+{
+  "id": "acid-base",
+  "objective": "Du unterscheidest primäre respiratorische und metabolische Störungen und prüfst die Kompensation.",
+  "sections": [
+    {
+      "title": "Welche Veränderung erklärt den pH?",
+      "body": "Bei Azidämie spricht erhöhtes pCO₂ für eine respiratorische, erniedrigtes HCO₃⁻ für eine metabolische Ursache. Bei Alkalämie ordnest du die umgekehrten Veränderungen entsprechend ein. Mehrere Prozesse können gleichzeitig vorliegen."
+    },
+    {
+      "title": "Wie reagiert der Körper?",
+      "body": "Bei metabolischer Azidose kann gesteigerte Ventilation das pCO₂ senken. Die Winter-Formel schätzt das erwartete pCO₂ in mmHg: 1,5 × HCO₃⁻ (mmol/l) + 8 ± 2. Ein höherer Messwert spricht für eine zusätzliche respiratorische Azidose."
+    },
+    {
+      "title": "Einmal rechnen",
+      "body": "HCO₃⁻ 12 mmol/l ergibt ein erwartetes pCO₂ von 26 ± 2 mmHg. Bei gemessenen 40 mmHg wäre das pCO₂ für diese metabolische Azidose zu hoch, obwohl es im üblichen Referenzbereich liegt."
+    }
+  ],
+  "cards": [
+    {
+      "id": "acid-base-komp",
+      "prompt": "In welche Richtung bewegt sich pCO₂ bei respiratorischer Kompensation einer metabolischen Azidose?",
+      "answer": "Nach unten durch gesteigerte Ventilation."
+    },
+    {
+      "id": "acid-base-winter",
+      "prompt": "Welches pCO₂ erwartest du nach der Winter-Formel bei HCO₃⁻ 12 mmol/l?",
+      "answer": "Etwa 26 mmHg, erwarteter Bereich 24–28 mmHg."
+    }
+  ],
+  "questions": [
+    {
+      "id": "acid-base-mc",
+      "prompt": "Metabolische Azidose, HCO₃⁻ 12, pCO₂ 40. Welche Zusatzstörung ist plausibel?",
+      "options": [
+        "Respiratorische Alkalose",
+        "Adäquate Kompensation",
+        "Respiratorische Azidose"
+      ],
+      "correctIndex": 2,
+      "explanation": "Das gemessene pCO₂ liegt deutlich über dem für diese Stoffwechsellage erwarteten Wert."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Table: Primäre Veränderungen und Kompensationen bei einfachen Säure-Basen-Störungen-MSD Manual Profi-Ausgabe",
+      "url": "https://www.msdmanuals.com/de/profi/multimedia/table/prim%C3%A4re-ver%C3%A4nderungen-und-kompensationen-bei-einfachen-s%C3%A4ure-basen-st%C3%B6rungen"
+    },
+    {
+      "title": "Säure-Basen-Störungen - Nephrologie - MSD Manual Profi-Ausgabe",
+      "url": "https://www.msdmanuals.com/de/profi/nephrologie/s%C3%A4ure-basen-regulation-und-st%C3%B6rungen/s%C3%A4ure-basen-st%C3%B6rungen"
+    }
+  ],
+  "clinicalCase": {
+    "title": "Der scheinbar normale CO₂-Wert",
+    "opening": "Bei einem Patienten mit metabolischer Azidose wirkt die Atmung zunehmend flach.",
+    "findings": [
+      {
+        "title": "BGA",
+        "text": "HCO₃⁻ 12 mmol/l, arterielles pCO₂ 40 mmHg."
+      },
+      {
+        "title": "Verlauf",
+        "text": "Er wird schläfriger. Das Team erhebt erneut Atemarbeit, Bewusstsein und Vitalwerte."
+      }
+    ],
+    "decision": {
+      "id": "acid-base-case",
+      "prompt": "Was sagt der CO₂-Wert in diesem Kontext?",
+      "options": [
+        "Für die Stoffwechsellage zu hoch; zusätzliche ventilatorische Störung erwägen und akut beurteilen",
+        "Ausreichende Kompensation ist bewiesen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Erwartet wären ca. 26 ± 2 mmHg. Der Abstand zusammen mit der klinischen Verschlechterung ist alarmierend."
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # Assistenzarzt Lernen
 
-Native SwiftUI-App für das iPhone ab iOS 16.0. Der Lernpfad umfasst 112 geplante Einheiten in 22 Wochen. Zwei weitere Wochen sind als Puffer vorgesehen. Das Startpaket enthält Erythrozyten, kleines Blutbild mit Übungsfall und Paracetamol. Die weiteren Einheiten sind geplant. Der [Lernplan](Lernplan-Assistenzarzt.md) beschreibt die Wochenziele und den gemeinsamen Aufbau der Lektionen.
+Native SwiftUI-App für das iPhone ab iOS 16.0. Der 24-Wochen-Plan enthält 118 Unterthemen. Die ersten fünf Wochen sind vollständig lernbar. Hinzu kommen Medikationsabgleich, Paracetamol und Ibuprofen. Insgesamt enthält das Kurspaket 27 Lektionen. Die übrigen Themen sind als geplant gekennzeichnet. Jede Woche hat ein Lernziel und eine Aufgabe für den Anwendungstag. [Wochenplan und Themenübersicht](Lernplan-Assistenzarzt.md)
 
 ## App ausprobieren
 
@@ -19,9 +19,9 @@ Die Wiederholungen verwenden feste Regeln. „Nochmal“ plant die Karte nach ze
 
 ## Inhalte am iPhone importieren
 
-Öffne **Heute → Zahnrad → Inhalte importieren** und wähle eine JSON-Datei aus „Dateien“. `Lerninhalte-Assistenzarzt.json` enthält den mitgelieferten Plan und die drei Startlektionen. Der Lernplan aus `Lernplan-Assistenzarzt.md` ist zum Lesen gedacht und in der JSON-Datei als strukturierte Daten enthalten.
+Öffne **Heute → Zahnrad → Inhalte importieren** und wähle eine JSON-Datei aus „Dateien“. `Lerninhalte-Assistenzarzt.json` enthält den mitgelieferten Plan und alle verfügbaren Lektionen. Der Lernplan aus `Lernplan-Assistenzarzt.md` ist zum Lesen gedacht und in der JSON-Datei als strukturierte Daten enthalten.
 
-Der Import aktualisiert die enthaltenen Lektionen anhand ihrer IDs. Er speichert die Inhalte lokal, sodass du anschließend offline lernen kannst. Nach einem App-Update kannst du in denselben Einstellungen die mitgelieferten Lektionen laden. Vorhandene Lernstände und zusätzliche importierte Lektionen bleiben erhalten.
+Der Import aktualisiert die enthaltenen Lektionen anhand ihrer IDs. Er speichert die Inhalte lokal, sodass du anschließend offline lernen kannst. Nach einem App-Update kannst du in denselben Einstellungen „Wochenplan und Kurspaket laden“ auswählen. Vorhandene Lernstände und zusätzliche importierte Lektionen bleiben erhalten.
 
 ## Lerninhalte vorbereiten
 

@@ -1,0 +1,62 @@
+{
+  "id": "cbc-differential",
+  "objective": "Du berechnest aus Gesamtzahl und Anteil die absolute Zellzahl.",
+  "sections": [
+    {
+      "title": "Welche Zellen werden gezählt?",
+      "body": "Leukozyten gehören zur Immunabwehr. Das Differenzialblutbild schlüsselt sie in neutrophile, eosinophile und basophile Granulozyten, Lymphozyten und Monozyten auf. Neutrophile sind unter anderem an der Abwehr von Bakterien beteiligt."
+    },
+    {
+      "title": "Das Material und die Einheit lesen",
+      "body": "Die Zellen werden in EDTA-Vollblut gezählt. Ulmer Laborbeispiel: Leukozyten 4,4–11,3 G/l, neutrophile Granulozyten 1,3–6,7 G/l. Ein G/l entspricht einer Milliarde Zellen pro Liter. Alters- und laborbezogenen Bereich am Befund verwenden."
+    },
+    {
+      "title": "Warum Prozent allein täuschen",
+      "body": "Bei 2,0 G/l Leukozyten ergeben 50 % Neutrophile nur 1,0 G/l. Der Anteil wirkt vertraut, die absolute Zahl liegt unter dem Beispielbereich. Verlauf, Infektzeichen und Medikamente helfen bei der Einordnung."
+    }
+  ],
+  "cards": [
+    {
+      "id": "cbc-differential-material",
+      "prompt": "Welches Probenmaterial braucht das Differenzialblutbild?",
+      "answer": "EDTA-Vollblut."
+    },
+    {
+      "id": "cbc-differential-absolute",
+      "prompt": "Wie berechnest du die absolute Neutrophilenzahl?",
+      "answer": "Gesamtleukozyten × Anteil als Dezimalzahl."
+    },
+    {
+      "id": "cbc-differential-abwehr",
+      "prompt": "Welche Leukozyten sind besonders an der frühen Bakterienabwehr beteiligt?",
+      "answer": "Neutrophile Granulozyten."
+    }
+  ],
+  "questions": [
+    {
+      "id": "cbc-differential-mc",
+      "prompt": "Leukozyten 3,0 G/l, Neutrophile 40 %. Wie hoch ist die absolute Zahl?",
+      "options": [
+        "0,12 G/l",
+        "1,2 G/l",
+        "7,5 G/l"
+      ],
+      "correctIndex": 1,
+      "explanation": "3,0 × 0,40 = 1,2 G/l. Für die klinische Bewertung folgt der Vergleich mit dem lokalen Referenzbereich."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Leistungsverzeichnis Kleines Blutbild und maschinelle Differenzierung FB-PÄ 6 BB OE",
+      "url": "https://www.uniklinik-ulm.de/fileadmin/default/09_Sonstige/Klinische-Chemie/Seiteninhalte/Seiteninhalte_B/Kleines_Blutbild_und_maschinelle_Differenzierung_FB-PAE_6_BB_OE.pdf"
+    },
+    {
+      "title": "Blood Differential: MedlinePlus Medical Test",
+      "url": "https://www.medlineplus.gov/lab-tests/blood-differential/"
+    },
+    {
+      "title": "Neutrophile Granulozyten | Gesundheitsinformation.de",
+      "url": "https://www.gesundheitsinformation.de/neutrophile-granulozyten.html"
+    }
+  ]
+}

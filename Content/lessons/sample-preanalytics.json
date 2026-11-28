@@ -1,0 +1,58 @@
+{
+  "id": "sample-preanalytics",
+  "objective": "Du ordnest drei Probenmaterialien zu und erkennst Situationen für eine Rücksprache mit dem Labor.",
+  "sections": [
+    {
+      "title": "Was ist im Röhrchen?",
+      "body": "EDTA hemmt die Gerinnung und erhält Zellen für das Blutbild. Citrat bindet Calcium reversibel. Es wird für Gerinnungsanalysen in einem definierten Verhältnis mit Blut gemischt. Serum entsteht nach Gerinnung und Zentrifugation. Plasma wird aus antikoaguliertem Blut gewonnen."
+    },
+    {
+      "title": "Drei häufige Aufträge",
+      "body": "Blutbild: EDTA-Vollblut. INR und aPTT: korrekt gefülltes Citratröhrchen. Kalium: je nach Labor Serum oder geeignetes Plasma. Maßgeblich sind Zusatz und lokale Laborvorgabe, die Farben unterscheiden sich nach System."
+    },
+    {
+      "title": "Zwei typische Fehler",
+      "body": "Ein unterfülltes Citratröhrchen enthält relativ zu viel Citrat und kann Gerinnungszeiten verfälschen. Durch Hämolyse kann intrazelluläres Kalium in die Probe gelangen. Einen hohen Kaliumwert bei passender Klinik umgehend beurteilen und parallel eine geeignete Kontrollprobe veranlassen."
+    }
+  ],
+  "cards": [
+    {
+      "id": "sample-preanalytics-serum",
+      "prompt": "Wie entsteht Serum?",
+      "answer": "Blut gerinnen lassen und danach zentrifugieren."
+    },
+    {
+      "id": "sample-preanalytics-citrat",
+      "prompt": "Warum muss ein Citratröhrchen bis zur Markierung gefüllt werden?",
+      "answer": "Das Verhältnis von Blut und Antikoagulans ist für die Messung vorgegeben."
+    },
+    {
+      "id": "sample-preanalytics-kalium",
+      "prompt": "In welche Richtung kann Hämolyse das gemessene Kalium verschieben?",
+      "answer": "Nach oben, weil Zellen Kalium freisetzen."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sample-preanalytics-mc",
+      "prompt": "Für eine INR liegt ein nur halb gefülltes Citratröhrchen vor. Was ist sinnvoll?",
+      "options": [
+        "Messwert unverändert übernehmen",
+        "Mit Wasser auffüllen",
+        "Nach lokaler Laborvorgabe korrekt neu abnehmen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Unterfüllung verändert das Verhältnis von Blut und Citrat."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Präanalytik | Universitätsklinikum Ulm",
+      "url": "https://www.uniklinik-ulm.de/zentrale-einrichtung-klinische-chemie/praeanalytikentnahmesystem/praeanalytik-neu.html"
+    },
+    {
+      "title": "Kalium | Gesundheitsinformation.de",
+      "url": "https://www.gesundheitsinformation.de/kalium.html"
+    }
+  ]
+}

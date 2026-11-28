@@ -1,0 +1,58 @@
+{
+  "id": "oxygen",
+  "objective": "Du ordnest Sauerstoffziel, Applikationssystem und Verlauf einer konkreten Situation zu.",
+  "sections": [
+    {
+      "title": "Vor der Gabe",
+      "body": "Erhebe Atemarbeit, SpO₂, Kreislauf und bekannte Risiken für hyperkapnisches Atemversagen. Bei schwerer Hypoxämie akut handeln und Unterstützung rufen. Zielbereich, System und Fluss gehören in die Dokumentation."
+    },
+    {
+      "title": "Zielbereich am Beispiel Asthmaanfall",
+      "body": "Die deutsche NVL Asthma nennt für die Sauerstoffgabe beim akuten Anfall einen Zielbereich von 92–96 %, bei Hyperkapnierisiko 88–92 %. Andere Situationen erfordern eigene Zielvorgaben, etwa Reanimation oder Kohlenmonoxidvergiftung."
+    },
+    {
+      "title": "Nachsteuern",
+      "body": "Eine Nasenbrille liefert bei gleichem Fluss je nach Atemmuster unterschiedliche inspiratorische Konzentrationen. Eine Venturi-Maske erlaubt eine definiertere Konzentration bei korrekter Einstellung. Nach jeder Änderung Sättigung, Atemarbeit und Vigilanz prüfen; bei Hyperkapnierisiko die Blutgase einbeziehen."
+    }
+  ],
+  "cards": [
+    {
+      "id": "oxygen-ziel",
+      "prompt": "Welchen SpO₂-Zielbereich nennt die NVL Asthma beim akuten Asthmaanfall ohne Hyperkapnierisiko?",
+      "answer": "92–96 % im Rahmen der Sauerstofftherapie."
+    },
+    {
+      "id": "oxygen-risk",
+      "prompt": "Welcher Zielbereich gilt laut NVL Asthma bei Hyperkapnierisiko?",
+      "answer": "88–92 %; Blutgase und Verlauf einbeziehen."
+    },
+    {
+      "id": "oxygen-doku",
+      "prompt": "Was dokumentierst du bei laufender Sauerstoffgabe?",
+      "answer": "Zielbereich, System, Fluss oder Konzentration sowie gemessene SpO₂ und Verlauf."
+    }
+  ],
+  "questions": [
+    {
+      "id": "oxygen-mc",
+      "prompt": "Nach Erhöhung des O₂-Flusses liegt SpO₂ im Ziel, die Atemarbeit nimmt weiter zu. Was folgt?",
+      "options": [
+        "Erst am nächsten Tag kontrollieren",
+        "Therapie allein anhand der Sättigung beenden",
+        "Patient erneut untersuchen und Atemversagen abklären"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ein erreichter Zielwert beschreibt nur die Oxygenierung."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nationale VersorgungsLeitlinie Asthma – Langfassung, Version 5.0",
+      "url": "https://www.leitlinien.de/themen/asthma/pdf/asthma-vers5-lang.pdf"
+    },
+    {
+      "title": "The ABCDE Approach | Resuscitation Council UK",
+      "url": "https://www.resus.org.uk/library/abcde-approach"
+    }
+  ]
+}

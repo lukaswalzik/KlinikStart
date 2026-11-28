@@ -1,0 +1,53 @@
+{
+  "id": "first-aid",
+  "objective": "Du unterscheidest wirksames Husten, schwere Fremdkörperverlegung und Bewusstlosigkeit beim Erwachsenen.",
+  "sections": [
+    {
+      "title": "Kann die Person husten?",
+      "body": "Bei wirksamem Husten zum Weiterhusten auffordern und beobachten. Kann die Person nach Verschlucken kaum sprechen, atmen oder wirksam husten, gehe von schwerer Verlegung aus und lass sofort Hilfe rufen."
+    },
+    {
+      "title": "Wache Person mit schwerer Verlegung",
+      "body": "Beim typischen Erwachsenen bis zu fünf kräftige Rückenschläge, nach jedem Schlag Erfolg prüfen. Bei fortbestehender Verlegung bis zu fünf Oberbauchkompressionen, dann im Wechsel fortfahren. Bei fortgeschrittener Schwangerschaft oder ungeeigneter Körperstatur kommen Thoraxkompressionen als Alternative zu Oberbauchkompressionen infrage."
+    },
+    {
+      "title": "Wenn Bewusstsein verloren geht",
+      "body": "Sicher ablegen und bei fehlender normaler Atmung Reanimation beginnen. Sichtbare Fremdkörper entfernen; blindes Auswischen kann sie tiefer verlagern. Bei bewusstloser Person mit normaler Atmung und ohne Traumaverdacht stabile Seitenlage, Hilfe rufen und Atmung weiter kontrollieren."
+    }
+  ],
+  "cards": [
+    {
+      "id": "first-aid-husten",
+      "prompt": "Was tust du bei Fremdkörperverdacht und kräftigem wirksamem Husten?",
+      "answer": "Zum Husten ermutigen und fortlaufend beobachten."
+    },
+    {
+      "id": "first-aid-folge",
+      "prompt": "Welche Maßnahme folgt beim wachen typischen Erwachsenen nach bis zu fünf erfolglosen Rückenschlägen?",
+      "answer": "Bis zu fünf Oberbauchkompressionen; bei fortbestehender Verlegung abwechseln und Notfallhilfe sichern."
+    }
+  ],
+  "questions": [
+    {
+      "id": "first-aid-mc",
+      "prompt": "Eine Person wird nach schwerer Verlegung bewusstlos und atmet nicht normal. Was folgt?",
+      "options": [
+        "Reanimation beginnen und professionelle Hilfe sichern",
+        "Weitere Oberbauchkompressionen im Stehen",
+        "Nur Seitenlage"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bewusstlosigkeit ohne normale Atmung verlangt den BLS-Ablauf."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Resuscitation Council UK — Guidelines 2025",
+      "url": "https://www.resus.org.uk/sites/default/files/2025-10/Adult%20choking%20algorithm%202025%20.pdf"
+    },
+    {
+      "title": "REANIMATION 2025LEITLINIEN KOMPAKTGERMAN RESUSCITATION COUNCIL",
+      "url": "https://www.grc-org.de/files/Contentpages/document/251103_TB_Reanimation1.pdf"
+    }
+  ]
+}

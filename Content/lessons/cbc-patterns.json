@@ -1,0 +1,53 @@
+{
+  "id": "cbc-patterns",
+  "objective": "Du formulierst einen Befund über alle drei Zellreihen und trennst Beobachtung von Erklärung.",
+  "sections": [
+    {
+      "title": "In drei Schritten lesen",
+      "body": "Rote Reihe: Hb und MCV mit Referenz und Vorwert vergleichen. Weiße Reihe: Gesamtzahl und absolute Differenzierung prüfen. Plättchen: Anzahl und Gerätehinweise beachten. Mehrere betroffene Reihen ändern die diagnostische Fragestellung."
+    },
+    {
+      "title": "Ein Übungsbefund",
+      "body": "Hb 10,1 g/dl (lokal 12–16), MCV 73 fl (80–96), Leukozyten 6,1 G/l (4,4–11,3), Plättchen 465 G/l (150–450). Formuliere die Beschreibung zuerst selbst."
+    },
+    {
+      "title": "Eine mögliche Übergabe",
+      "body": "„Mikrozytäre Anämie, Gesamtleukozyten im lokalen Referenzbereich, leicht erhöhte Thrombozyten.“ Bei passender Blutungsanamnese ist Eisenmangel plausibel. Frage nach Vorwerten und prüfe den Eisenstatus. Die Thrombozytenerhöhung kann reaktiv sein."
+    }
+  ],
+  "cards": [
+    {
+      "id": "cbc-patterns-reihen",
+      "prompt": "Welche drei Zellreihen beschreibst du im kleinen Blutbild?",
+      "answer": "Erythrozyten mit Hb/Indizes, Leukozyten und Thrombozyten."
+    },
+    {
+      "id": "cbc-patterns-hypothese",
+      "prompt": "Ist „mikrozytäre Anämie“ eine Ursache oder eine Befundbeschreibung?",
+      "answer": "Eine Befundbeschreibung. Die Ursache ergibt sich aus zusätzlicher Diagnostik."
+    }
+  ],
+  "questions": [
+    {
+      "id": "cbc-patterns-mc",
+      "prompt": "Welcher Satz trennt Befund und Hypothese sauber?",
+      "options": [
+        "„Das Blutbild beweist eine intestinale Blutung.“",
+        "„Mikrozytäre Anämie; Eisenmangel wird abgeklärt.“",
+        "„Eine Leukozytenzahl im Referenzbereich schließt Blutverlust aus.“"
+      ],
+      "correctIndex": 1,
+      "explanation": "Die zweite Antwort benennt Muster und nächsten diagnostischen Gedanken getrennt."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Leistungsverzeichnis Kleines Blutbild und maschinelle Differenzierung FB-PÄ 6 BB OE",
+      "url": "https://www.uniklinik-ulm.de/fileadmin/default/09_Sonstige/Klinische-Chemie/Seiteninhalte/Seiteninhalte_B/Kleines_Blutbild_und_maschinelle_Differenzierung_FB-PAE_6_BB_OE.pdf"
+    },
+    {
+      "title": "Diagnose",
+      "url": "https://www.msdmanuals.com/de/profi/h%C3%A4matologie-und-onkologie/untersuchung-des-an%C3%A4mischen-patienten/diagnose"
+    }
+  ]
+}

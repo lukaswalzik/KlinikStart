@@ -1,0 +1,49 @@
+{
+  "id": "abcde",
+  "objective": "Du priorisierst unmittelbar bedrohliche Probleme und überprüfst die Wirkung der ersten Maßnahmen.",
+  "sections": [
+    {
+      "title": "Der erste Eindruck",
+      "body": "Bei deutlicher Verschlechterung früh Hilfe anfordern. A prüft den Atemweg, B die Atmung, C den Kreislauf, D Bewusstsein und neurologische Auffälligkeiten, E die weitere Untersuchung einschließlich Temperatur und Haut."
+    },
+    {
+      "title": "Was die Reihenfolge bewirkt",
+      "body": "Wer mit dir spricht, hat in diesem Moment einen durchgängigen Atemweg. Prüfe anschließend Atemarbeit, Atemfrequenz und Oxygenierung. Bei einer akuten Bedrohung behandelst du das erkannte Problem im Rahmen deiner Kompetenzen sofort und ziehst Unterstützung hinzu."
+    },
+    {
+      "title": "Nach jedem Eingriff zurückschauen",
+      "body": "Nach einer Intervention erneut bei A beginnen und Wirkung und Verlauf dokumentieren. Bei Bewusstlosigkeit ohne normale Atmung sofort den Reanimationsalgorithmus anwenden."
+    }
+  ],
+  "cards": [
+    {
+      "id": "abcde-b",
+      "prompt": "Was gehört bei ABCDE zu B?",
+      "answer": "Atmung, einschließlich Atemfrequenz, Atemarbeit und Oxygenierung."
+    },
+    {
+      "id": "abcde-reeval",
+      "prompt": "Was folgt auf die erste Intervention bei einer Verschlechterung?",
+      "answer": "Erneute strukturierte Beurteilung und Überprüfung der Wirkung."
+    }
+  ],
+  "questions": [
+    {
+      "id": "abcde-mc",
+      "prompt": "Beim ersten Durchgang fällt eine akute Atemwegsbedrohung auf. Was hat Priorität?",
+      "options": [
+        "Erst den vollständigen Durchgang dokumentieren",
+        "Hilfe rufen und den Atemweg unmittelbar adressieren",
+        "Zunächst die Dauermedikation erheben"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ein akut bedrohtes Vitalorgan erfordert sofortiges Handeln und Reevaluation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The ABCDE Approach | Resuscitation Council UK",
+      "url": "https://www.resus.org.uk/library/abcde-approach"
+    }
+  ]
+}

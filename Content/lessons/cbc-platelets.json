@@ -1,0 +1,81 @@
+{
+  "id": "cbc-platelets",
+  "objective": "Du unterscheidest eine niedrige Thrombozytenzahl von einem Zählfehler.",
+  "sections": [
+    {
+      "title": "Wozu dienen Thrombozyten?",
+      "body": "Blutplättchen haften an verletzten Gefäßstellen und bilden einen ersten Verschluss. Das Blutbild erfasst ihre Anzahl. Eine Funktionsstörung ist auch bei normaler Anzahl möglich."
+    },
+    {
+      "title": "Erste Einordnung",
+      "body": "EDTA-Vollblut. Ulmer Laborbeispiel 150–450 G/l. Bei einem niedrigen Wert interessieren Blutungszeichen, frühere Messungen, Begleitmedikation und weitere betroffene Zellreihen."
+    },
+    {
+      "title": "Wenn das Gerät Aggregate meldet",
+      "body": "Verklumpte Plättchen können als zu wenige Einzelzellen gezählt werden. Mit dem Labor einen Ausstrich und eine Kontrollmessung in geeignetem Material vereinbaren. Bei aktiver Blutung laufen klinische Beurteilung und Laborabklärung parallel."
+    }
+  ],
+  "cards": [
+    {
+      "id": "cbc-platelets-rolle",
+      "prompt": "Welchen frühen Schritt der Blutstillung tragen Thrombozyten?",
+      "answer": "Sie haften an der Läsion und aggregieren zum Plättchenpfropf."
+    },
+    {
+      "id": "cbc-platelets-aggregate",
+      "prompt": "Was bewirken Plättchenaggregate bei der automatischen Zählung?",
+      "answer": "Die gemessene Thrombozytenzahl kann falsch niedrig ausfallen."
+    }
+  ],
+  "questions": [
+    {
+      "id": "cbc-platelets-mc",
+      "prompt": "Gestern 225 G/l, heute 64 G/l mit Aggregatwarnung. Was klärst du bei klinisch unauffälligem Befund?",
+      "options": [
+        "Messartefakt durch Ausstrich und Kontrollprobe",
+        "Gesicherte Immunthrombozytopenie",
+        "Gesicherte Knochenmarkinsuffizienz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Der Sprung mit Aggregatwarnung erfordert eine Überprüfung. Die Ursache einer echten Verminderung folgt aus dem weiteren Befund."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Leistungsverzeichnis Kleines Blutbild und maschinelle Differenzierung FB-PÄ 6 BB OE",
+      "url": "https://www.uniklinik-ulm.de/fileadmin/default/09_Sonstige/Klinische-Chemie/Seiteninhalte/Seiteninhalte_B/Kleines_Blutbild_und_maschinelle_Differenzierung_FB-PAE_6_BB_OE.pdf"
+    },
+    {
+      "title": "Diagnose",
+      "url": "https://www.msdmanuals.com/de/profi/h%C3%A4matologie-und-onkologie/untersuchung-des-an%C3%A4mischen-patienten/diagnose"
+    },
+    {
+      "title": "Lab Tests Online UK | Platelet Count",
+      "url": "https://labtestsonline.org.uk/tests/platelet-count"
+    }
+  ],
+  "clinicalCase": {
+    "title": "Ein überraschend niedriger Plättchenwert",
+    "opening": "Ein ambulanter Kontrollbefund zeigt 58 G/l Thrombozyten.",
+    "findings": [
+      {
+        "title": "Vorwerte und Untersuchung",
+        "text": "Vor einer Woche 230 G/l. Keine berichteten Blutungen, keine sichtbaren Petechien."
+      },
+      {
+        "title": "Laborhinweis",
+        "text": "Das Gerät meldet Plättchenaggregate in der EDTA-Probe."
+      }
+    ],
+    "decision": {
+      "id": "cbc-platelets-case",
+      "prompt": "Welche Abklärung ist jetzt zielführend?",
+      "options": [
+        "Ausstrich und geeignete Kontrollprobe mit dem Labor abstimmen",
+        "Allein anhand der Zahl eine Immunthrombozytopenie festlegen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Das Gerät kann Aggregate unterzählen. Blutungszeichen, Verlauf und Bestätigungsmessung entscheiden über die weitere Einordnung."
+    }
+  }
+}

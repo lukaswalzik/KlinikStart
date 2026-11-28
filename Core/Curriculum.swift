@@ -4,7 +4,9 @@ struct Level: Codable, Identifiable {
     let id: String
     let title: String
     let weeks: String
-    let lessons: [LessonReference]
+    var lessons: [LessonReference]
+    var goal: String? = nil
+    var practice: String? = nil
 }
 
 struct LessonReference: Codable, Identifiable {

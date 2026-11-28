@@ -1,0 +1,54 @@
+{
+  "id": "inflammation-markers",
+  "objective": "Du interpretierst CRP zusammen mit Symptombeginn, klinischem Befund und Verlauf.",
+  "sections": [
+    {
+      "title": "Was misst das Labor?",
+      "body": "C-reaktives Protein ist ein in der Leber gebildetes Akutphaseprotein. Für die Bestimmung wird je nach Labormethode Serum oder Plasma verwendet. Eine häufige Orientierung bei Erwachsenen ist unter 5 mg/l. Achte auf die Einheit: 1 mg/dl entspricht 10 mg/l."
+    },
+    {
+      "title": "Was lässt sich ableiten?",
+      "body": "CRP kann bei Infektionen, Gewebeschäden und weiteren Entzündungen steigen. Ein Einzelwert identifiziert weder Erreger noch Fokus. Zu Beginn einer Erkrankung kann der Anstieg dem klinischen Bild zeitlich folgen."
+    },
+    {
+      "title": "Zwei Zeitpunkte vergleichen",
+      "body": "Bei einem klinisch stabileren Patienten fällt das CRP von 86 auf 44 mg/l. Der Verlauf passt zur Besserung. Bei neuem Kreislaufproblem wäre trotz fallendem Wert eine sofortige Neubewertung erforderlich."
+    }
+  ],
+  "cards": [
+    {
+      "id": "inflammation-markers-quelle",
+      "prompt": "Wo wird CRP überwiegend gebildet?",
+      "answer": "In der Leber."
+    },
+    {
+      "id": "inflammation-markers-einheit",
+      "prompt": "Welchem Wert in mg/l entsprechen 3 mg/dl CRP?",
+      "answer": "30 mg/l."
+    },
+    {
+      "id": "inflammation-markers-fokus",
+      "prompt": "Kann der CRP-Wert allein den Infektfokus bestimmen?",
+      "answer": "Nein. Untersuchung, Symptome und gezielte Diagnostik bestimmen die Fokussuche."
+    }
+  ],
+  "questions": [
+    {
+      "id": "inflammation-markers-mc",
+      "prompt": "Patient mit seit zwei Stunden neuem Fieber und auffälligem Allgemeinzustand, CRP im Referenzbereich. Welche Aussage passt?",
+      "options": [
+        "Ein früher unauffälliger CRP-Wert schließt eine relevante Infektion nicht aus",
+        "Eine Infektion ist ausgeschlossen",
+        "Das CRP bestimmt die Wahl des Antibiotikums"
+      ],
+      "correctIndex": 0,
+      "explanation": "Der klinische Verlauf und die Untersuchung entscheiden über die Dringlichkeit."
+    }
+  ],
+  "sources": [
+    {
+      "title": "C-reaktives Protein (CRP) | Gesundheitsinformation.de",
+      "url": "https://www.gesundheitsinformation.de/c-reaktives-protein-crp.html"
+    }
+  ]
+}

@@ -4,7 +4,8 @@
   "sections": [
     {
       "title": "Mit der Veränderung beginnen",
-      "body": "„Was hat sich seit gestern verändert?“ lässt Platz für die eigene Schilderung. Ordne Beginn, Dynamik, Auslöser und Begleitsymptome zeitlich. Bei akuter Verschlechterung hat die unmittelbare Erstbeurteilung Vorrang."
+      "body": "„Was hat sich seit gestern verändert?“ lässt Platz für die eigene Schilderung. Ordne Beginn, Dynamik, Auslöser und Begleitsymptome zeitlich. Bei akuter Verschlechterung hat die unmittelbare Erstbeurteilung Vorrang.",
+      "recallCardID": "exam-history-baseline"
     },
     {
       "title": "Eine Antwort vertiefen",

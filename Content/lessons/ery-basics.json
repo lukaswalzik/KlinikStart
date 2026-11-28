@@ -51,7 +51,69 @@
         "Hämatokrit"
       ],
       "correctIndex": 1,
-      "explanation": "Hb bezeichnet die Hämoglobinkonzentration, beispielsweise in g/dl."
+      "explanation": "Hb bezeichnet die Hämoglobinkonzentration, beispielsweise in g/dl.",
+      "afterSection": 1,
+      "worksheet": {
+        "prompt": "Tippe auf die Zeile, die den roten Blutfarbstoff pro Blutvolumen angibt.",
+        "rows": [
+          "Erythrozyten     4,6 Mio./µl",
+          "Hb     13,8 g/dl",
+          "Hämatokrit     41 %"
+        ],
+        "hint": "Achte auf die Einheit. Gesucht ist eine Masse pro Volumen.",
+        "explanation": "Hb wird hier in Gramm pro Deziliter angegeben. Die erste Zeile zählt Zellen, die dritte gibt einen Volumenanteil an.",
+        "correctRow": 1
+      }
+    },
+    {
+      "id": "ery-report-hct",
+      "prompt": "Welche Zeile zeigt den Volumenanteil?",
+      "options": [
+        "Hb",
+        "Hämatokrit",
+        "Erythrozytenzahl"
+      ],
+      "correctIndex": 1,
+      "explanation": "Der Hämatokrit ist ein Volumenanteil.",
+      "afterSection": 2,
+      "worksheet": {
+        "prompt": "Du übergibst einen zweiten Befund. Welchen Wert nennst du für den Anteil der roten Zellen am Blutvolumen?",
+        "rows": [
+          "Hb     14,1 g/dl",
+          "Hämatokrit     42 %",
+          "Erythrozyten     4,8 Mio./µl"
+        ],
+        "hint": "Welche Einheit beschreibt einen Anteil am Ganzen?",
+        "explanation": "42 % ist der Hämatokrit dieses Übungsbefunds.",
+        "correctRow": 1
+      }
+    },
+    {
+      "id": "ery-basics-sequence",
+      "afterSection": 0,
+      "prompt": "Was ist der erste Schritt?",
+      "options": [
+        "Transport im Erythrozyten durch den Kreislauf",
+        "Abgabe von Sauerstoff im Gewebe",
+        "Bindung an Hämoglobin in der Lunge"
+      ],
+      "correctIndex": 2,
+      "explanation": "In der Lunge bindet Sauerstoff an Hämoglobin. Der Erythrozyt transportiert ihn im Kreislauf. Im Gewebe wird Sauerstoff abgegeben.",
+      "worksheet": {
+        "prompt": "Begleite den Sauerstoff von der Lunge zum Gewebe. Tippe die Stationen der Reihe nach an.",
+        "rows": [
+          "Transport im Erythrozyten durch den Kreislauf",
+          "Abgabe von Sauerstoff im Gewebe",
+          "Bindung an Hämoglobin in der Lunge"
+        ],
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "hint": "Beginne dort, wo das Blut Sauerstoff aufnimmt.",
+        "explanation": "In der Lunge bindet Sauerstoff an Hämoglobin. Der Erythrozyt transportiert ihn im Kreislauf. Im Gewebe wird Sauerstoff abgegeben."
+      }
     }
   ],
   "sources": [

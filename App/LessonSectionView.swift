@@ -5,21 +5,37 @@ struct LessonSectionView: View {
     let section: Lesson.Section
     let bundledSections: [Lesson.Section]
 
+    var compact = false
+
     var body: some View {
         VStack(alignment: .leading, spacing: 13) {
             Text(section.title)
                 .font(.title3.bold())
                 .accessibilityAddTraits(.isHeader)
 
-            if let blocks = section.presentation(from: bundledSections) {
-                ForEach(blocks.indices, id: \.self) { index in
-                    visualBlock(blocks[index])
+            if compact {
+                if let image = section.presentation(from: bundledSections)?.first(where: { $0.kind == .image }) {
+                    visualBlock(image)
+                }
+                let lead = section.body.components(separatedBy: "\n\n").first ?? section.body
+                paragraphs(lead)
+                if lead != section.body || section.presentation(from: bundledSections)?.contains(where: { $0.kind != .paragraph && $0.kind != .image }) == true {
+                    DisclosureGroup("Abschnitt vertiefen") { fullSection }
                 }
             } else {
-                paragraphs(section.body)
+                fullSection
             }
         }
         .studyPanel()
+    }
+
+    @ViewBuilder
+    private var fullSection: some View {
+        if let blocks = section.presentation(from: bundledSections) {
+            ForEach(blocks.indices, id: \.self) { index in visualBlock(blocks[index]) }
+        } else {
+            paragraphs(section.body)
+        }
     }
 
     @ViewBuilder

@@ -4,7 +4,8 @@
   "sections": [
     {
       "title": "Indikation und Wirkung",
-      "body": "Ibuprofen hemmt Cyclooxygenasen und damit die Prostaglandinsynthese. Es wirkt schmerzlindernd, fiebersenkend und entzündungshemmend. Das besprochene orale Akutpräparat ist für leichte bis mäßig starke Schmerzen und Fieber vorgesehen."
+      "body": "Ibuprofen hemmt Cyclooxygenasen und damit die Prostaglandinsynthese. Es wirkt schmerzlindernd, fiebersenkend und entzündungshemmend. Das besprochene orale Akutpräparat ist für leichte bis mäßig starke Schmerzen und Fieber vorgesehen.",
+      "recallCardID": "ibuprofen-gruppe"
     },
     {
       "title": "Dosis am konkreten Präparat",

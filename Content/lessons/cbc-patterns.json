@@ -4,7 +4,8 @@
   "sections": [
     {
       "title": "In drei Schritten lesen",
-      "body": "Rote Reihe: Hb und MCV mit Referenz und Vorwert vergleichen. Weiße Reihe: Gesamtzahl und absolute Differenzierung prüfen. Plättchen: Anzahl und Gerätehinweise beachten. Mehrere betroffene Reihen ändern die diagnostische Fragestellung."
+      "body": "Rote Reihe: Hb und MCV mit Referenz und Vorwert vergleichen. Weiße Reihe: Gesamtzahl und absolute Differenzierung prüfen. Plättchen: Anzahl und Gerätehinweise beachten. Mehrere betroffene Reihen ändern die diagnostische Fragestellung.",
+      "recallCardID": "cbc-patterns-reihen"
     },
     {
       "title": "Ein Übungsbefund",

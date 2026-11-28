@@ -4,7 +4,8 @@
   "sections": [
     {
       "title": "Wozu dienen Thrombozyten?",
-      "body": "Blutplättchen haften an verletzten Gefäßstellen und bilden einen ersten Verschluss. Das Blutbild erfasst ihre Anzahl. Eine Funktionsstörung ist auch bei normaler Anzahl möglich."
+      "body": "Blutplättchen haften an verletzten Gefäßstellen und bilden einen ersten Verschluss. Das Blutbild erfasst ihre Anzahl. Eine Funktionsstörung ist auch bei normaler Anzahl möglich.",
+      "recallCardID": "cbc-platelets-rolle"
     },
     {
       "title": "Erste Einordnung",
@@ -60,7 +61,18 @@
     "findings": [
       {
         "title": "Vorwerte und Untersuchung",
-        "text": "Vor einer Woche 230 G/l. Keine berichteten Blutungen, keine sichtbaren Petechien."
+        "text": "Vor einer Woche 230 G/l. Keine berichteten Blutungen, keine sichtbaren Petechien.",
+        "checkpoint": {
+          "id": "cbc-platelets-case-step1",
+          "prompt": "Welche Frage an das Labor klärt die Zuverlässigkeit des neuen Werts?",
+          "options": [
+            "Gibt es einen Hinweis auf Zellaggregate?",
+            "Hat sich der Referenzbereich geändert?",
+            "Ist der Messwert in G/l angegeben?"
+          ],
+          "correctIndex": 0,
+          "explanation": "Plättchenaggregate können die automatisierte Zählung verfälschen. Der Laborhinweis hilft, den Zahlenwert einzuordnen."
+        }
       },
       {
         "title": "Laborhinweis",

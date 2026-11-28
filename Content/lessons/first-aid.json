@@ -4,7 +4,8 @@
   "sections": [
     {
       "title": "Kann die Person husten?",
-      "body": "Bei wirksamem Husten zum Weiterhusten auffordern und beobachten. Kann die Person nach Verschlucken kaum sprechen, atmen oder wirksam husten, gehe von schwerer Verlegung aus und lass sofort Hilfe rufen."
+      "body": "Bei wirksamem Husten zum Weiterhusten auffordern und beobachten. Kann die Person nach Verschlucken kaum sprechen, atmen oder wirksam husten, gehe von schwerer Verlegung aus und lass sofort Hilfe rufen.",
+      "recallCardID": "first-aid-husten"
     },
     {
       "title": "Wache Person mit schwerer Verlegung",

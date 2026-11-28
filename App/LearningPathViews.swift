@@ -227,6 +227,7 @@ struct PathView: View {
 }
 
 struct CasesView: View {
+    @ObservedObject var model: StudyModel
     let curriculum: Curriculum
 
     private var available: [LessonReference] {
@@ -242,11 +243,16 @@ struct CasesView: View {
                 ForEach(available) { reference in
                     if let clinicalCase = curriculum.content[reference.id]?.clinicalCase {
                         NavigationLink {
-                            ClinicalCaseView(item: clinicalCase)
+                            ClinicalCaseView(model: model, lessonID: reference.id, item: clinicalCase)
                         } label: {
                             VStack(alignment: .leading, spacing: 8) {
                                 Label(reference.title, systemImage: "book").font(.caption)
                                 Text(clinicalCase.title).font(.title2.bold()).foregroundStyle(.primary)
+                                if model.progress.completedCases?.contains(reference.id) == true {
+                                    Label("Bearbeitet · erneut üben", systemImage: "checkmark.circle")
+                                } else if model.progress.completedLessonIDs.contains(reference.id) {
+                                    Text("Passend zu deiner abgeschlossenen Lektion")
+                                }
                             }
                             .studyPanel()
                         }
@@ -260,42 +266,68 @@ struct CasesView: View {
     }
 }
 
-private struct ClinicalCaseView: View {
+struct ClinicalCaseView: View {
+    @ObservedObject var model: StudyModel
+    let lessonID: String
     let item: Lesson.ClinicalCase
-    @State private var selection: Int?
+    @State private var stage = 0
+    @State private var reply: Int?
 
     var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 16) {
-                Text(item.title).font(.largeTitle.bold())
-                Text(item.opening).studyPanel()
-                ForEach(item.findings.indices, id: \.self) { index in
-                    let finding = item.findings[index]
-                    DisclosureGroup(finding.title) {
-                        Text(finding.text).padding(.top, 8)
+        ScrollViewReader { reader in
+            ScrollView {
+                VStack(alignment: .leading, spacing: 16) {
+                    Text(item.title).font(.title.bold()).id("caseTop")
+                    Text(item.opening)
+                    if stage < item.findings.count {
+                        let finding = item.findings[stage]
+                        Text("Befund \(stage + 1) von \(item.findings.count)")
+                            .font(.caption).foregroundStyle(.secondary)
+                        VStack(alignment: .leading, spacing: 10) {
+                            Text(finding.title).font(.headline)
+                            Text(finding.text)
+                        }.studyPanel()
+                        if let checkpoint = finding.checkpoint { decision(checkpoint) }
+                        Button(stage + 1 == item.findings.count ? "Zur Entscheidung" : "Nächsten Befund erheben") {
+                            stage += 1
+                            reply = nil
+                        }
+                        .buttonStyle(.borderedProminent)
+                        .disabled(finding.checkpoint != nil && reply == nil)
+                    } else {
+                        ForEach(item.findings.indices, id: \.self) { index in
+                            Text(item.findings[index].text).font(.subheadline)
+                        }
+                        decision(item.decision)
+                        if reply != nil {
+                            Label("Fall bearbeitet", systemImage: "checkmark.circle")
+                            Button("Fall erneut üben") { stage = 0; reply = nil }
+                                .buttonStyle(.bordered)
+                        }
                     }
-                    .studyPanel()
-                }
-                Text(item.decision.prompt).font(.headline)
-                ForEach(item.decision.options.indices, id: \.self) { index in
-                    Button(item.decision.options[index]) { selection = index }
-                        .buttonStyle(.bordered)
-                        .disabled(selection != nil)
-                }
-                if let selection {
-                    VStack(alignment: .leading, spacing: 8) {
-                        Text(selection == item.decision.correctIndex ? "Richtig" : "Die passende Antwort")
-                            .font(.headline)
-                        Text(item.decision.options[item.decision.correctIndex]).bold()
-                        Text(item.decision.explanation)
-                    }
-                    .studyPanel()
-                }
+                }.padding(20).frame(maxWidth: .infinity, alignment: .leading)
             }
-            .padding(20)
+            .onChange(of: stage) { _ in reader.scrollTo("caseTop", anchor: .top) }
         }
         .background(StudyColor.background)
         .navigationTitle("Übungsfall")
         .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private func decision(_ question: Question) -> some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Text(question.prompt).font(.headline)
+            ForEach(question.options.indices, id: \.self) { index in
+                Button(question.options[index]) {
+                    reply = index
+                    if stage == item.findings.count { model.finishCase(lessonID) }
+                }.buttonStyle(.bordered).disabled(reply != nil)
+            }
+            if let reply {
+                Text(reply == question.correctIndex ? "Richtig" : "Passende Antwort · " + question.options[question.correctIndex])
+                    .font(.headline)
+                Text(question.explanation)
+            }
+        }.studyPanel()
     }
 }

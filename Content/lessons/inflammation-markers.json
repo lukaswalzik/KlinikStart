@@ -4,7 +4,8 @@
   "sections": [
     {
       "title": "Was misst das Labor?",
-      "body": "C-reaktives Protein ist ein in der Leber gebildetes Akutphaseprotein. Für die Bestimmung wird je nach Labormethode Serum oder Plasma verwendet. Eine häufige Orientierung bei Erwachsenen ist unter 5 mg/l. Achte auf die Einheit: 1 mg/dl entspricht 10 mg/l."
+      "body": "C-reaktives Protein ist ein in der Leber gebildetes Akutphaseprotein. Für die Bestimmung wird je nach Labormethode Serum oder Plasma verwendet. Eine häufige Orientierung bei Erwachsenen ist unter 5 mg/l. Achte auf die Einheit: 1 mg/dl entspricht 10 mg/l.",
+      "recallCardID": "inflammation-markers-quelle"
     },
     {
       "title": "Was lässt sich ableiten?",

@@ -187,3 +187,21 @@ require(migrated.curriculum.levels.first?.id == originalLevel.id
         && migrated.curriculum.levels.last?.lessons.map(\.id) == [customRef.id]
         && migrated.curriculum.lessons.count == curriculum.lessons.count + 1,
         "A legacy snapshot adopts the weekly order and keeps additional imported topics.")
+
+let oldProgressData = Data(#"{"completedLessonIDs":["ery-basics"],"reviews":{}}"#.utf8)
+var resumed = try JSONDecoder().decode(LearningProgress.self, from: oldProgressData)
+require(resumed.completedLessonIDs.contains("ery-basics"), "Older progress loads before bookmarks and cases exist.")
+resumed.bookmark(1, for: sampleID)
+resumed.finishCase(sampleID)
+let reopened = try JSONDecoder().decode(LearningProgress.self, from: encoder.encode(resumed))
+require(reopened.sectionBookmarks?[sampleID] == 1 && reopened.completedCases?.contains(sampleID) == true,
+        "Bookmarks and case completion survive a restart.")
+require(resumed.complete(sampleID, in: curriculum) && resumed.sectionBookmarks?[sampleID] == nil,
+        "Completing the lesson clears its bookmark.")
+let exercise = example.curriculum.content["cbc-differential"]!.questions[0].worksheet!
+require(exercise.isValid && exercise.accepts("1,2") && exercise.accepts("1.20") && !exercise.accepts("12")
+        && !exercise.accepts("NaN"), "Numeric answers handle German input and reject invalid or incorrect values.")
+let route = example.curriculum.content["ery-basics"]!.questions.compactMap(\.worksheet).first { $0.order != nil }!
+require(route.isValid && route.order == [2, 0, 1], "The first lesson includes the full transport sequence.")
+require(example.curriculum.content.values.compactMap(\.clinicalCase).allSatisfy { $0.findings.first?.checkpoint?.isUsable == true },
+        "Every bundled case includes an intermediate decision.")

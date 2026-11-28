@@ -4,7 +4,8 @@
   "sections": [
     {
       "title": "Was misst der Clip?",
-      "body": "Die Pulsoxymetrie schätzt die arterielle Sauerstoffsättigung optisch am pulsierenden Blut ab. Sie misst weder den CO₂-Partialdruck noch die Hämoglobinkonzentration."
+      "body": "Die Pulsoxymetrie schätzt die arterielle Sauerstoffsättigung optisch am pulsierenden Blut ab. Sie misst weder den CO₂-Partialdruck noch die Hämoglobinkonzentration.",
+      "recallCardID": "oximetry-co2"
     },
     {
       "title": "Signalqualität prüfen",

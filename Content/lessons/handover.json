@@ -4,7 +4,8 @@
   "sections": [
     {
       "title": "SBAR am Telefon",
-      "body": "Situation: Wer ruft von wo wegen welcher Person an? Hintergrund: Was ist für das aktuelle Problem relevant? Einschätzung: Was hat sich klinisch verändert? Empfehlung: Welche Unterstützung brauchst du wann?"
+      "body": "Situation: Wer ruft von wo wegen welcher Person an? Hintergrund: Was ist für das aktuelle Problem relevant? Einschätzung: Was hat sich klinisch verändert? Empfehlung: Welche Unterstützung brauchst du wann?",
+      "recallCardID": "handover-assessment"
     },
     {
       "title": "Eine Übergabe anhören",
@@ -38,6 +39,36 @@
       ],
       "correctIndex": 2,
       "explanation": "Der Satz benennt Handlung und Dringlichkeit."
+    },
+    {
+      "id": "handover-sequence",
+      "afterSection": 1,
+      "prompt": "Was ist der erste Schritt?",
+      "options": [
+        "„Gestern wurde die Patientin am Bauch operiert.“",
+        "„Bitte kommen Sie jetzt zur Beurteilung ans Bett.“",
+        "„Station 3. Frau M. hat seit zehn Minuten zunehmende Atemnot.“",
+        "„Die Atemfrequenz ist auf 28 gestiegen. Ich sehe eine akute Verschlechterung.“"
+      ],
+      "correctIndex": 2,
+      "explanation": "Zuerst die aktuelle Situation, dann der Hintergrund. Es folgen deine Einschätzung und die konkrete Bitte.",
+      "worksheet": {
+        "prompt": "Du rufst auf Station an. Tippe die Sätze in SBAR-Reihenfolge an.",
+        "rows": [
+          "„Gestern wurde die Patientin am Bauch operiert.“",
+          "„Bitte kommen Sie jetzt zur Beurteilung ans Bett.“",
+          "„Station 3. Frau M. hat seit zehn Minuten zunehmende Atemnot.“",
+          "„Die Atemfrequenz ist auf 28 gestiegen. Ich sehe eine akute Verschlechterung.“"
+        ],
+        "order": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "hint": "Beginne mit dem Anlass des Anrufs. Die konkrete Bitte kommt zum Schluss.",
+        "explanation": "Zuerst die aktuelle Situation, dann der Hintergrund. Es folgen deine Einschätzung und die konkrete Bitte."
+      }
     }
   ],
   "sources": [

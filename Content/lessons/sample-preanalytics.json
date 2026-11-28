@@ -4,7 +4,8 @@
   "sections": [
     {
       "title": "Was ist im Röhrchen?",
-      "body": "EDTA hemmt die Gerinnung und erhält Zellen für das Blutbild. Citrat bindet Calcium reversibel. Es wird für Gerinnungsanalysen in einem definierten Verhältnis mit Blut gemischt. Serum entsteht nach Gerinnung und Zentrifugation. Plasma wird aus antikoaguliertem Blut gewonnen."
+      "body": "EDTA hemmt die Gerinnung und erhält Zellen für das Blutbild. Citrat bindet Calcium reversibel. Es wird für Gerinnungsanalysen in einem definierten Verhältnis mit Blut gemischt. Serum entsteht nach Gerinnung und Zentrifugation. Plasma wird aus antikoaguliertem Blut gewonnen.",
+      "recallCardID": "sample-preanalytics-serum"
     },
     {
       "title": "Drei häufige Aufträge",

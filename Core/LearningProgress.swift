@@ -4,6 +4,19 @@ struct LearningProgress: Codable {
     private(set) var completedLessonIDs: Set<String> = []
     private(set) var reviews: [String: Review] = [:]
 
+    private(set) var sectionBookmarks: [String: Int]?
+    private(set) var completedCases: Set<String>?
+
+    mutating func bookmark(_ section: Int, for lessonID: String) {
+        if sectionBookmarks == nil { sectionBookmarks = [:] }
+        sectionBookmarks?[lessonID] = section
+    }
+
+    mutating func finishCase(_ lessonID: String) {
+        if completedCases == nil { completedCases = [] }
+        completedCases?.insert(lessonID)
+    }
+
     func completedCount(in lessons: [LessonReference]) -> Int {
         lessons.filter { completedLessonIDs.contains($0.id) }.count
     }
@@ -30,6 +43,7 @@ struct LearningProgress: Codable {
     @discardableResult
     mutating func complete(_ lessonID: String, in curriculum: Curriculum) -> Bool {
         guard curriculum.content[lessonID] != nil else { return false }
+        sectionBookmarks?.removeValue(forKey: lessonID)
         return completedLessonIDs.insert(lessonID).inserted
     }
 

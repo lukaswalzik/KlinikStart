@@ -733,7 +733,8 @@
         },
         {
           "title": "Was die Reihenfolge bewirkt",
-          "body": "Wer mit dir spricht, hat in diesem Moment einen durchgängigen Atemweg. Prüfe anschließend Atemarbeit, Atemfrequenz und Oxygenierung. Bei einer akuten Bedrohung behandelst du das erkannte Problem im Rahmen deiner Kompetenzen sofort und ziehst Unterstützung hinzu."
+          "body": "Wer mit dir spricht, hat in diesem Moment einen durchgängigen Atemweg. Prüfe anschließend Atemarbeit, Atemfrequenz und Oxygenierung. Bei einer akuten Bedrohung behandelst du das erkannte Problem im Rahmen deiner Kompetenzen sofort und ziehst Unterstützung hinzu.",
+          "recallCardID": "abcde-b"
         },
         {
           "title": "Nach jedem Eingriff zurückschauen",
@@ -782,7 +783,8 @@
         },
         {
           "title": "Wie reagiert der Körper?",
-          "body": "Bei metabolischer Azidose kann gesteigerte Ventilation das pCO₂ senken. Die Winter-Formel schätzt das erwartete pCO₂ in mmHg: 1,5 × HCO₃⁻ (mmol/l) + 8 ± 2. Ein höherer Messwert spricht für eine zusätzliche respiratorische Azidose."
+          "body": "Bei metabolischer Azidose kann gesteigerte Ventilation das pCO₂ senken. Die Winter-Formel schätzt das erwartete pCO₂ in mmHg: 1,5 × HCO₃⁻ (mmol/l) + 8 ± 2. Ein höherer Messwert spricht für eine zusätzliche respiratorische Azidose.",
+          "recallCardID": "acid-base-komp"
         },
         {
           "title": "Einmal rechnen",
@@ -830,7 +832,18 @@
         "findings": [
           {
             "title": "BGA",
-            "text": "HCO₃⁻ 12 mmol/l, arterielles pCO₂ 40 mmHg."
+            "text": "HCO₃⁻ 12 mmol/l, arterielles pCO₂ 40 mmHg.",
+            "checkpoint": {
+              "id": "acid-base-case-step1",
+              "prompt": "Welches pCO₂ erwartest du ungefähr bei dieser metabolischen Azidose?",
+              "options": [
+                "18 mmHg",
+                "26 mmHg",
+                "40 mmHg"
+              ],
+              "correctIndex": 1,
+              "explanation": "Die Winter-Formel ergibt 1,5 × 12 + 8 = 26 mmHg, mit einem Spielraum von etwa 2 mmHg."
+            }
           },
           {
             "title": "Verlauf",
@@ -855,11 +868,13 @@
       "sections": [
         {
           "title": "Die Größe der Zellen",
-          "body": "Das MCV ist das mittlere Volumen eines Erythrozyten im EDTA-Blutbild. Beispiel Ulm: 80–96 fl. Ein erniedrigtes Hb mit niedrigem MCV beschreibt eine mikrozytäre Anämie. Das Muster allein beweist die Ursache noch nicht."
+          "body": "Das MCV ist das mittlere Volumen eines Erythrozyten im EDTA-Blutbild. Beispiel Ulm: 80–96 fl. Ein erniedrigtes Hb mit niedrigem MCV beschreibt eine mikrozytäre Anämie. Das Muster allein beweist die Ursache noch nicht.",
+          "recallCardID": "anemia-indices-mcv"
         },
         {
           "title": "Wie reagiert das Knochenmark?",
-          "body": "Retikulozyten sind junge rote Zellen. Eine passend erhöhte Produktion ist etwa nach Blutverlust oder bei Hämolyse möglich. Beurteile absolute Zahl und Anämiegrad. Ein scheinbar normaler Prozentsatz kann bei wenigen Erythrozyten eine unzureichende Antwort verbergen."
+          "body": "Retikulozyten sind junge rote Zellen. Eine passend erhöhte Produktion ist etwa nach Blutverlust oder bei Hämolyse möglich. Beurteile absolute Zahl und Anämiegrad. Ein scheinbar normaler Prozentsatz kann bei wenigen Erythrozyten eine unzureichende Antwort verbergen.",
+          "recallCardID": "anemia-indices-ret"
         },
         {
           "title": "Ein Muster weiterverfolgen",
@@ -917,7 +932,8 @@
       "sections": [
         {
           "title": "Welche Probe?",
-          "body": "Arterielles heparinisiertes Vollblut erlaubt die Beurteilung des arteriellen Sauerstoffpartialdrucks. Im venösen Blut ist pO₂ nach der Sauerstoffentnahme im Gewebe niedriger. Dokumentiere Probenart, Sauerstoffgabe und Zeitpunkt."
+          "body": "Arterielles heparinisiertes Vollblut erlaubt die Beurteilung des arteriellen Sauerstoffpartialdrucks. Im venösen Blut ist pO₂ nach der Sauerstoffentnahme im Gewebe niedriger. Dokumentiere Probenart, Sauerstoffgabe und Zeitpunkt.",
+          "recallCardID": "blood-gas-probe"
         },
         {
           "title": "Die Werte sortieren",
@@ -974,7 +990,8 @@
         },
         {
           "title": "Drücken und beatmen",
-          "body": "Bei fehlender normaler Atmung sofort in der Mitte des Brustkorbs auf der unteren Sternumhälfte drücken. Beim Erwachsenen 100–120/min und 5–6 cm tief, vollständig entlasten und Unterbrechungen kurz halten. Geschulte Helfende wechseln 30 Kompressionen mit zwei Beatmungen; wenn Beatmung unmöglich ist, kontinuierlich drücken."
+          "body": "Bei fehlender normaler Atmung sofort in der Mitte des Brustkorbs auf der unteren Sternumhälfte drücken. Beim Erwachsenen 100–120/min und 5–6 cm tief, vollständig entlasten und Unterbrechungen kurz halten. Geschulte Helfende wechseln 30 Kompressionen mit zwei Beatmungen; wenn Beatmung unmöglich ist, kontinuierlich drücken.",
+          "recallCardID": "bls-aed-frequenz"
         },
         {
           "title": "AED einsetzen",
@@ -1168,7 +1185,8 @@
         },
         {
           "title": "Leukozyten · Gesamtzahl und Zelltypen",
-          "body": "Beispielintervall im selben Labor · 3,5–9,8 × 10⁹/l. Das kleine Blutbild enthält die Gesamtzahl. Das große Blutbild ergänzt, welche Leukozytengruppen in welcher Menge vorliegen.\n\nEine Leukozytose kann zu Infektion oder Entzündung passen. Auch Operation, akuter Stress und Glukokortikoide kommen als Erklärung infrage. Bei Leukopenie hilft das Differentialblutbild zu klären, welche Zellgruppe vermindert ist. Bei entsprechender Vorgeschichte ist zum Beispiel eine medikamentenbedingte Neutropenie möglich."
+          "body": "Beispielintervall im selben Labor · 3,5–9,8 × 10⁹/l. Das kleine Blutbild enthält die Gesamtzahl. Das große Blutbild ergänzt, welche Leukozytengruppen in welcher Menge vorliegen.\n\nEine Leukozytose kann zu Infektion oder Entzündung passen. Auch Operation, akuter Stress und Glukokortikoide kommen als Erklärung infrage. Bei Leukopenie hilft das Differentialblutbild zu klären, welche Zellgruppe vermindert ist. Bei entsprechender Vorgeschichte ist zum Beispiel eine medikamentenbedingte Neutropenie möglich.",
+          "recallCardID": "cbc-basic-differential"
         },
         {
           "title": "Thrombozyten · Verlauf und Messartefakt",
@@ -1320,7 +1338,8 @@
             "Lithium-Heparin-Plasma"
           ],
           "correctIndex": 1,
-          "explanation": "Das reguläre kleine Blutbild wird aus EDTA-Vollblut bestimmt. So stehen die Zellen für die Zählung und das erythrozytäre Hämoglobin für die Messung zur Verfügung."
+          "explanation": "Das reguläre kleine Blutbild wird aus EDTA-Vollblut bestimmt. So stehen die Zellen für die Zählung und das erythrozytäre Hämoglobin für die Messung zur Verfügung.",
+          "afterSection": 0
         },
         {
           "id": "cbc-basic-q2",
@@ -1332,7 +1351,8 @@
             "Mikrozytäre Anämie · Vitamin B12"
           ],
           "correctIndex": 2,
-          "explanation": "Das erniedrigte MCV zeigt ein mikrozytäres Muster. Zusammen mit der Blutungsanamnese ist Eisenmangel plausibel. Ferritin hilft, den Verdacht zu prüfen. Bei Entzündung kann die Transferrinsättigung zusätzliche Information geben."
+          "explanation": "Das erniedrigte MCV zeigt ein mikrozytäres Muster. Zusammen mit der Blutungsanamnese ist Eisenmangel plausibel. Ferritin hilft, den Verdacht zu prüfen. Bei Entzündung kann die Transferrinsättigung zusätzliche Information geben.",
+          "afterSection": 2
         },
         {
           "id": "cbc-basic-q3",
@@ -1344,7 +1364,8 @@
             "Erythrozytose · die Niereninsuffizienz erklärt das erhöhte Hb"
           ],
           "correctIndex": 0,
-          "explanation": "Das Hb ist erniedrigt, das MCV liegt im Beispielintervall. Die Konstellation ist normozytär. Eine renale Anämie kommt infrage. Verlauf, Retikulozyten und weitere Befunde helfen, die Ursache zu klären."
+          "explanation": "Das Hb ist erniedrigt, das MCV liegt im Beispielintervall. Die Konstellation ist normozytär. Eine renale Anämie kommt infrage. Verlauf, Retikulozyten und weitere Befunde helfen, die Ursache zu klären.",
+          "afterSection": 6
         },
         {
           "id": "cbc-basic-q4",
@@ -1356,7 +1377,8 @@
             "Hämokonzentration durch vermindertes Plasmavolumen"
           ],
           "correctIndex": 3,
-          "explanation": "Der Flüssigkeitsverlust passt zeitlich zu vermindertem Plasmavolumen. Dadurch steigen die gemessene Hb-Konzentration und der Hämatokrit relativ an. Bei anhaltender Erhöhung sind andere Ursachen zu prüfen."
+          "explanation": "Der Flüssigkeitsverlust passt zeitlich zu vermindertem Plasmavolumen. Dadurch steigen die gemessene Hb-Konzentration und der Hämatokrit relativ an. Bei anhaltender Erhöhung sind andere Ursachen zu prüfen.",
+          "afterSection": 3
         },
         {
           "id": "cbc-basic-q5",
@@ -1368,7 +1390,31 @@
             "Reicht ein Vergleich mit dem letzten Blutbild zur Bestätigung?"
           ],
           "correctIndex": 1,
-          "explanation": "Bei Aggregaten kann der Automat die Thrombozytenzahl zu niedrig messen. Der Ausstrich und eine mit dem Labor abgestimmte Kontrollprobe helfen, ein Messartefakt zu erkennen."
+          "explanation": "Bei Aggregaten kann der Automat die Thrombozytenzahl zu niedrig messen. Der Ausstrich und eine mit dem Labor abgestimmte Kontrollprobe helfen, ein Messartefakt zu erkennen.",
+          "afterSection": 5
+        },
+        {
+          "id": "cbc-read-hb",
+          "prompt": "Welcher Wert ist erniedrigt?",
+          "options": [
+            "Hb",
+            "Hämatokrit",
+            "Erythrozytenzahl"
+          ],
+          "correctIndex": 0,
+          "explanation": "Das Hb liegt unter der angegebenen Laborreferenz.",
+          "afterSection": 1,
+          "worksheet": {
+            "prompt": "Befund einer erwachsenen Patientin. Markiere die Zeile unterhalb der angegebenen Laborreferenz.",
+            "rows": [
+              "Erythrozyten     4,1 Mio./µl   (3,7–4,9)",
+              "Hb     10,8 g/dl   (12,0–16,0)",
+              "Hämatokrit     36 %   (36–48)"
+            ],
+            "hint": "Vergleiche jeden Messwert mit seiner eigenen Untergrenze.",
+            "explanation": "Nur das Hb liegt unter der angegebenen Untergrenze. Der Hämatokrit liegt genau an der unteren Grenze.",
+            "correctRow": 1
+          }
         }
       ],
       "sources": [
@@ -1419,7 +1465,18 @@
         "findings": [
           {
             "title": "Anamnese erheben",
-            "text": "Seit einigen Monaten sind die Regelblutungen stärker als früher."
+            "text": "Seit einigen Monaten sind die Regelblutungen stärker als früher.",
+            "checkpoint": {
+              "id": "cbc-basic-case-step1",
+              "prompt": "Welche Information suchst du im nächsten Befund zuerst?",
+              "options": [
+                "Hb und Erythrozytenindizes",
+                "INR und aPTT",
+                "Serumnatrium und Kalium"
+              ],
+              "correctIndex": 0,
+              "explanation": "Nach dem Hinweis auf stärkere Blutungen helfen Hb und Zellgröße, eine mögliche Anämie zu beschreiben."
+            }
           },
           {
             "title": "Blutbild ansehen",
@@ -1444,11 +1501,13 @@
       "sections": [
         {
           "title": "Welche Zellen werden gezählt?",
-          "body": "Leukozyten gehören zur Immunabwehr. Das Differenzialblutbild schlüsselt sie in neutrophile, eosinophile und basophile Granulozyten, Lymphozyten und Monozyten auf. Neutrophile sind unter anderem an der Abwehr von Bakterien beteiligt."
+          "body": "Leukozyten gehören zur Immunabwehr. Das Differenzialblutbild schlüsselt sie in neutrophile, eosinophile und basophile Granulozyten, Lymphozyten und Monozyten auf. Neutrophile sind unter anderem an der Abwehr von Bakterien beteiligt.",
+          "recallCardID": "cbc-differential-abwehr"
         },
         {
           "title": "Das Material und die Einheit lesen",
-          "body": "Die Zellen werden in EDTA-Vollblut gezählt. Ulmer Laborbeispiel: Leukozyten 4,4–11,3 G/l, neutrophile Granulozyten 1,3–6,7 G/l. Ein G/l entspricht einer Milliarde Zellen pro Liter. Alters- und laborbezogenen Bereich am Befund verwenden."
+          "body": "Die Zellen werden in EDTA-Vollblut gezählt. Ulmer Laborbeispiel: Leukozyten 4,4–11,3 G/l, neutrophile Granulozyten 1,3–6,7 G/l. Ein G/l entspricht einer Milliarde Zellen pro Liter. Alters- und laborbezogenen Bereich am Befund verwenden.",
+          "recallCardID": "cbc-differential-material"
         },
         {
           "title": "Warum Prozent allein täuschen",
@@ -1482,7 +1541,19 @@
             "7,5 G/l"
           ],
           "correctIndex": 1,
-          "explanation": "3,0 × 0,40 = 1,2 G/l. Für die klinische Bewertung folgt der Vergleich mit dem lokalen Referenzbereich."
+          "explanation": "3,0 × 0,40 = 1,2 G/l. Für die klinische Bewertung folgt der Vergleich mit dem lokalen Referenzbereich.",
+          "afterSection": 2,
+          "worksheet": {
+            "prompt": "Berechne die absolute Neutrophilenzahl.",
+            "rows": [
+              "Leukozyten   3,0 G/l",
+              "Anteil Neutrophile   40 %"
+            ],
+            "hint": "Rechne 40 % in einen Dezimalbruch um.",
+            "explanation": "3,0 G/l × 0,40 ergibt 1,2 G/l.",
+            "number": 1.2,
+            "unit": "G/l"
+          }
         }
       ],
       "sources": [
@@ -1506,7 +1577,8 @@
       "sections": [
         {
           "title": "In drei Schritten lesen",
-          "body": "Rote Reihe: Hb und MCV mit Referenz und Vorwert vergleichen. Weiße Reihe: Gesamtzahl und absolute Differenzierung prüfen. Plättchen: Anzahl und Gerätehinweise beachten. Mehrere betroffene Reihen ändern die diagnostische Fragestellung."
+          "body": "Rote Reihe: Hb und MCV mit Referenz und Vorwert vergleichen. Weiße Reihe: Gesamtzahl und absolute Differenzierung prüfen. Plättchen: Anzahl und Gerätehinweise beachten. Mehrere betroffene Reihen ändern die diagnostische Fragestellung.",
+          "recallCardID": "cbc-patterns-reihen"
         },
         {
           "title": "Ein Übungsbefund",
@@ -1559,7 +1631,8 @@
       "sections": [
         {
           "title": "Wozu dienen Thrombozyten?",
-          "body": "Blutplättchen haften an verletzten Gefäßstellen und bilden einen ersten Verschluss. Das Blutbild erfasst ihre Anzahl. Eine Funktionsstörung ist auch bei normaler Anzahl möglich."
+          "body": "Blutplättchen haften an verletzten Gefäßstellen und bilden einen ersten Verschluss. Das Blutbild erfasst ihre Anzahl. Eine Funktionsstörung ist auch bei normaler Anzahl möglich.",
+          "recallCardID": "cbc-platelets-rolle"
         },
         {
           "title": "Erste Einordnung",
@@ -1615,7 +1688,18 @@
         "findings": [
           {
             "title": "Vorwerte und Untersuchung",
-            "text": "Vor einer Woche 230 G/l. Keine berichteten Blutungen, keine sichtbaren Petechien."
+            "text": "Vor einer Woche 230 G/l. Keine berichteten Blutungen, keine sichtbaren Petechien.",
+            "checkpoint": {
+              "id": "cbc-platelets-case-step1",
+              "prompt": "Welche Frage an das Labor klärt die Zuverlässigkeit des neuen Werts?",
+              "options": [
+                "Gibt es einen Hinweis auf Zellaggregate?",
+                "Hat sich der Referenzbereich geändert?",
+                "Ist der Messwert in G/l angegeben?"
+              ],
+              "correctIndex": 0,
+              "explanation": "Plättchenaggregate können die automatisierte Zählung verfälschen. Der Laborhinweis hilft, den Zahlenwert einzuordnen."
+            }
           },
           {
             "title": "Laborhinweis",
@@ -1644,7 +1728,8 @@
         },
         {
           "title": "Die beiden Achsen",
-          "body": "Horizontal läuft die Zeit. Bei 25 mm/s dauert 1 mm 40 ms, bei 50 mm/s 20 ms. Vertikal wird Spannung gemessen. Bei 10 mm/mV entspricht 1 mm genau 0,1 mV."
+          "body": "Horizontal läuft die Zeit. Bei 25 mm/s dauert 1 mm 40 ms, bei 50 mm/s 20 ms. Vertikal wird Spannung gemessen. Bei 10 mm/mV entspricht 1 mm genau 0,1 mV.",
+          "recallCardID": "ecg-basics-spannung"
         },
         {
           "title": "Immer dieselbe Reihenfolge",
@@ -1678,7 +1763,19 @@
             "200 ms"
           ],
           "correctIndex": 0,
-          "explanation": "4 × 20 ms = 80 ms. Der Papierlauf gehört zur Messung."
+          "explanation": "4 × 20 ms = 80 ms. Der Papierlauf gehört zur Messung.",
+          "afterSection": 1,
+          "worksheet": {
+            "prompt": "Wie lange dauert dieser QRS-Komplex?",
+            "rows": [
+              "Papierlauf   50 mm/s",
+              "QRS-Breite   4 kleine Kästchen (4 mm)"
+            ],
+            "hint": "Bei diesem Papierlauf entspricht ein Kästchen 20 ms.",
+            "explanation": "4 × 20 ms ergibt 80 ms.",
+            "number": 80,
+            "unit": "ms"
+          }
         }
       ],
       "sources": [
@@ -1694,11 +1791,13 @@
       "sections": [
         {
           "title": "Wo beginnt und endet PQ?",
-          "body": "Vom Beginn der P-Welle bis zum Beginn des QRS-Komplexes. Bei Erwachsenen gilt etwa 120–200 ms als Orientierung. Bei konstantem PQ über 200 ms und 1:1-Überleitung spricht man von AV-Block I. Grades."
+          "body": "Vom Beginn der P-Welle bis zum Beginn des QRS-Komplexes. Bei Erwachsenen gilt etwa 120–200 ms als Orientierung. Bei konstantem PQ über 200 ms und 1:1-Überleitung spricht man von AV-Block I. Grades.",
+          "recallCardID": "ecg-interval-block-pq"
         },
         {
           "title": "Wenn ein QRS ausfällt",
-          "body": "Bei Wenckebach verlängert sich das PQ typischerweise bis zu einer nicht übergeleiteten P-Welle. Bei Mobitz II kann eine P-Welle bei sonst gleichbleibendem PQ ausfallen. Einen 2:1-Block kann man aus diesem Muster allein oft nicht typisieren."
+          "body": "Bei Wenckebach verlängert sich das PQ typischerweise bis zu einer nicht übergeleiteten P-Welle. Bei Mobitz II kann eine P-Welle bei sonst gleichbleibendem PQ ausfallen. Einen 2:1-Block kann man aus diesem Muster allein oft nicht typisieren.",
+          "recallCardID": "ecg-interval-block-wenckebach"
         },
         {
           "title": "QT separat prüfen",
@@ -1756,11 +1855,13 @@
       "sections": [
         {
           "title": "QRS ausmessen",
-          "body": "Der QRS steht für die Depolarisation der Kammern. Bei Erwachsenen ist eine Dauer ab 120 ms verbreitert. Ursachen umfassen Schenkelblock, ventrikulären Ursprung und Stimulation. Für die Unterscheidung sind Morphologie und Kontext nötig."
+          "body": "Der QRS steht für die Depolarisation der Kammern. Bei Erwachsenen ist eine Dauer ab 120 ms verbreitert. Ursachen umfassen Schenkelblock, ventrikulären Ursprung und Stimulation. Für die Unterscheidung sind Morphologie und Kontext nötig.",
+          "recallCardID": "ecg-qrs-breite"
         },
         {
           "title": "Die Achse grob bestimmen",
-          "body": "Ein überwiegend positiver QRS in I und aVF weist auf eine Achse zwischen 0 und +90 Grad. Bei positivem I und negativem aVF hilft Ableitung II bei der Abgrenzung einer Linksabweichung über −30 Grad hinaus."
+          "body": "Ein überwiegend positiver QRS in I und aVF weist auf eine Achse zwischen 0 und +90 Grad. Bei positivem I und negativem aVF hilft Ableitung II bei der Abgrenzung einer Linksabweichung über −30 Grad hinaus.",
+          "recallCardID": "ecg-qrs-achse"
         },
         {
           "title": "Schenkelblöcke erkennen",
@@ -1813,7 +1914,8 @@
       "sections": [
         {
           "title": "Frequenz aus dem Abstand",
-          "body": "Bei regelmäßigem Rhythmus entspricht die Frequenz 60 geteilt durch den RR-Abstand in Sekunden. Vier große Kästchen bei 25 mm/s ergeben 0,8 Sekunden und damit 75/min. Bei unregelmäßigem Rhythmus mehrere Schläge über eine bekannte Zeit zählen."
+          "body": "Bei regelmäßigem Rhythmus entspricht die Frequenz 60 geteilt durch den RR-Abstand in Sekunden. Vier große Kästchen bei 25 mm/s ergeben 0,8 Sekunden und damit 75/min. Bei unregelmäßigem Rhythmus mehrere Schläge über eine bekannte Zeit zählen.",
+          "recallCardID": "ecg-rhythm-frequenz"
         },
         {
           "title": "Sinusursprung prüfen",
@@ -1860,7 +1962,30 @@
             "Form der P-Wellen und deren feste Beziehung zu den QRS-Komplexen"
           ],
           "correctIndex": 2,
-          "explanation": "Die Aktivierung der Vorhöfe und ihre Beziehung zu den Kammern gehören zur Rhythmusdiagnose."
+          "explanation": "Die Aktivierung der Vorhöfe und ihre Beziehung zu den Kammern gehören zur Rhythmusdiagnose.",
+          "afterSection": 1
+        },
+        {
+          "id": "ecg-strip-rate",
+          "prompt": "Welche Frequenz zeigt der Lehrstreifen?",
+          "options": [
+            "60/min",
+            "75/min",
+            "100/min"
+          ],
+          "correctIndex": 1,
+          "explanation": "Vier große Kästchen bei 25 mm/s entsprechen 0,8 Sekunden.",
+          "afterSection": 2,
+          "worksheet": {
+            "prompt": "Miss den Abstand zweier benachbarter R-Zacken im Streifen oben. Welche Frequenz ergibt sich?",
+            "rows": [
+              "Papierlauf   25 mm/s · regelmäßiger Rhythmus"
+            ],
+            "hint": "Zähle die großen Kästchen zwischen den Spitzen. Bei 25 mm/s gilt: 300 geteilt durch ihre Anzahl.",
+            "explanation": "Die R-Zacken liegen vier große Kästchen auseinander. 300 / 4 ergibt 75/min.",
+            "number": 75,
+            "unit": "/min"
+          }
         }
       ],
       "sources": [
@@ -1879,7 +2004,18 @@
         "findings": [
           {
             "title": "Abstand messen",
-            "text": "Zwischen zwei R-Zacken liegen 40 kleine Kästchen."
+            "text": "Zwischen zwei R-Zacken liegen 40 kleine Kästchen.",
+            "checkpoint": {
+              "id": "ecg-rhythm-case-step1",
+              "prompt": "Welcher Zeitspanne entsprechen hier 40 kleine Kästchen?",
+              "options": [
+                "0,4 s",
+                "0,8 s",
+                "1,6 s"
+              ],
+              "correctIndex": 1,
+              "explanation": "Bei 50 mm/s beträgt der RR-Abstand 40 mm / (50 mm/s) = 0,8 s."
+            }
           },
           {
             "title": "Vorhofaktivität",
@@ -1905,7 +2041,8 @@
       "sections": [
         {
           "title": "Die Abschnitte finden",
-          "body": "Die ST-Strecke beginnt am Ende des QRS, dem J-Punkt. Die T-Welle zeigt die ventrikuläre Repolarisation. Hebungen oder Senkungen gegenüber der isoelektrischen Linie in benachbarten Ableitungen einordnen."
+          "body": "Die ST-Strecke beginnt am Ende des QRS, dem J-Punkt. Die T-Welle zeigt die ventrikuläre Repolarisation. Hebungen oder Senkungen gegenüber der isoelektrischen Linie in benachbarten Ableitungen einordnen.",
+          "recallCardID": "ecg-st-j"
         },
         {
           "title": "Beobachtung vor Deutung",
@@ -2005,7 +2142,69 @@
             "Hämatokrit"
           ],
           "correctIndex": 1,
-          "explanation": "Hb bezeichnet die Hämoglobinkonzentration, beispielsweise in g/dl."
+          "explanation": "Hb bezeichnet die Hämoglobinkonzentration, beispielsweise in g/dl.",
+          "afterSection": 1,
+          "worksheet": {
+            "prompt": "Tippe auf die Zeile, die den roten Blutfarbstoff pro Blutvolumen angibt.",
+            "rows": [
+              "Erythrozyten     4,6 Mio./µl",
+              "Hb     13,8 g/dl",
+              "Hämatokrit     41 %"
+            ],
+            "hint": "Achte auf die Einheit. Gesucht ist eine Masse pro Volumen.",
+            "explanation": "Hb wird hier in Gramm pro Deziliter angegeben. Die erste Zeile zählt Zellen, die dritte gibt einen Volumenanteil an.",
+            "correctRow": 1
+          }
+        },
+        {
+          "id": "ery-report-hct",
+          "prompt": "Welche Zeile zeigt den Volumenanteil?",
+          "options": [
+            "Hb",
+            "Hämatokrit",
+            "Erythrozytenzahl"
+          ],
+          "correctIndex": 1,
+          "explanation": "Der Hämatokrit ist ein Volumenanteil.",
+          "afterSection": 2,
+          "worksheet": {
+            "prompt": "Du übergibst einen zweiten Befund. Welchen Wert nennst du für den Anteil der roten Zellen am Blutvolumen?",
+            "rows": [
+              "Hb     14,1 g/dl",
+              "Hämatokrit     42 %",
+              "Erythrozyten     4,8 Mio./µl"
+            ],
+            "hint": "Welche Einheit beschreibt einen Anteil am Ganzen?",
+            "explanation": "42 % ist der Hämatokrit dieses Übungsbefunds.",
+            "correctRow": 1
+          }
+        },
+        {
+          "id": "ery-basics-sequence",
+          "afterSection": 0,
+          "prompt": "Was ist der erste Schritt?",
+          "options": [
+            "Transport im Erythrozyten durch den Kreislauf",
+            "Abgabe von Sauerstoff im Gewebe",
+            "Bindung an Hämoglobin in der Lunge"
+          ],
+          "correctIndex": 2,
+          "explanation": "In der Lunge bindet Sauerstoff an Hämoglobin. Der Erythrozyt transportiert ihn im Kreislauf. Im Gewebe wird Sauerstoff abgegeben.",
+          "worksheet": {
+            "prompt": "Begleite den Sauerstoff von der Lunge zum Gewebe. Tippe die Stationen der Reihe nach an.",
+            "rows": [
+              "Transport im Erythrozyten durch den Kreislauf",
+              "Abgabe von Sauerstoff im Gewebe",
+              "Bindung an Hämoglobin in der Lunge"
+            ],
+            "order": [
+              2,
+              0,
+              1
+            ],
+            "hint": "Beginne dort, wo das Blut Sauerstoff aufnimmt.",
+            "explanation": "In der Lunge bindet Sauerstoff an Hämoglobin. Der Erythrozyt transportiert ihn im Kreislauf. Im Gewebe wird Sauerstoff abgegeben."
+          }
         }
       ],
       "sources": [
@@ -2025,7 +2224,8 @@
       "sections": [
         {
           "title": "Schon an der Tür",
-          "body": "Achte auf Sprechfähigkeit, Atemfrequenz, Einsatz der Atemhilfsmuskulatur und Bewusstsein. Frage nach Beginn und Verlauf. Bei schwerer Atemnot rasch Unterstützung anfordern und strukturiert erstbeurteilen."
+          "body": "Achte auf Sprechfähigkeit, Atemfrequenz, Einsatz der Atemhilfsmuskulatur und Bewusstsein. Frage nach Beginn und Verlauf. Bei schwerer Atemnot rasch Unterstützung anfordern und strukturiert erstbeurteilen.",
+          "recallCardID": "exam-heart-lung-blick"
         },
         {
           "title": "Vergleich beider Seiten",
@@ -2074,7 +2274,8 @@
       "sections": [
         {
           "title": "Mit der Veränderung beginnen",
-          "body": "„Was hat sich seit gestern verändert?“ lässt Platz für die eigene Schilderung. Ordne Beginn, Dynamik, Auslöser und Begleitsymptome zeitlich. Bei akuter Verschlechterung hat die unmittelbare Erstbeurteilung Vorrang."
+          "body": "„Was hat sich seit gestern verändert?“ lässt Platz für die eigene Schilderung. Ordne Beginn, Dynamik, Auslöser und Begleitsymptome zeitlich. Bei akuter Verschlechterung hat die unmittelbare Erstbeurteilung Vorrang.",
+          "recallCardID": "exam-history-baseline"
         },
         {
           "title": "Eine Antwort vertiefen",
@@ -2127,7 +2328,8 @@
       "sections": [
         {
           "title": "Kann die Person husten?",
-          "body": "Bei wirksamem Husten zum Weiterhusten auffordern und beobachten. Kann die Person nach Verschlucken kaum sprechen, atmen oder wirksam husten, gehe von schwerer Verlegung aus und lass sofort Hilfe rufen."
+          "body": "Bei wirksamem Husten zum Weiterhusten auffordern und beobachten. Kann die Person nach Verschlucken kaum sprechen, atmen oder wirksam husten, gehe von schwerer Verlegung aus und lass sofort Hilfe rufen.",
+          "recallCardID": "first-aid-husten"
         },
         {
           "title": "Wache Person mit schwerer Verlegung",
@@ -2180,7 +2382,8 @@
       "sections": [
         {
           "title": "SBAR am Telefon",
-          "body": "Situation: Wer ruft von wo wegen welcher Person an? Hintergrund: Was ist für das aktuelle Problem relevant? Einschätzung: Was hat sich klinisch verändert? Empfehlung: Welche Unterstützung brauchst du wann?"
+          "body": "Situation: Wer ruft von wo wegen welcher Person an? Hintergrund: Was ist für das aktuelle Problem relevant? Einschätzung: Was hat sich klinisch verändert? Empfehlung: Welche Unterstützung brauchst du wann?",
+          "recallCardID": "handover-assessment"
         },
         {
           "title": "Eine Übergabe anhören",
@@ -2214,6 +2417,36 @@
           ],
           "correctIndex": 2,
           "explanation": "Der Satz benennt Handlung und Dringlichkeit."
+        },
+        {
+          "id": "handover-sequence",
+          "afterSection": 1,
+          "prompt": "Was ist der erste Schritt?",
+          "options": [
+            "„Gestern wurde die Patientin am Bauch operiert.“",
+            "„Bitte kommen Sie jetzt zur Beurteilung ans Bett.“",
+            "„Station 3. Frau M. hat seit zehn Minuten zunehmende Atemnot.“",
+            "„Die Atemfrequenz ist auf 28 gestiegen. Ich sehe eine akute Verschlechterung.“"
+          ],
+          "correctIndex": 2,
+          "explanation": "Zuerst die aktuelle Situation, dann der Hintergrund. Es folgen deine Einschätzung und die konkrete Bitte.",
+          "worksheet": {
+            "prompt": "Du rufst auf Station an. Tippe die Sätze in SBAR-Reihenfolge an.",
+            "rows": [
+              "„Gestern wurde die Patientin am Bauch operiert.“",
+              "„Bitte kommen Sie jetzt zur Beurteilung ans Bett.“",
+              "„Station 3. Frau M. hat seit zehn Minuten zunehmende Atemnot.“",
+              "„Die Atemfrequenz ist auf 28 gestiegen. Ich sehe eine akute Verschlechterung.“"
+            ],
+            "order": [
+              2,
+              0,
+              3,
+              1
+            ],
+            "hint": "Beginne mit dem Anlass des Anrufs. Die konkrete Bitte kommt zum Schluss.",
+            "explanation": "Zuerst die aktuelle Situation, dann der Hintergrund. Es folgen deine Einschätzung und die konkrete Bitte."
+          }
         }
       ],
       "sources": [
@@ -2229,7 +2462,8 @@
       "sections": [
         {
           "title": "Indikation und Wirkung",
-          "body": "Ibuprofen hemmt Cyclooxygenasen und damit die Prostaglandinsynthese. Es wirkt schmerzlindernd, fiebersenkend und entzündungshemmend. Das besprochene orale Akutpräparat ist für leichte bis mäßig starke Schmerzen und Fieber vorgesehen."
+          "body": "Ibuprofen hemmt Cyclooxygenasen und damit die Prostaglandinsynthese. Es wirkt schmerzlindernd, fiebersenkend und entzündungshemmend. Das besprochene orale Akutpräparat ist für leichte bis mäßig starke Schmerzen und Fieber vorgesehen.",
+          "recallCardID": "ibuprofen-gruppe"
         },
         {
           "title": "Dosis am konkreten Präparat",
@@ -2284,7 +2518,8 @@
       "sections": [
         {
           "title": "Was misst das Labor?",
-          "body": "C-reaktives Protein ist ein in der Leber gebildetes Akutphaseprotein. Für die Bestimmung wird je nach Labormethode Serum oder Plasma verwendet. Eine häufige Orientierung bei Erwachsenen ist unter 5 mg/l. Achte auf die Einheit: 1 mg/dl entspricht 10 mg/l."
+          "body": "C-reaktives Protein ist ein in der Leber gebildetes Akutphaseprotein. Für die Bestimmung wird je nach Labormethode Serum oder Plasma verwendet. Eine häufige Orientierung bei Erwachsenen ist unter 5 mg/l. Achte auf die Einheit: 1 mg/dl entspricht 10 mg/l.",
+          "recallCardID": "inflammation-markers-quelle"
         },
         {
           "title": "Was lässt sich ableiten?",
@@ -2338,7 +2573,8 @@
       "sections": [
         {
           "title": "Was misst der Clip?",
-          "body": "Die Pulsoxymetrie schätzt die arterielle Sauerstoffsättigung optisch am pulsierenden Blut ab. Sie misst weder den CO₂-Partialdruck noch die Hämoglobinkonzentration."
+          "body": "Die Pulsoxymetrie schätzt die arterielle Sauerstoffsättigung optisch am pulsierenden Blut ab. Sie misst weder den CO₂-Partialdruck noch die Hämoglobinkonzentration.",
+          "recallCardID": "oximetry-co2"
         },
         {
           "title": "Signalqualität prüfen",
@@ -2395,7 +2631,8 @@
         },
         {
           "title": "Zielbereich am Beispiel Asthmaanfall",
-          "body": "Die deutsche NVL Asthma nennt für die Sauerstoffgabe beim akuten Anfall einen Zielbereich von 92–96 %, bei Hyperkapnierisiko 88–92 %. Andere Situationen erfordern eigene Zielvorgaben, etwa Reanimation oder Kohlenmonoxidvergiftung."
+          "body": "Die deutsche NVL Asthma nennt für die Sauerstoffgabe beim akuten Anfall einen Zielbereich von 92–96 %, bei Hyperkapnierisiko 88–92 %. Andere Situationen erfordern eigene Zielvorgaben, etwa Reanimation oder Kohlenmonoxidvergiftung.",
+          "recallCardID": "oxygen-ziel"
         },
         {
           "title": "Nachsteuern",
@@ -2449,11 +2686,13 @@
       "sections": [
         {
           "title": "Wofür wird es eingesetzt?",
-          "body": "Paracetamol lindert leichte bis mäßig starke Schmerzen und senkt Fieber."
+          "body": "Paracetamol lindert leichte bis mäßig starke Schmerzen und senkt Fieber.",
+          "recallCardID": "para-ind"
         },
         {
           "title": "Dosierung am Beispiel der 500-mg-Tablette",
-          "body": "Bei einem 70 kg schweren Erwachsenen ohne Risikofaktoren: 500–1.000 mg oral als Einzeldosis. Zwischen den Einnahmen mindestens sechs Stunden Abstand. Für dieses Präparat höchstens 4.000 mg insgesamt in 24 Stunden."
+          "body": "Bei einem 70 kg schweren Erwachsenen ohne Risikofaktoren: 500–1.000 mg oral als Einzeldosis. Zwischen den Einnahmen mindestens sechs Stunden Abstand. Für dieses Präparat höchstens 4.000 mg insgesamt in 24 Stunden.",
+          "recallCardID": "para-dose"
         },
         {
           "title": "Was ändert die Dosis?",
@@ -2511,7 +2750,8 @@
         },
         {
           "title": "Eine eindeutige Verordnung",
-          "body": "Dokumentiere Wirkstoff, Stärke, Darreichungsform, Einzeldosis, Applikationsweg und Zeitpunkt. Bei Bedarf zusätzlich den Anlass, Mindestabstand und Tageshöchstmenge festlegen. Indikation, Organfunktion und relevante Interaktionen vor der Freigabe prüfen."
+          "body": "Dokumentiere Wirkstoff, Stärke, Darreichungsform, Einzeldosis, Applikationsweg und Zeitpunkt. Bei Bedarf zusätzlich den Anlass, Mindestabstand und Tageshöchstmenge festlegen. Indikation, Organfunktion und relevante Interaktionen vor der Freigabe prüfen.",
+          "recallCardID": "prescribing-staerke"
         },
         {
           "title": "Beim Übergang zwischen Stationen",
@@ -2557,7 +2797,8 @@
       "sections": [
         {
           "title": "Was ist im Röhrchen?",
-          "body": "EDTA hemmt die Gerinnung und erhält Zellen für das Blutbild. Citrat bindet Calcium reversibel. Es wird für Gerinnungsanalysen in einem definierten Verhältnis mit Blut gemischt. Serum entsteht nach Gerinnung und Zentrifugation. Plasma wird aus antikoaguliertem Blut gewonnen."
+          "body": "EDTA hemmt die Gerinnung und erhält Zellen für das Blutbild. Citrat bindet Calcium reversibel. Es wird für Gerinnungsanalysen in einem definierten Verhältnis mit Blut gemischt. Serum entsteht nach Gerinnung und Zentrifugation. Plasma wird aus antikoaguliertem Blut gewonnen.",
+          "recallCardID": "sample-preanalytics-serum"
         },
         {
           "title": "Drei häufige Aufträge",
@@ -2615,7 +2856,8 @@
       "sections": [
         {
           "title": "Was erhebe ich?",
-          "body": "Atemfrequenz, Sauerstoffsättigung, Sauerstoffgabe, Puls, Blutdruck, Temperatur und Bewusstseinslage gehören zusammen. Dokumentiere Zeitpunkt und Messbedingungen. Ein neuer Sauerstoffbedarf kann sich hinter einer scheinbar guten Sättigung verbergen."
+          "body": "Atemfrequenz, Sauerstoffsättigung, Sauerstoffgabe, Puls, Blutdruck, Temperatur und Bewusstseinslage gehören zusammen. Dokumentiere Zeitpunkt und Messbedingungen. Ein neuer Sauerstoffbedarf kann sich hinter einer scheinbar guten Sättigung verbergen.",
+          "recallCardID": "vitals-o2"
         },
         {
           "title": "Den Trend lesen",
@@ -2648,7 +2890,19 @@
             "Gleiche SpO₂, neu deutlich erhöhte Atemfrequenz und steigender Sauerstoffbedarf"
           ],
           "correctIndex": 2,
-          "explanation": "Atemfrequenz und benötigte Unterstützung zeigen eine Verschlechterung an."
+          "explanation": "Atemfrequenz und benötigte Unterstützung zeigen eine Verschlechterung an.",
+          "afterSection": 1,
+          "worksheet": {
+            "prompt": "Die Sättigung ist gleich geblieben. In welcher Zeile siehst du, dass inzwischen mehr Unterstützung nötig ist?",
+            "rows": [
+              "SpO₂     96 % → 96 %",
+              "Sauerstoff     Raumluft → 4 l/min",
+              "Atemfrequenz     16 → 27/min"
+            ],
+            "hint": "Gesucht ist die verabreichte Unterstützung. Die Atemfrequenz beschreibt die Reaktion der Patientin.",
+            "explanation": "Die gleiche Sättigung wird jetzt unter 4 l/min Sauerstoff gemessen. Die gestiegene Atemfrequenz ist ein zweites Warnsignal.",
+            "correctRow": 1
+          }
         }
       ],
       "sources": [
@@ -2667,7 +2921,18 @@
         "findings": [
           {
             "title": "Vorwerte",
-            "text": "Heute früh: Raumluft, Atemfrequenz 16/min."
+            "text": "Heute früh: Raumluft, Atemfrequenz 16/min.",
+            "checkpoint": {
+              "id": "vitals-case-step1",
+              "prompt": "Welche Angaben brauchst du zum Vergleich mit heute früh?",
+              "options": [
+                "Aktuelle Sauerstoffgabe und Atemfrequenz",
+                "Letzter Hb-Wert und Körpergröße",
+                "Nur die aktuelle Sättigung"
+              ],
+              "correctIndex": 0,
+              "explanation": "Um den Verlauf zu beurteilen, brauchst du die Bedingungen der Messung und den klinischen Atembefund."
+            }
           },
           {
             "title": "Aktueller Befund",

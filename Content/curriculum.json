@@ -3,6 +3,7 @@
     {
       "id": "labor-ekg", "title": "Labor und EKG", "weeks": "1–3",
       "lessons": [
+        {"id": "ery-basics", "title": "Erythrozyten", "minutes": 5},
         {"id": "cbc-basic", "title": "Kleines Blutbild · Probe, Referenzwerte und Befundmuster", "minutes": 15},
         {"id": "cbc-differential", "title": "Differentialblutbild · absolute und relative Zellzahlen", "minutes": 12},
         {"id": "anemia-indices", "title": "Anämie · MCV, Retikulozyten und nächste Diagnostik", "minutes": 15},
@@ -41,6 +42,7 @@
         {"id": "prescribing", "title": "Verordnen und Medikationsabgleich · Risiken vor der ersten Gabe"},
         {"id": "renal-dose", "title": "Dosisanpassung bei eingeschränkter Organfunktion"},
         {"id": "fluids", "title": "Infusionen · Indikation, Flüssigkeitsbilanz und Verlaufskontrolle"},
+        {"id": "paracetamol", "title": "Paracetamol", "minutes": 6},
         {"id": "analgesics", "title": "Analgetika und Opioide"},
         {"id": "anticoagulants", "title": "Antikoagulanzien und Thrombozytenhemmer"},
         {"id": "antibiotics", "title": "Antibiotikaklassen und Resistenzgrundlagen"},

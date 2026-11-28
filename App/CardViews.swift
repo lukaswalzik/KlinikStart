@@ -83,6 +83,19 @@ struct CardSessionView: View {
     @State private var index = 0
     @State private var showsAnswer = false
 
+    private var ratings: some View {
+        ForEach(ReviewRating.allCases, id: \.self) { rating in
+            Button(rating.title) {
+                if session.cards.indices.contains(index), model.rate(session.cards[index], as: rating) {
+                    index += 1
+                    showsAnswer = false
+                }
+            }
+            .buttonStyle(.bordered)
+            .controlSize(.large)
+        }
+    }
+
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 18) {
@@ -93,6 +106,9 @@ struct CardSessionView: View {
                             .font(.subheadline)
                     }
                     VStack(alignment: .leading, spacing: 16) {
+                        if let title = model.curriculum?.lessons.first(where: { $0.id == item.lessonID })?.title {
+                            Text(title).font(.subheadline.weight(.semibold)).foregroundStyle(StudyColor.accent)
+                        }
                         Text(item.card.prompt)
                             .font(.title2.bold())
                         if showsAnswer {
@@ -103,18 +119,10 @@ struct CardSessionView: View {
                     }
                     .studyPanel()
                     if showsAnswer {
-                        VStack(spacing: 8) {
-                            ForEach(ReviewRating.allCases, id: \.self) { rating in
-                                Button {
-                                    if model.rate(item, as: rating) {
-                                        index += 1
-                                        showsAnswer = false
-                                    }
-                                } label: {
-                                    Text(rating.title).frame(maxWidth: .infinity)
-                                }
-                                .buttonStyle(.bordered)
-                            }
+                        ViewThatFits(in: .horizontal) {
+                            HStack { ratings }
+                                .fixedSize(horizontal: true, vertical: false)
+                            VStack(alignment: .leading) { ratings }
                         }
                     } else {
                         Button("Antwort anzeigen") { showsAnswer = true }

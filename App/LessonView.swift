@@ -17,7 +17,7 @@ struct LessonView: View {
     }
 
     private var nextLesson: LessonReference? {
-        model.curriculum?.lessons.drop(while: { $0.id != reference.id }).dropFirst().first
+        model.curriculum?.lessons.drop(while: { $0.id != reference.id }).dropFirst().first(where: { model.curriculum?.content[$0.id] != nil })
     }
 
     var body: some View {
@@ -30,10 +30,10 @@ struct LessonView: View {
                         bundledSections: model.bundledContent[lesson.id]?.sections ?? []
                     )
                 }
-                completion
                 if !lesson.questions.isEmpty {
                     practice
                 }
+                completion
                 if !lesson.sources.isEmpty {
                     DisclosureGroup("Quellen") {
                         ForEach(lesson.sources.indices, id: \.self) { index in
@@ -190,6 +190,7 @@ struct SettingsView: View {
     @ObservedObject var model: StudyModel
     @AppStorage("project-chat-url") private var storedChatURL = ""
     @State private var draft = ""
+    @State private var confirmsStarterContent = false
     @State private var showsContentImporter = false
     @State private var importResult: ImportResult?
 
@@ -207,6 +208,7 @@ struct SettingsView: View {
                 } label: {
                     Label("Inhalte importieren", systemImage: "square.and.arrow.down")
                 }
+                Button("Mitgelieferte Lektionen laden") { confirmsStarterContent = true }
             } header: {
                 Text("Lerninhalte")
             } footer: {
@@ -244,6 +246,18 @@ struct SettingsView: View {
         .navigationTitle("Einstellungen")
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { draft = storedChatURL }
+        .confirmationDialog("Mitgelieferte Lektionen laden?", isPresented: $confirmsStarterContent, titleVisibility: .visible) {
+            Button("Startpaket laden") {
+                do {
+                    let count = try model.installStarterContent()
+                    importResult = ImportResult(title: "Startpaket geladen", message: "\(count) Lektionen sind verfügbar.")
+                } catch {
+                    importResult = ImportResult(title: "Import fehlgeschlagen", message: error.localizedDescription)
+                }
+            }
+        } message: {
+            Text("Die mitgelieferten Fassungen ersetzen Lektionen mit gleicher Kennung. Weitere Lektionen und dein Lernstand bleiben erhalten.")
+        }
         .fileImporter(isPresented: $showsContentImporter, allowedContentTypes: [.json], onCompletion: importFile)
         .alert(item: $importResult) { result in
             Alert(

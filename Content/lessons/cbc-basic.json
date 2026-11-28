@@ -203,71 +203,218 @@
     }
   ],
   "cards": [
-    {"id": "cbc-basic-sample", "prompt": "Welche Probe bestellst du für ein kleines Blutbild mit Hb, MCV und Thrombozyten?", "answer": "Venöses EDTA-Vollblut. Die Zellzählung erfolgt aus der zellhaltigen Probe."},
-    {"id": "cbc-basic-hb", "prompt": "Was gibt das Hb im kleinen Blutbild an?", "answer": "Die Hämoglobinkonzentration im Vollblut, meist in g/dl oder g/l."},
-    {"id": "cbc-basic-hb-reference", "prompt": "Wie lauten die Hb-Referenzintervalle für Erwachsene im Beispiel-Labor?", "answer": "Klinikum Ludwigshafen · Männer 13,5–17,5 g/dl und Frauen 12,0–16,0 g/dl. Im Alltag gilt das Intervall auf dem jeweiligen Laborbefund."},
-    {"id": "cbc-basic-hb-cutoff", "prompt": "Unter welchem Hb definiert die WHO bei 15- bis 65-Jährigen eine Anämie?", "answer": "Bei Männern unter 13,0 g/dl und bei nicht schwangeren Frauen unter 12,0 g/dl."},
-    {"id": "cbc-basic-hct", "prompt": "Was beschreibt der Hämatokrit?", "answer": "Den Anteil des Vollblutvolumens, den Erythrozyten einnehmen. Ein Hämatokrit von 0,42 entspricht 42 %."},
-    {"id": "cbc-basic-mcv", "prompt": "Welcher Index gibt die mittlere Größe der Erythrozyten an?", "answer": "Das MCV. Es beschreibt das mittlere Erythrozytenvolumen in fl und hilft, eine Anämie als mikro-, normo- oder makrozytär einzuordnen."},
-    {"id": "cbc-basic-mch", "prompt": "Was unterscheidet MCH und MCHC?", "answer": "MCH ist die mittlere Hb-Menge pro Erythrozyt in pg. MCHC ist die mittlere Hb-Konzentration in den Erythrozyten, meist in g/dl."},
-    {"id": "cbc-basic-microcytic", "prompt": "Wie beschreibst du erniedrigtes Hb bei einem MCV von 72 fl?", "answer": "Als mikrozytäre Anämie. Eisenmangel oder Thalassämie sind mögliche Erklärungen. Anamnese und ergänzende Befunde helfen bei der Unterscheidung."},
-    {"id": "cbc-basic-ferritin", "prompt": "Welcher Laborparameter hilft bei mikrozytärer Anämie, Eisenmangel zu prüfen, und welcher Kontext zählt bei der Interpretation?", "answer": "Ferritin. Bei Entzündung kann es trotz Eisenmangels normal oder erhöht sein. Dann kann die Transferrinsättigung ergänzend helfen."},
-    {"id": "cbc-basic-normocytic", "prompt": "Welche Ursachen kommen bei normozytärer Anämie zum Beispiel infrage?", "answer": "Entzündung, chronische Niereninsuffizienz oder Blutverlust. Retikulozyten können helfen, die Knochenmarkantwort einzuordnen."},
-    {"id": "cbc-basic-macrocytic", "prompt": "An welche häufigen Ursachen denkst du bei makrozytärer Anämie?", "answer": "Unter anderem an Vitamin-B12- oder Folatmangel, Alkohol und medikamentöse Ursachen."},
-    {"id": "cbc-basic-hb-high", "prompt": "Warum kann das Hb bei Flüssigkeitsverlust steigen, und was kommt bei anhaltend erhöhtem Hb infrage?", "answer": "Weniger Plasmavolumen führt zur Hämokonzentration. Bei anhaltendem Befund sind unter anderem chronische Hypoxie, Testosteron und Polycythaemia vera mögliche Erklärungen."},
-    {"id": "cbc-basic-lineages", "prompt": "Welche drei Zellreihen beurteilst du im kleinen Blutbild?", "answer": "Erythrozyten, Leukozyten und Thrombozyten. Schau, ob eine oder mehrere Reihen auffällig sind."},
-    {"id": "cbc-basic-differential", "prompt": "Welcher Zusatzbefund zeigt, ob bei einer Leukopenie die Neutrophilen vermindert sind?", "answer": "Das Differentialblutbild. Es ist Teil des großen Blutbilds und schlüsselt die Leukozyten nach Zelltypen auf."},
-    {"id": "cbc-basic-leuko-high", "prompt": "Welche häufigen Kontexte kommen bei Leukozytose neben einer Infektion infrage?", "answer": "Zum Beispiel Entzündung, postoperativer Stress und Glukokortikoide. Verlauf und Differentialblutbild helfen bei der Einordnung."},
-    {"id": "cbc-basic-platelet-clumps", "prompt": "Das Labor meldet niedrige Thrombozyten mit Aggregaten. Welches Artefakt kommt infrage?", "answer": "Pseudothrombozytopenie durch Verklumpung in der Probe. Ausstrich und eine Kontrollzählung nach Rücksprache mit dem Labor helfen bei der Klärung."},
-    {"id": "cbc-basic-platelet-high", "prompt": "Wie lassen sich leicht erhöhte Thrombozyten bei mikrozytärer Anämie mit möglichem Eisenmangel einordnen?", "answer": "Eine reaktive Erhöhung bei Eisenmangel ist möglich. Der Eisenstatus hilft, den vermuteten Zusammenhang zu prüfen."}
+    {
+      "id": "cbc-basic-sample",
+      "prompt": "Welche Probe bestellst du für ein kleines Blutbild mit Hb, MCV und Thrombozyten?",
+      "answer": "Venöses EDTA-Vollblut. Die Zellzählung erfolgt aus der zellhaltigen Probe."
+    },
+    {
+      "id": "cbc-basic-hb",
+      "prompt": "Was gibt das Hb im kleinen Blutbild an?",
+      "answer": "Die Hämoglobinkonzentration im Vollblut, meist in g/dl oder g/l."
+    },
+    {
+      "id": "cbc-basic-hb-reference",
+      "prompt": "Wie lauten die Hb-Referenzintervalle für Erwachsene im Beispiel-Labor?",
+      "answer": "Klinikum Ludwigshafen · Männer 13,5–17,5 g/dl und Frauen 12,0–16,0 g/dl. Im Alltag gilt das Intervall auf dem jeweiligen Laborbefund."
+    },
+    {
+      "id": "cbc-basic-hb-cutoff",
+      "prompt": "Unter welchem Hb definiert die WHO bei 15- bis 65-Jährigen eine Anämie?",
+      "answer": "Bei Männern unter 13,0 g/dl und bei nicht schwangeren Frauen unter 12,0 g/dl."
+    },
+    {
+      "id": "cbc-basic-hct",
+      "prompt": "Was beschreibt der Hämatokrit?",
+      "answer": "Den Anteil des Vollblutvolumens, den Erythrozyten einnehmen. Ein Hämatokrit von 0,42 entspricht 42 %."
+    },
+    {
+      "id": "cbc-basic-mcv",
+      "prompt": "Welcher Index gibt die mittlere Größe der Erythrozyten an?",
+      "answer": "Das MCV. Es beschreibt das mittlere Erythrozytenvolumen in fl und hilft, eine Anämie als mikro-, normo- oder makrozytär einzuordnen."
+    },
+    {
+      "id": "cbc-basic-mch",
+      "prompt": "Was unterscheidet MCH und MCHC?",
+      "answer": "MCH ist die mittlere Hb-Menge pro Erythrozyt in pg. MCHC ist die mittlere Hb-Konzentration in den Erythrozyten, meist in g/dl."
+    },
+    {
+      "id": "cbc-basic-microcytic",
+      "prompt": "Wie beschreibst du erniedrigtes Hb bei einem MCV von 72 fl?",
+      "answer": "Als mikrozytäre Anämie. Eisenmangel oder Thalassämie sind mögliche Erklärungen. Anamnese und ergänzende Befunde helfen bei der Unterscheidung."
+    },
+    {
+      "id": "cbc-basic-ferritin",
+      "prompt": "Welcher Laborparameter hilft bei mikrozytärer Anämie, Eisenmangel zu prüfen, und welcher Kontext zählt bei der Interpretation?",
+      "answer": "Ferritin. Bei Entzündung kann es trotz Eisenmangels normal oder erhöht sein. Dann kann die Transferrinsättigung ergänzend helfen."
+    },
+    {
+      "id": "cbc-basic-normocytic",
+      "prompt": "Welche Ursachen kommen bei normozytärer Anämie zum Beispiel infrage?",
+      "answer": "Entzündung, chronische Niereninsuffizienz oder Blutverlust. Retikulozyten können helfen, die Knochenmarkantwort einzuordnen."
+    },
+    {
+      "id": "cbc-basic-macrocytic",
+      "prompt": "An welche häufigen Ursachen denkst du bei makrozytärer Anämie?",
+      "answer": "Unter anderem an Vitamin-B12- oder Folatmangel, Alkohol und medikamentöse Ursachen."
+    },
+    {
+      "id": "cbc-basic-hb-high",
+      "prompt": "Warum kann das Hb bei Flüssigkeitsverlust steigen, und was kommt bei anhaltend erhöhtem Hb infrage?",
+      "answer": "Weniger Plasmavolumen führt zur Hämokonzentration. Bei anhaltendem Befund sind unter anderem chronische Hypoxie, Testosteron und Polycythaemia vera mögliche Erklärungen."
+    },
+    {
+      "id": "cbc-basic-lineages",
+      "prompt": "Welche drei Zellreihen beurteilst du im kleinen Blutbild?",
+      "answer": "Erythrozyten, Leukozyten und Thrombozyten. Schau, ob eine oder mehrere Reihen auffällig sind."
+    },
+    {
+      "id": "cbc-basic-differential",
+      "prompt": "Welcher Zusatzbefund zeigt, ob bei einer Leukopenie die Neutrophilen vermindert sind?",
+      "answer": "Das Differentialblutbild. Es ist Teil des großen Blutbilds und schlüsselt die Leukozyten nach Zelltypen auf."
+    },
+    {
+      "id": "cbc-basic-leuko-high",
+      "prompt": "Welche häufigen Kontexte kommen bei Leukozytose neben einer Infektion infrage?",
+      "answer": "Zum Beispiel Entzündung, postoperativer Stress und Glukokortikoide. Verlauf und Differentialblutbild helfen bei der Einordnung."
+    },
+    {
+      "id": "cbc-basic-platelet-clumps",
+      "prompt": "Das Labor meldet niedrige Thrombozyten mit Aggregaten. Welches Artefakt kommt infrage?",
+      "answer": "Pseudothrombozytopenie durch Verklumpung in der Probe. Ausstrich und eine Kontrollzählung nach Rücksprache mit dem Labor helfen bei der Klärung."
+    },
+    {
+      "id": "cbc-basic-platelet-high",
+      "prompt": "Wie lassen sich leicht erhöhte Thrombozyten bei mikrozytärer Anämie mit möglichem Eisenmangel einordnen?",
+      "answer": "Eine reaktive Erhöhung bei Eisenmangel ist möglich. Der Eisenstatus hilft, den vermuteten Zusammenhang zu prüfen."
+    }
   ],
   "questions": [
     {
       "id": "cbc-basic-q1",
       "prompt": "Du willst bei einer Patientin mit Müdigkeit ein kleines Blutbild mit Hb, MCV und Thrombozyten bestimmen. Welches Material ist dafür vorgesehen?",
-      "options": ["Serum", "Venöses EDTA-Vollblut", "Citratplasma", "Lithium-Heparin-Plasma"],
+      "options": [
+        "Serum",
+        "Venöses EDTA-Vollblut",
+        "Citratplasma",
+        "Lithium-Heparin-Plasma"
+      ],
       "correctIndex": 1,
       "explanation": "Das reguläre kleine Blutbild wird aus EDTA-Vollblut bestimmt. So stehen die Zellen für die Zählung und das erythrozytäre Hämoglobin für die Messung zur Verfügung."
     },
     {
       "id": "cbc-basic-q2",
       "prompt": "Bei einer 35-jährigen Patientin mit starker Menstruation beträgt das Hb 9,8 g/dl, das MCV 72 fl. Welcher Befund und welcher ergänzende Laborwert passen zusammen?",
-      "options": ["Makrozytäre Anämie · Vitamin B12", "Normozytäre Anämie · Kreatinin", "Mikrozytäre Anämie · Ferritin", "Mikrozytäre Anämie · Vitamin B12"],
+      "options": [
+        "Makrozytäre Anämie · Vitamin B12",
+        "Normozytäre Anämie · Kreatinin",
+        "Mikrozytäre Anämie · Ferritin",
+        "Mikrozytäre Anämie · Vitamin B12"
+      ],
       "correctIndex": 2,
       "explanation": "Das erniedrigte MCV zeigt ein mikrozytäres Muster. Zusammen mit der Blutungsanamnese ist Eisenmangel plausibel. Ferritin hilft, den Verdacht zu prüfen. Bei Entzündung kann die Transferrinsättigung zusätzliche Information geben."
     },
     {
       "id": "cbc-basic-q3",
       "prompt": "Ein 54-jähriger Mann mit bekannter chronischer Niereninsuffizienz hat Hb 10,5 g/dl und MCV 89 fl. Wie beschreibst du den Befund zuerst?",
-      "options": ["Normozytäre Anämie · die Nierenerkrankung kommt als Ursache infrage", "Mikrozytäre Anämie · Eisenmangel ist am wahrscheinlichsten", "Makrozytäre Anämie · Vitamin-B12-Mangel ist am wahrscheinlichsten", "Erythrozytose · die Niereninsuffizienz erklärt das erhöhte Hb"],
+      "options": [
+        "Normozytäre Anämie · die Nierenerkrankung kommt als Ursache infrage",
+        "Mikrozytäre Anämie · Eisenmangel ist am wahrscheinlichsten",
+        "Makrozytäre Anämie · Vitamin-B12-Mangel ist am wahrscheinlichsten",
+        "Erythrozytose · die Niereninsuffizienz erklärt das erhöhte Hb"
+      ],
       "correctIndex": 0,
       "explanation": "Das Hb ist erniedrigt, das MCV liegt im Beispielintervall. Die Konstellation ist normozytär. Eine renale Anämie kommt infrage. Verlauf, Retikulozyten und weitere Befunde helfen, die Ursache zu klären."
     },
     {
       "id": "cbc-basic-q4",
       "prompt": "Nach zwei Tagen mit Erbrechen und Diarrhö liegen bei einem Patienten Hb und Hämatokrit deutlich höher als in seinen Vorbefunden. Welche Erklärung passt am ehesten zur aktuellen Situation?",
-      "options": ["Zunahme der Erythrozytenmasse durch neu entstandene Polycythaemia vera", "Zunahme der Erythrozytenmasse durch chronische Hypoxie", "Hämodilution durch Zunahme des Plasmavolumens", "Hämokonzentration durch vermindertes Plasmavolumen"],
+      "options": [
+        "Zunahme der Erythrozytenmasse durch neu entstandene Polycythaemia vera",
+        "Zunahme der Erythrozytenmasse durch chronische Hypoxie",
+        "Hämodilution durch Zunahme des Plasmavolumens",
+        "Hämokonzentration durch vermindertes Plasmavolumen"
+      ],
       "correctIndex": 3,
       "explanation": "Der Flüssigkeitsverlust passt zeitlich zu vermindertem Plasmavolumen. Dadurch steigen die gemessene Hb-Konzentration und der Hämatokrit relativ an. Bei anhaltender Erhöhung sind andere Ursachen zu prüfen."
     },
     {
       "id": "cbc-basic-q5",
       "prompt": "In einem Routineblutbild ohne Blutungssymptome fallen die Thrombozyten von 240 auf 82 × 10⁹/l. Das Labor meldet Aggregate. Welche Rückfrage klärt zuerst, ob der Wert die tatsächliche Zellzahl abbildet?",
-      "options": ["Kann das Labor zur Kontrolle die INR bestimmen?", "Kann das Labor einen Ausstrich und eine Kontrollzählung aus geeignetem Material durchführen?", "Kann das Labor die unveränderte EDTA-Probe einfach am selben Automaten erneut messen?", "Reicht ein Vergleich mit dem letzten Blutbild zur Bestätigung?"],
+      "options": [
+        "Kann das Labor zur Kontrolle die INR bestimmen?",
+        "Kann das Labor einen Ausstrich und eine Kontrollzählung aus geeignetem Material durchführen?",
+        "Kann das Labor die unveränderte EDTA-Probe einfach am selben Automaten erneut messen?",
+        "Reicht ein Vergleich mit dem letzten Blutbild zur Bestätigung?"
+      ],
       "correctIndex": 1,
       "explanation": "Bei Aggregaten kann der Automat die Thrombozytenzahl zu niedrig messen. Der Ausstrich und eine mit dem Labor abgestimmte Kontrollprobe helfen, ein Messartefakt zu erkennen."
     }
   ],
   "sources": [
-    {"title": "Klinikum Ludwigshafen · Leistungsverzeichnis ILHT, Blutbild und Referenzintervalle", "url": "https://www.klilu.de/e21875/e22036/e22039/e24805/e30880/e31952/inhalt47433/inhalt47437/LeistungsverzeichnisIHT_Stand12.12.2024_Version1.0_ger.pdf"},
-    {"title": "WHO 2024 · Hb-Entscheidungsgrenzen für Anämie, Tabelle 2", "url": "https://www.ncbi.nlm.nih.gov/books/NBK602183/table/fm-ch1.tab1/?report=objectonly"},
-    {"title": "MSD Manual · Abklärung der Anämie und Erythrozytenindizes", "url": "https://www.msdmanuals.com/professional/hematology/approach-to-the-patient-with-anemia/evaluation-of-anemia"},
-    {"title": "British Society of Gastroenterology · Eisenmangelanämie bei Erwachsenen", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/"},
-    {"title": "ASH 2026 · Diagnostik des Eisenmangels", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13743953/"},
-    {"title": "CMAJ · Abklärung einer Erythrozytose", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7829024/"},
-    {"title": "AAFP · Ursachen einer Leukozytose", "url": "https://www.aafp.org/pubs/afp/issues/2015/1201/p1004.html"},
-    {"title": "MSD Manual · Leukopenie und Neutropenie", "url": "https://www.msdmanuals.com/professional/hematology/leukopenias/overview-of-leukopenias"},
-    {"title": "AAFP · Thrombozytopenie und Präanalytik", "url": "https://www.aafp.org/afp/2022/0900/thrombocytopenia"},
-    {"title": "MSD Manual · Reaktive Thrombozytose", "url": "https://www.msdmanuals.com/professional/hematology/myeloproliferative-disorders/reactive-thrombocytosis-secondary-thrombocythemia"}
-  ]
+    {
+      "title": "Klinikum Ludwigshafen · Leistungsverzeichnis ILHT, Blutbild und Referenzintervalle",
+      "url": "https://www.klilu.de/e21875/e22036/e22039/e24805/e30880/e31952/inhalt47433/inhalt47437/LeistungsverzeichnisIHT_Stand12.12.2024_Version1.0_ger.pdf"
+    },
+    {
+      "title": "WHO 2024 · Hb-Entscheidungsgrenzen für Anämie, Tabelle 2",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK602183/table/fm-ch1.tab1/?report=objectonly"
+    },
+    {
+      "title": "MSD Manual · Abklärung der Anämie und Erythrozytenindizes",
+      "url": "https://www.msdmanuals.com/professional/hematology/approach-to-the-patient-with-anemia/evaluation-of-anemia"
+    },
+    {
+      "title": "British Society of Gastroenterology · Eisenmangelanämie bei Erwachsenen",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/"
+    },
+    {
+      "title": "ASH 2026 · Diagnostik des Eisenmangels",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13743953/"
+    },
+    {
+      "title": "CMAJ · Abklärung einer Erythrozytose",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7829024/"
+    },
+    {
+      "title": "AAFP · Ursachen einer Leukozytose",
+      "url": "https://www.aafp.org/pubs/afp/issues/2015/1201/p1004.html"
+    },
+    {
+      "title": "MSD Manual · Leukopenie und Neutropenie",
+      "url": "https://www.msdmanuals.com/professional/hematology/leukopenias/overview-of-leukopenias"
+    },
+    {
+      "title": "AAFP · Thrombozytopenie und Präanalytik",
+      "url": "https://www.aafp.org/afp/2022/0900/thrombocytopenia"
+    },
+    {
+      "title": "MSD Manual · Reaktive Thrombozytose",
+      "url": "https://www.msdmanuals.com/professional/hematology/myeloproliferative-disorders/reactive-thrombocytosis-secondary-thrombocythemia"
+    }
+  ],
+  "clinicalCase": {
+    "title": "Müdigkeit in der Sprechstunde",
+    "opening": "Eine 35-jährige Patientin berichtet über Müdigkeit seit mehreren Wochen. Beim Treppensteigen kommt sie schneller aus der Puste.",
+    "findings": [
+      {
+        "title": "Anamnese erheben",
+        "text": "Seit einigen Monaten sind die Regelblutungen stärker als früher."
+      },
+      {
+        "title": "Blutbild ansehen",
+        "text": "Hb 9,8 g/dl, MCV 72 fl, Thrombozyten 485 × 10⁹/l. Hb und MCV liegen unter dem Referenzbereich des Labors."
+      }
+    ],
+    "decision": {
+      "id": "fatigue-decision",
+      "prompt": "Welchen nächsten Schritt begründet der Befund?",
+      "options": [
+        "Eisenstatus prüfen und Blutungsanamnese vertiefen",
+        "Eisenmangel allein anhand des MCV als gesichert dokumentieren"
+      ],
+      "correctIndex": 0,
+      "explanation": "Es liegt eine mikrozytäre Anämie vor. Die Blutungsanamnese macht Eisenmangel plausibel. Ferritin und gegebenenfalls ergänzende Werte helfen, die Ursache zu klären."
+    }
+  }
 }

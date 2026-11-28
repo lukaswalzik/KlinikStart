@@ -30,7 +30,8 @@ final class StudyModel: ObservableObject {
     @Published var showsSaveError = false
     private let storage: ProgressStorage
     private let contentStorage: ContentPackStorage?
-    private(set) var bundledContent: [String: Lesson] = [:]
+    private var bundledCurriculum: Curriculum?
+    var bundledContent: [String: Lesson] { bundledCurriculum?.content ?? [:] }
 
     init() {
         let initialStorage = ProgressStorage(defaults: .standard)
@@ -46,7 +47,7 @@ final class StudyModel: ObservableObject {
             }
             let loadedCurriculum = try Curriculum(directory: directory)
             let savedProgress = try initialStorage.load()
-            bundledContent = loadedCurriculum.content
+            bundledCurriculum = loadedCurriculum
             do {
                 curriculum = try initialContentStorage?.load() ?? loadedCurriculum
             } catch {
@@ -68,6 +69,14 @@ final class StudyModel: ObservableObject {
         }
 
         let result = try contentStorage.install(Data(contentsOf: url), updating: curriculum)
+        self.curriculum = result.curriculum
+        showsContentLoadError = false
+        return result.lessonCount
+    }
+
+    func installStarterContent() throws -> Int {
+        guard let bundledCurriculum, let curriculum, let contentStorage else { throw ContentError.storageUnavailable }
+        let result = try contentStorage.installStarter(bundledCurriculum, updating: curriculum)
         self.curriculum = result.curriculum
         showsContentLoadError = false
         return result.lessonCount
@@ -107,7 +116,7 @@ struct StudyTabs: View {
     @State private var studySession: CardSession?
 
     enum Tab: Hashable {
-        case today, path, cards
+        case today, path, cards, cases
     }
 
     var body: some View {
@@ -135,6 +144,12 @@ struct StudyTabs: View {
             }
             .tabItem { Label("Karten", systemImage: "rectangle.stack") }
             .tag(Tab.cards)
+
+            NavigationStack {
+                CasesView(curriculum: curriculum)
+            }
+            .tabItem { Label("Fälle", systemImage: "cross.case") }
+            .tag(Tab.cases)
         }
         .sheet(item: $studySession) { session in
             NavigationStack {
@@ -163,10 +178,10 @@ struct StudyTabs: View {
 }
 
 enum StudyColor {
-    static let background = adaptive(0xF1F5F3, 0x111B19)
+    static let background = adaptive(0xF7F6EF, 0x111B19)
     static let panel = adaptive(0xFFFFFF, 0x1D2926)
     static let accent = adaptive(0x0F6655, 0x8BDDC3)
-    static let hero = Color(uiColor: UIColor(rgb: 0x163D35))
+    static let hero = Color(uiColor: UIColor(rgb: 0x12594E))
     static let heroSecondary = Color(uiColor: UIColor(rgb: 0xBAE7D9))
 
     private static func adaptive(_ light: UInt32, _ dark: UInt32) -> Color {

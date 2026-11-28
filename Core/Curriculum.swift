@@ -21,6 +21,28 @@ struct Lesson: Codable {
     let questions: [Question]
     let sources: [Source]
 
+    var topic: String? = nil
+    var clinicalCase: ClinicalCase? = nil
+
+    struct ClinicalCase: Codable {
+        let title: String
+        let opening: String
+        let findings: [Finding]
+        let decision: Question
+
+        struct Finding: Codable {
+            let title: String
+            let text: String
+        }
+
+        var isValid: Bool {
+            !title.isEmpty && !opening.isEmpty && !findings.isEmpty
+                && findings.allSatisfy { !$0.title.isEmpty && !$0.text.isEmpty }
+                && decision.options.count >= 2 && decision.options.indices.contains(decision.correctIndex)
+                && !decision.prompt.isEmpty && !decision.explanation.isEmpty
+        }
+    }
+
     struct Section: Codable {
         let title: String
         let body: String
@@ -145,6 +167,7 @@ struct Curriculum {
             guard knownIDs.contains(lesson.id),
                   lessonsByID[lesson.id] == nil,
                   !lesson.sections.isEmpty,
+                  lesson.clinicalCase?.isValid != false,
                   lesson.sections.allSatisfy({ section in
                       guard let blocks = section.blocks else { return true }
                       return !blocks.isEmpty && blocks.allSatisfy { $0.isValid }

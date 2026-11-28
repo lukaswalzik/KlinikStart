@@ -15,8 +15,8 @@ let sampleID = "cbc-basic"
 let now = Date(timeIntervalSince1970: 1_800_000_000)
 
 var progress = LearningProgress()
-require(curriculum.lessons.count == 110, "The curriculum must have 22 weeks of five planned units.")
-require(progress.nextLesson(in: curriculum)?.id == sampleID, "The CBC lesson must come first.")
+require(curriculum.lessons.count == 112, "The curriculum includes two introductory units.")
+require(progress.nextLesson(in: curriculum)?.id == "ery-basics", "The path starts with erythrocytes.")
 require(progress.unlockedCards(in: curriculum).isEmpty, "New cards start locked.")
 require(!progress.complete("unknown-lesson", in: curriculum), "Unknown lessons cannot be completed.")
 
@@ -33,7 +33,7 @@ require(!progress.rate(firstCard, as: .good, at: now), "Locked cards cannot be r
 require(progress.complete(sampleID, in: curriculum), "The CBC lesson is available.")
 require(!progress.complete(sampleID, in: curriculum), "Completing a lesson twice cannot raise progress.")
 require(progress.completedCount(in: curriculum.lessons) == 1, "Completion contributes one unit.")
-require(progress.nextLesson(in: curriculum)?.id == "cbc-differential", "The path advances immediately.")
+require(progress.nextLesson(in: curriculum)?.id == "ery-basics", "An earlier unfinished lesson remains available.")
 require(progress.unlockedCards(in: curriculum).count == sampleCardCount,
         "Only cards for the completed CBC lesson are unlocked.")
 require(progress.dueCards(in: curriculum, at: now).count == sampleCardCount,
@@ -153,3 +153,22 @@ require(savedContent?.levels.first?.title == changedLevels[0].title
         && savedContent?.content[conflictingLesson.id] == nil,
         "A rejected import leaves the previous snapshot available on restart.")
 print("Inhaltsdatei, Teilimport, Lernplan, erneuter Import und Wiederherstellung geprüft.")
+
+let importedCase = example.curriculum.content[sampleID]?.clinicalCase
+require(importedCase?.findings.count == 2 && importedCase?.isValid == true,
+        "The distributed clinical case survives JSON import.")
+require(example.curriculum.content["paracetamol"]?.topic == "pharmacology",
+        "Imported pharmacology lessons remain discoverable.")
+let replaced = Lesson(id: sampleID, objective: "Neue Fassung", sections: sample.sections,
+                      cards: sample.cards, questions: [], sources: [])
+let replacement = ContentPack(formatVersion: 1, levels: nil, lessons: [replaced])
+let revised = try importStorage.install(encoder.encode(replacement), updating: again.curriculum)
+require(revised.curriculum.content[sampleID]?.clinicalCase == nil
+        && restored.reviews[firstCard.id]?.dueAt == now.addingTimeInterval(3 * 86_400)
+        && restored.unlockedCards(in: revised.curriculum).count == sampleCardCount,
+        "A replacement can remove a case while stable card IDs retain their review history.")
+
+let refreshed = try importStorage.installStarter(curriculum, updating: revised.curriculum)
+require(refreshed.curriculum.content["cbc-differential"]?.objective == testLesson.objective
+        && refreshed.curriculum.content[sampleID]?.clinicalCase != nil,
+        "Refreshing the starter restores its case and keeps other imported lessons.")

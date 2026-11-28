@@ -3,6 +3,12 @@ import SwiftUI
 struct ReferenceView: View {
     let categories: [ReferenceCategory]
 
+    enum KitteltascheTab: String, CaseIterable {
+        case lookup = "Nachschlagen"
+        case calculators = "Rechner & Scores"
+    }
+
+    @State private var activeTab: KitteltascheTab = .lookup
     @State private var searchText = ""
     @State private var selectedCategoryID: String? = nil
 
@@ -33,8 +39,60 @@ struct ReferenceView: View {
     }
 
     var body: some View {
+        VStack(spacing: 0) {
+            Picker("Bereich", selection: $activeTab) {
+                ForEach(KitteltascheTab.allCases, id: \.self) { tab in
+                    Text(tab.rawValue).tag(tab)
+                }
+            }
+            .pickerStyle(.segmented)
+            .padding(.horizontal, 18)
+            .padding(.vertical, 10)
+            .background(Theme.canvas)
+
+            if activeTab == .lookup {
+                lookupScrollView
+            } else {
+                CalculatorsListView()
+            }
+        }
+        .background(Theme.canvas)
+        .navigationTitle("Kitteltasche")
+        .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private var lookupScrollView: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
+                // Inline search bar (works cleanly inside segmented view)
+                HStack(spacing: 8) {
+                    Image(systemName: "magnifyingglass")
+                        .font(.subheadline)
+                        .foregroundStyle(Theme.textMuted)
+                    TextField("Normwert, Medikament oder Notfall suchen...", text: $searchText)
+                        .font(.subheadline)
+                        .autocorrectionDisabled()
+                    if !searchText.isEmpty {
+                        Button {
+                            searchText = ""
+                        } label: {
+                            Image(systemName: "xmark.circle.fill")
+                                .foregroundStyle(Theme.textMuted)
+                        }
+                    }
+                }
+                .padding(.horizontal, 12)
+                .padding(.vertical, 10)
+                .background(
+                    RoundedRectangle(cornerRadius: 14, style: .continuous)
+                        .fill(Theme.surface)
+                        .overlay(
+                            RoundedRectangle(cornerRadius: 14, style: .continuous)
+                                .strokeBorder(Theme.border, lineWidth: 1)
+                        )
+                )
+                .padding(.horizontal, 18)
+
                 if searchText.isEmpty {
                     ScrollView(.horizontal, showsIndicators: false) {
                         HStack(spacing: 8) {
@@ -67,13 +125,9 @@ struct ReferenceView: View {
                     .padding(.horizontal, 18)
                 }
             }
-            .padding(.top, 8)
+            .padding(.top, 6)
             .padding(.bottom, 30)
         }
-        .background(Theme.canvas)
-        .navigationTitle("Kitteltasche")
-        .navigationBarTitleDisplayMode(.inline)
-        .searchable(text: $searchText, prompt: "Normwert, Medikament oder Notfall suchen...")
     }
 
     private func filterChip(title: String, isSelected: Bool, action: @escaping () -> Void) -> some View {

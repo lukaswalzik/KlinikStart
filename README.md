@@ -41,8 +41,13 @@ Vor dem Start in die Assistenzarztzeit fehlt oft ein kompaktes Werkzeug, das **w
 - **Interaktive Dienstfälle & Mistral KI-Falltrainer (`Klinik`)**
   - **12 mehrstufige Offline-Fälle** (ZNA & Nachtdienst) mit Vitalmonitor, EKG/Labor-Befunden, Entscheidungs-Checkpoints und Oberarzt-Debriefing
   - **Optionaler Mistral KI-Falltrainer:** Freie, realistische Fallsimulationen per eigenem Mistral API-Key (lokal & sicher in der iOS-Keychain gespeichert, direkte Kommunikation mit `api.mistral.ai`, Modellwahl zwischen Small/Medium/Large)
-- **Durchsuchbare Kitteltasche**
-  - **7 Kategorien · 74 Einträge** zu Blutbild, Elektrolyten/Niere/Leber, BGA, EKG-Normwerten, Gerinnung, Notfall-Algorithmen und Standard-Dienstmedikation
+- **Durchsuchbare Kitteltasche & 9 interaktive Klinik-Rechner**
+  - **Nachschlagen:** **7 Kategorien · 74 Einträge** zu Blutbild, Elektrolyten/Niere/Leber, BGA, EKG-Normwerten, Gerinnung, Notfall-Algorithmen und Standard-Dienstmedikation
+  - **Rechner & Scores (100 % offline):** **CHA₂DS₂-VA (ESC 2024)**, **Wells-Score LAE & TVT**, **CRB-65**, **qSOFA & GCS**, **Anionenlücke (inkl. Albumin-Korrektur) & Winter-Formel**, **korrigiertes Ca²⁺ & Na⁺**, **QTc (Bazett & Fridericia)** und **Dosisrechner (`mg/kg`)**
+- **Lern-Komfort & Datensicherheit**
+  - **Lokale tägliche Lern-Erinnerung** zur Wunschzeit über iOS-Mitteilungen (komplett ohne Server)
+  - **Lernstand-Backup (Export & Import als JSON)** über iCloud Drive / Dateien / AirDrop – schützt Monate an SM-2-Fortschritt und Notizen
+  - **Eigene Notizen / Haus-SOPs** direkt in jeder Lektion speicherbar
 
 ---
 
@@ -66,23 +71,26 @@ Detailübersicht: [Lernplan-Assistenzarzt.md](Lernplan-Assistenzarzt.md)
 ```text
 .
 ├── App/                        # Native SwiftUI-Oberfläche (iOS 16.0+)
-│   ├── AssistenzarztLernenApp.swift  # App-Einstieg, StudyStore, Tab-Navigation & Onboarding
+│   ├── AssistenzarztLernenApp.swift  # App-Einstieg, StudyStore, Backup-API & Onboarding
 │   ├── DesignSystem.swift            # Adaptives Klinik-Theme (Light/Dark), Karten & Haptik
 │   ├── MedicalVisuals.swift          # 16 native EKG-Muster + digitales Lineal, Labor & Vitalmonitor
 │   ├── TodayView.swift               # Tages-Cockpit (Countdown, Streak, Tagesziel, Schnellstart)
 │   ├── CurriculumView.swift          # Durchsuchbarer 6-Phasen-Lehrplan
-│   ├── LessonView.swift              # High-Yield-Briefing, Quiz & Schnellcheck
+│   ├── LessonView.swift              # High-Yield-Briefing, eigene Notizen, Quiz & Schnellcheck
 │   ├── FlashcardsView.swift          # Karten-Stapel & 3D-Flip SM-2-Abfrage
 │   ├── DrillTrainerView.swift        # Blinder EKG-/BGA-/Labor-Schnelltrainer & 16-Muster-EKG-Atlas
 │   ├── CasesView.swift               # Klinik-Tab (Befund-Drill, Dienstfälle & Mistral KI-Trainer)
-│   ├── ReferenceView.swift           # Durchsuchbare Kitteltasche
-│   ├── SettingsView.swift            # Zieltermin, Tagesziel, Mistral-Keychain & Reset
+│   ├── ReferenceView.swift           # Kitteltasche (Nachschlagen + Rechner & Scores)
+│   ├── CalculatorsView.swift         # UI für 9 interaktive Klinik-Rechner & Scores
+│   ├── NotificationManager.swift     # Lokale tägliche iOS-Lern-Erinnerungen
+│   ├── SettingsView.swift            # Zieltermin, Erinnerung, JSON-Backup, Mistral-Keychain & Reset
 │   ├── MistralService.swift          # Keychain-Speicherung & Mistral Chat Completions API
 │   └── Assets.xcassets/              # App-Icon (1024×1024)
 ├── Core/                       # Plattformunabhängige Swift-Kernlogik (reines Foundation)
 │   ├── Models.swift                  # Datenmodelle für Lehrplan, Lektionen, Drills, Fälle & Kitteltasche
 │   ├── CurriculumLoader.swift        # Laden & strenge Validierung aller JSON-Inhalte
-│   └── SpacedRepetition.swift        # SM-2-Algorithmus, Streaks, Drill-Statistik & Migration
+│   ├── SpacedRepetition.swift        # SM-2-Algorithmus, Streaks, Notizen, Drill-Statistik & Migration
+│   └── ClinicalCalculators.swift     # Unit-getestete klinische Formeln & Risiko-Scores
 ├── Content/                    # Gebündelte Offline-Lerninhalte (JSON)
 │   ├── curriculum.json               # 6 Phasen & 36 Lektionen
 │   ├── lessons/*.json                # 36 Lektionen (233 Karten, 108 Quizfragen)
@@ -90,7 +98,7 @@ Detailübersicht: [Lernplan-Assistenzarzt.md](Lernplan-Assistenzarzt.md)
 │   ├── cases.json                    # 12 mehrstufige klinische Fälle
 │   └── reference.json                # 74 Kitteltaschen-Einträge in 7 Kategorien
 ├── Tests/
-│   └── main.swift                    # Automatisierte Swift-Core- & Integritätstests
+│   └── main.swift                    # Automatisierte Swift-Core-, Formel- & Integritätstests
 ├── Scripts/
 │   ├── validate-content.py           # JSON- & Inhalts-Validierung (Schema, Enums, IDs)
 │   ├── check-core.sh                 # Kompiliert Core + Tests und prüft das Content-Paket
@@ -120,7 +128,7 @@ Die erzeugte IPA liegt anschließend unter `build/AssistenzarztLernen.ipa`.
 
 ## Mistral API (optional)
 
-Die App ist **vollständig offline nutzbar**. Für unbegrenzte freie KI-Fallsimulationen im Tab **Klinik → KI-Falltrainer**:
+Die App ist **vollständig offline nutzbar**. Für unbegrenzte freie KI-Fallsimulationen im Tab **Klinik → KI-Trainer**:
 1. In der App **Heute → Zahnrad (Einstellungen) → Mistral KI-Falltrainer** öffnen.
 2. Eigenen Mistral API-Key einfügen, gewünschtes Modell wählen (`mistral-small-latest`, `mistral-medium-latest` oder `mistral-large-latest`) und auf **Verbindung testen** tippen.
 3. Der Key verlässt das Gerät ausschließlich direkt in Richtung `https://api.mistral.ai/v1/chat/completions` und wird lokal in der iOS-Keychain gespeichert.
@@ -128,6 +136,13 @@ Die App ist **vollständig offline nutzbar**. Für unbegrenzte freie KI-Fallsimu
 ---
 
 ## Änderungsprotokoll (Changelog)
+
+### Version 2.2.0 · Klinik-Rechner & Scores, Lern-Erinnerung, Backup & Notizen
+- **9 interaktive Klinik-Rechner & Scores in der Kitteltasche (`CalculatorsView`, `ClinicalCalculators`):** Neuer Reiter **Rechner & Scores** direkt in der Kitteltasche – 100 % offline mit CHA₂DS₂-VA (ESC 2024), Wells-Score LAE & TVT, CRB-65, qSOFA & GCS, Anionenlücke (inkl. Albumin-Korrektur) & Winter-Formel, korrigiertem Ca²⁺ & Na⁺, QTc-Rechner (Bazett & Fridericia) sowie gewichtsbezogenem Dosisrechner (`mg/kg`).
+- **Lokale tägliche Lern-Erinnerung (`NotificationManager`):** Frei wählbare Uhrzeit in den Einstellungen für eine lokale iOS-Benachrichtigung ohne Server.
+- **Lernstand-Backup (Export & Import):** Kompletten Lernfortschritt (Lektionen, SM-2-Intervalle, Befund-Trainer, Fälle, Streak & eigene Notizen) jederzeit als JSON-Datei sichern und über Dateien / iCloud Drive / AirDrop wiederherstellen.
+- **Eigene Notizen / Haus-SOPs pro Lektion:** Direkt in jeder Lektion eigene Eselsbrücken oder Klinik-Standards notieren (werden im Backup automatisch mitgesichert).
+- **Automatisierte Unit-Tests** für alle 9 medizinischen Formeln & Score-Grenzwerte in `Tests/main.swift` ergänzt.
 
 ### Version 2.1.0 · EKG-, BGA- & Labor-Schnelltrainer + 16 EKG-Muster
 - **Neuer blinder Befund-Schnelltrainer (`DrillTrainerView`):** 42 realistische Befunde ohne Diagnose-Spoiler (16 EKG · 13 BGA · 13 Labor) mit 5-Sekunden-Erkennungsmerkmalen, Sofortmaßnahmen, Trefferquoten-Statistik und Filter für ungelöste Befunde – direkt erreichbar über **Heute → Befund-Trainer** und **Klinik → Befund-Drill**.

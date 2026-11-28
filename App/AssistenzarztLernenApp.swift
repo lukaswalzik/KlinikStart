@@ -91,6 +91,24 @@ final class StudyStore: ObservableObject {
         persist()
     }
 
+    func setLessonNote(_ text: String, for lessonID: String) {
+        progress.setNote(text, for: lessonID)
+        persist()
+    }
+
+    func exportProgressData() throws -> Data {
+        let encoder = JSONEncoder()
+        encoder.outputFormatting = [.prettyPrinted, .sortedKeys]
+        return try encoder.encode(progress)
+    }
+
+    func importProgressData(_ data: Data) throws -> StudyProgress {
+        let decoded = try JSONDecoder().decode(StudyProgress.self, from: data)
+        progress = decoded
+        persist()
+        return decoded
+    }
+
     func setResidencyStartDate(_ date: Date) {
         progress.residencyStartDate = date
         persist()

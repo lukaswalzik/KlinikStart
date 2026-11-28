@@ -108,6 +108,7 @@ struct StudyProgress: Codable {
     var quizBestScores: [String: Int] = [:]
     var schedules: [String: CardSchedule] = [:]
     var flaggedCardIDs: Set<String> = []
+    var lessonNotes: [String: String] = [:]
     var activeDays: Set<String> = []
     var dailyReviewCounts: [String: Int] = [:]
     var dailyCardGoal: Int = 15
@@ -123,6 +124,7 @@ struct StudyProgress: Codable {
         case quizBestScores
         case schedules
         case flaggedCardIDs
+        case lessonNotes
         case activeDays
         case dailyReviewCounts
         case dailyCardGoal
@@ -142,6 +144,7 @@ struct StudyProgress: Codable {
         quizBestScores = try c.decodeIfPresent([String: Int].self, forKey: .quizBestScores) ?? [:]
         schedules = try c.decodeIfPresent([String: CardSchedule].self, forKey: .schedules) ?? [:]
         flaggedCardIDs = try c.decodeIfPresent(Set<String>.self, forKey: .flaggedCardIDs) ?? []
+        lessonNotes = try c.decodeIfPresent([String: String].self, forKey: .lessonNotes) ?? [:]
         activeDays = try c.decodeIfPresent(Set<String>.self, forKey: .activeDays) ?? []
         dailyReviewCounts = try c.decodeIfPresent([String: Int].self, forKey: .dailyReviewCounts) ?? [:]
         dailyCardGoal = try c.decodeIfPresent(Int.self, forKey: .dailyCardGoal) ?? 15
@@ -279,6 +282,15 @@ struct StudyProgress: Codable {
             solvedDrillIDs.insert(drillID)
         }
         recordActivity(at: date)
+    }
+
+    mutating func setNote(_ text: String, for lessonID: String) {
+        let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        if trimmed.isEmpty {
+            lessonNotes.removeValue(forKey: lessonID)
+        } else {
+            lessonNotes[lessonID] = text
+        }
     }
 }
 

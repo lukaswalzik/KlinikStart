@@ -353,7 +353,7 @@ struct TodayView: View {
                         color: Theme.primary,
                         tint: Theme.primaryTint,
                         title: "Kitteltasche",
-                        subtitle: "Labor, BGA, EKG & Medis"
+                        subtitle: "Normwerte, Medis & 9 Rechner"
                     )
                 }
                 .buttonStyle(.plain)

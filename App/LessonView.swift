@@ -15,6 +15,8 @@ struct LessonView: View {
 
     @State private var selectedTab: LessonTab = .briefing
     @State private var selectedAnswers: [String: Int] = [:]
+    @State private var noteDraft: String = ""
+    @State private var showNoteEditor: Bool = false
 
     private var isCompleted: Bool {
         store.progress.completedLessonIDs.contains(lesson.id)
@@ -66,11 +68,24 @@ struct LessonView: View {
         }
         .navigationTitle(lesson.category)
         .navigationBarTitleDisplayMode(.inline)
+        .onAppear {
+            noteDraft = store.progress.lessonNotes[lesson.id] ?? ""
+        }
         .toolbar {
             ToolbarItem(placement: .navigationBarTrailing) {
-                if isCompleted {
-                    Image(systemName: "checkmark.circle.fill")
-                        .foregroundStyle(Theme.emerald)
+                HStack(spacing: 12) {
+                    Button {
+                        Haptics.light()
+                        withAnimation { showNoteEditor.toggle() }
+                    } label: {
+                        Image(systemName: (store.progress.lessonNotes[lesson.id] ?? "").isEmpty ? "note.text.badge.plus" : "note.text")
+                            .foregroundStyle((store.progress.lessonNotes[lesson.id] ?? "").isEmpty ? Theme.textSecondary : Theme.amber)
+                            .accessibilityLabel("Eigene Notiz")
+                    }
+                    if isCompleted {
+                        Image(systemName: "checkmark.circle.fill")
+                            .foregroundStyle(Theme.emerald)
+                    }
                 }
             }
         }
@@ -205,6 +220,9 @@ struct LessonView: View {
                     )
             )
 
+            // Personal Clinic Note / Haus-SOP Card
+            personalNoteCard
+
             // Bottom Action Bar
             VStack(spacing: 10) {
                 Button {
@@ -237,6 +255,58 @@ struct LessonView: View {
                 }
             }
         }
+    }
+
+    private var personalNoteCard: some View {
+        let saved = store.progress.lessonNotes[lesson.id] ?? ""
+        return VStack(alignment: .leading, spacing: 10) {
+            HStack {
+                Label("Eigene Notiz / Haus-SOP", systemImage: "note.text")
+                    .font(.subheadline.weight(.bold))
+                    .foregroundStyle(Theme.amber)
+                Spacer()
+                Button(showNoteEditor ? "Fertig" : (saved.isEmpty ? "Hinzufügen" : "Bearbeiten")) {
+                    if showNoteEditor {
+                        store.setLessonNote(noteDraft, for: lesson.id)
+                        Haptics.success()
+                    } else {
+                        noteDraft = saved
+                        Haptics.light()
+                    }
+                    withAnimation { showNoteEditor.toggle() }
+                }
+                .font(.caption.weight(.bold))
+                .foregroundStyle(Theme.primary)
+            }
+
+            if showNoteEditor {
+                TextEditor(text: $noteDraft)
+                    .frame(minHeight: 96)
+                    .padding(8)
+                    .background(Theme.surfaceElevated, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 12, style: .continuous)
+                            .strokeBorder(Theme.border, lineWidth: 1)
+                    )
+                    .font(.subheadline)
+                    .onChange(of: noteDraft) { newVal in
+                        store.setLessonNote(newVal, for: lesson.id)
+                    }
+                Text("Wird lokal auf deinem iPhone gespeichert und im Backup mitgesichert.")
+                    .font(.caption2)
+                    .foregroundStyle(Theme.textMuted)
+            } else if !saved.isEmpty {
+                Text(saved)
+                    .font(.subheadline)
+                    .foregroundStyle(Theme.textPrimary)
+                    .fixedSize(horizontal: false, vertical: true)
+            } else {
+                Text("Hier kannst du dir Eselsbrücken, Oberarzt-Tipps oder hausinterne SOPs direkt zu dieser Lektion notieren.")
+                    .font(.caption)
+                    .foregroundStyle(Theme.textSecondary)
+            }
+        }
+        .clinicalCard(padding: 15)
     }
 
     // MARK: - Tab 2: Interactive Clinical Quiz

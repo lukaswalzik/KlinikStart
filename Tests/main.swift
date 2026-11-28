@@ -86,11 +86,15 @@ do {
     expect(progress.solvedDrillIDs.count == 1, "Expected 1 solved drill")
     expect(progress.drillAccuracyPercent == 50, "Expected 50% drill accuracy")
 
-    // 5. Persistence round-trip + backward compatibility with v2.0.0 JSON (without drill keys)
+    progress.setNote("Haus-SOP: Metoprolol erst nach RR-Check", for: firstLesson.id)
+    expect(progress.lessonNotes[firstLesson.id] != nil, "Lesson note should be stored")
+
+    // 5. Persistence round-trip + backward compatibility with v2.0.0 JSON (without drill/note keys)
     let encoded = try JSONEncoder().encode(progress)
     let decoded = try JSONDecoder().decode(StudyProgress.self, from: encoded)
     expect(decoded.completedLessonIDs == progress.completedLessonIDs, "Round-trip completedLessonIDs mismatch")
     expect(decoded.solvedDrillIDs == progress.solvedDrillIDs, "Round-trip solvedDrillIDs mismatch")
+    expect(decoded.lessonNotes == progress.lessonNotes, "Round-trip lessonNotes mismatch")
 
     let legacyV200JSON = """
     {"completedLessonIDs":["ecg-basics"],"completedCaseIDs":[],"quizBestScores":{},"schedules":{},"flaggedCardIDs":[],"activeDays":["2026-11-28"],"dailyReviewCounts":{},"dailyCardGoal":15,"hasSeenOnboarding":true}
@@ -98,8 +102,41 @@ do {
     let migrated = try JSONDecoder().decode(StudyProgress.self, from: legacyV200JSON)
     expect(migrated.completedLessonIDs.contains("ecg-basics"), "Legacy v2.0.0 migration failed")
     expect(migrated.solvedDrillIDs.isEmpty && migrated.drillAttempts == 0, "Legacy v2.0.0 drill defaults mismatch")
+    expect(migrated.lessonNotes.isEmpty, "Legacy v2.0.0 lessonNotes default mismatch")
 
-    print("OK · Verified \(bundle.phases.count) phases, \(bundle.lessonsByID.count) lessons, \(bundle.allDeckCards.count) flashcards, \(bundle.allQuestions.count) quiz questions, \(bundle.cases.count) clinical cases, \(bundle.drills.count) blind drills (\(ECGPreset.allCases.count) ECG presets), \(bundle.referenceCategories.count) Kitteltasche categories.")
+    // 6. Verify all ClinicalCalculators formulas & cutoffs
+    let cha = ClinicalCalculators.cha2ds2va(heartFailure: true, hypertension: true, age75Plus: true, diabetes: false, strokeOrTIA: false, vascularDisease: false, age65To74: true)
+    expect(cha.score == 4 && cha.severity == .high, "CHA2DS2-VA mutual-exclusion age scoring failed (got \(cha.score))")
+
+    let wpe = ClinicalCalculators.wellsPE(dvtSigns: true, peMostLikely: false, hrOver100: true, immobilizationOrSurgery: false, previousDVTOrPE: false, hemoptysis: false, malignancy: false)
+    expect(abs(wpe.score - 4.5) < 0.001 && wpe.severity == .critical, "Wells PE scoring failed")
+
+    let wdvt = ClinicalCalculators.wellsDVT(activeCancer: true, paralysisOrImmobilization: false, bedriddenOrMajorSurgery: true, localizedTenderness: false, entireLegSwollen: false, calfSwellingOver3cm: false, pittingEdema: false, collateralVeins: false, previousDVT: false, alternativeDiagnosisLikely: true)
+    expect(wdvt.score == 0 && wdvt.severity == .low, "Wells DVT -2 alternative failed")
+
+    let crb = ClinicalCalculators.crb65(confusion: true, rr30Plus: true, lowBP: true, age65Plus: false)
+    expect(crb.score == 3 && crb.severity == .critical, "CRB-65 scoring failed")
+
+    let qs = ClinicalCalculators.qsofa(rr22Plus: true, bpSys100OrLess: true, alteredMentalStatus: false)
+    expect(qs.score == 2 && qs.severity == .critical, "qSOFA scoring failed")
+
+    let bga = ClinicalCalculators.bgaAnionGapAndWinter(sodium: 136, chloride: 100, bicarb: 12, albuminGPerDL: 2.0)
+    expect(abs(bga.anionGap - 24.0) < 0.01 && abs(bga.correctedAnionGap - 29.0) < 0.01, "Anion gap / albumin correction failed")
+    expect(abs(bga.winterLow - 24.0) < 0.01 && abs(bga.winterHigh - 28.0) < 0.01, "Winter formula failed")
+
+    let corrCa = ClinicalCalculators.correctedCalcium(measuredCalciumMmolL: 2.0, albuminGPerDL: 2.5)
+    expect(abs(corrCa - 2.3) < 0.001, "Corrected calcium failed")
+
+    let corrNa = ClinicalCalculators.correctedSodium(measuredSodiumMmolL: 130, glucoseMgPerDL: 500)
+    expect(abs(corrNa - 139.6) < 0.01, "Corrected sodium failed")
+
+    let qtc = ClinicalCalculators.qtc(qtMs: 480, heartRateBPM: 60)
+    expect(abs(qtc.bazettMs - 480.0) < 0.1 && abs(qtc.fridericiaMs - 480.0) < 0.1 && qtc.severity == .high, "QTc calculation failed")
+
+    let dose = ClinicalCalculators.weightBasedDose(weightKg: 80, mgPerKg: 1.0, dosesPerDay: 2)
+    expect(abs(dose.singleDoseMg - 80.0) < 0.01 && abs(dose.dailyDoseMg - 160.0) < 0.01, "Weight dose calculation failed")
+
+    print("OK · Verified \(bundle.phases.count) phases, \(bundle.lessonsByID.count) lessons, \(bundle.allDeckCards.count) flashcards, \(bundle.allQuestions.count) quiz questions, \(bundle.cases.count) clinical cases, \(bundle.drills.count) blind drills (\(ECGPreset.allCases.count) ECG presets), \(bundle.referenceCategories.count) Kitteltasche categories, and 9 clinical calculators.")
 } catch {
     fputs("TEST ERROR: \(error)\n", stderr)
     exit(1)

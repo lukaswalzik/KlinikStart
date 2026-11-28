@@ -1,17 +1,51 @@
 import SwiftUI
+import UniformTypeIdentifiers
+
+struct ProgressBackupDocument: FileDocument {
+    static var readableContentTypes: [UTType] { [.json] }
+    var data: Data
+
+    init(data: Data = Data()) {
+        self.data = data
+    }
+
+    init(configuration: ReadConfiguration) throws {
+        self.data = configuration.file.regularFileContents ?? Data()
+    }
+
+    func fileWrapper(configuration: WriteConfiguration) throws -> FileWrapper {
+        FileWrapper(regularFileWithContents: data)
+    }
+}
 
 struct SettingsView: View {
     @ObservedObject var store: StudyStore
     let bundle: CurriculumBundle
 
+    @ObservedObject private var reminder = StudyReminderManager.shared
+
     @State private var targetDate: Date = Date()
     @State private var dailyGoal: Int = 15
+    @State private var reminderToggle: Bool = false
+    @State private var reminderTimeDraft: Date = Date()
+
     @State private var apiKeyInput: String = ""
     @State private var testStatusMessage: String? = nil
     @State private var isTestingAPI = false
+
+    @State private var showExporter = false
+    @State private var showImporter = false
+    @State private var backupDocument = ProgressBackupDocument()
+    @State private var backupStatusMessage: String? = nil
+    @State private var backupIsError = false
+
     @State private var showResetConfirm = false
 
     @AppStorage("mistral-model") private var selectedModel: String = MistralModel.small.rawValue
+
+    private var backupFilename: String {
+        "AssistenzarztLernen-Backup-\(StudyProgress.dayKey(for: Date()))"
+    }
 
     var body: some View {
         Form {
@@ -41,6 +75,62 @@ struct SettingsView: View {
                 Text("Lernplan")
             } footer: {
                 Text("Der Countdown auf dem Heute-Bildschirm richtet sich nach deinem Zieltermin.")
+            }
+
+            Section {
+                Toggle("Tägliche Lern-Erinnerung", isOn: $reminderToggle)
+                    .tint(Theme.primary)
+                    .onChange(of: reminderToggle) { enabled in
+                        Task {
+                            await reminder.setEnabled(enabled)
+                            reminderToggle = reminder.isEnabled
+                        }
+                    }
+
+                if reminderToggle {
+                    DatePicker(
+                        "Uhrzeit",
+                        selection: $reminderTimeDraft,
+                        displayedComponents: .hourAndMinute
+                    )
+                    .onChange(of: reminderTimeDraft) { newTime in
+                        Task { await reminder.updateTime(newTime) }
+                    }
+                }
+
+                if let note = reminder.statusNote {
+                    Text(note)
+                        .font(.caption)
+                        .foregroundStyle(note.contains("deaktiviert") && reminderToggle ? Theme.crimson : Theme.textSecondary)
+                }
+            } header: {
+                Text("Erinnerung")
+            } footer: {
+                Text("Rein lokale iOS-Mitteilung ohne Server – ideal, um über 6 Monate jeden Tag 15 Minuten dranzubleiben.")
+            }
+
+            Section {
+                Button {
+                    prepareExport()
+                } label: {
+                    Label("Lernstand als Backup exportieren", systemImage: "square.and.arrow.up")
+                }
+
+                Button {
+                    showImporter = true
+                } label: {
+                    Label("Backup wiederherstellen (Import)", systemImage: "square.and.arrow.down")
+                }
+
+                if let msg = backupStatusMessage {
+                    Text(msg)
+                        .font(.caption)
+                        .foregroundStyle(backupIsError ? Theme.crimson : Theme.emerald)
+                }
+            } header: {
+                Text("Lernstand-Backup")
+            } footer: {
+                Text("Sichert Lektionen, SM-2-Kartenintervalle, Befund-Trainer, Dienstfälle, Streak und eigene Notizen als JSON-Datei (z. B. in iCloud Drive oder Dateien).")
             }
 
             Section {
@@ -96,6 +186,7 @@ struct SettingsView: View {
                 }
                 LabeledContent("Gelöste Dienstfälle", value: "\(store.progress.completedCaseIDs.count) / \(bundle.cases.count)")
                 LabeledContent("Sicher gelernte Karten", value: "\(store.progress.masteredCardCount(in: bundle)) / \(bundle.allDeckCards.count)")
+                LabeledContent("Eigene Lektionsnotizen", value: "\(store.progress.lessonNotes.count)")
                 LabeledContent("Aktuelle Lernserie", value: "\(store.progress.currentStreak()) Tage")
             }
 
@@ -106,7 +197,7 @@ struct SettingsView: View {
                     Label("Lernfortschritt zurücksetzen", systemImage: "arrow.counterclockwise")
                 }
             } footer: {
-                Text("Assistenzarzt Lernen 2.1 · Entwickelt für den sicheren Start in die Klinik. Hinweis: Lern- und Auffrischungstool, ersetzt im Akutfall keine ärztliche Leitlinie oder Rücksprache.")
+                Text("Assistenzarzt Lernen 2.2 · Entwickelt für den sicheren Start in die Klinik. Hinweis: Lern- und Auffrischungstool, ersetzt im Akutfall keine ärztliche Leitlinie oder Rücksprache.")
             }
         }
         .navigationTitle("Einstellungen")
@@ -114,7 +205,31 @@ struct SettingsView: View {
         .onAppear {
             targetDate = store.progress.residencyStartDate ?? Calendar.current.date(byAdding: .day, value: 180, to: Date()) ?? Date()
             dailyGoal = store.progress.dailyCardGoal
+            reminderToggle = reminder.isEnabled
+            reminderTimeDraft = reminder.reminderTime
             apiKeyInput = KeychainStore.loadAPIKey()
+        }
+        .fileExporter(
+            isPresented: $showExporter,
+            document: backupDocument,
+            contentType: .json,
+            defaultFilename: backupFilename
+        ) { result in
+            switch result {
+            case .success:
+                backupIsError = false
+                backupStatusMessage = "Backup erfolgreich gespeichert."
+                Haptics.success()
+            case .failure(let error):
+                backupIsError = true
+                backupStatusMessage = "Export abgebrochen: \(error.localizedDescription)"
+            }
+        }
+        .fileImporter(
+            isPresented: $showImporter,
+            allowedContentTypes: [.json]
+        ) { result in
+            handleImport(result)
         }
         .confirmationDialog("Gesamten Lernfortschritt wirklich löschen?", isPresented: $showResetConfirm, titleVisibility: .visible) {
             Button("Alles zurücksetzen", role: .destructive) {
@@ -122,6 +237,43 @@ struct SettingsView: View {
                 store.resetProgress()
             }
             Button("Abbrechen", role: .cancel) {}
+        }
+    }
+
+    private func prepareExport() {
+        do {
+            let data = try store.exportProgressData()
+            backupDocument = ProgressBackupDocument(data: data)
+            showExporter = true
+        } catch {
+            backupIsError = true
+            backupStatusMessage = "Backup konnte nicht erstellt werden."
+        }
+    }
+
+    private func handleImport(_ result: Result<URL, Error>) {
+        switch result {
+        case .success(let url):
+            let accessed = url.startAccessingSecurityScopedResource()
+            defer {
+                if accessed { url.stopAccessingSecurityScopedResource() }
+            }
+            do {
+                let data = try Data(contentsOf: url)
+                let loaded = try store.importProgressData(data)
+                targetDate = loaded.residencyStartDate ?? targetDate
+                dailyGoal = loaded.dailyCardGoal
+                backupIsError = false
+                backupStatusMessage = "Backup geladen: \(loaded.completedLessonIDs.count) Lektionen, \(loaded.schedules.count) Karten-Intervalle, \(loaded.lessonNotes.count) Notizen."
+                Haptics.success()
+            } catch {
+                backupIsError = true
+                backupStatusMessage = "Ungültige Backup-Datei: \(error.localizedDescription)"
+                Haptics.error()
+            }
+        case .failure(let error):
+            backupIsError = true
+            backupStatusMessage = "Import fehlgeschlagen: \(error.localizedDescription)"
         }
     }
 

@@ -86,6 +86,11 @@ final class StudyStore: ObservableObject {
         persist()
     }
 
+    func recordDrillResult(drillID: String, isCorrect: Bool) {
+        progress.recordDrillResult(drillID: drillID, isCorrect: isCorrect)
+        persist()
+    }
+
     func setResidencyStartDate(_ date: Date) {
         progress.residencyStartDate = date
         persist()
@@ -138,6 +143,7 @@ struct MainTabView: View {
     @State private var selectedTab: AppTab = .today
     @State private var activeFlashcards: FlashcardSessionConfig? = nil
     @State private var activeQuickQuiz: QuickQuizConfig? = nil
+    @State private var activeDrillSession: DrillSessionConfig? = nil
     @State private var showReferenceSheet = false
     @State private var showOnboarding = false
 
@@ -155,6 +161,7 @@ struct MainTabView: View {
                         startFlashcards(title: title, cards: cards)
                     },
                     onStartQuickQuiz: startQuickQuiz,
+                    onStartDrillMix: startQuickDrillMix,
                     onOpenReference: { showReferenceSheet = true },
                     onSwitchToCurriculum: { selectedTab = .curriculum },
                     onSwitchToCases: { selectedTab = .cases }
@@ -207,6 +214,11 @@ struct MainTabView: View {
                 QuickQuizSessionView(store: store, config: config)
             }
         }
+        .sheet(item: $activeDrillSession) { config in
+            NavigationStack {
+                DrillSessionView(store: store, config: config)
+            }
+        }
         .sheet(isPresented: $showReferenceSheet) {
             NavigationStack {
                 ReferenceView(categories: bundle.referenceCategories)
@@ -232,6 +244,15 @@ struct MainTabView: View {
         guard !cards.isEmpty else { return }
         Haptics.light()
         activeFlashcards = FlashcardSessionConfig(title: title, cards: cards)
+    }
+
+    private func startQuickDrillMix() {
+        let unsolved = bundle.drills.filter { !store.progress.solvedDrillIDs.contains($0.id) }
+        let pool = unsolved.count >= 6 ? unsolved : bundle.drills
+        let picked = Array(pool.shuffled().prefix(6))
+        guard !picked.isEmpty else { return }
+        Haptics.medium()
+        activeDrillSession = DrillSessionConfig(title: "Befund-Schnelltrainer", drills: picked)
     }
 
     private func startQuickQuiz() {

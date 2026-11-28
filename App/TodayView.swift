@@ -5,6 +5,7 @@ struct TodayView: View {
     let bundle: CurriculumBundle
     let onStartFlashcards: (String, [DeckCard]) -> Void
     let onStartQuickQuiz: () -> Void
+    let onStartDrillMix: () -> Void
     let onOpenReference: () -> Void
     let onSwitchToCurriculum: () -> Void
     let onSwitchToCases: () -> Void
@@ -318,6 +319,19 @@ struct TodayView: View {
 
             LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
                 Button {
+                    onStartDrillMix()
+                } label: {
+                    QuickActionTile(
+                        icon: "waveform.path.ecg",
+                        color: Theme.crimson,
+                        tint: Theme.crimsonTint,
+                        title: "Befund-Trainer",
+                        subtitle: "EKG · BGA · Labor (\(store.progress.solvedDrillIDs.count)/\(bundle.drills.count))"
+                    )
+                }
+                .buttonStyle(.plain)
+
+                Button {
                     onStartQuickQuiz()
                 } label: {
                     QuickActionTile(
@@ -350,24 +364,10 @@ struct TodayView: View {
                 } label: {
                     QuickActionTile(
                         icon: "cross.case.fill",
-                        color: Theme.crimson,
-                        tint: Theme.crimsonTint,
-                        title: "Dienstfälle",
-                        subtitle: "\(store.progress.completedCaseIDs.count)/\(bundle.cases.count) gelöst + KI"
-                    )
-                }
-                .buttonStyle(.plain)
-
-                Button {
-                    Haptics.light()
-                    onSwitchToCurriculum()
-                } label: {
-                    QuickActionTile(
-                        icon: "map.fill",
                         color: Theme.orange,
                         tint: Theme.orangeTint,
-                        title: "6-Monats-Plan",
-                        subtitle: "Alle 6 Phasen im Blick"
+                        title: "Dienstfälle",
+                        subtitle: "\(store.progress.completedCaseIDs.count)/\(bundle.cases.count) gelöst + KI"
                     )
                 }
                 .buttonStyle(.plain)

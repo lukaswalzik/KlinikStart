@@ -1,0 +1,1169 @@
+{
+  "drills": [
+    {
+      "id": "drill-ecg-sinus",
+      "modality": "ecg",
+      "difficulty": "Basis",
+      "clinicalContext": "29-jährige Patientin stellt sich nachts in der ZNA mit stechendem, atemabhängigem Druckgefühl links-thorakal nach einer stressigen Prüfungsphase vor. Keine Vorerkrankungen, RR 122/76 mmHg, SpO₂ 99 % unter Raumluft.",
+      "ecgPreset": "sinus",
+      "ecgLeadHint": "Ableitung II · 25 mm/s",
+      "question": "Wie befunden Sie diesen EKG-Streifen?",
+      "options": [
+        "Regelrechter normofrequenter Sinusrhythmus ohne akute Ischämiezeichen",
+        "Akute Perikarditis mit konkaven ST-Streckenhebungen",
+        "AV-Block I° mit deutlich verlängerter PQ-Zeit (> 200 ms)",
+        "Supraventrikuläre Tachykardie mit retrograden P-Wellen"
+      ],
+      "correctIndex": 0,
+      "diagnosisTitle": "Regelrechter Sinusrhythmus (~72/min)",
+      "keyFindings": [
+        "Positive P-Welle in Ableitung II vor jedem schmalen QRS-Komplex (1:1-Überleitung).",
+        "Konstante, normwertige PQ-Zeit (120–200 ms) und exakt regelmäßige R-R-Abstände.",
+        "Isoelektrische ST-Strecke ohne Hebungen oder Senkungen, normale positive T-Welle."
+      ],
+      "immediateAction": "Klinische Korrelation und vollständiges 12-Kanal-EKG sichern; bei anhaltendem Thoraxschmerz dennoch strukturiert muskuloskelettale, pulmonale und kardiale Differenzialdiagnosen (inkl. Wells-Score/D-Dimer bzw. Troponin nach Risikoprofil) abklären."
+    },
+    {
+      "id": "drill-ecg-brady",
+      "modality": "ecg",
+      "difficulty": "Basis",
+      "clinicalContext": "74-jähriger Patient mit arterieller Hypertonie und KHK klagt über zunehmende Müdigkeit und Schwindel beim Aufstehen seit einer Anpassung seiner Hausmedikation vor 5 Tagen. RR 112/64 mmHg, SpO₂ 97 %, wach und orientiert.",
+      "ecgPreset": "brady",
+      "ecgLeadHint": "Ableitung II · 25 mm/s",
+      "question": "Welche Rhythmusdiagnose stellen Sie anhand des Streifens?",
+      "options": [
+        "AV-Block III° mit junktionalem Ersatzrhythmus",
+        "Symptomatische Sinusbradykardie (~44/min)",
+        "AV-Block II° Typ Mobitz II (2:1-Überleitung)",
+        "Vorhofflimmern mit bradykarder Überleitung"
+      ],
+      "correctIndex": 1,
+      "diagnosisTitle": "Symptomatische Sinusbradykardie (~44/min)",
+      "keyFindings": [
+        "Regelmäßige, langsame Herzfrequenz deutlich unter 60/min (~44/min, > 6 große Kästchen pro R-R).",
+        "Vor jedem schmalen QRS steht eine konfigurierte positive P-Welle mit konstanter PQ-Zeit.",
+        "Keine blockierten P-Wellen und keine AV-Dissoziation — damit sicher kein höhergradiger AV-Block."
+      ],
+      "immediateAction": "Reversible Ursachen sofort prüfen: negativ chronotrope Medikation (Betablocker, Verapamil/Diltiazem, Amiodaron, Digitalis) pausieren, Kalium und TSH bestimmen; bei hämodynamischer Instabilität Atropin 0,5 mg i.v. (max. 3 mg) geben und Defi-Pads/Pacing bereithalten."
+    },
+    {
+      "id": "drill-ecg-afib",
+      "modality": "ecg",
+      "difficulty": "Basis",
+      "clinicalContext": "71-jährige Patientin stellt sich mit seit gestern bestehendem Herzstolpern, leichter Belastungsdyspnoe und innerer Unruhe vor. Bekannte arterielle Hypertonie, RR 138/84 mmHg, SpO₂ 96 % unter Raumluft.",
+      "ecgPreset": "afib",
+      "ecgLeadHint": "Ableitung II · 25 mm/s",
+      "question": "Was ist die wahrscheinlichste EKG-Diagnose?",
+      "options": [
+        "Typisches Vorhofflattern mit regelmäßiger 3:1-Überleitung",
+        "Multifokale atriale Tachykardie mit drei verschiedenen P-Morphologien",
+        "Tachykardes Vorhofflimmern (Tachyarrhythmia absoluta)",
+        "Sinustachykardie mit häufigen ventrikulären Extrasystolen"
+      ],
+      "correctIndex": 2,
+      "diagnosisTitle": "Tachykardes Vorhofflimmern (~118/min)",
+      "keyFindings": [
+        "Absolut arrhythmische, ständig wechselnde R-R-Abstände („unregelmäßig unregelmäßig“).",
+        "Keine abgrenzbaren P-Wellen vor den schmalen QRS-Komplexen.",
+        "Unruhige, fein undulierende Grundlinie (Flimmerwellen) bei tachykarder Überleitung (~118/min)."
+      ],
+      "immediateAction": "Hämodynamik prüfen (stabil → keine sofortige Notfall-Kardioversion nötig), Frequenzkontrolle mit Betablocker (z. B. Metoprolol 2,5–5 mg langsam i.v. oder p.o.) einleiten, CHA₂DS₂-VA-Score erheben und orale Antikoagulation sowie Auslöser (TSH, K⁺, Infekt, Echo) abklären."
+    },
+    {
+      "id": "drill-ecg-aflutter",
+      "modality": "ecg",
+      "difficulty": "Klinik",
+      "clinicalContext": "66-jähriger Patient mit bekannter COPD und arterieller Hypertonie berichtet über plötzlich einsetzendes Herzrasen und leichte Luftnot seit 6 Stunden. RR 128/78 mmHg, SpO₂ 94 %, kein Thoraxschmerz.",
+      "ecgPreset": "aflutter",
+      "ecgLeadHint": "Ableitung II · 25 mm/s",
+      "question": "Welcher Rhythmus liegt hier vor?",
+      "options": [
+        "Sinustachykardie bei akuter COPD-Exazerbation",
+        "AV-Knoten-Reentry-Tachykardie (AVNRT)",
+        "Tachykardes Vorhofflimmern",
+        "Typisches Vorhofflattern mit regelmäßiger 3:1-Überleitung"
+      ],
+      "correctIndex": 3,
+      "diagnosisTitle": "Typisches Vorhofflattern (3:1-Überleitung, ~100/min)",
+      "keyFindings": [
+        "Klassische sägezahnförmige Flatterwellen (~300/min) ohne isoelektrische Grundlinie in den inferioren Ableitungen.",
+        "Regelmäßige 3:1-AV-Überleitung mit schmalen QRS-Komplexen bei ca. 100/min.",
+        "Bei regelmäßigen Frequenzen um 150/min oder 100/min immer gezielt nach verborgenen Flatterwellen suchen."
+      ],
+      "immediateAction": "Antikoagulation strikt nach denselben CHA₂DS₂-VA-Kriterien wie bei Vorhofflimmern indizieren; zur Frequenzkontrolle Betablocker oder Diltiazem einsetzen (Cave: oft schwerer frequenzkontrollierbar als VHF) und im Verlauf eine kurative Isthmusablation evaluieren."
+    },
+    {
+      "id": "drill-ecg-svt",
+      "modality": "ecg",
+      "difficulty": "Klinik",
+      "clinicalContext": "34-jährige, sonst gesunde Patientin berichtet über plötzlich „wie auf Knopfdruck“ begonnenes Herzrasen mit Halsklopfen und leichtem Schwindel. RR 116/72 mmHg, SpO₂ 99 %, keine Synkope.",
+      "ecgPreset": "svt",
+      "ecgLeadHint": "Ableitung II · 25 mm/s",
+      "question": "Wie lautet Ihre Arbeitsdiagnose und erste gezielte Maßnahme?",
+      "options": [
+        "Regelmäßige Schmalkomplex-SVT (v. a. AVNRT) → modifiziertes Valsalva-Manöver, sonst Adenosin",
+        "Vorhofflimmern mit schneller Überleitung → sofortige elektrische Kardioversion",
+        "Sinustachykardie bei Angststörung → Lorazepam 1 mg s.l.",
+        "Monomorphe Kammertachykardie → Amiodaron 300 mg i.v."
+      ],
+      "correctIndex": 0,
+      "diagnosisTitle": "Supraventrikuläre Tachykardie (AVNRT, ~175/min)",
+      "keyFindings": [
+        "Streng regelmäßige, hochfrequente Tachykardie (~175/min) mit schmalen QRS-Komplexen (< 120 ms).",
+        "Keine regulären Sinus-P-Wellen abgrenzbar (retrograde P-Wellen meist im QRS verborgen).",
+        "Typischer „On-Off“-Beginn bei jüngeren Patienten ohne strukturelle Herzerkrankung."
+      ],
+      "immediateAction": "Zuerst modifiziertes Valsalva-Manöver (15 s pressen gegen 40 mmHg, dann flach legen + Beine hoch); bei Ausbleiben der Konversion unter EKG-Schreibung und Defi-Bereitschaft Adenosin 6 mg (dann 12 mg, ggf. 18 mg) schnell i.v. über großen proximalen Zugang mit sofortigem NaCl-Bolus spritzen."
+    },
+    {
+      "id": "drill-ecg-stemi",
+      "modality": "ecg",
+      "difficulty": "Basis",
+      "clinicalContext": "61-jähriger Raucher kommt kaltschweißig mit seit 40 Minuten anhaltendem retrosternalem Druckgefühl (NRS 8/10) und Übelkeit in die ZNA. RR 146/88 mmHg, SpO₂ 96 % unter Raumluft.",
+      "ecgPreset": "stemi",
+      "ecgLeadHint": "Ableitung V2–V4 · 25 mm/s",
+      "question": "Welcher Befund zeigt sich und was hat sofort oberste Priorität?",
+      "options": [
+        "Akute Perikarditis → Ibuprofen 600 mg und Colchicin starten",
+        "Akuter Vorderwand-STEMI → Herzkatheterlabor sofort alarmieren (nicht auf Troponin warten)",
+        "Frühe Repolarisation → zunächst hochsensitives Troponin in 1 Stunde kontrollieren",
+        "Kompletter Linksschenkelblock → altes Vor-EKG anfordern und abwarten"
+      ],
+      "correctIndex": 1,
+      "diagnosisTitle": "Akuter Vorderwand-STEMI (V2–V4)",
+      "keyFindings": [
+        "Ausgeprägte konvexe („Grabstein“-)ST-Streckenhebung direkt aus dem absteigenden R-Schenkel.",
+        "Regionales Muster über der Vorderwand (V2–V4) spricht für akuten RIVA-Verschluss.",
+        "Hochrisiko-Notfall: Jede Verzögerung kostet unmittelbar vitales Myokard."
+      ],
+      "immediateAction": "Sofort Herzkatheterlabor aktivieren (Ziel Door-to-Wire ≤ 60 Min.), Defi-Pads kleben, ASS 250 mg i.v. + UFH 70–100 IE/kg i.v. verabreichen und Schmerzen mit Morphin i.v. titrieren; bei SpO₂ 96 % keinen Sauerstoff geben."
+    },
+    {
+      "id": "drill-ecg-pericarditis",
+      "modality": "ecg",
+      "difficulty": "Klinik",
+      "clinicalContext": "38-jähriger Patient stellt sich 10 Tage nach einem grippalen Infekt mit stechenden, im Liegen zunehmenden und beim Vorbeugen gebesserten Thoraxschmerzen vor. Temperatur 37,8 °C, RR 126/78 mmHg, SpO₂ 98 %.",
+      "ecgPreset": "pericarditis",
+      "ecgLeadHint": "Ableitung II / V4 · 25 mm/s",
+      "question": "Welcher EKG-Befund passt am besten zur Klinik?",
+      "options": [
+        "Akuter Vorderwand-STEMI mit konvexer ST-Hebung",
+        "Hyperkaliämie mit hochgipfligen Zelt-T-Wellen",
+        "Akute Perikarditis mit konkaver (sattelförmiger) ST-Hebung und PQ-Senkung",
+        "Rechtsschenkelblock mit sekundären Repolarisationsstörungen"
+      ],
+      "correctIndex": 2,
+      "diagnosisTitle": "Akute Perikarditis (Stadium I)",
+      "keyFindings": [
+        "Diffuse, nach oben konkave („sattelförmige“) ST-Hebungen aus dem J-Punkt ohne koronar-territoriale Begrenzung.",
+        "Diskrete PQ-Streckensenkung (in aVR spiegelbildlich PQ-Hebung) als typisches Frühzeichen.",
+        "Keine reziproken ST-Senkungen (außer aVR/V1) und keine pathologischen Q-Zacken."
+      ],
+      "immediateAction": "Echokardiographie zum Ausschluss eines hämodynamisch relevanten Perikardergusses sowie Troponin/CRP bestimmen (Myoperikarditis ausschließen); antientzündliche Erstlinientherapie mit Ibuprofen (z. B. 600 mg 3×/Tag + PPI) plus Colchicin (0,5 mg 1–2×/Tag gewichtsadaptiert) und strenger Sportkarenz einleiten."
+    },
+    {
+      "id": "drill-ecg-lbbb",
+      "modality": "ecg",
+      "difficulty": "Klinik",
+      "clinicalContext": "72-jähriger Patient mit langjähriger arterieller Hypertonie und Herzinsuffizienz stellt sich wegen seit 2 Tagen zunehmender Belastungsdyspnoe und Knöchelödemen vor. Kein Vor-EKG vorhanden, RR 144/82 mmHg, SpO₂ 93 %.",
+      "ecgPreset": "lbbb",
+      "ecgLeadHint": "Ableitung V5–V6 · 25 mm/s",
+      "question": "Welche Leitungsstörung erkennen Sie in den linkspräkordialen Ableitungen?",
+      "options": [
+        "Kompletter Rechtsschenkelblock mit rSR'-Konfiguration",
+        "WPW-Syndrom mit verkürzter PQ-Zeit und Delta-Welle",
+        "Monomorphe Kammertachykardie",
+        "Kompletter Linksschenkelblock (QRS ≥ 120 ms) mit diskordanter Repolarisation"
+      ],
+      "correctIndex": 3,
+      "diagnosisTitle": "Kompletter Linksschenkelblock (LSB)",
+      "keyFindings": [
+        "Verbreiterter QRS-Komplex (hier ~150 ms, ≥ 120 ms) bei erhaltener P-Welle.",
+        "Plumpe, gekerbte bzw. M-förmige R-Zacke in I, aVL, V5–V6 ohne septales Q.",
+        "Diskordante (gegenläufige) ST-Senkung und T-Negativierung — bei akuten AP-Beschwerden zwingend Sgarbossa-Kriterien prüfen!"
+      ],
+      "immediateAction": "Vor-EKG besorgen, um neu aufgetretenen von vorbekanntem LSB abzugrenzen; bei ischämietypischen Beschwerden sofort modifizierte Sgarbossa-Kriterien und hs-Troponin prüfen (bei Erfüllung wie STEMI-Äquivalent behandeln), ansonsten kardiale Dekompensation mit Furosemid i.v. und Echokardiographie abklären."
+    },
+    {
+      "id": "drill-ecg-rbbb",
+      "modality": "ecg",
+      "difficulty": "Klinik",
+      "clinicalContext": "64-jähriger Patient kommt zur Abklärung einer seit Wochen leicht eingeschränkten Belastbarkeit; keine akuten Thoraxschmerzen. RR 134/80 mmHg, SpO₂ 96 %, Lunge auskultatorisch frei.",
+      "ecgPreset": "rbbb",
+      "ecgLeadHint": "Ableitung V1 · 25 mm/s",
+      "question": "Welchen charakteristischen Befund zeigt diese Ableitung?",
+      "options": [
+        "Kompletter Rechtsschenkelblock (rSR'-„Hasenohren“ in V1, QRS ≥ 120 ms)",
+        "Kompletter Linksschenkelblock mit tiefem, plumpem QS-Komplex",
+        "VVI-Schrittmacherstimulation mit vertikalem Spike",
+        "Brugada-Muster Typ 1 mit schulterförmiger ST-Hebung"
+      ],
+      "correctIndex": 0,
+      "diagnosisTitle": "Kompletter Rechtsschenkelblock (RSB)",
+      "keyFindings": [
+        "Verbreiterter QRS-Komplex (≥ 120 ms) mit typischer rSR'-Konfiguration („Hasenohren“/M-Form) in V1–V2.",
+        "Sekundäre, diskordante ST-Senkung und T-Negativierung in V1–V2 als normale RSB-Folge.",
+        "Im 12-Kanal-EKG korrespondierend ein breites, plumpes S in I, aVL und V5–V6."
+      ],
+      "immediateAction": "Vor-EKG vergleichen und auf begleitende faszikuläre Blöcke (bifaszikulärer Block?) achten; bei neu aufgetretenem RSB mit Dyspnoe oder Thoraxschmerz gezielt an akute Lungenembolie oder akuten Koronarverschluss denken, bei isoliertem chronischem Befund Echokardiographie ambulant/stationär ergänzen."
+    },
+    {
+      "id": "drill-ecg-avblock2m1",
+      "modality": "ecg",
+      "difficulty": "Fortgeschritten",
+      "clinicalContext": "69-jähriger Patient wird nach einer kurzen Präsynkope auf Station ans Telemetrie-Monitoring angeschlossen. Hausmedikation: Metoprolol 47,5 mg 1-0-1. RR 124/72 mmHg, aktuell beschwerdefrei.",
+      "ecgPreset": "avblock2m1",
+      "ecgLeadHint": "Ableitung II · 25 mm/s",
+      "question": "Welche Überleitungsstörung ist auf dem Streifen dokumentiert?",
+      "options": [
+        "AV-Block II° Typ Mobitz II mit konstantem PQ vor dem Ausfall",
+        "AV-Block II° Typ Wenckebach (Mobitz I) mit progredienter PQ-Verlängerung",
+        "AV-Block III° mit kompletter AV-Dissoziation",
+        "Sinusarrest mit junktionalem Ersatzschlag"
+      ],
+      "correctIndex": 1,
+      "diagnosisTitle": "AV-Block II° Typ Wenckebach (Mobitz I)",
+      "keyFindings": [
+        "Schrittweise Verlängerung der PQ-Zeit von Schlag zu Schlag (Wenckebach-Periodik).",
+        "Schließlich bleibt eine P-Welle ohne nachfolgenden QRS-Komplex (einzelner Überleitungsausfall).",
+        "Nach der Pause startet der nächste Zyklus wieder mit deutlich kürzerer PQ-Zeit."
+      ],
+      "immediateAction": "Betablocker und andere AV-verzögernde Medikamente überprüfen/reduzieren, Elektrolyte (K⁺) sowie Ischämie ausschließen; bei asymptomatischem Wenckebach meist keine Schrittmacherindikation, bei symptomatischen Pausen Monitoring fortführen und kardiologisch vorstellen."
+    },
+    {
+      "id": "drill-ecg-avblock3",
+      "modality": "ecg",
+      "difficulty": "Basis",
+      "clinicalContext": "81-jährige Patientin wird nach zwei kurz aufeinanderfolgenden Synkopen ohne Prodromi mit dem RTW gebracht. Sie ist blass, leicht benommen, RR 88/52 mmHg, SpO₂ 95 %.",
+      "ecgPreset": "avblock3",
+      "ecgLeadHint": "Ableitung II · 25 mm/s",
+      "question": "Welcher lebensbedrohliche Befund liegt vor?",
+      "options": [
+        "Ausgeprägte Sinusbradykardie bei Hypothyreose",
+        "AV-Block II° Typ Wenckebach",
+        "AV-Block III° (totaler AV-Block) mit langsamem Kammer-Ersatzrhythmus",
+        "Vorhofflimmern mit bradykarder Überleitung"
+      ],
+      "correctIndex": 2,
+      "diagnosisTitle": "AV-Block III° mit Kammer-Ersatzrhythmus (~38/min)",
+      "keyFindings": [
+        "Vollständige AV-Dissoziation: P-Wellen (~75/min) und QRS-Komplexe (~38/min) marschieren völlig unabhängig voneinander.",
+        "Ständig wechselnde, zufällige Abstände zwischen P-Wellen und den langsamen, breiten Ersatz-QRS-Komplexen.",
+        "Klinisch klassisches Adams-Stokes-Syndrom mit akuter Hypoperfusion und Asystolie-Risiko."
+      ],
+      "immediateAction": "Sofort Defi-Pads kleben und transkutanes Pacing vorbereiten bzw. bei Instabilität unmittelbar starten (Analgosedierung!); überbrückend Adrenalin-Perfusor (2–10 µg/min) oder Orciprenalin erwägen (Atropin wirkt bei infranodalem Block oft schlecht), reversible Ursachen (K⁺, Ischämie, Medikation) klären und rasche Schrittmacherversorgung organisieren."
+    },
+    {
+      "id": "drill-ecg-vtach",
+      "modality": "ecg",
+      "difficulty": "Basis",
+      "clinicalContext": "68-jähriger Patient mit Z. n. Myokardinfarkt vor 3 Jahren und reduzierter EF (32 %) ruft auf Station wegen plötzlich starkem Schwindel und Druck auf der Brust. Kaltschweißig, RR 82/50 mmHg, Carotispuls schwach tastbar.",
+      "ecgPreset": "vtach",
+      "ecgLeadHint": "Ableitung II · 25 mm/s",
+      "question": "Wie lautet die Diagnose und die unmittelbare Therapie der Wahl?",
+      "options": [
+        "SVT mit Aberration → Adenosin 6 mg schnell i.v.",
+        "Vorhofflattern mit 2:1-Überleitung → Metoprolol 5 mg i.v.",
+        "Torsade de Pointes → Magnesium 2 g i.v. als Monotherapie",
+        "Instabile monomorphe Kammertachykardie (VT) → sofortige synchronisierte elektrische Kardioversion"
+      ],
+      "correctIndex": 3,
+      "diagnosisTitle": "Monomorphe Kammertachykardie (VT, ~165/min)",
+      "keyFindings": [
+        "Regelmäßige, schnelle Breitkomplex-Tachykardie (~165/min, QRS > 140 ms) mit gleichförmigen Komplexen.",
+        "Bei struktureller Herzerkrankung (Z. n. Infarkt) ist eine Breitkomplex-Tachykardie bis zum Beweis des Gegenteils IMMER eine VT (> 90 %).",
+        "Hypotonie (82/50 mmHg), Kaltschweißigkeit und Angina zeigen hämodynamische Instabilität."
+      ],
+      "immediateAction": "Sofortige synchronisierte elektrische Kardioversion (120–150 J biphasisch) nach kurzer Analgosedierung (z. B. Midazolam/Esketamin oder Propofol vorsichtig titriert); im Anschluss K⁺ (> 4,5 mmol/L) und Mg²⁺ ausgleichen, Amiodaron (300 mg i.v. über 20–60 Min.) zur Rezidivprophylaxe erwägen und Ischämie/ICD-Indikation abklären."
+    },
+    {
+      "id": "drill-ecg-torsade",
+      "modality": "ecg",
+      "difficulty": "Fortgeschritten",
+      "clinicalContext": "59-jährige Patientin unter Citalopram, Clarithromycin und Furosemid kollabiert auf der Normalstation plötzlich. Auf dem Defibrillator-Monitor erscheint für 15 Sekunden folgende Spur, Patientin ist kurzzeitig bewusstlos.",
+      "ecgPreset": "torsade",
+      "ecgLeadHint": "Ableitung II · 25 mm/s",
+      "question": "Welche spezifische Rhythmusstörung sehen Sie und welches Medikament ist Erstlinie?",
+      "options": [
+        "Torsade de Pointes (polymorphe VT) → sofort Magnesiumsulfat 2 g i.v. + QT-Auslöser stoppen",
+        "Monomorphe Kammertachykardie → Amiodaron 300 mg i.v.",
+        "Vorhofflimmern mit Schenkelblock → Verapamil 5 mg i.v.",
+        "Kammerflattern → Adenosin 12 mg i.v."
+      ],
+      "correctIndex": 0,
+      "diagnosisTitle": "Torsade de Pointes (polymorphe VT)",
+      "keyFindings": [
+        "Hochfrequente polymorphe Kammertachykardie mit spindelförmig zu- und abnehmender QRS-Amplitude („Spitzenumkehr“).",
+        "Typischer Trigger: Kombination QT-verlängernder Medikamente (Citalopram + Clarithromycin) plus Diuretika-induzierte Hypokaliämie/Hypomagnesiämie.",
+        "Hohe Gefahr der Degeneration in Kammerflimmern — Amiodaron ist hier kontraindiziert (verlängert QTc weiter!)."
+      ],
+      "immediateAction": "Bei Anhalten und Instabilität sofort unsynchronisiert defibrillieren! Medikamentös sofort Magnesiumsulfat 2 g i.v. über 1–2 Min. (auch bei normalem Serum-Mg²⁺!), Kalium zügig auf > 4,5 mmol/L anheben, alle QTc-verlängernden Medikamente absetzen und bei bradykardieabhängigen Rezidiven Frequenz mittels Overdrive-Pacing anheben."
+    },
+    {
+      "id": "drill-ecg-hyperkalemia",
+      "modality": "ecg",
+      "difficulty": "Klinik",
+      "clinicalContext": "73-jähriger Patient mit chronischer Niereninsuffizienz und kürzlich kombinierter Therapie aus Ramipril und Spironolacton klagt über ausgeprägte Beinschwäche und Kribbelparästhesien. RR 138/76 mmHg, SpO₂ 97 %.",
+      "ecgPreset": "hyperkalemia",
+      "ecgLeadHint": "Ableitung V3 · 25 mm/s",
+      "question": "Auf welchen lebensbedrohlichen Notfall weist dieses EKG-Muster unmittelbar hin?",
+      "options": [
+        "Akuter Hinterwand-STEMI mit hyperakutem T",
+        "Schwere Hyperkaliämie mit hochgipfligen Zelt-T-Wellen und QRS-Verbreiterung",
+        "Schwere Hypokaliämie mit ausgeprägten U-Wellen",
+        "Akute Perikarditis mit diffusem ST-Anstieg"
+      ],
+      "correctIndex": 1,
+      "diagnosisTitle": "Schwere Hyperkaliämie im EKG (Zelt-T)",
+      "keyFindings": [
+        "Schmalbasige, symmetrisch spitz-hohe „Zelt-T-Wellen“ (meist am deutlichsten in V2–V4).",
+        "Abgeflachte bis verschwindende P-Wellen und verlängerte PQ-Zeit.",
+        "Beginnende QRS-Verbreiterung als unmittelbares Warnzeichen vor Sinuswellen-EKG und Asystolie/Kammerflimmern."
+      ],
+      "immediateAction": "Sofort Kardioprotektion mit Calciumgluconat 10 % 10 ml langsam i.v. über 2–3 Min. unter EKG-Monitoring (stabilisiert die Membran in 1–3 Min.), unmittelbar gefolgt von Kalium-Shift (10 IE Altinsulin in 250 ml Glukose 10 % oder 50 ml G40 % i.v. + Salbutamol-Inhalation) sowie Kalium-Elimination (Schleifendiuretikum / Kaliumbinder / Notfalldialyse)."
+    },
+    {
+      "id": "drill-ecg-wpw",
+      "modality": "ecg",
+      "difficulty": "Fortgeschritten",
+      "clinicalContext": "24-jähriger Sportstudent stellt sich nach einer selbstlimitierenden Episode von Herzrasen (ca. 10 Minuten) beim Joggen in der Notaufnahme vor. Jetzt beschwerdefrei, RR 118/72 mmHg, SpO₂ 99 %.",
+      "ecgPreset": "wpw",
+      "ecgLeadHint": "Ableitung II / V4 · 25 mm/s",
+      "question": "Welche charakteristische Veränderung entdecken Sie im Ruhe-EKG?",
+      "options": [
+        "Kompletter Linksschenkelblock mit M-förmiger R-Zacke",
+        "AV-Block I° mit verlängerter PQ-Zeit",
+        "WPW-Präexzitationsmuster mit verkürzter PQ-Zeit und Delta-Welle",
+        "Frühe Repolarisation als harmlose Sportlervariante"
+      ],
+      "correctIndex": 2,
+      "diagnosisTitle": "WPW-Syndrom (Präexzitation mit Delta-Welle)",
+      "keyFindings": [
+        "Verkürzte PQ-Zeit (< 120 ms) durch vorzeitige Erregung über eine akzessorische Leitungsbahn (Kent-Bündel).",
+        "Typischer schräg-träger Anstieg am QRS-Beginn („Delta-Welle“) mit dadurch scheinbar verbreitertem QRS.",
+        "Sekundäre ST-/T-Veränderungen (oft T-Abflachung/-Negativierung) ohne zugrundeliegende Ischämie."
+      ],
+      "immediateAction": "Bei symptomatischer Tachykardie-Anamnese (WPW-Syndrom) elektrophysiologische Vorstellung zur kurativen Katheterablation veranlassen; Patient und Akte klar dokumentieren: Im Falle von präexzitiertem Vorhofflimmern (FBI-Tachykardie) sind AV-Blocker (Adenosin, Verapamil, Betablocker, Amiodaron) streng kontraindiziert → dann Kardioversion oder Ajmalin!"
+    },
+    {
+      "id": "drill-ecg-pacemaker",
+      "modality": "ecg",
+      "difficulty": "Klinik",
+      "clinicalContext": "79-jähriger Patient kommt zur präoperativen internistischen Risikoevaluation vor geplanter elektiver Hüft-TEP. Er fühlt sich gut belastbar, RR 132/76 mmHg, SpO₂ 97 % unter Raumluft.",
+      "ecgPreset": "pacemaker",
+      "ecgLeadHint": "Ableitung V5 · 25 mm/s",
+      "question": "Wie interpretieren Sie diesen EKG-Streifen korrekt?",
+      "options": [
+        "Akuter Vorderwand-STEMI bei vorbestehendem Linksschenkelblock",
+        "Spontaner Kammer-Ersatzrhythmus bei AV-Block III°",
+        "Artefakt durch Muskelzittern bei normalem Sinusrhythmus",
+        "Regelrechte ventrikuläre Schrittmacherstimulation (VVI) mit Stimulus-Spikes"
+      ],
+      "correctIndex": 3,
+      "diagnosisTitle": "Regelrechte VVI-Schrittmacherstimulation",
+      "keyFindings": [
+        "Scharfe, nadelförmige vertikale Stimulations-Spikes unmittelbar vor jedem QRS-Komplex.",
+        "Auf jeden Spike folgt zuverlässig ein breiter, linksschenkelblockartig deformierter QRS-Komplex (regelrechtes Capture, typisch für RV-Spitzen-Sonde).",
+        "Diskordante ST-T-Strecke als normale Folge der veränderten ventrikulären Depolarisation."
+      ],
+      "immediateAction": "Schrittmacherausweis kontrollieren (Aggregattyp, Indikation, letztes Abfragedatum < 6–12 Monate, Eigenrhythmus/Abhängigkeit) und vor der OP das perioperative Management (bipolare Kauternutzung, ggf. Magnetauflage oder Umprogrammierung auf V00/D00) mit Anästhesie und Kardiologie abstimmen."
+    },
+    {
+      "id": "drill-bga-dka",
+      "modality": "bga",
+      "difficulty": "Basis",
+      "clinicalContext": "23-jähriger Patient kommt mit starkem Durst, Übelkeit, Bauchschmerzen und tiefer, beschleunigter Atmung (AF 28/min) in die ZNA. RR 102/62 mmHg, HF 118/min, trockene Schleimhäute.",
+      "labItems": [
+        { "name": "pH (arteriell)", "value": "7,14", "unit": "", "reference": "7,35–7,45", "status": "criticalLow" },
+        { "name": "pCO₂", "value": "21", "unit": "mmHg", "reference": "35–45", "status": "criticalLow" },
+        { "name": "HCO₃⁻", "value": "7,0", "unit": "mmol/L", "reference": "22–26", "status": "criticalLow" },
+        { "name": "Base Excess (BE)", "value": "-20,8", "unit": "mmol/L", "reference": "-2 bis +2", "status": "criticalLow" },
+        { "name": "Natrium (Na⁺)", "value": "132", "unit": "mmol/L", "reference": "135–145", "status": "low" },
+        { "name": "Chlorid (Cl⁻)", "value": "98", "unit": "mmol/L", "reference": "98–107", "status": "normal" },
+        { "name": "Kalium (K⁺)", "value": "5,4", "unit": "mmol/L", "reference": "3,5–5,1", "status": "high" },
+        { "name": "Glukose", "value": "468", "unit": "mg/dL", "reference": "70–100", "status": "criticalHigh" },
+        { "name": "Laktat", "value": "2,4", "unit": "mmol/L", "reference": "< 2,0", "status": "high" }
+      ],
+      "question": "Welche Störung liegt vor und welche Falle müssen Sie bei der Therapie unbedingt beachten?",
+      "options": [
+        "Diabetische Ketoazidose (HAGMA) — K⁺ ist scheinbar erhöht, fällt unter Insulin aber rasch gefährlich ab!",
+        "Laktatazidose — sofortige Natriumbikarbonat-Gabe bis pH > 7,35 und Insulinbolus 20 IE i.v.",
+        "Hyperchlorämische metabolische Azidose — Kaliumgabe ist streng kontraindiziert bei K⁺ 5,4 mmol/L.",
+        "Respiratorische Alkalose bei Hyperventilation — Rückatmung in Beutel und Glukose kontrollieren."
+      ],
+      "correctIndex": 0,
+      "diagnosisTitle": "Diabetische Ketoazidose (HAGMA + Kalium-Falle)",
+      "keyFindings": [
+        "Schwere High-Anion-Gap metabolische Azidose: pH 7,14, HCO₃⁻ 7,0 mmol/L, Anionenlücke = 132 − (98 + 7) = 27 mmol/L (Norm 8–12).",
+        "Adäquate respiratorische Kompensation (Kußmaul-Atmung) mit pCO₂ 21 mmHg (Winter-Formel: 1,5 × 7 + 8 ± 2 = 18,5 ± 2).",
+        "Kalium-Falle: Trotz K⁺ 5,4 mmol/L besteht durch osmotische Diurese ein massives Gesamtkörper-K⁺-Defizit — Insulin verschiebt K⁺ rapide nach intrazellulär."
+      ],
+      "immediateAction": "Sofort Volumensubstitution mit balancierter Vollelektrolytlösung (1 L in der 1. Stunde), dann Insulin-Perfusor mit 0,05–0,1 IE/kg/h (kein Bolus, BZ-Senkung max. 50–70 mg/dL/h!) und stündliche BGA-Kontrollen; Kalium ab K⁺ < 5,2 mmol/L konsequent substituieren (Ziel 4,0–5,0 mmol/L), Ketone bestimmen und Auslöser suchen."
+    },
+    {
+      "id": "drill-bga-copd",
+      "modality": "bga",
+      "difficulty": "Basis",
+      "clinicalContext": "69-jähriger Patient mit bekanntem Nikotinabusus und chronischer Dyspnoe wird wegen seit 3 Tagen vermehrtem gelblichem Auswurf und zunehmender Luftnot gebracht. Er wirkt erschöpft und schläfrig, unter 4 L/min O₂ im RTW weiter eingetrübt.",
+      "labItems": [
+        { "name": "pH (arteriell)", "value": "7,21", "unit": "", "reference": "7,35–7,45", "status": "criticalLow" },
+        { "name": "pCO₂", "value": "78", "unit": "mmHg", "reference": "35–45", "status": "criticalHigh" },
+        { "name": "pO₂", "value": "54", "unit": "mmHg", "reference": "75–100", "status": "low" },
+        { "name": "HCO₃⁻", "value": "30,5", "unit": "mmol/L", "reference": "22–26", "status": "high" },
+        { "name": "Base Excess (BE)", "value": "+2,8", "unit": "mmol/L", "reference": "-2 bis +2", "status": "high" },
+        { "name": "SaO₂", "value": "84", "unit": "%", "reference": "95–99", "status": "criticalLow" },
+        { "name": "Laktat", "value": "1,9", "unit": "mmol/L", "reference": "< 2,0", "status": "normal" }
+      ],
+      "question": "Wie klassifizieren Sie diese BGA und was ist die vordringlichste Therapie?",
+      "options": [
+        "Akute unkompensierte respiratorische Azidose → O₂-Fluss auf 12 L/min über Reservoirmaske erhöhen",
+        "Akut-auf-chronische respiratorische Azidose (AECOPD) → sofortige NIV starten und Ziel-SpO₂ 88–92 % anstreben",
+        "Primäre metabolische Alkalose mit respiratorischer Kompensation → Acetazolamid i.v. verabreichen",
+        "Gemischte respiratorische und laktazidotische Azidose → sofortige Intubation ohne NIV-Versuch"
+      ],
+      "correctIndex": 1,
+      "diagnosisTitle": "Dekompensierte COPD (akut-auf-chronische resp. Azidose)",
+      "keyFindings": [
+        "Schwere respiratorische Azidose (pH 7,21, pCO₂ 78 mmHg) als Zeichen einer akuten ventilatorischen Insuffizienz.",
+        "Deutlich erhöhtes HCO₃⁻ (30,5 mmol/L) beweist die vorbestehende renale Kompensation einer chronischen Hyperkapnie („akut-auf-chronisch“).",
+        "pH < 7,35 bei pCO₂ > 45 mmHg ist die klassische, lebensrettende Indikation für nicht-invasive Beatmung (NIV)."
+      ],
+      "immediateAction": "Umgehend nicht-invasive Beatmung (NIV, z. B. IPAP 14–18 / EPAP 5–6 cmH₂O) starten, Sauerstoff streng auf Ziel-SpO₂ 88–92 % titrieren, Bronchodilatatoren (Salbutamol + Ipratropium) inhalieren, Prednisolon 40–50 mg i.v./p.o. sowie bei purulentem Sputum Antibiotikatherapie geben und BGA nach 30–60 Min. kontrollieren."
+    },
+    {
+      "id": "drill-bga-laktatazidose",
+      "modality": "bga",
+      "difficulty": "Klinik",
+      "clinicalContext": "77-jähriger Patient mit bekanntem Vorhofflimmern (Antikoagulation vor 10 Tagen pausiert) klagt seit 5 Stunden über heftigste diffuse Bauchschmerzen bei überraschend weichem Abdomen. RR 86/50 mmHg, HF 124/min, kalte marmorierte Knie.",
+      "labItems": [
+        { "name": "pH (arteriell)", "value": "7,19", "unit": "", "reference": "7,35–7,45", "status": "criticalLow" },
+        { "name": "pCO₂", "value": "24", "unit": "mmHg", "reference": "35–45", "status": "criticalLow" },
+        { "name": "pO₂", "value": "88", "unit": "mmHg", "reference": "75–100", "status": "normal" },
+        { "name": "HCO₃⁻", "value": "8,8", "unit": "mmol/L", "reference": "22–26", "status": "criticalLow" },
+        { "name": "Base Excess (BE)", "value": "-18,4", "unit": "mmol/L", "reference": "-2 bis +2", "status": "criticalLow" },
+        { "name": "Natrium (Na⁺)", "value": "138", "unit": "mmol/L", "reference": "135–145", "status": "normal" },
+        { "name": "Chlorid (Cl⁻)", "value": "103", "unit": "mmol/L", "reference": "98–107", "status": "normal" },
+        { "name": "Laktat", "value": "9,6", "unit": "mmol/L", "reference": "< 2,0", "status": "criticalHigh" }
+      ],
+      "question": "Welcher hochdringliche Verdacht ergibt sich aus BGA und Klinik?",
+      "options": [
+        "Hyperchlorämische Azidose bei Gastroenteritis",
+        "Diabetische Ketoazidose als Erstmanifestation",
+        "Schwere Laktatazidose (HAGMA) bei V. a. akute Mesenterialischämie / septischem Schock",
+        "Salicylat-Intoxikation mit gemischter Störung"
+      ],
+      "correctIndex": 2,
+      "diagnosisTitle": "Schwere Laktatazidose (V. a. Mesenterialischämie / Schock)",
+      "keyFindings": [
+        "Schwere High-Anion-Gap metabolische Azidose: pH 7,19, HCO₃⁻ 8,8 mmol/L, AG = 138 − (103 + 8,8) = 26,2 mmol/L.",
+        "Massiv erhöhtes Laktat (9,6 mmol/L) bei Schockzeichen und klassischer Diskrepanz zwischen vernichtendem Schmerz und weichem Bauch.",
+        "Respiratorische Teilkompensation (pCO₂ 24 mmHg) erschöpft sich rasch ohne Kausaltherapie."
+      ],
+      "immediateAction": "Sofortige Schocktherapie (balancierte Kristalloide + Noradrenalin-Perfusor, Ziel-MAD ≥ 65 mmHg), unverzügliche CT-Angiographie des Abdomens zum Ausschluss/Nachweis einer Mesenterialischämie, frühzeitige Hinzuziehung von Viszeral-/Gefäßchirurgie sowie Breitspektrum-Antibiotikatherapie und Analgesie."
+    },
+    {
+      "id": "drill-bga-lae-alkalose",
+      "modality": "bga",
+      "difficulty": "Klinik",
+      "clinicalContext": "54-jährige Patientin entwickelt 9 Tage nach einer Kniegelenks-Arthroskopie plötzlich Luftnot, einen stechenden rechts-thorakalen Schmerz und Tachykardie (HF 116/min). RR 114/72 mmHg, AF 26/min, Lunge auskultatorisch unauffällig.",
+      "labItems": [
+        { "name": "pH (arteriell)", "value": "7,51", "unit": "", "reference": "7,35–7,45", "status": "high" },
+        { "name": "pCO₂", "value": "28", "unit": "mmHg", "reference": "35–45", "status": "low" },
+        { "name": "pO₂", "value": "56", "unit": "mmHg", "reference": "75–100", "status": "low" },
+        { "name": "HCO₃⁻", "value": "21,8", "unit": "mmol/L", "reference": "22–26", "status": "low" },
+        { "name": "Base Excess (BE)", "value": "-0,8", "unit": "mmol/L", "reference": "-2 bis +2", "status": "normal" },
+        { "name": "SaO₂", "value": "89", "unit": "%", "reference": "95–99", "status": "low" },
+        { "name": "Laktat", "value": "2,3", "unit": "mmol/L", "reference": "< 2,0", "status": "high" }
+      ],
+      "question": "Wie interpretieren Sie diese arterielle BGA im klinischen Kontext?",
+      "options": [
+        "Psychogene Hyperventilation ohne organische Ursache",
+        "Chronische respiratorische Alkalose mit vollständiger renaler Kompensation",
+        "Metabolische Alkalose durch Volumenmangel",
+        "Akute respiratorische Alkalose mit Hypoxämie — hochverdächtig auf akute Lungenembolie"
+      ],
+      "correctIndex": 3,
+      "diagnosisTitle": "Akute respiratorische Alkalose + Hypoxämie (V. a. LAE)",
+      "keyFindings": [
+        "pH 7,51 mit deutlich erniedrigtem pCO₂ (28 mmHg) bei nahezu normalem HCO₃⁻ (21,8 mmol/L) = akute respiratorische Alkalose.",
+        "Entscheidender Unterschied zur psychogenen Hyperventilation: der gleichzeitig stark erniedrigte pO₂ (56 mmHg) und verbreiterte AaDO₂!",
+        "Postoperative Konstellation + Tachykardie + Hypoxämie + Hypokapnie ist das Lehrbuchmuster der akuten Lungenembolie."
+      ],
+      "immediateAction": "Sauerstoffgabe (Ziel-SpO₂ > 94 %), sofortige Risikostratifizierung (Wells-Score, 12-Kanal-EKG, Troponin, Bedside-Echo auf Rechtsherzbelastung), bei hoher klinischer Wahrscheinlichkeit unmittelbar therapeutische Antikoagulation (z. B. NMH/UFH) einleiten und notfallmäßige CT-Pulmonalisangiographie durchführen."
+    },
+    {
+      "id": "drill-bga-metab-alkalose",
+      "modality": "bga",
+      "difficulty": "Klinik",
+      "clinicalContext": "63-jähriger Patient mit bekannter Herzinsuffizienz und eigenständig verdoppelter Diuretikadosis klagt zusätzlich seit 4 Tagen über rezidivierendes Erbrechen und ausgeprägte Muskelschwäche. RR 98/58 mmHg, HF 96/min, flache Atmung.",
+      "labItems": [
+        { "name": "pH (arteriell)", "value": "7,52", "unit": "", "reference": "7,35–7,45", "status": "criticalHigh" },
+        { "name": "pCO₂", "value": "49", "unit": "mmHg", "reference": "35–45", "status": "high" },
+        { "name": "pO₂", "value": "82", "unit": "mmHg", "reference": "75–100", "status": "normal" },
+        { "name": "HCO₃⁻", "value": "39,0", "unit": "mmol/L", "reference": "22–26", "status": "criticalHigh" },
+        { "name": "Base Excess (BE)", "value": "+14,5", "unit": "mmol/L", "reference": "-2 bis +2", "status": "criticalHigh" },
+        { "name": "Natrium (Na⁺)", "value": "135", "unit": "mmol/L", "reference": "135–145", "status": "normal" },
+        { "name": "Chlorid (Cl⁻)", "value": "86", "unit": "mmol/L", "reference": "98–107", "status": "criticalLow" },
+        { "name": "Kalium (K⁺)", "value": "2,6", "unit": "mmol/L", "reference": "3,5–5,1", "status": "criticalLow" }
+      ],
+      "question": "Welche Störung liegt vor und was ist der Schlüssel zur Korrektur?",
+      "options": [
+        "Hypochlorämische, hypokaliämische metabolische Alkalose → NaCl 0,9 % + konsequente KCl-Substitution",
+        "Chronisch kompensierte respiratorische Azidose → sofortige NIV-Beatmung",
+        "Primäre respiratorische Alkalose → Analgesie und Sedierung",
+        "Metabolische Alkalose ohne Therapiebedarf → Schleifendiuretikum weitergeben"
+      ],
+      "correctIndex": 0,
+      "diagnosisTitle": "Metabolische Alkalose (Hypokaliämie & Hypochlorämie)",
+      "keyFindings": [
+        "Deutliche Alkalämie (pH 7,52) mit massiv erhöhtem HCO₃⁻ (39,0 mmol/L) und BE (+14,5 mmol/L) bei adäquater respiratorischer Kompensation (pCO₂ 49 mmHg).",
+        "Ausgeprägte Hypochlorämie (86 mmol/L) und kritische Hypokaliämie (2,6 mmol/L) durch Magensäureverlust (HCl) und Schleifendiuretika.",
+        "Ohne Chlorid- und Kaliumausgleich kann die Niere überschüssiges Bikarbonat nicht ausscheiden (Aufrechterhaltung der Alkalose)."
+      ],
+      "immediateAction": "Schleifendiuretikum sofort pausieren, EKG-Monitoring wegen kritischer Hypokaliämie (2,6 mmol/L → Torsade/Arrhythmie-Gefahr!), vorsichtige Volumen- und Chloridgabe mit NaCl 0,9 % sowie zügige Kaliumchlorid-Substitution (z. B. 40 mmol KCl p.o. + i.v. über Perfusor/Infusion, peripher max. 10–20 mmol/h) und Antiemese einleiten."
+    },
+    {
+      "id": "drill-bga-nagma-diarrhoe",
+      "modality": "bga",
+      "difficulty": "Klinik",
+      "clinicalContext": "58-jährige Patientin stellt sich nach 6 Tagen heftiger wässriger Durchfälle (8–10×/Tag) im Anschluss an eine Antibiotikatherapie mit Schwindel und Schwäche vor. RR 96/60 mmHg, HF 108/min, trockene Zunge.",
+      "labItems": [
+        { "name": "pH (arteriell)", "value": "7,27", "unit": "", "reference": "7,35–7,45", "status": "low" },
+        { "name": "pCO₂", "value": "28", "unit": "mmHg", "reference": "35–45", "status": "low" },
+        { "name": "HCO₃⁻", "value": "12,5", "unit": "mmol/L", "reference": "22–26", "status": "criticalLow" },
+        { "name": "Base Excess (BE)", "value": "-13,2", "unit": "mmol/L", "reference": "-2 bis +2", "status": "criticalLow" },
+        { "name": "Natrium (Na⁺)", "value": "137", "unit": "mmol/L", "reference": "135–145", "status": "normal" },
+        { "name": "Chlorid (Cl⁻)", "value": "114", "unit": "mmol/L", "reference": "98–107", "status": "high" },
+        { "name": "Kalium (K⁺)", "value": "2,9", "unit": "mmol/L", "reference": "3,5–5,1", "status": "low" },
+        { "name": "Laktat", "value": "1,3", "unit": "mmol/L", "reference": "< 2,0", "status": "normal" }
+      ],
+      "question": "Wie ordnen Sie diese metabolische Azidose pathophysiologisch exakt ein?",
+      "options": [
+        "High-Anion-Gap metabolische Azidose durch Laktatakkumulation",
+        "Hyperchlorämische Normal-Anion-Gap metabolische Azidose (NAGMA) durch intestinalen HCO₃⁻-Verlust",
+        "Gemischte respiratorische und metabolische Azidose bei Sepsis",
+        "Akute respiratorische Alkalose mit sekundärer Hypokaliämie"
+      ],
+      "correctIndex": 1,
+      "diagnosisTitle": "Normal-Anion-Gap metabolische Azidose (NAGMA) bei Diarrhö",
+      "keyFindings": [
+        "Metabolische Azidose (pH 7,27, HCO₃⁻ 12,5 mmol/L) mit normaler Anionenlücke: AG = 137 − (114 + 12,5) = 10,5 mmol/L.",
+        "Hyperchlorämie (114 mmol/L) kompensiert elektroneutral den massiven Bikarbonatverlust über den Stuhl; Laktat ist normal (1,3 mmol/L).",
+        "Zusätzliche Hypokaliämie (2,9 mmol/L) durch enteralen Kaliumverlust — bei Azidose bedeutet K⁺ 2,9 ein sehr großes Defizit!"
+      ],
+      "immediateAction": "Zügige Rehydratation mit balancierter Vollelektrolytlösung (KEIN NaCl 0,9 %, um die Hyperchlorämie nicht zu verschlimmern!), frühzeitige Kaliumsubstitution, Stuhldiagnostik inkl. Clostridioides-difficile-Toxin (Z. n. Antibiotika!) und Kontaktisolation veranlassen."
+    },
+    {
+      "id": "drill-bga-co-intox",
+      "modality": "bga",
+      "difficulty": "Fortgeschritten",
+      "clinicalContext": "41-jähriger Patient wird mit starken Kopfschmerzen, Schwindel, Übelkeit und kurzer Synkope nach Reparaturarbeiten an einer Gastherme im Keller gebracht. Pulsoxymetrie am Finger zeigt beruhigende SpO₂ 98 %! RR 130/78 mmHg, HF 112/min.",
+      "labItems": [
+        { "name": "pH (arteriell)", "value": "7,32", "unit": "", "reference": "7,35–7,45", "status": "low" },
+        { "name": "pCO₂", "value": "33", "unit": "mmHg", "reference": "35–45", "status": "low" },
+        { "name": "pO₂", "value": "94", "unit": "mmHg", "reference": "75–100", "status": "normal" },
+        { "name": "HCO₃⁻", "value": "16,4", "unit": "mmol/L", "reference": "22–26", "status": "low" },
+        { "name": "O₂-Hb (fraktionell)", "value": "69", "unit": "%", "reference": "94–98", "status": "criticalLow" },
+        { "name": "CO-Hb", "value": "28,4", "unit": "%", "reference": "< 2,0", "status": "criticalHigh" },
+        { "name": "Laktat", "value": "5,8", "unit": "mmol/L", "reference": "< 2,0", "status": "criticalHigh" }
+      ],
+      "question": "Was erklärt die Diskrepanz zwischen Finger-SpO₂ (98 %) und schwerer Klinik?",
+      "options": [
+        "Messfehler der arteriellen BGA — die normale pO₂ schließt eine Hypoxie aus",
+        "Methämoglobinämie mit klassischem Sättigungsplateau bei 85 %",
+        "Schwere Kohlenmonoxid-Intoxikation (CO-Hb 28,4 %) mit zellulärer Hypoxie und Laktatazidose",
+        "Lungenembolie mit kompensatorischer Hyperventilation"
+      ],
+      "correctIndex": 2,
+      "diagnosisTitle": "Schwere Kohlenmonoxid-Intoxikation (CO-Hb 28,4 %)",
+      "keyFindings": [
+        "Standard-Pulsoxymeter können CO-Hb nicht von O₂-Hb unterscheiden → falsch normale Finger-SpO₂ (98 %) und normaler physikalisch gelöster pO₂ (94 mmHg)!",
+        "Erst die CO-Oxymetrie in der BGA entlarvt CO-Hb 28,4 % und die dramatisch erniedrigte fraktionelle O₂-Hb-Sättigung (69 %).",
+        "Laktat 5,8 mmol/L und Azidose (pH 7,32) belegen die schwere zelluläre Hypoxie (zusätzlich Hemmung der Cytochrom-c-Oxidase)."
+      ],
+      "immediateAction": "Sofort 100 % Sauerstoff hochdosiert über dicht sitzende Reservoirmaske oder NIV/CPAP verabreichen (verkürzt CO-HWZ von ~4–5 h auf ~60–90 Min.), 12-Kanal-EKG + Troponin abnehmen (Myokardischämie!) und bei Synkope/neurologischen Symptomen sowie CO-Hb > 25 % umgehend hyperbare Sauerstofftherapie (HBO-Zentrum) prüfen."
+    },
+    {
+      "id": "drill-bga-asthma-erschoepfung",
+      "modality": "bga",
+      "difficulty": "Fortgeschritten",
+      "clinicalContext": "27-jähriger Patient mit bekanntem allergischem Asthma kommt mit schwerer Atemnot seit 8 Stunden. Trotz 6 L/min O₂ und erster Inhalation atmet er mit AF 32/min unter massivem Einsatz der Atemhilfsmuskulatur; das Giemen wird gerade leiser, er spricht nur noch einzelne Wörter.",
+      "labItems": [
+        { "name": "pH (arteriell)", "value": "7,36", "unit": "", "reference": "7,35–7,45", "status": "normal" },
+        { "name": "pCO₂", "value": "42", "unit": "mmHg", "reference": "35–45", "status": "normal" },
+        { "name": "pO₂", "value": "58", "unit": "mmHg", "reference": "75–100", "status": "low" },
+        { "name": "HCO₃⁻", "value": "22,8", "unit": "mmol/L", "reference": "22–26", "status": "normal" },
+        { "name": "SaO₂", "value": "89", "unit": "%", "reference": "95–99", "status": "low" },
+        { "name": "Laktat", "value": "3,4", "unit": "mmol/L", "reference": "< 2,0", "status": "high" }
+      ],
+      "question": "Wie bewerten Sie das „normale“ pCO₂ von 42 mmHg in dieser Situation?",
+      "options": [
+        "Beruhigender Befund: Da pH und pCO₂ im Normbereich liegen, kann der Patient nach einer weiteren Inhalation entlassen werden.",
+        "Zeichen einer chronischen Hyperkapnie wie bei COPD — O₂-Gabe sofort auf 1 L/min drosseln.",
+        "Harmlose Begleiterscheinung der Salbutamol-Inhalation ohne klinische Konsequenz.",
+        "Hochgradiges Alarmsignal für drohende respiratorische Erschöpfung und unmittelbar bevorstehendes Atemversagen!"
+      ],
+      "correctIndex": 3,
+      "diagnosisTitle": "Lebensbedrohlicher Asthmaanfall mit drohender Erschöpfung",
+      "keyFindings": [
+        "Im Asthmaanfall hyperventiliert der Patient primär (erwartetes pCO₂ < 30–35 mmHg) — ein „normales“ pCO₂ (42 mmHg) bei AF 32/min bedeutet Pseudonormalisierung durch Muskelerschöpfung!",
+        "Leiser werdendes Atemgeräusch („silent chest“), Sprechdyspnoe und Laktat 3,4 mmol/L (Atemmuskelarbeit + β₂-Agonisten) bestätigen die Dekompensation.",
+        "Hypoxämie (pO₂ 58 mmHg) trotz 6 L/min O₂ zeigt die hochgradige Ventilations-Perfusions-Störung."
+      ],
+      "immediateAction": "Sofort Intensiv-/Anästhesie-Team hinzurufen und Intubationsbereitschaft herstellen! Maximal eskalieren: hochdosiert O₂ (Ziel-SpO₂ 93–95 %), kontinuierliche Verneblung Salbutamol + Ipratropium, Prednisolon 100 mg i.v., Magnesiumsulfat 2 g i.v. über 20 Min., ggf. Reproterol/Terbutalin i.v. und engmaschige BGA in 15–20 Minuten."
+    },
+    {
+      "id": "drill-bga-opioid",
+      "modality": "bga",
+      "difficulty": "Basis",
+      "clinicalContext": "36-jähriger Patient wird somnolent bis soporös (GCS 7) mit stecknadelkopfgroßen Pupillen und einer Atemfrequenz von 5/min auf einer Parkbank aufgefunden. RR 104/64 mmHg, HF 72/min, keine sichtbaren Verletzungen.",
+      "labItems": [
+        { "name": "pH (arteriell)", "value": "7,17", "unit": "", "reference": "7,35–7,45", "status": "criticalLow" },
+        { "name": "pCO₂", "value": "72", "unit": "mmHg", "reference": "35–45", "status": "criticalHigh" },
+        { "name": "pO₂", "value": "52", "unit": "mmHg", "reference": "75–100", "status": "criticalLow" },
+        { "name": "HCO₃⁻", "value": "25,5", "unit": "mmol/L", "reference": "22–26", "status": "normal" },
+        { "name": "Base Excess (BE)", "value": "-2,5", "unit": "mmol/L", "reference": "-2 bis +2", "status": "low" },
+        { "name": "SaO₂", "value": "82", "unit": "%", "reference": "95–99", "status": "criticalLow" },
+        { "name": "Laktat", "value": "1,8", "unit": "mmol/L", "reference": "< 2,0", "status": "normal" }
+      ],
+      "question": "Welche BGA-Störung liegt vor und was ist die sofortige kausale Maßnahme?",
+      "options": [
+        "Akute unkompensierte respiratorische Azidose (Opioid-Intoxikation) → Atemweg sichern, O₂/Assist-Beatmung und Naloxon titriert i.v.",
+        "Chronische respiratorische Azidose bei COPD → Flumazenil 0,5 mg i.v.",
+        "Metabolische Azidose mit respiratorischer Erschöpfung → Natriumbikarbonat 8,4 % 100 ml i.v.",
+        "Akute Lungenembolie → sofortige systemische Thrombolyse"
+      ],
+      "correctIndex": 0,
+      "diagnosisTitle": "Akute respiratorische Azidose bei Opioid-Überdosierung",
+      "keyFindings": [
+        "Schwere respiratorische Azidose (pH 7,17, pCO₂ 72 mmHg) mit akutem hypoxämischem Atemversagen (pO₂ 52 mmHg).",
+        "Normwertiges HCO₃⁻ (25,5 mmol/L) beweist den akuten Beginn — die Niere hatte noch keine Zeit zur Kompensation (im Gegensatz zur chronischen COPD!).",
+        "Klassische Opioid-Trias: Bewusstseinstrübung, Atemdepression (AF 5/min) und Miosis."
+      ],
+      "immediateAction": "Atemwege freimachen, Sauerstoff geben und ggf. kurzfristig mit Beutel-Maske assistiert beatmen; Naloxon vorsichtig titriert i.v. verabreichen (0,1–0,4 mg alle 2–3 Min. bis adäquate Spontanatmung einsetzt, um akutes Entzugsdelir zu vermeiden) und mindestens 2–4 Stunden überwachen (Re-Sedierung bei langwirksamen Opioiden wie Methadon/Fentanyl!)."
+    },
+    {
+      "id": "drill-bga-nacl-hyperchloraemie",
+      "modality": "bga",
+      "difficulty": "Fortgeschritten",
+      "clinicalContext": "62-jähriger Patient nach großer abdomineller Tumor-OP erhält perioperativ insgesamt 6 Liter NaCl 0,9 % zur Volumentherapie. Postoperativ ist er wach, warm, normoton (RR 124/74 mmHg, HF 82/min) mit guter Diurese; die Routine-BGA fällt jedoch auf.",
+      "labItems": [
+        { "name": "pH (arteriell)", "value": "7,29", "unit": "", "reference": "7,35–7,45", "status": "low" },
+        { "name": "pCO₂", "value": "34", "unit": "mmHg", "reference": "35–45", "status": "low" },
+        { "name": "HCO₃⁻", "value": "15,8", "unit": "mmol/L", "reference": "22–26", "status": "low" },
+        { "name": "Base Excess (BE)", "value": "-10,2", "unit": "mmol/L", "reference": "-2 bis +2", "status": "criticalLow" },
+        { "name": "Natrium (Na⁺)", "value": "144", "unit": "mmol/L", "reference": "135–145", "status": "normal" },
+        { "name": "Chlorid (Cl⁻)", "value": "118", "unit": "mmol/L", "reference": "98–107", "status": "criticalHigh" },
+        { "name": "Kalium (K⁺)", "value": "4,3", "unit": "mmol/L", "reference": "3,5–5,1", "status": "normal" },
+        { "name": "Laktat", "value": "1,4", "unit": "mmol/L", "reference": "< 2,0", "status": "normal" }
+      ],
+      "question": "Was ist die Ursache dieser postoperativen Azidose?",
+      "options": [
+        "Okkulte Nachblutung mit hämorrhagischem Schock und Laktatazidose",
+        "Iatrogene hyperchlorämische Normal-Anion-Gap-Azidose durch unphysiologische NaCl-0,9%-Gabe",
+        "Postoperative respiratorische Insuffizienz durch Opioid-Überhang",
+        "Diabetische Ketoazidose durch operativen Stress"
+      ],
+      "correctIndex": 1,
+      "diagnosisTitle": "Hyperchlorämische Azidose nach massiver NaCl-0,9%-Gabe",
+      "keyFindings": [
+        "Metabolische Azidose (pH 7,29, HCO₃⁻ 15,8 mmol/L) bei normalem Laktat (1,4 mmol/L) und normaler Anionenlücke: AG = 144 − (118 + 15,8) = 10,2 mmol/L.",
+        "Deutliche Hyperchlorämie (118 mmol/L): NaCl 0,9 % enthält unphysiologisch hohe 154 mmol/L Chlorid (vs. Plasma ~103 mmol/L) und senkt die Strong Ion Difference.",
+        "Gute Hämodynamik, normale Perfusion und normales Laktat schließen eine schwere Gewebehypoxie aus."
+      ],
+      "immediateAction": "NaCl 0,9 % sofort absetzen und auf balancierte Vollelektrolytlösungen (z. B. Jonosteril/Ringer-Acetat) umstellen; bei stabiler Nierenfunktion korrigiert sich die hyperchlorämische Azidose spontan, engmaschige Kontrolle von Kreatinin/Diurese (Hyperchlorämie begünstigt renale Vasokonstriktion)."
+    },
+    {
+      "id": "drill-bga-uraemie",
+      "modality": "bga",
+      "difficulty": "Klinik",
+      "clinicalContext": "76-jähriger Patient mit bekannter diabetischer Nephropathie stellt sich mit seit 3 Tagen bestehender Übelkeit, Appetitlosigkeit, starkem Juckreiz, Somnolenz und nahezu fehlender Urinausscheidung vor. RR 162/92 mmHg, AF 24/min.",
+      "labItems": [
+        { "name": "pH (arteriell)", "value": "7,23", "unit": "", "reference": "7,35–7,45", "status": "criticalLow" },
+        { "name": "pCO₂", "value": "26", "unit": "mmHg", "reference": "35–45", "status": "low" },
+        { "name": "HCO₃⁻", "value": "10,5", "unit": "mmol/L", "reference": "22–26", "status": "criticalLow" },
+        { "name": "Base Excess (BE)", "value": "-15,8", "unit": "mmol/L", "reference": "-2 bis +2", "status": "criticalLow" },
+        { "name": "Natrium (Na⁺)", "value": "136", "unit": "mmol/L", "reference": "135–145", "status": "normal" },
+        { "name": "Chlorid (Cl⁻)", "value": "101", "unit": "mmol/L", "reference": "98–107", "status": "normal" },
+        { "name": "Kalium (K⁺)", "value": "6,6", "unit": "mmol/L", "reference": "3,5–5,1", "status": "criticalHigh" },
+        { "name": "Laktat", "value": "1,5", "unit": "mmol/L", "reference": "< 2,0", "status": "normal" },
+        { "name": "Kreatinin (POCT)", "value": "8,4", "unit": "mg/dL", "reference": "0,7–1,2", "status": "criticalHigh" }
+      ],
+      "question": "Welche Diagnosekombination liegt vor und welche Konsequenz folgt unmittelbar?",
+      "options": [
+        "Prärenales Nierenversagen mit NAGMA → alleinige Gabe von 3 L NaCl 0,9 %",
+        "Laktatazidose bei Sepsis → primär Katecholamine und Antibiotika",
+        "Urämische High-Anion-Gap-Azidose mit kritischer Hyperkaliämie → EKG, Kardioprotektion/K⁺-Shift und Notfalldialyse",
+        "Metabolische Alkalose durch Erbrechen → Kaliumsubstitution"
+      ],
+      "correctIndex": 2,
+      "diagnosisTitle": "Urämische HAGMA + kritische Hyperkaliämie bei Nierenversagen",
+      "keyFindings": [
+        "Schwere High-Anion-Gap metabolische Azidose (pH 7,23, HCO₃⁻ 10,5 mmol/L, AG = 24,5 mmol/L) bei normalem Laktat durch Akkumulation fixer Säuren (Phosphate, Sulfate, Urämietoxine).",
+        "Kritische Hyperkaliämie (6,6 mmol/L) und Kreatinin 8,4 mg/dL bei Oligoanurie und urämischer Symptomatik (Somnolenz, Pruritus).",
+        "Klassische „AEIOU“-Notfalldialyse-Kriterien (Azidose, Elektrolyte/K⁺, Urämie) sind mehrfach erfüllt."
+      ],
+      "immediateAction": "Sofort 12-Kanal-EKG und Monitorüberwachung! Bei EKG-Veränderungen oder K⁺ ≥ 6,5 mmol/L Calciumgluconat 10 % 10 ml i.v., Kalium-Shift mit Insulin/Glukose i.v. + Salbutamol, Sonographie der Nieren zum raschen Ausschluss eines postrenalen Harnstaus und umgehende Organisation einer Notfall-Hämodialyse (Nephrologie)."
+    },
+    {
+      "id": "drill-bga-salicylat",
+      "modality": "bga",
+      "difficulty": "Fortgeschritten",
+      "clinicalContext": "24-jährige Patientin wird nach Einnahme einer unbekannten Tablettenmenge vor ca. 4 Stunden eingeliefert. Sie klagt über Ohrgeräusche (Tinnitus), Übelkeit und starkes Schwitzen; sie atmet schnell und tief (AF 28/min), Temperatur 38,1 °C, RR 114/68 mmHg.",
+      "labItems": [
+        { "name": "pH (arteriell)", "value": "7,44", "unit": "", "reference": "7,35–7,45", "status": "normal" },
+        { "name": "pCO₂", "value": "20", "unit": "mmHg", "reference": "35–45", "status": "criticalLow" },
+        { "name": "HCO₃⁻", "value": "13,2", "unit": "mmol/L", "reference": "22–26", "status": "criticalLow" },
+        { "name": "Base Excess (BE)", "value": "-9,4", "unit": "mmol/L", "reference": "-2 bis +2", "status": "criticalLow" },
+        { "name": "Natrium (Na⁺)", "value": "139", "unit": "mmol/L", "reference": "135–145", "status": "normal" },
+        { "name": "Chlorid (Cl⁻)", "value": "102", "unit": "mmol/L", "reference": "98–107", "status": "normal" },
+        { "name": "Kalium (K⁺)", "value": "3,2", "unit": "mmol/L", "reference": "3,5–5,1", "status": "low" },
+        { "name": "Laktat", "value": "2,6", "unit": "mmol/L", "reference": "< 2,0", "status": "high" }
+      ],
+      "question": "Welche klassische toxikologische Säure-Basen-Konstellation verbirgt sich hinter dem „normalen“ pH von 7,44?",
+      "options": [
+        "Normale BGA bei reiner psychogener Hyperventilation — keine Intoxikation",
+        "Isolierte metabolische Azidose mit normaler Kompensation nach Winter-Formel",
+        "Opioid-Überdosierung mit beginnender Atemdepression",
+        "Gemischte primäre respiratorische Alkalose + High-Anion-Gap-Azidose bei Salicylat-Intoxikation"
+      ],
+      "correctIndex": 3,
+      "diagnosisTitle": "Salicylat-Intoxikation (gemischte resp. Alkalose + HAGMA)",
+      "keyFindings": [
+        "Normwertiger pH (7,44) bei massiv pathologischem pCO₂ (20 mmHg) UND HCO₃⁻ (13,2 mmol/L) beweist zwingend eine gemischte Störung (der Körper überkompensiert nie!).",
+        "Erhöhte Anionenlücke (AG = 139 − [102 + 13,2] = 23,8 mmol/L) = HAGMA; pCO₂ liegt deutlich unter Winter-Formel (27,8 mmHg) = zusätzliche primäre respiratorische Alkalose.",
+        "Klinische Schlüsselhinweise: Tinnitus, Hyperthermie, Schwitzen und Tachypnoe durch direkte Atemzentrums-Stimulation und Entkopplung der Atmungskette."
+      ],
+      "immediateAction": "Salicylat-Spiegel bestimmen, Giftnotruf kontaktieren, Aktivkohle erwägen, Urinalkalisierung mit Natriumbikarbonat i.v. (Ziel-Urin-pH 7,5–8,0 für „Ion Trapping“ — nur bei normwertigem Kalium, K⁺ vorher ausgleichen!) und bei schwerer Intoxikation/ZNS-Symptomen frühzeitig Hämodialyse planen; Intubation möglichst vermeiden (Abfall der Hyperventilation verschärft ZNS-Toxizität)."
+    },
+    {
+      "id": "drill-bga-pneumonie-partial",
+      "modality": "bga",
+      "difficulty": "Basis",
+      "clinicalContext": "67-jähriger Patient mit seit 4 Tagen bestehendem produktivem Husten, Fieber bis 39,2 °C und zunehmender Luftnot. Auskultatorisch feinblasige Rasselgeräusche rechts basal, AF 26/min, RR 118/70 mmHg, BGA unter Raumluft.",
+      "labItems": [
+        { "name": "pH (arteriell)", "value": "7,47", "unit": "", "reference": "7,35–7,45", "status": "high" },
+        { "name": "pO₂", "value": "51", "unit": "mmHg", "reference": "75–100", "status": "criticalLow" },
+        { "name": "pCO₂", "value": "31", "unit": "mmHg", "reference": "35–45", "status": "low" },
+        { "name": "HCO₃⁻", "value": "21,8", "unit": "mmol/L", "reference": "22–26", "status": "low" },
+        { "name": "Base Excess (BE)", "value": "-1,2", "unit": "mmol/L", "reference": "-2 bis +2", "status": "normal" },
+        { "name": "SaO₂", "value": "86", "unit": "%", "reference": "95–99", "status": "criticalLow" },
+        { "name": "Laktat", "value": "2,1", "unit": "mmol/L", "reference": "< 2,0", "status": "high" }
+      ],
+      "question": "Wie benennen Sie diese Form der respiratorischen Insuffizienz korrekt?",
+      "options": [
+        "Hypoxämische respiratorische Partialinsuffizienz (Typ 1) mit kompensatorischer Hypokapnie",
+        "Hyperkapnische respiratorische Globalinsuffizienz (Typ 2)",
+        "Metabolische Alkalose ohne Gasaustauschstörung",
+        "Vollständig kompensierte chronische respiratorische Azidose"
+      ],
+      "correctIndex": 0,
+      "diagnosisTitle": "Hypoxämische respiratorische Partialinsuffizienz (Pneumonie)",
+      "keyFindings": [
+        "Ausgeprägte Hypoxämie (pO₂ 51 mmHg, SaO₂ 86 %) bei nicht erhöhtem, sondern erniedrigtem pCO₂ (31 mmHg) = respiratorische Partialinsuffizienz (Typ 1).",
+        "Leichte respiratorische Alkalose (pH 7,47) durch hypoxiegetriebene Tachypnoe — die Atempumpe arbeitet aktuell noch suffizient.",
+        "Ursächlich ist ein ausgeprägter Rechts-Links-Shunt bzw. V/Q-Mismatch im pneumonischen Infiltrat."
+      ],
+      "immediateAction": "Sofort Sauerstoffgabe (Ziel-SpO₂ 92–96 %, bei anhaltender Hypoxämie High-Flow-O₂/HFNC erwägen), Blutkulturen (2 Paare) + Röntgen-Thorax veranlassen, frühzeitig kalkulierte leitliniengerechte Antibiotikatherapie (z. B. Ampicillin/Sulbactam ± Makrolid je nach Schwere/CRB-65) starten und engmaschig auf drohende Erschöpfung überwachen."
+    },
+    {
+      "id": "drill-lab-eisenmangel",
+      "modality": "lab",
+      "difficulty": "Basis",
+      "clinicalContext": "64-jähriger Patient stellt sich beim Hausarzt und nun in der ZNA wegen seit 3 Monaten langsam zunehmender Müdigkeit, Belastungsdyspnoe und Blässe vor. Kein sichtbares Blut im Stuhl bemerkt, RR 128/74 mmHg, HF 94/min.",
+      "labItems": [
+        { "name": "Hämoglobin (Hb)", "value": "7,8", "unit": "g/dL", "reference": "13,5–17,5", "status": "criticalLow" },
+        { "name": "MCV", "value": "68", "unit": "fL", "reference": "80–96", "status": "low" },
+        { "name": "MCH", "value": "21", "unit": "pg", "reference": "28–33", "status": "low" },
+        { "name": "Ferritin", "value": "6", "unit": "ng/mL", "reference": "30–300", "status": "criticalLow" },
+        { "name": "Transferrinsättigung", "value": "5", "unit": "%", "reference": "16–45", "status": "criticalLow" },
+        { "name": "Thrombozyten", "value": "540", "unit": "/nL", "reference": "150–400", "status": "high" },
+        { "name": "Leukozyten", "value": "7,4", "unit": "/nL", "reference": "4,0–10,0", "status": "normal" },
+        { "name": "CRP", "value": "3", "unit": "mg/L", "reference": "< 5", "status": "normal" }
+      ],
+      "question": "Was ist die Diagnose und welche Abklärung ist bei diesem 64-jährigen Mann zwingend?",
+      "options": [
+        "Essenzielle Thrombozythämie mit sekundärer Anämie → sofortige Knochenmarkpunktion",
+        "Mikrozytäre, hypochrome Eisenmangelanämie + reaktive Thrombozytose → ÖGD und Koloskopie zum Ausschluss einer GI-Blutung/Neoplasie",
+        "Anämie chronischer Erkrankungen → lediglich orale Eisensubstitution ohne weitere Diagnostik",
+        "Thalassämia minor → keine Therapie oder Abklärung erforderlich"
+      ],
+      "correctIndex": 1,
+      "diagnosisTitle": "Mikrozytäre Eisenmangelanämie + reaktive Thrombozytose",
+      "keyFindings": [
+        "Klassische mikrozytäre (MCV 68 fL), hypochrome (MCH 21 pg) Anämie mit nahezu entleerten Eisenspeichern (Ferritin 6 ng/mL, TSAT 5 %).",
+        "Reaktive Thrombozytose (540/nL) ist ein typisches Begleitphänomen des schweren Eisenmangels — keine primäre myeloproliferative Erkrankung!",
+        "Bei Männern und postmenopausalen Frauen gilt ein neuer Eisenmangel bis zum Beweis des Gegenteils als okkulte gastrointestinale Blutung (z. B. Kolonkarzinom!)."
+      ],
+      "immediateAction": "Stationäre/zeitnahe bidirektionale Endoskopie (ÖGD + Koloskopie) zur Blutungs- und Tumorsuche terminieren, NSAR/Antikoagulanzien-Anamnese erheben, Eisensubstitution (i.v. bei schwerem Mangel/Intoleranz oder oral) einleiten; EK-Transfusion nur bei hämodynamischer Instabilität oder symptomatischer Ischämie."
+    },
+    {
+      "id": "drill-lab-b12",
+      "modality": "lab",
+      "difficulty": "Klinik",
+      "clinicalContext": "71-jährige Patientin (Z. n. Gastrektomie vor Jahren, unregelmäßige Nachsorge) klagt über langsam zunehmende Abgeschlagenheit, Gangunsicherheit und symmetrisches Kribbeln in beiden Füßen. Blasse, leicht ikterische Skleren.",
+      "labItems": [
+        { "name": "Hämoglobin (Hb)", "value": "8,1", "unit": "g/dL", "reference": "12,0–16,0", "status": "criticalLow" },
+        { "name": "MCV", "value": "116", "unit": "fL", "reference": "80–96", "status": "criticalHigh" },
+        { "name": "Leukozyten", "value": "3,1", "unit": "/nL", "reference": "4,0–10,0", "status": "low" },
+        { "name": "Thrombozyten", "value": "112", "unit": "/nL", "reference": "150–400", "status": "low" },
+        { "name": "Retikulozyten", "value": "0,5", "unit": "%", "reference": "0,5–2,0", "status": "low" },
+        { "name": "LDH", "value": "840", "unit": "U/L", "reference": "< 250", "status": "criticalHigh" },
+        { "name": "Indirektes Bilirubin", "value": "2,1", "unit": "mg/dL", "reference": "< 0,8", "status": "high" },
+        { "name": "Vitamin B12", "value": "92", "unit": "pg/mL", "reference": "200–900", "status": "criticalLow" }
+      ],
+      "question": "Wie erklären Sie diese Laborkonstellation inklusive erhöhter LDH und Panzytopenie?",
+      "options": [
+        "Autoimmunhämolytische Anämie (AIHA) → sofortige hochdosierte Prednisolon-Therapie",
+        "Akute myeloische Leukämie → notfallmäßige Chemotherapie",
+        "Megaloblastäre Vitamin-B12-Mangelanämie mit ineffektiver Erythropoese (intramedullärer Hämolyse) und funikulärer Myelose",
+        "Thrombotisch-thrombozytopenische Purpura (TTP) → sofortige Plasmapherese"
+      ],
+      "correctIndex": 2,
+      "diagnosisTitle": "Makrozytäre Vitamin-B12-Mangelanämie (mit Panzytopenie)",
+      "keyFindings": [
+        "Ausgeprägte Makrozytose (MCV 116 fL) mit Panzytopenie (Hb↓, Leukos↓, Thrombos↓) und adäquat fehlender Retikulozytenantwort (0,5 %).",
+        "Starke LDH-Erhöhung (840 U/L) + indirektes Bilirubin (2,1 mg/dL) entstehen durch massiven vorzeitigen Zerfall von Megaloblasten im Knochenmark („Pseudohämolyse“).",
+        "Gangunsicherheit und Fußparästhesien weisen auf die neurologische Notfallkomplikation (funikuläre Myelose) hin."
+      ],
+      "immediateAction": "Sofort parenterale Vitamin-B12-Substitution (z. B. Hydroxocobalamin 1000 µg i.m./s.c. täglich über 1 Woche, dann wöchentlich, lebenslang monatlich nach Gastrektomie!); Folsäure niemals isoliert ohne B12 geben (kann neurologische Schäden verschlechtern!), und in den ersten Tagen Kalium kontrollieren (Hypokaliämie durch einsetzende Hämatopoese)."
+    },
+    {
+      "id": "drill-lab-tma",
+      "modality": "lab",
+      "difficulty": "Fortgeschritten",
+      "clinicalContext": "39-jährige, zuvor gesunde Patientin wird wegen seit 2 Tagen rasch zunehmender Müdigkeit, Petechien an den Unterschenkeln, Fieber (38,3 °C) und heute aufgetretener Verwirrtheit mit flüchtiger Wortfindungsstörung eingeliefert. RR 136/84 mmHg.",
+      "labItems": [
+        { "name": "Hämoglobin (Hb)", "value": "7,4", "unit": "g/dL", "reference": "12,0–16,0", "status": "criticalLow" },
+        { "name": "Thrombozyten", "value": "14", "unit": "/nL", "reference": "150–400", "status": "criticalLow" },
+        { "name": "LDH", "value": "1.680", "unit": "U/L", "reference": "< 250", "status": "criticalHigh" },
+        { "name": "Haptoglobin", "value": "< 0,1", "unit": "g/L", "reference": "0,3–2,0", "status": "criticalLow" },
+        { "name": "Indirektes Bilirubin", "value": "3,4", "unit": "mg/dL", "reference": "< 0,8", "status": "high" },
+        { "name": "Kreatinin", "value": "1,6", "unit": "mg/dL", "reference": "0,6–1,1", "status": "high" },
+        { "name": "INR", "value": "1,04", "unit": "", "reference": "0,85–1,15", "status": "normal" },
+        { "name": "Fibrinogen", "value": "340", "unit": "mg/dL", "reference": "200–400", "status": "normal" }
+      ],
+      "question": "Welche akut lebensbedrohliche Diagnose müssen Sie sofort stellen — und was ist kontraindiziert?",
+      "options": [
+        "Disseminierte intravasale Gerinnung (DIC) → sofortige Gabe von 2 Thrombozytenkonzentraten",
+        "Immunthrombozytopenie (ITP) → ambulante Kontrolle in einer Woche",
+        "Vitamin-B12-Mangelanämie → orale B12-Substitution",
+        "Thrombotische Mikroangiopathie (V. a. TTP) → sofort Hämatologie/Plasmapherese; Thrombozyten-Transfusion vermeiden!"
+      ],
+      "correctIndex": 3,
+      "diagnosisTitle": "Thrombotische Mikroangiopathie (V. a. TTP)",
+      "keyFindings": [
+        "Coombs-negative mikroangiopathische hämolytische Anämie (Hb 7,4, LDH 1680 U/L, Haptoglobin verbraucht, indirektes Bilirubin↑) + schwere Thrombozytopenie (14/nL).",
+        "Normale plasmatische Gerinnung (INR 1,04, Fibrinogen 340 mg/dL) grenzt die TMA/TTP klar von einer DIC ab!",
+        "Fluktuierende ZNS-Symptomatik + Fieber + PLASMIC-Score hochgradig verdächtig auf erworbene TTP (unbehandelt > 90 % Letalität)."
+      ],
+      "immediateAction": "Sofort manuellen Blutausstrich (Fragmentozyten/Schistozyten!), Coombs-Test und ADAMTS13-Aktivität (VOR Plasmatherapie!) abnehmen; umgehend Hämatologie/Intensivmedizin zur notfallmäßigen Plasmapherese + Kortikosteroide (und Caplacizumab bei TTP) hinzuziehen — KEINE prophylaktischen Thrombozytenkonzentrate („gießt Öl ins Feuer“ der Mikrothromben)!"
+    },
+    {
+      "id": "drill-lab-edta-pseudo",
+      "modality": "lab",
+      "difficulty": "Klinik",
+      "clinicalContext": "52-jähriger Patient kommt zur präoperativen Blutentnahme vor einer elektiven Leistenbruch-OP. Er fühlt sich völlig gesund, nimmt keine Medikamente und zeigt weder Petechien noch Hämatome oder Schleimhautblutungen.",
+      "labItems": [
+        { "name": "Hämoglobin (Hb)", "value": "15,1", "unit": "g/dL", "reference": "13,5–17,5", "status": "normal" },
+        { "name": "Leukozyten", "value": "6,8", "unit": "/nL", "reference": "4,0–10,0", "status": "normal" },
+        { "name": "Thrombozyten (EDTA)", "value": "18", "unit": "/nL", "reference": "150–400", "status": "criticalLow" },
+        { "name": "INR", "value": "0,98", "unit": "", "reference": "0,85–1,15", "status": "normal" },
+        { "name": "aPTT", "value": "29", "unit": "s", "reference": "25–36", "status": "normal" },
+        { "name": "LDH", "value": "184", "unit": "U/L", "reference": "< 250", "status": "normal" },
+        { "name": "CRP", "value": "2", "unit": "mg/L", "reference": "< 5", "status": "normal" }
+      ],
+      "question": "Was ist Ihr allererster diagnostischer Schritt bei diesem völlig beschwerdefreien Patienten?",
+      "options": [
+        "Sofortige Kontroll-Blutentnahme im Zitrat- (oder ThromboExact-/MgSO₄-)Röhrchen + Blutausstrich zum Ausschluss einer EDTA-Pseudothrombozytopenie",
+        "Sofortige Transfusion von 2 Thrombozytenkonzentraten wegen akuter Blutungsgefahr",
+        "Unmittelbarer Beginn einer hochdosierten Dexamethason-Stoßtherapie (40 mg/Tag)",
+        "Notfallmäßige Knochenmarkpunktion noch am selben Tag"
+      ],
+      "correctIndex": 0,
+      "diagnosisTitle": "V. a. EDTA-induzierte Pseudothrombozytopenie",
+      "keyFindings": [
+        "Isolierte, scheinbar bedrohliche Thrombozytopenie (18/nL) bei völlig normalen übrigen Zellreihen, normaler LDH und komplett fehlenden Blutungszeichen.",
+        "Ursache sind in-vitro-Thrombozytenaggregate durch EDTA-abhängige Autoantikörper — das Analysegerät zählt Aggregate nicht als Thrombozyten.",
+        "Vermeidet unnötige, potenziell schädliche Transfusionen, Steroide, stationäre Aufnahmen oder OP-Absagen."
+      ],
+      "immediateAction": "Sofort Thrombozytenkontrolle aus einem Zitrat- oder Magnesiumsulfat-(ThromboExact-)Röhrchen sowie einen mikroskopischen Blutausstrich (Nachweis von Thrombozytenaggregaten) anfordern; erst bei bestätigter echter Thrombozytopenie weitere hämatologische Abklärung einleiten."
+    },
+    {
+      "id": "drill-lab-hit2",
+      "modality": "lab",
+      "difficulty": "Fortgeschritten",
+      "clinicalContext": "68-jähriger Patient liegt nach Hüft-TEP seit 7 Tagen auf Station und erhält seit Tag 1 niedermolekulares/unfraktioniertes Heparin zur Thromboseprophylaxe. Heute fällt eine neue, schmerzhafte Schwellung der rechten Wade auf; Aufnahme-Thrombozyten waren 264/nL.",
+      "labItems": [
+        { "name": "Thrombozyten (Tag 7)", "value": "88", "unit": "/nL", "reference": "150–400", "status": "criticalLow" },
+        { "name": "Thrombozyten (Tag 1)", "value": "264", "unit": "/nL", "reference": "150–400", "status": "normal" },
+        { "name": "Hämoglobin (Hb)", "value": "11,2", "unit": "g/dL", "reference": "13,5–17,5", "status": "low" },
+        { "name": "Leukozyten", "value": "8,9", "unit": "/nL", "reference": "4,0–10,0", "status": "normal" },
+        { "name": "D-Dimere", "value": "6,4", "unit": "mg/L", "reference": "< 0,5", "status": "criticalHigh" },
+        { "name": "INR", "value": "1,08", "unit": "", "reference": "0,85–1,15", "status": "normal" },
+        { "name": "Kreatinin", "value": "0,9", "unit": "mg/dL", "reference": "0,7–1,2", "status": "normal" }
+      ],
+      "question": "Welcher hochgefährliche Verdacht drängt sich auf und wie handeln Sie SOFORT?",
+      "options": [
+        "Postoperative Verdünnungsthrombozytopenie → Heparin-Dosis zur Therapie der Beinvenenthrombose erhöhen",
+        "Heparin-induzierte Thrombozytopenie Typ II (HIT II) → JEDES Heparin sofort stoppen und auf Argatroban/Danaparoid umstellen!",
+        "Harmlose HIT Typ I → Heparin unverändert weiterführen und Thrombozyten in 3 Tagen kontrollieren",
+        "EDTA-Pseudothrombozytopenie → lediglich Zitratröhrchen abnehmen und Heparin weitergeben"
+      ],
+      "correctIndex": 1,
+      "diagnosisTitle": "Heparin-induzierte Thrombozytopenie Typ II (HIT II)",
+      "keyFindings": [
+        "Thrombozytenabfall > 50 % (264 → 88/nL, −67 %) mit typischem Nadir > 20/nL genau im klassischen Zeitfenster Tag 5–10 nach Heparin-Start.",
+        "Paradoxe neue Thrombose (Beinschwellung, D-Dimere 6,4 mg/L) trotz Thrombozytopenie — extrem hoher 4T-Score (≥ 6 Punkte)!",
+        "Bereits bei begründetem Verdacht (4T-Score ≥ 4) darf niemals auf den Antikörpertest gewartet werden."
+      ],
+      "immediateAction": "Sofort ALLE Heparinexpositionen stoppen (auch Heparin-Spülungen/Perfusoren!), unverzüglich auf ein alternatives parenterales Antikoagulans in therapeutischer Dosis umstellen (z. B. Argatroban i.v. oder Danaparoid), Anti-PF4/Heparin-Antikörper + HIPA-Test abnehmen, Kompressionssonographie beider Beine durchführen und KEINE Thrombozyten transfundieren."
+    },
+    {
+      "id": "drill-lab-pankreatitis",
+      "modality": "lab",
+      "difficulty": "Basis",
+      "clinicalContext": "57-jährige Patientin stellt sich mit seit 6 Stunden bestehenden, stärksten gürtelförmigen Oberbauchschmerzen (NRS 9/10) mit Ausstrahlung in den Rücken und wiederholtem Erbrechen vor. Bauch prallelastisch („Gummibauch“), Temperatur 37,6 °C, RR 116/72 mmHg.",
+      "labItems": [
+        { "name": "Lipase", "value": "1.840", "unit": "U/L", "reference": "< 60", "status": "criticalHigh" },
+        { "name": "GGT", "value": "412", "unit": "U/L", "reference": "< 40", "status": "criticalHigh" },
+        { "name": "Alkalische Phosphatase (AP)", "value": "248", "unit": "U/L", "reference": "35–105", "status": "high" },
+        { "name": "Gesamt-Bilirubin", "value": "3,1", "unit": "mg/dL", "reference": "< 1,2", "status": "high" },
+        { "name": "GPT (ALT)", "value": "286", "unit": "U/L", "reference": "< 35", "status": "high" },
+        { "name": "Leukozyten", "value": "14,8", "unit": "/nL", "reference": "4,0–10,0", "status": "high" },
+        { "name": "CRP", "value": "68", "unit": "mg/L", "reference": "< 5", "status": "high" },
+        { "name": "Hämatokrit", "value": "46", "unit": "%", "reference": "36–46", "status": "normal" }
+      ],
+      "question": "Welche Diagnose und Ätiologie sichern diese Laborwerte?",
+      "options": [
+        "Akute alkoholtoxische Hepatitis ohne Pankreasbeteiligung",
+        "Akute unkomplizierte Cholezystitis",
+        "Akute biliäre Pankreatitis (Lipase > 3× ULN + deutliche Cholestase/ALT↑)",
+        "Perforiertes Ulcus duodeni mit sekundärer Hyperlipasämie"
+      ],
+      "correctIndex": 2,
+      "diagnosisTitle": "Akute biliäre Pankreatitis",
+      "keyFindings": [
+        "Lipase > 3× oberer Normwert (1.840 U/L) + typischer gürtelförmiger Oberbauchschmerz erfüllen bereits die Diagnosekriterien der akuten Pankreatitis (kein Früh-CT nötig!).",
+        "Ausgeprägte Cholestase (GGT 412, AP 248, Bilirubin 3,1 mg/dL) und > 3-fach erhöhte ALT (286 U/L) belegen mit sehr hoher Wahrscheinlichkeit eine biliäre Genese.",
+        "Hochnormaler Hämatokrit (46 %) warnt vor beginnender Hämokonzentration/Volumensequestration."
+      ],
+      "immediateAction": "Moderates, zielgerichtetes Flüssigkeitsmanagement mit Ringer-Laktat (ca. 1,5 ml/kg/h nach Initialbolus 10 ml/kg bei Hypovolämie — keine exzessive Überwässerung!), konsequente i.v.-Analgesie (z. B. Piritramid/Metamizol), Abdomensonographie (Gallensteine/DHC-Weite) sowie rasche ERCP nur bei begleitender Cholangitis oder persistierender Obstruktion; keine prophylaktischen Antibiotika!"
+    },
+    {
+      "id": "drill-lab-cholangitis",
+      "modality": "lab",
+      "difficulty": "Klinik",
+      "clinicalContext": "74-jähriger Patient kommt mit seit gestern aufgetretenem Schüttelfrost, Fieber 39,4 °C, rechtsseitigen Oberbauchschmerzen und gelblicher Sklerenverfärbung in die ZNA. RR 94/56 mmHg, HF 118/min, leicht verlangsamt.",
+      "labItems": [
+        { "name": "Gesamt-Bilirubin", "value": "6,2", "unit": "mg/dL", "reference": "< 1,2", "status": "criticalHigh" },
+        { "name": "Direktes Bilirubin", "value": "5,1", "unit": "mg/dL", "reference": "< 0,3", "status": "criticalHigh" },
+        { "name": "GGT", "value": "690", "unit": "U/L", "reference": "< 60", "status": "criticalHigh" },
+        { "name": "Alkalische Phosphatase (AP)", "value": "430", "unit": "U/L", "reference": "40–130", "status": "criticalHigh" },
+        { "name": "Leukozyten", "value": "19,4", "unit": "/nL", "reference": "4,0–10,0", "status": "criticalHigh" },
+        { "name": "CRP", "value": "214", "unit": "mg/L", "reference": "< 5", "status": "criticalHigh" },
+        { "name": "Procalcitonin (PCT)", "value": "14,2", "unit": "ng/mL", "reference": "< 0,5", "status": "criticalHigh" },
+        { "name": "Lipase", "value": "48", "unit": "U/L", "reference": "< 60", "status": "normal" }
+      ],
+      "question": "Welcher viszeralmedizinische Notfall liegt vor und welche Doppelstrategie rettet Leben?",
+      "options": [
+        "Akute Virushepatitis A → rein symptomatische Therapie und Bettruhe",
+        "Hämolytische Krise → sofortige EK-Transfusion und Kortison",
+        "Akute biliäre Pankreatitis → Abwarten ohne Antibiotika",
+        "Schwere obstruktive bakterielle Cholangitis (mit Sepsis) → sofortige i.v.-Antibiotika + zeitnahe biliäre Dekompression (ERCP)"
+      ],
+      "correctIndex": 3,
+      "diagnosisTitle": "Schwere obstruktive Cholangitis (Charcot/Reynolds)",
+      "keyFindings": [
+        "Direkte Hyperbilirubinämie (5,1 mg/dL) mit massiv erhöhter AP/GGT bei normaler Lipase beweist die posthepatische Gallenwegsobstruktion.",
+        "Massiv erhöhte bakterielle Entzündungsmarker (PCT 14,2 ng/mL, CRP 214 mg/L, Leukos 19,4/nL) plus Fieber, Ikterus, Oberbauchschmerz, Hypotonie und Somnolenz = Reynolds-Pentade!",
+        "Unbehandelt droht rasch ein fulminanter septischer Schock — alleinige Antibiotika reichen bei gestautem Eiter nicht aus."
+      ],
+      "immediateAction": "Sepsis-Bündel sofort: 2 Paar Blutkulturen abnehmen, innerhalb < 1 Stunde biliär gängige Breitspektrum-Antibiotika i.v. starten (z. B. Piperacillin/Tazobactam 4,5 g i.v. oder Ceftriaxon + Metronidazol), Volumengabe/Katecholamine zur Kreislaufstabilisierung, Abdomensonographie und dringliche ERCP zur Gallengangsdrainage organisieren."
+    },
+    {
+      "id": "drill-lab-paracetamol",
+      "modality": "lab",
+      "difficulty": "Klinik",
+      "clinicalContext": "26-jährige Patientin stellt sich 30 Stunden nach suizidaler Einnahme von rund 25 Tabletten eines rezeptfreien Schmerzmittels mit Übelkeit, rechtsseitigem Oberbauchdruck und beginnender Müdigkeit vor. RR 112/68 mmHg, afebril.",
+      "labItems": [
+        { "name": "GOT (AST)", "value": "3.420", "unit": "U/L", "reference": "< 35", "status": "criticalHigh" },
+        { "name": "GPT (ALT)", "value": "4.180", "unit": "U/L", "reference": "< 35", "status": "criticalHigh" },
+        { "name": "INR", "value": "2,4", "unit": "", "reference": "0,85–1,15", "status": "criticalHigh" },
+        { "name": "Gesamt-Bilirubin", "value": "3,8", "unit": "mg/dL", "reference": "< 1,2", "status": "high" },
+        { "name": "GGT", "value": "142", "unit": "U/L", "reference": "< 40", "status": "high" },
+        { "name": "Laktat", "value": "4,1", "unit": "mmol/L", "reference": "< 2,0", "status": "high" },
+        { "name": "Glukose", "value": "62", "unit": "mg/dL", "reference": "70–100", "status": "low" },
+        { "name": "Kreatinin", "value": "1,4", "unit": "mg/dL", "reference": "0,6–1,1", "status": "high" }
+      ],
+      "question": "Was ist die Diagnose und welches spezifische Antidot starten Sie unverzüglich?",
+      "options": [
+        "Akute Paracetamol-Intoxikation / toxisches Leberversagen → sofort N-Acetylcystein (NAC) i.v. und Transplantationszentrum kontaktieren!",
+        "Akute obstruktive Cholangitis → sofortige ERCP und Antibiotika",
+        "Alkoholtoxische Fettleberhepatitis → lediglich Thiamin und Beobachtung",
+        "NSAR-bedingte Gastritis → Pantoprazol 40 mg i.v. und Entlassung"
+      ],
+      "correctIndex": 0,
+      "diagnosisTitle": "Akutes Leberversagen bei Paracetamol-Intoxikation",
+      "keyFindings": [
+        "Exzessive Transaminasenerhöhung (GOT/GPT > 3.000–4.000 U/L) ist das klassische Muster der akuten toxischen (Paracetamol) oder ischämischen Leberzellnekrose.",
+        "INR 2,4 + Hypoglykämie (62 mg/dL) + Laktatanstieg (4,1 mmol/L) beweisen bereits eine schwere Lebersynthese- und Stoffwechselstörung (drohendes ALV!).",
+        "Auch > 24 Stunden nach Einnahme verbessert N-Acetylcystein die Überlebensrate signifikant."
+      ],
+      "immediateAction": "Sofort N-Acetylcystein (NAC) i.v. nach Standardschema starten (z. B. 150 mg/kg über 1 h, dann 50 mg/kg über 4 h, dann 100 mg/kg über 16 h bzw. bis Besserung), Paracetamol-Spiegel und venöse BGA/Ammoniak bestimmen, Überwachung auf Intensivstation, Blutzucker stabilisieren und frühzeitig King’s-College-Kriterien / Kontakt zum Lebertransplantationszentrum prüfen."
+    },
+    {
+      "id": "drill-lab-rhabdomyolyse",
+      "modality": "lab",
+      "difficulty": "Basis",
+      "clinicalContext": "82-jähriger Patient wird nach einem Sturz im Badezimmer erst nach ca. 18 Stunden Liegezeit von Angehörigen gefunden. Er klagt über starke Schmerzen in der rechten Hüfte und Oberschenkelmuskulatur; der Urin im Katheter ist auffällig dunkel-rötlich-braun.",
+      "labItems": [
+        { "name": "Kreatinkinase (CK)", "value": "24.600", "unit": "U/L", "reference": "< 190", "status": "criticalHigh" },
+        { "name": "Myoglobin (Serum)", "value": "11.400", "unit": "µg/L", "reference": "< 72", "status": "criticalHigh" },
+        { "name": "Kalium (K⁺)", "value": "5,9", "unit": "mmol/L", "reference": "3,5–5,1", "status": "criticalHigh" },
+        { "name": "Kreatinin", "value": "2,7", "unit": "mg/dL", "reference": "0,7–1,2", "status": "criticalHigh" },
+        { "name": "Phosphat", "value": "2,1", "unit": "mmol/L", "reference": "0,8–1,5", "status": "high" },
+        { "name": "Calcium (gesamt)", "value": "1,95", "unit": "mmol/L", "reference": "2,15–2,55", "status": "low" },
+        { "name": "GOT (AST)", "value": "610", "unit": "U/L", "reference": "< 35", "status": "criticalHigh" },
+        { "name": "LDH", "value": "1.120", "unit": "U/L", "reference": "< 250", "status": "criticalHigh" }
+      ],
+      "question": "Welche Diagnose stellt dieses Labor und was ist die zentrale therapeutische Säule?",
+      "options": [
+        "Akuter Myokardinfarkt → sofortige Koronarangiographie und ASS/Heparin",
+        "Schwere Rhabdomyolyse mit beginnendem akutem Nierenversagen → forcierte balancierte Volumentherapie, K⁺-Kontrolle und Kompartment-Ausschluss",
+        "Akute toxische Hepatitis → N-Acetylcystein i.v.",
+        "Harnwegsinfekt mit Makrohämaturie → Ceftriaxon i.v."
+      ],
+      "correctIndex": 1,
+      "diagnosisTitle": "Schwere Rhabdomyolyse mit akutem Nierenversagen",
+      "keyFindings": [
+        "Massiv erhöhte CK (24.600 U/L) und Myoglobin (11.400 µg/L) nach langer Liegezeit — der „rote“ Urin ist eine Myoglobinurie (Urinstix positiv auf Blut, aber keine Erythrozyten im Sediment!).",
+        "Typisches Elektrolytmuster des Zellzerfalls: Hyperkaliämie (5,9 mmol/L), Hyperphosphatämie und frühe Hypokalzämie sowie Kreatininanstieg.",
+        "Auch GOT (610 U/L) und LDH stammen hier aus der Skelettmuskulatur — kein primärer Leberschaden!"
+      ],
+      "immediateAction": "Sofort 12-Kanal-EKG wegen K⁺ 5,9 mmol/L schreiben, rasche und großzügige Volumengabe mit balancierter kristalloider Lösung (Ziel-Diurese 150–300 ml/h unter Beachtung der Herzfunktion!), engmaschige Elektrolyt-/Kreatinin-Kontrollen, klinische Prüfung auf ein Kompartmentsyndrom sowie Frakturausschluss."
+    },
+    {
+      "id": "drill-lab-anv-hyperk",
+      "modality": "lab",
+      "difficulty": "Basis",
+      "clinicalContext": "78-jähriger Patient mit bekannter KHK und Kniearthrose nimmt seit 10 Tagen täglich Ibuprofen 3×600 mg zusätzlich zu Ramipril und Torasemid ein; seit 2 Tagen kaum noch Urinausscheidung und deutliche Muskelschwäche. RR 104/62 mmHg, HF 54/min.",
+      "labItems": [
+        { "name": "Kreatinin", "value": "5,4", "unit": "mg/dL", "reference": "0,7–1,2", "status": "criticalHigh" },
+        { "name": "Harnstoff", "value": "168", "unit": "mg/dL", "reference": "17–49", "status": "criticalHigh" },
+        { "name": "Kalium (K⁺)", "value": "7,1", "unit": "mmol/L", "reference": "3,5–5,1", "status": "criticalHigh" },
+        { "name": "Natrium (Na⁺)", "value": "134", "unit": "mmol/L", "reference": "135–145", "status": "low" },
+        { "name": "HCO₃⁻ (venös)", "value": "15,4", "unit": "mmol/L", "reference": "22–26", "status": "low" },
+        { "name": "Hämoglobin (Hb)", "value": "11,8", "unit": "g/dL", "reference": "13,5–17,5", "status": "low" },
+        { "name": "CRP", "value": "14", "unit": "mg/L", "reference": "< 5", "status": "high" }
+      ],
+      "question": "Was ist der wahrscheinlichste Auslöser und welche Maßnahme hat ALLEROBERSTE Priorität?",
+      "options": [
+        "Prärenales ANV durch „Triple Whammy“ → zunächst nur Ibuprofen absetzen und morgen Labor kontrollieren",
+        "Urämie bei chronischer Dialysepflicht → ausschließlich orale Kaliumbinder geben",
+        "Akutes Nierenversagen (Triple Whammy) mit lebensbedrohlicher Hyperkaliämie (7,1 mmol/L) → SOFORT 12-Kanal-EKG, Monitor und Calciumgluconat i.v. + K⁺-Shift!",
+        "SIADH durch NSAR → strenge Trinkmengenrestriktion"
+      ],
+      "correctIndex": 2,
+      "diagnosisTitle": "Akutes Nierenversagen + kritische Hyperkaliämie (7,1 mmol/L)",
+      "keyFindings": [
+        "Klassischer „Triple Whammy“ (NSAR + ACE-Hemmer + Diuretikum) führt zu drastischem GFR-Abfall (Kreatinin 5,4 mg/dL, Harnstoff 168 mg/dL).",
+        "Kritische Hyperkaliämie von 7,1 mmol/L bei Bradykardie (54/min) und Muskelschwäche — akute Gefahr für Asystolie oder Kammerflimmern!",
+        "Begleitende metabolische Azidose (HCO₃⁻ 15,4 mmol/L) verstärkt die Hyperkaliämie zusätzlich."
+      ],
+      "immediateAction": "Ohne Zeitverlust 12-Kanal-EKG + Monitor, sofort Calciumgluconat 10 % 10 ml langsam i.v. (Kardioprotektion), gefolgt von 10 IE Altinsulin + Glukose i.v. und Salbutamol-Inhalation; alle Nephrotoxine/K⁺-Erhöher (Ibuprofen, Ramipril) absetzen, Nierensonographie (Harnstau?) durchführen und bei Anurie/therapierefraktärem K⁺ sofortige Dialyse einleiten."
+    },
+    {
+      "id": "drill-lab-siadh",
+      "modality": "lab",
+      "difficulty": "Klinik",
+      "clinicalContext": "66-jähriger starker Raucher (ungewollter Gewichtsverlust 6 kg) wird wegen seit 4 Tagen zunehmender Verwirrtheit, Gangunsicherheit und Übelkeit vorgestellt. Klinisch euvoläm: keine Ödeme, keine gestauten Halsvenen, normale Schleimhäute, RR 128/78 mmHg.",
+      "labItems": [
+        { "name": "Natrium (Na⁺)", "value": "118", "unit": "mmol/L", "reference": "135–145", "status": "criticalLow" },
+        { "name": "Serum-Osmolalität", "value": "248", "unit": "mosm/kg", "reference": "275–295", "status": "criticalLow" },
+        { "name": "Urin-Osmolalität", "value": "480", "unit": "mosm/kg", "reference": "50–1200", "status": "high" },
+        { "name": "Urin-Natrium", "value": "68", "unit": "mmol/L", "reference": "< 30 (bei Hypovolämie)", "status": "high" },
+        { "name": "Harnsäure", "value": "2,4", "unit": "mg/dL", "reference": "3,5–7,0", "status": "low" },
+        { "name": "Kalium (K⁺)", "value": "4,1", "unit": "mmol/L", "reference": "3,5–5,1", "status": "normal" },
+        { "name": "Kreatinin", "value": "0,7", "unit": "mg/dL", "reference": "0,7–1,2", "status": "normal" },
+        { "name": "Glukose", "value": "94", "unit": "mg/dL", "reference": "70–100", "status": "normal" }
+      ],
+      "question": "Welche Diagnose belegt diese Elektrolyt- und Urinkonstellation — und wie schnell darf Na⁺ steigen?",
+      "options": [
+        "Hyperglykäme Pseudohyponatriämie → Insulintherapie",
+        "Hypovoläme Hyponatriämie → 2 Liter NaCl 0,9 % im Schuss (Ziel-Na⁺ 135 mmol/L noch heute)",
+        "Hypervoläme Hyponatriämie bei Herzinsuffizienz → hochdosiert Furosemid i.v.",
+        "Euvoläme hypotone Hyponatriämie bei SIADH → langsame Korrektur (max. 8–10 mmol/L in 24 h!) + Tumorsuche (v. a. SCLC)"
+      ],
+      "correctIndex": 3,
+      "diagnosisTitle": "Hypotone Hyponatriämie bei SIADH",
+      "keyFindings": [
+        "Echte hypotone Hyponatriämie (Na⁺ 118 mmol/L, Serum-Osmolalität 248 mosm/kg) bei klinischer Euvolämie.",
+        "Inadäquat konzentrierter Urin (Urin-Osmolalität 480 > 100 mosm/kg) und Urin-Na⁺ > 30 mmol/L (68 mmol/L) plus erniedrigte Harnsäure sichern das SIADH (nach Ausschluss von Hypothyreose/NNR-Insuffizienz).",
+        "Wichtige Falle: NaCl 0,9 % kann das Natrium beim SIADH durch „Desalination“ sogar weiter senken!"
+      ],
+      "immediateAction": "Bei neurologischen Symptomen (Verwirrtheit) initial kontrollierter Bolus NaCl 3 % (100–150 ml über 20 Min., Ziel +4–6 mmol/L akut), danach strikt langsamer Anstieg (MAX. 8–10 mmol/L in 24 h wegen Gefahr der osmotischen Demyelinisierung!), Trinkmengenrestriktion (800–1000 ml/Tag), Cortisol/TSH abnehmen und CT-Thorax zur Tumorsuche (kleinzelliges Bronchialkarzinom!) veranlassen."
+    },
+    {
+      "id": "drill-lab-hyperkalzaemie",
+      "modality": "lab",
+      "difficulty": "Klinik",
+      "clinicalContext": "69-jährige Patientin mit bekanntem Mammakarzinom stellt sich mit seit Tagen zunehmender Verstopfung, Polyurie, starkem Durst, Übelkeit und heute aufgetretener Somnolenz vor. Trockene Schleimhäute, RR 106/64 mmHg, HF 92/min.",
+      "labItems": [
+        { "name": "Calcium (gesamt)", "value": "3,25", "unit": "mmol/L", "reference": "2,15–2,55", "status": "criticalHigh" },
+        { "name": "Calcium (albumin-korr.)", "value": "3,53", "unit": "mmol/L", "reference": "2,15–2,55", "status": "criticalHigh" },
+        { "name": "Albumin", "value": "2,6", "unit": "g/dL", "reference": "3,5–5,2", "status": "low" },
+        { "name": "Kreatinin", "value": "2,3", "unit": "mg/dL", "reference": "0,6–1,1", "status": "criticalHigh" },
+        { "name": "Phosphat", "value": "0,7", "unit": "mmol/L", "reference": "0,8–1,5", "status": "low" },
+        { "name": "Parathormon (PTH)", "value": "6", "unit": "pg/mL", "reference": "15–65", "status": "low" },
+        { "name": "Kalium (K⁺)", "value": "3,4", "unit": "mmol/L", "reference": "3,5–5,1", "status": "low" }
+      ],
+      "question": "Wie lautet die Diagnose und welche Akutmaßnahme beginnen Sie als Erstes?",
+      "options": [
+        "Hyperkalzämische Krise bei maligner Hyperkalzämie (PTH supprimiert!) → sofortige großzügige Volumentherapie mit NaCl 0,9 % + Bisphosphonat/Denosumab",
+        "Primärer Hyperparathyreoidismus → notfallmäßige Parathyreoidektomie",
+        "Pseudo-Hyperkalzämie bei Hypoalbuminämie → kein Handlungsbedarf",
+        "Akutes Nierenversagen als Ursache der Hyperkalzämie → sofortige Furosemid-Monotherapie ohne Flüssigkeit"
+      ],
+      "correctIndex": 0,
+      "diagnosisTitle": "Maligne Hyperkalzämie (hyperkalzämische Krise)",
+      "keyFindings": [
+        "Korrigiertes Calcium 3,53 mmol/L (> 3,5 mmol/L = hyperkalzämische Krise!) — bei niedrigem Albumin (2,6 g/dL) unterschätzt das Gesamt-Calcium den wahren Schweregrad deutlich.",
+        "Supprimiertes PTH (6 pg/mL) schließt einen primären Hyperparathyreoidismus aus und spricht für paraneoplastische (PTHrP) oder osteolytische Genese.",
+        "Polyurie/Dehydratation (renaler Diabetes insipidus) treibt das akute Nierenversagen (Kreatinin 2,3 mg/dL) und den Circulus vitiosus."
+      ],
+      "immediateAction": "Sofortige kräftige Rehydratation mit NaCl 0,9 % (z. B. 200–300 ml/h unter engmaschiger Volumen-/Diuresekontrolle — Furosemid erst bei Volumenüberladung, NICHT primär bei Dehydratation!), 12-Kanal-EKG (verkürzte QT-Zeit, Arrhythmien), Calcitonin (wirkt rasch über 24–48 h als Brücke) sowie Zoledronsäure (nierenadaptiert) oder Denosumab zur nachhaltigen Kalziumsenkung."
+    },
+    {
+      "id": "drill-lab-hellp",
+      "modality": "lab",
+      "difficulty": "Fortgeschritten",
+      "clinicalContext": "31-jährige Erstgravida in der 33+2 SSW stellt sich nachts mit plötzlich starken rechtsseitigen Oberbauchschmerzen, Übelkeit und Kopfschmerzen vor. Blutdruck 166/104 mmHg, leichte Unterschenkelödeme, Urinstix: Protein +++.",
+      "labItems": [
+        { "name": "Hämoglobin (Hb)", "value": "9,4", "unit": "g/dL", "reference": "11,5–15,5", "status": "low" },
+        { "name": "Thrombozyten", "value": "62", "unit": "/nL", "reference": "150–400", "status": "criticalLow" },
+        { "name": "GOT (AST)", "value": "418", "unit": "U/L", "reference": "< 35", "status": "criticalHigh" },
+        { "name": "GPT (ALT)", "value": "364", "unit": "U/L", "reference": "< 35", "status": "criticalHigh" },
+        { "name": "LDH", "value": "940", "unit": "U/L", "reference": "< 250", "status": "criticalHigh" },
+        { "name": "Haptoglobin", "value": "< 0,1", "unit": "g/L", "reference": "0,3–2,0", "status": "criticalLow" },
+        { "name": "Gesamt-Bilirubin", "value": "2,4", "unit": "mg/dL", "reference": "< 1,2", "status": "high" },
+        { "name": "Kreatinin", "value": "1,1", "unit": "mg/dL", "reference": "0,5–0,9 (SSW)", "status": "high" }
+      ],
+      "question": "Welcher geburtshilfliche Notfall liegt vor und wie handeln Sie unverzüglich?",
+      "options": [
+        "Harmlose Schwangerschaftscholestase → Ursodeoxycholsäure oral und ambulante Kontrolle",
+        "HELLP-Syndrom (Hämolyse, Transaminasen↑↑, Thrombozytopenie) → sofort Gynäkologie/Kreißsaal, Magnesium i.v., Antihypertensiva (Urapidil/Nifedipin) und Entbindungsplanung",
+        "Akute Cholezystitis in der Schwangerschaft → notfallmäßige laparoskopische Cholezystektomie",
+        "Physiologische Gestationsthrombozytopenie → keine Therapie erforderlich"
+      ],
+      "correctIndex": 1,
+      "diagnosisTitle": "HELLP-Syndrom in der 33. SSW",
+      "keyFindings": [
+        "Alle drei namensgebenden Kriterien erfüllt: Hemolysis (LDH 940 U/L, Haptoglobin < 0,1 g/L, Hb↓), Elevated Liver enzymes (GOT 418, GPT 364 U/L) und Low Platelets (62/nL).",
+        "Rechtsseitiger Oberbauchschmerz bei Schwangeren ab der 20. SSW ist ein absolutes Warnzeichen für Leberkapselspannung / drohende Leberruptur!",
+        "Arterielle Hypertonie (166/104 mmHg) + Proteinurie + Kopfschmerzen zeigen zusätzlich eine schwere Präeklampsie mit Eklampsiegefahr."
+      ],
+      "immediateAction": "Sofortige Einbindung von Geburtshilfe/Kreißsaal und Neonatologie! Krampfprophylaxe mit Magnesiumsulfat i.v. (4 g Bolus über 15–20 Min., dann 1 g/h Perfusor), kontrollierte Blutdrucksenkung auf < 150/100 mmHg (z. B. Urapidil i.v. oder Nifedipin p.o., KEIN ACE-Hemmer!), fetales CTG/Sonographie + Leber-Sono (subkapsuläres Hämatom?) und rasche Planung der einzig kausalen Therapie: Entbindung."
+    }
+  ]
+}

@@ -90,6 +90,10 @@ struct SettingsView: View {
 
             Section("Dein Lernstand") {
                 LabeledContent("Abgeschlossene Lektionen", value: "\(store.progress.completedLessonIDs.count) / \(bundle.allLessonSummaries.count)")
+                LabeledContent("Befund-Trainer erkannt", value: "\(store.progress.solvedDrillIDs.count) / \(bundle.drills.count)")
+                if let acc = store.progress.drillAccuracyPercent {
+                    LabeledContent("Befund-Trefferquote", value: "\(acc) %")
+                }
                 LabeledContent("Gelöste Dienstfälle", value: "\(store.progress.completedCaseIDs.count) / \(bundle.cases.count)")
                 LabeledContent("Sicher gelernte Karten", value: "\(store.progress.masteredCardCount(in: bundle)) / \(bundle.allDeckCards.count)")
                 LabeledContent("Aktuelle Lernserie", value: "\(store.progress.currentStreak()) Tage")
@@ -102,7 +106,7 @@ struct SettingsView: View {
                     Label("Lernfortschritt zurücksetzen", systemImage: "arrow.counterclockwise")
                 }
             } footer: {
-                Text("Assistenzarzt Lernen 2.0 · Entwickelt für den sicheren Start in die Klinik. Hinweis: Lern- und Auffrischungstool, ersetzt im Akutfall keine ärztliche Leitlinie oder Rücksprache.")
+                Text("Assistenzarzt Lernen 2.1 · Entwickelt für den sicheren Start in die Klinik. Hinweis: Lern- und Auffrischungstool, ersetzt im Akutfall keine ärztliche Leitlinie oder Rücksprache.")
             }
         }
         .navigationTitle("Einstellungen")

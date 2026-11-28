@@ -7,6 +7,7 @@ enum CurriculumError: Error, LocalizedError {
     case invalidLesson(String, String)
     case duplicateCardID(String)
     case invalidCase(String)
+    case invalidDrill(String)
     case emptyReference
 
     var errorDescription: String? {
@@ -17,6 +18,7 @@ enum CurriculumError: Error, LocalizedError {
         case .invalidLesson(let id, let msg): return "Ungültige Lektion \(id): \(msg)"
         case .duplicateCardID(let id): return "Doppelte Karten-ID: \(id)"
         case .invalidCase(let id): return "Ungültiger Fall: \(id)"
+        case .invalidDrill(let id): return "Ungültiger Befund-Drill: \(id)"
         case .emptyReference: return "Kitteltasche enthält keine Kategorien."
         }
     }
@@ -26,6 +28,7 @@ struct CurriculumBundle {
     let phases: [Phase]
     let lessonsByID: [String: Lesson]
     let cases: [ClinicalCase]
+    let drills: [DiagnosticDrill]
     let referenceCategories: [ReferenceCategory]
 
     var allLessonSummaries: [LessonSummary] {
@@ -53,6 +56,11 @@ struct CurriculumBundle {
             guard let lesson = lessonsByID[summary.id] else { return [] }
             return lesson.questions.map { (summary.id, summary.title, $0) }
         }
+    }
+
+    func drills(for modality: DiagnosticDrill.Modality?) -> [DiagnosticDrill] {
+        guard let modality else { return drills }
+        return drills.filter { $0.modality == modality }
     }
 
     func phase(for lessonID: String) -> Phase? {
@@ -145,6 +153,20 @@ struct CurriculumBundle {
             throw CurriculumError.invalidCase(c.id)
         }
 
+        // Load blind diagnostic drills (EKG, BGA, Labor)
+        let drillsURL = directory.appendingPathComponent("drills.json")
+        guard FileManager.default.fileExists(atPath: drillsURL.path) else {
+            throw CurriculumError.missingFile("drills.json")
+        }
+        let drillCatalog = try decoder.decode(DrillCatalog.self, from: Data(contentsOf: drillsURL))
+        guard !drillCatalog.drills.isEmpty,
+              Set(drillCatalog.drills.map(\.id)).count == drillCatalog.drills.count else {
+            throw CurriculumError.invalidDrill("Leere oder doppelte Drill-IDs.")
+        }
+        for d in drillCatalog.drills where !d.isValid {
+            throw CurriculumError.invalidDrill(d.id)
+        }
+
         // Load pocket reference
         let refURL = directory.appendingPathComponent("reference.json")
         guard FileManager.default.fileExists(atPath: refURL.path) else {
@@ -160,6 +182,7 @@ struct CurriculumBundle {
             phases: manifest.phases,
             lessonsByID: lessonsByID,
             cases: caseCatalog.cases,
+            drills: drillCatalog.drills,
             referenceCategories: refCatalog.categories
         )
     }

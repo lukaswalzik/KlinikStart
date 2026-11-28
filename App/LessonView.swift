@@ -455,7 +455,7 @@ struct ContentBlockView: View {
 
         case .ecg:
             if let presetKey = block.ecgPreset, let preset = ECGPreset(rawValue: presetKey) {
-                ECGStripView(preset: preset, title: block.title, caption: block.caption)
+                ECGStripView(preset: preset, title: block.title, caption: block.caption, enableCaliper: true)
             }
 
         case .lab:

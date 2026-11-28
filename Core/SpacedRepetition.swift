@@ -97,11 +97,14 @@ struct CardSchedule: Codable, Equatable {
     }
 }
 
-// MARK: - User Study Progress
+// MARK: - User Study Progress (Backward-compatible across app updates)
 
 struct StudyProgress: Codable {
     var completedLessonIDs: Set<String> = []
     var completedCaseIDs: Set<String> = []
+    var solvedDrillIDs: Set<String> = []
+    var drillAttempts: Int = 0
+    var drillCorrect: Int = 0
     var quizBestScores: [String: Int] = [:]
     var schedules: [String: CardSchedule] = [:]
     var flaggedCardIDs: Set<String> = []
@@ -110,6 +113,41 @@ struct StudyProgress: Codable {
     var dailyCardGoal: Int = 15
     var residencyStartDate: Date? = nil
     var hasSeenOnboarding: Bool = false
+
+    enum CodingKeys: String, CodingKey {
+        case completedLessonIDs
+        case completedCaseIDs
+        case solvedDrillIDs
+        case drillAttempts
+        case drillCorrect
+        case quizBestScores
+        case schedules
+        case flaggedCardIDs
+        case activeDays
+        case dailyReviewCounts
+        case dailyCardGoal
+        case residencyStartDate
+        case hasSeenOnboarding
+    }
+
+    init() {}
+
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        completedLessonIDs = try c.decodeIfPresent(Set<String>.self, forKey: .completedLessonIDs) ?? []
+        completedCaseIDs = try c.decodeIfPresent(Set<String>.self, forKey: .completedCaseIDs) ?? []
+        solvedDrillIDs = try c.decodeIfPresent(Set<String>.self, forKey: .solvedDrillIDs) ?? []
+        drillAttempts = try c.decodeIfPresent(Int.self, forKey: .drillAttempts) ?? 0
+        drillCorrect = try c.decodeIfPresent(Int.self, forKey: .drillCorrect) ?? 0
+        quizBestScores = try c.decodeIfPresent([String: Int].self, forKey: .quizBestScores) ?? [:]
+        schedules = try c.decodeIfPresent([String: CardSchedule].self, forKey: .schedules) ?? [:]
+        flaggedCardIDs = try c.decodeIfPresent(Set<String>.self, forKey: .flaggedCardIDs) ?? []
+        activeDays = try c.decodeIfPresent(Set<String>.self, forKey: .activeDays) ?? []
+        dailyReviewCounts = try c.decodeIfPresent([String: Int].self, forKey: .dailyReviewCounts) ?? [:]
+        dailyCardGoal = try c.decodeIfPresent(Int.self, forKey: .dailyCardGoal) ?? 15
+        residencyStartDate = try c.decodeIfPresent(Date.self, forKey: .residencyStartDate)
+        hasSeenOnboarding = try c.decodeIfPresent(Bool.self, forKey: .hasSeenOnboarding) ?? false
+    }
 
     // MARK: Day Formatting
 
@@ -133,7 +171,6 @@ struct StudyProgress: Codable {
     func currentStreak(at date: Date = Date(), calendar: Calendar = .current) -> Int {
         var streak = 0
         var cursor = calendar.startOfDay(for: date)
-        // If user hasn't studied today yet, check starting from yesterday so streak isn't lost mid-day
         if !activeDays.contains(Self.dayKey(for: cursor, calendar: calendar)) {
             guard let yesterday = calendar.date(byAdding: .day, value: -1, to: cursor) else {
                 return 0
@@ -156,6 +193,11 @@ struct StudyProgress: Codable {
         return max(0, diff)
     }
 
+    var drillAccuracyPercent: Int? {
+        guard drillAttempts > 0 else { return nil }
+        return Int(round(Double(drillCorrect) / Double(drillAttempts) * 100.0))
+    }
+
     // MARK: Lesson & Card Queries
 
     func nextRecommendedLesson(in bundle: CurriculumBundle) -> LessonSummary? {
@@ -167,8 +209,6 @@ struct StudyProgress: Codable {
     }
 
     func dueCards(in bundle: CurriculumBundle, at now: Date = Date()) -> [DeckCard] {
-        // Cards from completed lessons that are either new (not reviewed yet) or past due,
-        // PLUS any card manually reviewed before that is now due again!
         let eligible = bundle.allDeckCards.filter { item in
             if let schedule = schedules[item.id] {
                 return schedule.dueAt <= now
@@ -229,6 +269,15 @@ struct StudyProgress: Codable {
 
     mutating func markCaseCompleted(_ caseID: String, at date: Date = Date()) {
         completedCaseIDs.insert(caseID)
+        recordActivity(at: date)
+    }
+
+    mutating func recordDrillResult(drillID: String, isCorrect: Bool, at date: Date = Date()) {
+        drillAttempts += 1
+        if isCorrect {
+            drillCorrect += 1
+            solvedDrillIDs.insert(drillID)
+        }
         recordActivity(at: date)
     }
 }

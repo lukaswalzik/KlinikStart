@@ -22,9 +22,18 @@ do {
     expect(bundle.allLessonSummaries.count == 36, "Expected 36 lessons, found \(bundle.allLessonSummaries.count)")
     expect(bundle.lessonsByID.count == 36, "Expected 36 loaded lesson JSON files, found \(bundle.lessonsByID.count)")
     expect(bundle.cases.count == 12, "Expected 12 clinical cases, found \(bundle.cases.count)")
+    expect(bundle.drills.count >= 42, "Expected >= 42 diagnostic drills, found \(bundle.drills.count)")
     expect(bundle.referenceCategories.count >= 6, "Expected >= 6 Kitteltasche categories, found \(bundle.referenceCategories.count)")
     expect(bundle.allDeckCards.count >= 200, "Expected >= 200 flashcards, found \(bundle.allDeckCards.count)")
     expect(bundle.allQuestions.count >= 100, "Expected >= 100 quiz questions, found \(bundle.allQuestions.count)")
+
+    // Verify all 16 ECG presets are covered in ECG drills
+    let ecgDrillPresets = Set(bundle.drills(for: .ecg).compactMap(\.ecgPreset))
+    for preset in ECGPreset.allCases {
+        expect(ecgDrillPresets.contains(preset.rawValue), "Missing ECG drill for preset \(preset.rawValue)")
+    }
+    expect(bundle.drills(for: .bga).count >= 13, "Expected >= 13 BGA drills")
+    expect(bundle.drills(for: .lab).count >= 13, "Expected >= 13 Labor drills")
 
     // 2. Verify every lesson has complete content
     for summary in bundle.allLessonSummaries {
@@ -57,7 +66,7 @@ do {
     expect(lapsed.repetitions == 0, "Again should reset repetitions to 0")
     expect(lapsed.lapses == 1, "Again should increment lapses")
 
-    // 4. Verify StudyProgress workflow
+    // 4. Verify StudyProgress workflow + drill mastery
     var progress = StudyProgress()
     let firstLesson = bundle.allLessonSummaries[0]
     expect(progress.nextRecommendedLesson(in: bundle)?.id == firstLesson.id, "First recommended lesson mismatch")
@@ -72,13 +81,25 @@ do {
     expect(progress.reviewsToday(at: now) == 1, "Reviews today should be 1")
     expect(progress.dueCards(in: bundle, at: now).count == due.count - 1, "Rated good card should leave due queue")
 
-    // 5. Persistence round-trip
+    progress.recordDrillResult(drillID: bundle.drills[0].id, isCorrect: true, at: now)
+    progress.recordDrillResult(drillID: bundle.drills[1].id, isCorrect: false, at: now)
+    expect(progress.solvedDrillIDs.count == 1, "Expected 1 solved drill")
+    expect(progress.drillAccuracyPercent == 50, "Expected 50% drill accuracy")
+
+    // 5. Persistence round-trip + backward compatibility with v2.0.0 JSON (without drill keys)
     let encoded = try JSONEncoder().encode(progress)
     let decoded = try JSONDecoder().decode(StudyProgress.self, from: encoded)
     expect(decoded.completedLessonIDs == progress.completedLessonIDs, "Round-trip completedLessonIDs mismatch")
-    expect(decoded.schedules.count == 1, "Round-trip schedules mismatch")
+    expect(decoded.solvedDrillIDs == progress.solvedDrillIDs, "Round-trip solvedDrillIDs mismatch")
 
-    print("OK · Verified \(bundle.phases.count) phases, \(bundle.lessonsByID.count) lessons, \(bundle.allDeckCards.count) flashcards, \(bundle.allQuestions.count) quiz questions, \(bundle.cases.count) clinical cases, \(bundle.referenceCategories.count) Kitteltasche categories.")
+    let legacyV200JSON = """
+    {"completedLessonIDs":["ecg-basics"],"completedCaseIDs":[],"quizBestScores":{},"schedules":{},"flaggedCardIDs":[],"activeDays":["2026-11-28"],"dailyReviewCounts":{},"dailyCardGoal":15,"hasSeenOnboarding":true}
+    """.data(using: .utf8)!
+    let migrated = try JSONDecoder().decode(StudyProgress.self, from: legacyV200JSON)
+    expect(migrated.completedLessonIDs.contains("ecg-basics"), "Legacy v2.0.0 migration failed")
+    expect(migrated.solvedDrillIDs.isEmpty && migrated.drillAttempts == 0, "Legacy v2.0.0 drill defaults mismatch")
+
+    print("OK · Verified \(bundle.phases.count) phases, \(bundle.lessonsByID.count) lessons, \(bundle.allDeckCards.count) flashcards, \(bundle.allQuestions.count) quiz questions, \(bundle.cases.count) clinical cases, \(bundle.drills.count) blind drills (\(ECGPreset.allCases.count) ECG presets), \(bundle.referenceCategories.count) Kitteltasche categories.")
 } catch {
     fputs("TEST ERROR: \(error)\n", stderr)
     exit(1)

@@ -3,9 +3,15 @@ import json
 import os
 import sys
 
-VALID_ECG = {"sinus", "afib", "stemi", "avblock3", "vtach", "hyperkalemia", "lbbb", "svt", "brady"}
+VALID_ECG = {
+    "sinus", "brady", "afib", "aflutter", "svt",
+    "stemi", "pericarditis", "lbbb", "rbbb",
+    "avblock2m1", "avblock3", "vtach", "torsade",
+    "hyperkalemia", "wpw", "pacemaker",
+}
 VALID_LAB_STATUS = {"low", "normal", "high", "criticalLow", "criticalHigh"}
 VALID_BLOCK_TYPES = {"text", "bullets", "table", "pearl", "redFlag", "practice", "ecg", "lab"}
+VALID_DRILL_MODALITIES = {"ecg", "bga", "lab"}
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 content_dir = os.path.join(root, "Content")
@@ -115,6 +121,32 @@ for c in cases:
                 check(li.get("status") in VALID_LAB_STATUS, f"{c['id']}/{st['id']}: invalid lab status {li.get('status')}")
         check(0 <= st["correctIndex"] < len(st["options"]), f"{c['id']}/{st['id']}: bad correctIndex")
 
+with open(os.path.join(content_dir, "drills.json"), encoding="utf-8") as df:
+    drills = json.load(df)["drills"]
+check(len(drills) >= 42, f"Expected >= 42 drills, got {len(drills)}")
+seen_drill_ids = set()
+ecg_drill_presets = set()
+for d in drills:
+    did = d.get("id")
+    check(did and did not in seen_drill_ids, f"Bad/duplicate drill id: {did}")
+    seen_drill_ids.add(did)
+    mod = d.get("modality")
+    check(mod in VALID_DRILL_MODALITIES, f"{did}: invalid modality {mod}")
+    check(bool(d.get("clinicalContext")) and bool(d.get("question")) and bool(d.get("diagnosisTitle")) and bool(d.get("immediateAction")), f"{did}: missing text fields")
+    check(len(d.get("keyFindings", [])) >= 2, f"{did}: <2 keyFindings")
+    opts = d.get("options", [])
+    ci = d.get("correctIndex", -1)
+    check(len(opts) == 4 and 0 <= ci < 4, f"{did}: must have 4 options & valid correctIndex")
+    if mod == "ecg":
+        check(d.get("ecgPreset") in VALID_ECG, f"{did}: invalid ecgPreset {d.get('ecgPreset')}")
+        ecg_drill_presets.add(d.get("ecgPreset"))
+    else:
+        items = d.get("labItems") or []
+        check(len(items) >= 2, f"{did}: empty/tiny labItems")
+        for li in items:
+            check(li.get("status") in VALID_LAB_STATUS, f"{did}: invalid lab status {li.get('status')}")
+check(ecg_drill_presets == VALID_ECG, f"ECG drills missing presets: {VALID_ECG - ecg_drill_presets}")
+
 with open(os.path.join(content_dir, "reference.json"), encoding="utf-8") as rf:
     ref_cats = json.load(rf)["categories"]
 check(len(ref_cats) >= 6, f"Expected >=6 ref categories, got {len(ref_cats)}")
@@ -132,8 +164,9 @@ print(
     f"  Lessons:       {len(seen_lesson_ids)}\n"
     f"  Flashcards:    {total_cards}\n"
     f"  Quiz Qs:       {total_questions}\n"
-    f"  ECG Visuals:   {total_ecg_blocks}\n"
+    f"  ECG Visuals:   {total_ecg_blocks} (+ 16 presets in Atlas/Drills)\n"
     f"  Lab Panels:    {total_lab_blocks}\n"
     f"  Cases:         {len(cases)}\n"
+    f"  Blind Drills:  {len(drills)} (ECG={len(ecg_drill_presets)}, BGA={sum(1 for d in drills if d['modality']=='bga')}, Lab={sum(1 for d in drills if d['modality']=='lab')})\n"
     f"  Kitteltasche:  {len(ref_cats)} categories ({total_ref_items} items)"
 )

@@ -96,30 +96,94 @@ struct ContentBlock: Codable, Identifiable {
     }
 }
 
-// MARK: - Medical Visual Models
+// MARK: - Medical Visual Models (16 Clinical ECG Patterns)
 
-enum ECGPreset: String, Codable, CaseIterable {
+enum ECGPreset: String, Codable, CaseIterable, Identifiable {
     case sinus
+    case brady
     case afib
+    case aflutter
+    case svt
     case stemi
+    case pericarditis
+    case lbbb
+    case rbbb
+    case avblock2m1
     case avblock3
     case vtach
+    case torsade
     case hyperkalemia
-    case lbbb
-    case svt
-    case brady
+    case wpw
+    case pacemaker
+
+    var id: String { rawValue }
 
     var label: String {
         switch self {
         case .sinus: return "Sinusrhythmus · 72/min"
+        case .brady: return "Sinusbradykardie · 44/min"
         case .afib: return "Vorhofflimmern · ~118/min"
+        case .aflutter: return "Vorhofflattern (3:1) · ~100/min"
+        case .svt: return "SVT (AVNRT) · 175/min"
         case .stemi: return "STEMI (V2–V4) · 94/min"
+        case .pericarditis: return "Akute Perikarditis · Konkave ST↑"
+        case .lbbb: return "Linksschenkelblock · QRS 150 ms"
+        case .rbbb: return "Rechtsschenkelblock · rSR' (V1)"
+        case .avblock2m1: return "AV-Block II° Typ Wenckebach"
         case .avblock3: return "AV-Block III° · 38/min"
         case .vtach: return "Kammertachykardie · 165/min"
+        case .torsade: return "Torsade de Pointes · Polymorphe VT"
         case .hyperkalemia: return "Hyperkaliämie · Zelt-T"
-        case .lbbb: return "Linksschenkelblock · QRS 150 ms"
-        case .svt: return "SVT (AVNRT) · 175/min"
-        case .brady: return "Sinusbradykardie · 44/min"
+        case .wpw: return "WPW-Syndrom · Delta-Welle"
+        case .pacemaker: return "VVI-Schrittmacher · Spikes"
+        }
+    }
+
+    var shortCategory: String {
+        switch self {
+        case .sinus, .brady: return "Basisrhythmus"
+        case .afib, .aflutter, .svt: return "Supraventrikulär"
+        case .stemi, .pericarditis: return "ST-Strecke"
+        case .lbbb, .rbbb, .wpw: return "QRS & Leitung"
+        case .avblock2m1, .avblock3, .pacemaker: return "AV-Block & SM"
+        case .vtach, .torsade, .hyperkalemia: return "Hochrisiko-Notfall"
+        }
+    }
+
+    var atlasKeyClue: String {
+        switch self {
+        case .sinus:
+            return "Positive P-Welle vor jedem schmalen QRS, konstante PQ-Zeit (120–200 ms), regelmäßiger R-R-Abstand."
+        case .brady:
+            return "Regelmäßiger Sinusrhythmus unter 60/min (hier ~44/min) – bei Symptomatik Medikation (Betablocker) & K⁺ prüfen."
+        case .afib:
+            return "Absolut unregelmäßige R-R-Abstände, fehlende P-Wellen, unruhige Flimmer-Grundlinie."
+        case .aflutter:
+            return "Klassische Sägezahn-Flatterwellen (~300/min) in II/III/aVF ohne isoelektrische Linie, regelmäßige 3:1-Überleitung (~100/min)."
+        case .svt:
+            return "Streng regelmäßige, hochfrequente Schmalkomplex-Tachykardie (~175/min) ohne sicher abgrenzbare P-Wellen."
+        case .stemi:
+            return "Konvexe („Grabstein“-)ST-Hebung aus dem absteigenden R in ≥ 2 benachbarten Ableitungen → Katheterlabor alarmieren!"
+        case .pericarditis:
+            return "Diffuse konkave (sattelförmige) ST-Hebung aus dem J-Punkt + diskrete PQ-Senkung, keine reziproken Senkungen."
+        case .lbbb:
+            return "Breiter QRS (≥ 120 ms), plumpe M-förmige R-Zacke (I, aVL, V5–V6) mit diskordanter ST-Senkung & T-Negativierung."
+        case .rbbb:
+            return "Breiter QRS (≥ 120 ms) mit typischer rSR'-Konfiguration („Hasenohren“/M-Form) in V1–V2 und diskordanter T-Negativierung."
+        case .avblock2m1:
+            return "PQ-Zeit verlängert sich von Schlag zu Schlag schrittweise, bis eine P-Welle nicht übergeleitet wird (QRS-Ausfall)."
+        case .avblock3:
+            return "Vollständige AV-Dissoziation: P-Wellen marschieren unabhängig vom langsamen, breiten Kammer-Ersatzrhythmus (~38/min)."
+        case .vtach:
+            return "Regelmäßige, schnelle Breitkomplex-Tachykardie (~165/min) – bis zum Beweis des Gegenteils immer wie eine VT behandeln!"
+        case .torsade:
+            return "Polymorphe Kammertachykardie mit spindelförmig wechselnder Amplitude („Spitzenumkehr“) – oft bei QTc > 500 ms → Magnesium 2 g i.v.!"
+        case .hyperkalemia:
+            return "Schmalbasige, spitz-hohe Zelt-T-Wellen, abgeflachte P-Wellen und verbreiterter QRS → sofort Calciumgluconat 10 % 10 ml i.v.!"
+        case .wpw:
+            return "Verkürzte PQ-Zeit (< 120 ms) mit schräg ansteigender Delta-Welle am QRS-Anfang (akzessorische Leitungsbahn)."
+        case .pacemaker:
+            return "Scharfer vertikaler Schrittmacher-Spike unmittelbar vor einem breiten, linksschenkelblockartigen stimulierten QRS."
         }
     }
 
@@ -250,6 +314,74 @@ struct CaseDebrief: Codable {
     let summary: String
     let keyActions: [String]
     let pitfall: String
+}
+
+// MARK: - Diagnostic Blind Drills (EKG, BGA & Labor Trainer)
+
+struct DrillCatalog: Codable {
+    let drills: [DiagnosticDrill]
+}
+
+struct DiagnosticDrill: Codable, Identifiable {
+    enum Modality: String, Codable, CaseIterable, Identifiable {
+        case ecg
+        case bga
+        case lab
+
+        var id: String { rawValue }
+
+        var title: String {
+            switch self {
+            case .ecg: return "EKG"
+            case .bga: return "BGA"
+            case .lab: return "Labor"
+            }
+        }
+
+        var icon: String {
+            switch self {
+            case .ecg: return "waveform.path.ecg"
+            case .bga: return "lungs.fill"
+            case .lab: return "testtube.2"
+            }
+        }
+    }
+
+    let id: String
+    let modality: Modality
+    let difficulty: String
+    let clinicalContext: String
+    let ecgPreset: String?
+    let ecgLeadHint: String?
+    let labItems: [LabItem]?
+    let question: String
+    let options: [String]
+    let correctIndex: Int
+    let diagnosisTitle: String
+    let keyFindings: [String]
+    let immediateAction: String
+
+    var isValid: Bool {
+        guard !id.isEmpty,
+              !clinicalContext.isEmpty,
+              !question.isEmpty,
+              !diagnosisTitle.isEmpty,
+              !keyFindings.isEmpty,
+              !immediateAction.isEmpty,
+              options.count == 4,
+              options.indices.contains(correctIndex),
+              options.allSatisfy({ !$0.isEmpty }) else {
+            return false
+        }
+        switch modality {
+        case .ecg:
+            guard let ecgPreset, ECGPreset(rawValue: ecgPreset) != nil else { return false }
+            return true
+        case .bga, .lab:
+            guard let labItems, !labItems.isEmpty else { return false }
+            return labItems.allSatisfy { !$0.name.isEmpty && !$0.value.isEmpty }
+        }
+    }
 }
 
 // MARK: - Kitteltasche / Pocket Reference

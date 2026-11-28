@@ -20,15 +20,20 @@ Vor dem Start in die Assistenzarztzeit fehlt oft ein kompaktes Werkzeug, das **w
   - Countdown bis zum eigenen Klinikstart (in den Einstellungen anpassbar)
   - Tagesziel-Ring für Karteikarten und tägliche Lernserie (Streak)
   - Direkte Empfehlung der nächsten Lektion im 6-Monats-Plan
-  - Schnellstart für das **5-Minuten-Quiz**, die **Kitteltasche** und offene **Dienstfälle**
+  - Schnellstart für den **Befund-Trainer**, das **5-Minuten-Quiz**, die **Kitteltasche** und offene **Dienstfälle**
 - **Kompletter 6-Monats-Lehrplan (`Lehrplan`)**
   - **6 Phasen · 36 vollständig ausgearbeitete Lektionen** – ohne gesperrte Platzhalter
   - Jede Lektion enthält: Klinik-Szenario, Lernziel, **Red Flags**, strukturierte High-Yield-Abschnitte, Take-Home-Merksätze, 3 klinische Quizfragen und 6–7 Karteikarten
   - Volltextsuche über alle Phasen und Themen
-- **Native medizinische Visualisierungen**
-  - **EKG-Streifen auf Millimeterpapier (`ECGStripView`)**: 9 klinische Muster direkt in SwiftUI gerendert (Sinusrhythmus, Sinusbradykardie, Vorhofflimmern, SVT/AVNRT, STEMI, Linksschenkelblock, AV-Block III°, Kammertachykardie, Hyperkaliämie-Zelt-T)
+- **Native medizinische Visualisierungen & EKG-Lineal**
+  - **EKG-Streifen auf Millimeterpapier (`ECGStripView`)**: **16 klinische Muster** direkt in SwiftUI gerendert (Sinusrhythmus, Sinusbradykardie, Vorhofflimmern, Vorhofflattern, SVT/AVNRT, STEMI, akute Perikarditis, Links- & Rechtsschenkelblock, AV-Block II° Typ Wenckebach, AV-Block III°, Kammertachykardie, Torsade de Pointes, Hyperkaliämie-Zelt-T, WPW-Syndrom mit Delta-Welle, VVI-Schrittmacher) inkl. 10-mm-Eichrechteck
+  - **Interaktives digitales EKG-Lineal (Caliper):** Zwei frei verschiebbare Messlinien direkt auf dem EKG-Streifen mit Live-Anzeige von `Δt` in ms und R-R-Frequenz in `/min`
+  - **EKG-Atlas:** Alle 16 Muster kategorisiert im Direktvergleich
   - **Klinisches Labor-Befundblatt (`LabPanelView`)** mit Referenzbereichen und farbcodierter Abweichungsmarkierung (`↓`, `↓↓`, `OK`, `↑`, `↑↑`)
   - **Bedside-Vitalmonitor (`VitalsMonitorView`)** mit HF, RR, SpO₂, AF, Temperatur, GCS, berechnetem MAP und Grenzwert-Warnungen
+- **Befund-Schnelltrainer (EKG, BGA & Labor blind üben)**
+  - **42 realistische Blind-Befunde** (16 EKG · 13 BGA · 13 Labor) ohne Diagnose-Spoiler – wahlweise als gemischter Dienst-Mix oder gezielt nach Modalität und ungelösten Befunden
+  - Sofortige Auflösung mit **5-Sekunden-Erkennungsmerkmalen**, konkreter Sofortmaßnahme und Trefferquoten-Tracking
 - **Smarte Karteikarten mit SM-2 Spaced Repetition (`Karten`)**
   - **233 klinische High-Yield-Karteikarten** mit 3D-Flip, Haptik, Merkliste (Stern) und exakter Intervallvorschau (`Nochmal`, `Schwer`, `Gut`, `Leicht`)
   - Falsch beantwortete Karten werden noch in derselben Runde erneut eingestreut
@@ -63,23 +68,25 @@ Detailübersicht: [Lernplan-Assistenzarzt.md](Lernplan-Assistenzarzt.md)
 ├── App/                        # Native SwiftUI-Oberfläche (iOS 16.0+)
 │   ├── AssistenzarztLernenApp.swift  # App-Einstieg, StudyStore, Tab-Navigation & Onboarding
 │   ├── DesignSystem.swift            # Adaptives Klinik-Theme (Light/Dark), Karten & Haptik
-│   ├── MedicalVisuals.swift          # Native EKG-, Labor- und Vitalmonitor-Komponenten
+│   ├── MedicalVisuals.swift          # 16 native EKG-Muster + digitales Lineal, Labor & Vitalmonitor
 │   ├── TodayView.swift               # Tages-Cockpit (Countdown, Streak, Tagesziel, Schnellstart)
 │   ├── CurriculumView.swift          # Durchsuchbarer 6-Phasen-Lehrplan
 │   ├── LessonView.swift              # High-Yield-Briefing, Quiz & Schnellcheck
 │   ├── FlashcardsView.swift          # Karten-Stapel & 3D-Flip SM-2-Abfrage
-│   ├── CasesView.swift               # Offline-Dienstfälle & Mistral KI-Falltrainer
+│   ├── DrillTrainerView.swift        # Blinder EKG-/BGA-/Labor-Schnelltrainer & 16-Muster-EKG-Atlas
+│   ├── CasesView.swift               # Klinik-Tab (Befund-Drill, Dienstfälle & Mistral KI-Trainer)
 │   ├── ReferenceView.swift           # Durchsuchbare Kitteltasche
 │   ├── SettingsView.swift            # Zieltermin, Tagesziel, Mistral-Keychain & Reset
 │   ├── MistralService.swift          # Keychain-Speicherung & Mistral Chat Completions API
 │   └── Assets.xcassets/              # App-Icon (1024×1024)
 ├── Core/                       # Plattformunabhängige Swift-Kernlogik (reines Foundation)
-│   ├── Models.swift                  # Datenmodelle für Lehrplan, Lektionen, Fälle & Kitteltasche
+│   ├── Models.swift                  # Datenmodelle für Lehrplan, Lektionen, Drills, Fälle & Kitteltasche
 │   ├── CurriculumLoader.swift        # Laden & strenge Validierung aller JSON-Inhalte
-│   └── SpacedRepetition.swift        # SM-2-Algorithmus, Streaks & Lernstands-Speicherung
+│   └── SpacedRepetition.swift        # SM-2-Algorithmus, Streaks, Drill-Statistik & Migration
 ├── Content/                    # Gebündelte Offline-Lerninhalte (JSON)
 │   ├── curriculum.json               # 6 Phasen & 36 Lektionen
 │   ├── lessons/*.json                # 36 Lektionen (233 Karten, 108 Quizfragen)
+│   ├── drills.json                   # 42 blinde Befund-Drills (16 EKG, 13 BGA, 13 Labor)
 │   ├── cases.json                    # 12 mehrstufige klinische Fälle
 │   └── reference.json                # 74 Kitteltaschen-Einträge in 7 Kategorien
 ├── Tests/
@@ -121,6 +128,13 @@ Die App ist **vollständig offline nutzbar**. Für unbegrenzte freie KI-Fallsimu
 ---
 
 ## Änderungsprotokoll (Changelog)
+
+### Version 2.1.0 · EKG-, BGA- & Labor-Schnelltrainer + 16 EKG-Muster
+- **Neuer blinder Befund-Schnelltrainer (`DrillTrainerView`):** 42 realistische Befunde ohne Diagnose-Spoiler (16 EKG · 13 BGA · 13 Labor) mit 5-Sekunden-Erkennungsmerkmalen, Sofortmaßnahmen, Trefferquoten-Statistik und Filter für ungelöste Befunde – direkt erreichbar über **Heute → Befund-Trainer** und **Klinik → Befund-Drill**.
+- **EKG-Engine auf 16 klinische Muster ausgebaut:** Neu hinzugekommen sind **Vorhofflattern (3:1 Sägezahn)**, **Rechtsschenkelblock (rSR' in V1)**, **Akute Perikarditis (konkave ST-Hebung & PQ-Senkung)**, **Torsade de Pointes**, **WPW-Syndrom (Delta-Welle)**, **AV-Block II° Typ Wenckebach (4:3-Progression)** und **VVI-Schrittmacher mit Spikes** – plus authentisches 10-mm-Eichrechteck.
+- **Interaktives digitales EKG-Lineal (Caliper):** Auf jedem EKG-Streifen in Befund-Trainer, EKG-Atlas, Lektionen und Dienstfällen lassen sich zwei verschiebbare Messlinien aktivieren, um Intervalle (`Δt` in ms) und R-R-Frequenz (`/min`) live auszumessen.
+- **Visueller EKG-Atlas:** Alle 16 Muster kategorisiert zum schnellen Direktvergleich.
+- **Nahtlose Lernstands-Migration:** Abwärtskompatibles `StudyProgress`-Decoding sorgt dafür, dass bestehende Lernstände aus Version 2.0.0 beim Update auf dem iPhone vollständig erhalten bleiben.
 
 ### Version 2.0.0 · Kompletter Neuaufbau
 - **Komplett neues UI/UX-Design für iOS 16.0+ / 16.5** mit Light/Dark-Theme, Haptik, Tages-Cockpit, Countdown zum Klinikstart, Tagesziel-Ring und neuem App-Icon.

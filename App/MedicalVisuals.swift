@@ -1,36 +1,89 @@
 import SwiftUI
 
-// MARK: - Native Clinical ECG Strip Renderer (Authentic Millimeter Paper + 9 Real Waveforms)
+// MARK: - Native Clinical ECG Strip Renderer (16 Waveforms + Calibration Pulse + Digital Caliper)
 
 struct ECGStripView: View {
     let preset: ECGPreset
     var title: String? = nil
     var caption: String? = nil
     var showLabelBadge: Bool = true
+    var enableCaliper: Bool = false
+
+    @State private var caliperActive = false
+    @State private var leftHandle: CGFloat = 0.28
+    @State private var rightHandle: CGFloat = 0.50
+    @State private var draggingLeft: Bool? = nil
+
+    private let calFraction: Double = 0.07 // Left 7% reserved for 10 mm calibration pulse
+    private let traceSeconds: Double = 3.8 // 3.8s rhythm strip after calibration pulse
+
+    private var measuredMs: Int {
+        let deltaFraction = abs(Double(rightHandle - leftHandle))
+        let traceSpan = max(0.001, 1.0 - calFraction)
+        let ms = (deltaFraction / traceSpan) * traceSeconds * 1000.0
+        return max(10, Int(round(ms / 10.0) * 10))
+    }
+
+    private var measuredBPM: Int {
+        guard measuredMs > 0 else { return 0 }
+        return Int(round(60_000.0 / Double(measuredMs)))
+    }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
-            HStack {
+            HStack(spacing: 8) {
                 HStack(spacing: 6) {
                     Image(systemName: "waveform.path.ecg")
                         .font(.caption.weight(.bold))
                         .foregroundStyle(Theme.crimson)
-                    Text(title ?? "EKG-Streifen (Ableitung II / V2)")
+                    Text(title ?? "EKG-Streifen (Ableitung II)")
                         .font(.subheadline.weight(.semibold))
                         .foregroundStyle(Theme.textPrimary)
+                        .lineLimit(1)
                 }
-                Spacer()
-                Text(preset.paperSpeedLabel)
-                    .font(.caption2.monospaced())
-                    .foregroundStyle(Theme.textSecondary)
+                Spacer(minLength: 4)
+
+                if enableCaliper {
+                    Button {
+                        Haptics.light()
+                        withAnimation(.easeInOut(duration: 0.2)) {
+                            caliperActive.toggle()
+                        }
+                    } label: {
+                        HStack(spacing: 4) {
+                            Image(systemName: "ruler")
+                            Text(caliperActive ? "Lineal aus" : "Ausmessen")
+                        }
+                        .font(.caption2.weight(.bold))
+                        .foregroundStyle(caliperActive ? .white : Theme.cobalt)
+                        .padding(.horizontal, 9)
+                        .padding(.vertical, 4)
+                        .background(
+                            Capsule().fill(caliperActive ? Theme.cobalt : Theme.cobaltTint)
+                        )
+                    }
+                    .buttonStyle(.plain)
+                } else {
+                    Text(preset.paperSpeedLabel)
+                        .font(.caption2.monospaced())
+                        .foregroundStyle(Theme.textSecondary)
+                }
             }
 
             ZStack(alignment: .topTrailing) {
-                Canvas { context, size in
-                    drawECGGrid(context: &context, size: size)
-                    drawECGTrace(context: &context, size: size, preset: preset)
+                GeometryReader { geo in
+                    ZStack {
+                        Canvas { context, size in
+                            drawECGGrid(context: &context, size: size)
+                            drawECGTrace(context: &context, size: size, preset: preset)
+                        }
+
+                        if caliperActive {
+                            caliperOverlay(in: geo.size)
+                        }
+                    }
                 }
-                .frame(height: 132)
+                .frame(height: caliperActive ? 156 : 134)
                 .background(Color(hex: 0xFFF7F7))
                 .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
                 .overlay(
@@ -47,6 +100,26 @@ struct ECGStripView: View {
                         .background(.ultraThinMaterial, in: Capsule())
                         .padding(8)
                 }
+            }
+
+            if caliperActive {
+                HStack(spacing: 10) {
+                    Label("Δt: \(measuredMs) ms", systemImage: "timer")
+                        .font(.caption.weight(.bold).monospacedDigit())
+                        .foregroundStyle(Theme.cobalt)
+                    Text("·")
+                        .foregroundStyle(Theme.textMuted)
+                    Label(measuredMs >= 200 ? "R-R ≈ \(measuredBPM)/min" : "Intervall-Messung", systemImage: "heart")
+                        .font(.caption.weight(.semibold).monospacedDigit())
+                        .foregroundStyle(Theme.textPrimary)
+                    Spacer()
+                    Text(preset.paperSpeedLabel)
+                        .font(.caption2.monospaced())
+                        .foregroundStyle(Theme.textMuted)
+                }
+                .padding(.horizontal, 10)
+                .padding(.vertical, 7)
+                .background(Theme.cobaltTint, in: RoundedRectangle(cornerRadius: 10, style: .continuous))
             }
 
             if let caption, !caption.isEmpty {
@@ -66,6 +139,70 @@ struct ECGStripView: View {
                 )
         )
     }
+
+    // MARK: - Interactive Digital ECG Caliper Overlay
+
+    private func caliperOverlay(in size: CGSize) -> some View {
+        let minFrac = CGFloat(calFraction + 0.01)
+        let x1 = leftHandle * size.width
+        let x2 = rightHandle * size.width
+        let lowX = min(x1, x2)
+        let highX = max(x1, x2)
+
+        return ZStack(alignment: .topLeading) {
+            Rectangle()
+                .fill(Color(hex: 0x2563EB, alpha: 0.14))
+                .frame(width: max(1, highX - lowX), height: size.height)
+                .offset(x: lowX)
+
+            caliperCursor(x: x1, height: size.height, isActive: draggingLeft == true)
+            caliperCursor(x: x2, height: size.height, isActive: draggingLeft == false)
+        }
+        .frame(width: size.width, height: size.height)
+        .contentShape(Rectangle())
+        .gesture(
+            DragGesture(minimumDistance: 0)
+                .onChanged { value in
+                    let raw = value.location.x / max(1, size.width)
+                    let clamped = min(0.98, max(minFrac, raw))
+                    if draggingLeft == nil {
+                        let distLeft = abs(clamped - leftHandle)
+                        let distRight = abs(clamped - rightHandle)
+                        draggingLeft = distLeft <= distRight
+                    }
+                    if draggingLeft == true {
+                        leftHandle = clamped
+                    } else {
+                        rightHandle = clamped
+                    }
+                }
+                .onEnded { _ in
+                    draggingLeft = nil
+                }
+        )
+    }
+
+    private func caliperCursor(x: CGFloat, height: CGFloat, isActive: Bool) -> some View {
+        ZStack(alignment: .bottom) {
+            Rectangle()
+                .fill(Color(hex: 0x2563EB))
+                .frame(width: isActive ? 2.5 : 2, height: height)
+            Circle()
+                .fill(Color(hex: 0x2563EB))
+                .frame(width: isActive ? 25 : 22, height: isActive ? 25 : 22)
+                .overlay(
+                    Image(systemName: "arrow.left.and.right")
+                        .font(.system(size: 9, weight: .bold))
+                        .foregroundStyle(.white)
+                )
+                .shadow(color: Color.black.opacity(0.22), radius: 3, x: 0, y: 1)
+                .padding(.bottom, 5)
+        }
+        .frame(width: 28, height: height)
+        .offset(x: x - 14)
+    }
+
+    // MARK: - Grid & Trace Rendering
 
     private func drawECGGrid(context: inout GraphicsContext, size: CGSize) {
         let smallStep: CGFloat = 5.5
@@ -109,13 +246,26 @@ struct ECGStripView: View {
     private func drawECGTrace(context: inout GraphicsContext, size: CGSize, preset: ECGPreset) {
         let baseline = size.height * 0.58
         let amp = size.height * 0.34
-        let steps = Int(max(240, size.width * 1.5))
+        let steps = Int(max(320, size.width * 1.8))
 
         var path = Path()
         for i in 0...steps {
-            let t = Double(i) / Double(steps) // 0.0 ... 1.0 across strip (~4 seconds)
-            let x = CGFloat(t) * size.width
-            let signal = sampleECG(preset: preset, t: t)
+            let frac = Double(i) / Double(steps)
+            let x = CGFloat(frac) * size.width
+            let signal: Double
+
+            if frac < calFraction {
+                // Authentic 10 mm (1 mV) Eichrechteck calibration pulse at left edge
+                if frac >= 0.015 && frac <= 0.055 {
+                    signal = 0.62
+                } else {
+                    signal = 0.0
+                }
+            } else {
+                let traceT = (frac - calFraction) / (1.0 - calFraction)
+                signal = sampleECG(preset: preset, seconds: traceT * traceSeconds)
+            }
+
             let y = baseline - CGFloat(signal) * amp
             if i == 0 {
                 path.move(to: CGPoint(x: x, y: y))
@@ -136,9 +286,7 @@ struct ECGStripView: View {
         return exp(-0.5 * z * z)
     }
 
-    private func sampleECG(preset: ECGPreset, t: Double) -> Double {
-        let seconds = t * 4.0 // 4-second rhythm strip
-
+    private func sampleECG(preset: ECGPreset, seconds: Double) -> Double {
         switch preset {
         case .sinus:
             let cycle = 0.83 // ~72 bpm
@@ -162,8 +310,8 @@ struct ECGStripView: View {
 
         case .afib:
             // Irregularly irregular R-peaks + baseline fibrillatory f-waves, no P-waves
-            let beatCenters = [0.28, 0.72, 1.34, 1.79, 2.18, 2.86, 3.29, 3.74]
-            var v = 0.035 * sin(seconds * 38.0) + 0.025 * sin(seconds * 53.0 + 1.1)
+            let beatCenters = [0.24, 0.66, 1.28, 1.72, 2.09, 2.74, 3.16, 3.58]
+            var v = 0.038 * sin(seconds * 38.0) + 0.025 * sin(seconds * 53.0 + 1.1)
             for c in beatCenters {
                 let d = seconds - c
                 v -= 0.10 * gauss(d, -0.025, 0.010)
@@ -173,17 +321,90 @@ struct ECGStripView: View {
             }
             return v
 
+        case .aflutter:
+            // Classic atrial flutter: sawtooth 300/min flutter waves (period 0.20s) + regular 3:1 QRS (~100/min)
+            let fPeriod = 0.20
+            let fPhase = seconds.truncatingRemainder(dividingBy: fPeriod) / fPeriod
+            // Sawtooth: gradual downward slope then brisk rise
+            let saw = (fPhase < 0.72)
+                ? (0.16 - 0.36 * (fPhase / 0.72))
+                : (-0.20 + 0.36 * ((fPhase - 0.72) / 0.28))
+
+            let qrsCycle = 0.60 // 3:1 conduction -> 100 bpm
+            let u = seconds.truncatingRemainder(dividingBy: qrsCycle) / qrsCycle
+            var v = saw
+            v -= 0.12 * gauss(u, 0.31, 0.014)
+            v += 1.04 * gauss(u, 0.35, 0.016)
+            v -= 0.24 * gauss(u, 0.39, 0.016)
+            return v
+
         case .stemi:
-            // Classic acute anterior STEMI: Tombstone ST elevation merging into T wave
+            // Classic acute anterior STEMI: convex tombstone ST elevation merging into T wave
             let cycle = 0.64 // ~94 bpm
             let u = seconds.truncatingRemainder(dividingBy: cycle) / cycle
             var v = 0.0
             v += 0.13 * gauss(u, 0.16, 0.032) // P
             v -= 0.18 * gauss(u, 0.31, 0.012) // pathological Q
             v += 0.92 * gauss(u, 0.35, 0.015) // R
-            // Convex ST elevation ("Grabstein")
-            v += 0.44 * gauss(u, 0.47, 0.075)
+            v += 0.46 * gauss(u, 0.47, 0.075) // convex ST elevation
             v += 0.34 * gauss(u, 0.59, 0.068)
+            return v
+
+        case .pericarditis:
+            // Acute pericarditis: subtle PR depression + concave ("sattelförmige") ST elevation from J-point
+            let cycle = 0.72 // ~83 bpm
+            let u = seconds.truncatingRemainder(dividingBy: cycle) / cycle
+            var v = 0.0
+            v += 0.14 * gauss(u, 0.16, 0.028) // P
+            v -= 0.09 * gauss(u, 0.25, 0.032) // PR-segment depression!
+            v -= 0.08 * gauss(u, 0.32, 0.009) // q
+            v += 0.96 * gauss(u, 0.35, 0.013) // R
+            // Concave upward ST scoop rising into tall upright T wave
+            v += 0.22 * gauss(u, 0.42, 0.045) // elevated J-point
+            v += 0.16 * gauss(u, 0.49, 0.045) // gentle saddle dip
+            v += 0.42 * gauss(u, 0.61, 0.055) // upright T
+            return v
+
+        case .lbbb:
+            // Left bundle branch block: broad notched M-shaped QRS + discordant ST depression & T inversion
+            let cycle = 0.80
+            let u = seconds.truncatingRemainder(dividingBy: cycle) / cycle
+            var v = 0.0
+            v += 0.14 * gauss(u, 0.16, 0.030) // P
+            v += 0.76 * gauss(u, 0.34, 0.022) // R
+            v += 0.86 * gauss(u, 0.41, 0.024) // notched R'
+            v -= 0.22 * gauss(u, 0.54, 0.055) // discordant ST depression
+            v -= 0.34 * gauss(u, 0.66, 0.060) // discordant inverted T
+            return v
+
+        case .rbbb:
+            // Right bundle branch block (Lead V1): classic rSR' ("Hasenohren") + discordant inverted T
+            let cycle = 0.78
+            let u = seconds.truncatingRemainder(dividingBy: cycle) / cycle
+            var v = 0.0
+            v += 0.14 * gauss(u, 0.16, 0.028) // P
+            v += 0.42 * gauss(u, 0.32, 0.014) // initial r
+            v -= 0.36 * gauss(u, 0.36, 0.016) // S
+            v += 0.98 * gauss(u, 0.42, 0.022) // tall wide R' ("Hasenohr")
+            v -= 0.32 * gauss(u, 0.62, 0.055) // discordant T inversion in V1
+            return v
+
+        case .avblock2m1:
+            // Classic 4:3 Wenckebach (Mobitz I): progressive PQ prolongation -> dropped QRS -> reset!
+            let pTimes = [0.22, 1.04, 1.86, 2.68, 3.45]
+            let pqDelays: [Double?] = [0.16, 0.27, 0.39, nil, 0.16]
+            var v = 0.0
+            for (idx, pTime) in pTimes.enumerated() {
+                v += 0.15 * gauss(seconds - pTime, 0.0, 0.024)
+                if let pq = pqDelays[idx] {
+                    let qrsTime = pTime + pq
+                    let d = seconds - qrsTime
+                    v -= 0.10 * gauss(d, -0.024, 0.008)
+                    v += 1.02 * gauss(d, 0.0, 0.011)
+                    v -= 0.22 * gauss(d, 0.026, 0.011)
+                    v += 0.24 * gauss(d, 0.17, 0.040)
+                }
+            }
             return v
 
         case .avblock3:
@@ -195,9 +416,9 @@ struct ECGStripView: View {
             let qrsCycle = 1.56
             let qU = seconds.truncatingRemainder(dividingBy: qrsCycle) / qrsCycle
             v -= 0.12 * gauss(qU, 0.42, 0.018)
-            v += 0.92 * gauss(qU, 0.47, 0.024) // wider escape QRS
+            v += 0.92 * gauss(qU, 0.47, 0.024)
             v -= 0.32 * gauss(qU, 0.53, 0.024)
-            v -= 0.18 * gauss(qU, 0.67, 0.050) // discordant T
+            v -= 0.18 * gauss(qU, 0.67, 0.050)
             return v
 
         case .vtach:
@@ -210,28 +431,51 @@ struct ECGStripView: View {
             v += 0.18 * sin(u * 2.0 * .pi)
             return v
 
+        case .torsade:
+            // Polymorphic VT ("Torsade de Pointes"): twisting spindle amplitude around baseline
+            let envelope = 0.18 + 0.88 * abs(sin(seconds * 1.95 + 0.4))
+            let twistPhase = seconds * 24.5 + 0.7 * sin(seconds * 2.4)
+            let carrier = sin(twistPhase) + 0.25 * sin(2.0 * twistPhase + 0.5)
+            let axisDrift = 0.16 * cos(seconds * 1.95)
+            return envelope * carrier * 0.82 + axisDrift
+
         case .hyperkalemia:
             // Flattened P wave, widened QRS, classic tall peaked tented T-wave ("Zelt-T")
             let cycle = 0.90
             let u = seconds.truncatingRemainder(dividingBy: cycle) / cycle
             var v = 0.0
-            v += 0.04 * gauss(u, 0.14, 0.045) // barely visible P
+            v += 0.04 * gauss(u, 0.14, 0.045)
             v -= 0.14 * gauss(u, 0.30, 0.018)
-            v += 0.78 * gauss(u, 0.36, 0.026) // widened QRS
+            v += 0.78 * gauss(u, 0.36, 0.026)
             v -= 0.24 * gauss(u, 0.43, 0.024)
-            v += 0.96 * gauss(u, 0.63, 0.036) // tall narrow peaked tented T!
+            v += 0.96 * gauss(u, 0.63, 0.036)
             return v
 
-        case .lbbb:
-            // Left bundle branch block: broad notched M-shaped QRS + discordant ST depression & T inversion
+        case .wpw:
+            // WPW syndrome: shortened PQ interval + prominent slurred Delta wave at QRS onset
             let cycle = 0.80
             let u = seconds.truncatingRemainder(dividingBy: cycle) / cycle
             var v = 0.0
-            v += 0.14 * gauss(u, 0.16, 0.030) // P
-            v += 0.76 * gauss(u, 0.34, 0.022) // first R peak
-            v += 0.84 * gauss(u, 0.41, 0.024) // second notched R' peak (M-shape)
-            v -= 0.22 * gauss(u, 0.54, 0.055) // discordant ST depression
-            v -= 0.34 * gauss(u, 0.66, 0.060) // discordant inverted T
+            v += 0.15 * gauss(u, 0.18, 0.026) // P wave
+            // Slurred Delta wave ramp right after P!
+            if u >= 0.23 && u < 0.34 {
+                let ramp = (u - 0.23) / 0.11
+                v += 0.44 * ramp
+            }
+            v += 0.96 * gauss(u, 0.365, 0.017) // R peak (broadened at base by delta)
+            v -= 0.20 * gauss(u, 0.415, 0.016) // S
+            v -= 0.18 * gauss(u, 0.60, 0.052) // secondary discordant T
+            return v
+
+        case .pacemaker:
+            // VVI ventricular pacemaker (~70 bpm): sharp narrow vertical spike + wide paced QRS + discordant T
+            let cycle = 0.86
+            let u = seconds.truncatingRemainder(dividingBy: cycle) / cycle
+            var v = 0.0
+            v += 0.95 * gauss(u, 0.28, 0.0035) // razor-sharp vertical pacemaker spike!
+            v -= 0.88 * gauss(u, 0.35, 0.032) // wide negatively-paced QRS (VVI right-ventricular)
+            v -= 0.42 * gauss(u, 0.41, 0.026) // broad terminal notch
+            v += 0.38 * gauss(u, 0.61, 0.062) // discordant upright T wave
             return v
         }
     }

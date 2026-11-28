@@ -4,12 +4,13 @@ struct CasesView: View {
     @ObservedObject var store: StudyStore
     let bundle: CurriculumBundle
 
-    @State private var selectedSegment: CaseSegment = .offline
+    @State private var selectedSegment: CaseSegment = .drills
     @State private var selectedCategory: String = "Alle"
 
     enum CaseSegment: String, CaseIterable {
-        case offline = "Dienstfälle (Offline)"
-        case mistral = "KI-Falltrainer"
+        case drills = "Befund-Drill"
+        case offline = "Dienstfälle"
+        case mistral = "KI-Trainer"
     }
 
     private var categories: [String] {
@@ -34,14 +35,17 @@ struct CasesView: View {
             .padding(.vertical, 10)
             .background(Theme.canvas)
 
-            if selectedSegment == .offline {
+            switch selectedSegment {
+            case .drills:
+                DrillTrainerHubView(store: store, bundle: bundle)
+            case .offline:
                 offlineCasesList
-            } else {
+            case .mistral:
                 MistralCaseSimulatorView()
             }
         }
         .background(Theme.canvas)
-        .navigationTitle("Klinik & Fälle")
+        .navigationTitle("Klinik")
     }
 
     private var offlineCasesList: some View {
@@ -244,7 +248,7 @@ struct ClinicalCasePlayerView: View {
                 .fixedSize(horizontal: false, vertical: true)
 
             if let presetKey = step.ecgPreset, let preset = ECGPreset(rawValue: presetKey) {
-                ECGStripView(preset: preset, title: "Aktuelles 12-Kanal-EKG", showLabelBadge: chosen != nil)
+                ECGStripView(preset: preset, title: "Aktuelles 12-Kanal-EKG", showLabelBadge: chosen != nil, enableCaliper: true)
             }
 
             if let items = step.labItems, !items.isEmpty {

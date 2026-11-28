@@ -1,0 +1,165 @@
+{
+  "id": "shock-anaphylaxis",
+  "title": "Schockformen & Anaphylaxie",
+  "category": "Notfall",
+  "minutes": 12,
+  "clinicalHook": "Stationsdienst, 10:15 Uhr: 8 Minuten nach Start einer Ceftriaxon-Kurzinfusion klingelt ein 42-jähriger Patient hektisch. Er ist am ganzen Rumpf gerötet, krächzt heiser, giemt deutlich und der Blutdruck fällt auf 74/42 mmHg. Welche Spritze ziehen Sie innerhalb von 30 Sekunden auf?",
+  "objective": "Die 4 großen Schockformen am Patientenbett rasch differenzieren, ihre gegensätzlichen Therapieprinzipien sicher anwenden und die Anaphylaxie leitliniengerecht mit sofortigem Adrenalin i.m. beherrschen.",
+  "keyTakeaways": [
+    "Jeder Schock bedeutet zelluläre Hypoxie (Laktat↑, Rekap > 2 s, Oligurie, Verwirrtheit) – warten Sie niemals, bis der Blutdruck unter 70 mmHg fällt!",
+    "Die 4 Schockformen: Hypovolämisch (leer), Distributiv (weit: Sepsis, Anaphylaxie, neurogen), Kardiogen (Pumpe schwach) und Obstruktiv (Fluss blockiert: LAE, Spannungspneu, Tamponade).",
+    "Bei Anaphylaxie ab Grad II (Atemwegs-, Atemnot- oder Kreislaufbeteiligung) ist ADRENALIN 0,5 mg i.m. (M. vastus lateralis = Oberschenkel-Außenseite) das EINZIGE lebensrettende Medikament der 1. Wahl – Antihistaminika und Kortison sind nur Zusatz!",
+    "Nach jeder schweren Anaphylaxie mindestens 12–24 h stationär überwachen (Gefahr der biphasischen Reaktion!) und bei Entlassung Adrenalin-Autoinjektor + Allergiepass verordnen."
+  ],
+  "redFlags": [
+    "Heiserkeit, inspiratorischer Stridor, Zungen-/Lippenschwellung bei Anaphylaxie → drohendes Glottisödem! Sofort Adrenalin 0,5 mg i.m. + Adrenalin-Inhalation (2–4 mg pur) + Anästhesie für schwierigen Atemweg rufen!",
+    "Schock + gestaute Halsvenen + leise Herztöne (Beck-Trias) bzw. einseitig fehlendes Atemgeräusch → obstruktiver Schock (Perikardtamponade / Spannungspneumothorax) → nur die mechanische Entlastung rettet das Leben!",
+    "Anaphylaxie unter Betablocker-Dauertherapie: Adrenalin wirkt oft abgeschwächt → zusätzlich Glucagon 1–2 mg i.v. erwägen!"
+  ],
+  "sections": [
+    {
+      "title": "1. Die 4 Schockformen am Bett unterscheiden",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Blick auf Haut, Halsvenen & Lunge verrät in 60 Sekunden den Mechanismus",
+          "content": "Nicht jeder Schock verträgt 2 Liter Infusion! Während ein hypovolämischer oder septischer Schock dringend Volumen braucht, ertrinken Patienten im kardiogenen Schock oder mit massiver Lungenembolie unter unkritischer Flüssigkeitsgabe. Prüfen Sie daher sofort 3 klinische Zeichen: (1) Extremitäten warm vs. kalt-marmoriert, (2) Halsvenen kollabiert vs. gestaut, (3) Lunge trocken vs. feuchte Rasselgeräusche (und idealerweise ein kurzes Bedside-Echo / VCI-Sono)."
+        },
+        {
+          "type": "table",
+          "title": "Differenzialdiagnose & Akuttherapie der 4 Schockformen",
+          "columns": ["Schockform", "Klinisches Bild", "Typische Ursachen", "Ersttherapie-Fokus"],
+          "rows": [
+            ["Hypovolämisch", "Kalt, blass, Rekap > 3 s, Halsvenen flach, Lunge trocken", "Blutung (GI, Trauma, Aortenruptur), schwere Exsikkose/Verbrennung", "Blutung stoppen! 2 große Zugänge, balancierte VEL rasch + früh Blutprodukte (1:1:1 bei Massivblutung)"],
+            ["Distributiv", "Anfangs oft warm & rosig (später auch kalt!), niedrige Diastole, weiter Pulsdruck", "Sepsis, Anaphylaxie, neurogener Schock (Querschnitt)", "Ursache (Antibiose / Adrenalin i.m.!), Volumen + frühzeitig Noradrenalin (MAP ≥ 65)"],
+            ["Kardiogen", "Kalt, kaltschweißig, Halsvenen gestaut, feuchte RGs (Lungenödem)", "Großer STEMI, akute Klappenruptur, Myokarditis, maligne Arrhythmie", "Ursache sofort beheben (HKL/Kardioversion)! KEIN blindes Volumen! Noradrenalin + ggf. Dobutamin + ICU"],
+            ["Obstruktiv", "Kalt, Halsvenen MASSIV gestaut, Lunge oft trocken (oder einseitig leer)", "Spannungspneumothorax, massive LAE, Perikardtamponade", "Mechanische Blockade sofort lösen: Entlastungspunktion / Thrombolyse / Perikardiozentese!"]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Der klinische Kurz-Check: Rekapillarisierungszeit & Marmorierung",
+          "content": "Drücken Sie 5 Sekunden auf die Fingerbeere oder über der Kniescheibe: Eine Rekapillarisierungszeit > 2–3 Sekunden und marmorierte Knie sind knallharte Bedside-Marker für eine gestörte Mikrozirkulation – oft zuverlässiger und schneller als das erste Labor!"
+        }
+      ]
+    },
+    {
+      "title": "2. Anaphylaxie: Schweregrade & Adrenalin ohne Zögern",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Stadieneinteilung der Anaphylaxie (Ring & Messmer) & sofortige Konsequenz",
+          "columns": ["Grad", "Symptome", "Leitliniengerechte Soforttherapie (AWMF S2k)"],
+          "rows": [
+            ["Grad I", "Nur Haut/Schleimhaut: Juckreiz, Flush, Urtikaria, mildes Angioödem", "Auslöser sofort stoppen! H1-Blocker (z. B. Dimetinden 4 mg i.v.) + Prednisolon 100–250 mg i.v., engmaschig beobachten (Progress zu Grad II?)"],
+            ["Grad II", "Zusätzlich Magen-Darm (Krämpfe, Erbrechen) ODER beginnende Dyspnoe/Tachykardie/RR-Abfall", "SOFORT Adrenalin 0,5 mg i.m. (Oberschenkel-Außenseite)! O₂, Lagerung, Vollelektrolytlösung, dann H1-Blocker + Kortison"],
+            ["Grad III", "Schock (RR < 90), Bronchospasmus, Larynxödem/Stridor, Bewusstseinsstörung", "SOFORT Adrenalin 0,5 mg i.m. (ggf. alle 5–10 min wiederholen!), 100 % O₂, 1000 ml VEL im Schuss, bei Stridor Adrenalin inhalativ, Anästhesie/ICU!"],
+            ["Grad IV", "Atem- und/oder Herz-Kreislauf-Stillstand", "Sofortige Reanimation (CPR) + Adrenalin 1 mg i.v. nach ERC-Algorithmus!"]
+          ]
+        },
+        {
+          "type": "redFlag",
+          "title": "Der häufigste tödliche Fehler bei Anaphylaxie",
+          "content": "Zuerst nach Fenistil und Prednisolon greifen und „erst mal schauen“! Antihistaminika und Glukokortikoide wirken erst nach 30–60 Minuten und verhindern KEINEN Schock und KEIN Glottisödem. Adrenalin i.m. ist das einzige Medikament, das sofort vasokonstriktorisch, bronchodilatatorisch und mastzellstabilisierend wirkt – und i.m. am Oberschenkel extrem sicher ist!"
+        }
+      ]
+    },
+    {
+      "title": "3. Konkrete Dosierungen im Anaphylaxie-Notfall (Erwachsene)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Ihr 5-Punkte-Rezept für die ersten 5 Minuten",
+          "items": [
+            "1. Auslöser sofort stoppen (Infusion abklemmen, Leitung abziehen – Zugang liegen lassen!) & Hilfe/Notfallwagen rufen.",
+            "2. Adrenalin 0,5 mg (0,5 ml der 1 mg/ml-Ampulle = 1:1000) UNVERDÜNNT tief i.m. in den M. vastus lateralis (Oberschenkel-Außenseite). Bei fehlender Besserung nach 5–10 min wiederholen! (Adrenalin i.v. nur im Schockraum/ICU verdünnt durch Erfahrene wegen Arrhythmiegefahr!)",
+            "3. Lagerung & O₂: Bei Kreislaufproblemen flach legen + Beine hoch (Schocklage); bei führender Atemnot/Larynxödem Oberkörper hoch! Immer hochdosiert O₂ (10–15 l/min über Reservoir-Maske).",
+            "4. Volumen & Atemweg: 500–1000 ml Vollelektrolytlösung im Schuss über großlumigen Zugang. Bei inspiratorischem Stridor: Adrenalin 2–4 mg pur vernebeln. Bei Giemen/Bronchospasmus: Salbutamol inhalativ.",
+            "5. Sekundärmedikation (erst NACH Adrenalin!): Dimetinden (Fenistil) 4–8 mg i.v. (0,1 mg/kg) + Prednisolon 250 mg i.v. (verhindert Spät-/biphasische Reaktionen, wirkt aber NICHT akut!)."
+          ]
+        },
+        {
+          "type": "practice",
+          "title": "Nachsorge nicht vergessen (macht den Profi aus!)",
+          "content": "• Bei schwerer Anaphylaxie (ab Grad II/III): Mindestens 12–24 h Monitorüberwachung wegen biphasischer Reaktionen (erneuter Schock nach 4–12 h ohne erneuten Kontakt!).\n• Bei unklarer Diagnose hilft eine Serum-Tryptase-Abnahme (1–3 h nach Ereignis) zur Sicherung.\n• Vor Entlassung: Allergiepass ausstellen, Auslöser im KIS sperren, Notfallset (Adrenalin-Autoinjektor 0,3 mg / 0,5 mg + H1-Blocker + Kortison) rezeptieren und Anwendung demonstrieren!"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "shock-anaphylaxis-q1",
+      "prompt": "5 Minuten nach Gabe von Ampicillin/Sulbactam i.v. entwickelt eine 38-jährige Patientin generalisierte Quaddeln, Hustenreiz, Giemen und einen Blutdruck von 78/45 mmHg (HF 128/min). Was verabreichen Sie nach sofortigem Stoppen der Infusion als ALLERERSTES?",
+      "options": [
+        "Prednisolon 250 mg i.v. und Dimetinden 4 mg i.v., dann 15 Minuten abwarten",
+        "Adrenalin 0,5 mg (1:1000 unverdünnt) tief i.m. in die Oberschenkel-Außenseite (M. vastus lateralis)",
+        "Adrenalin 1 mg unverdünnt schnell i.v. als Bolus",
+        "Furosemid 40 mg i.v. gegen die Schwellung"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bei einer Anaphylaxie Grad II/III ist Adrenalin 0,5 mg i.m. in den M. vastus lateralis die sofortige Therapie der 1. Wahl. Unverdünntes 1 mg Adrenalin i.v. beim wachen Patienten (ohne Herzstillstand!) verursacht lebensbedrohliche Arrhythmien und hypertensive Krisen; Kortison/Antihistaminika wirken viel zu langsam."
+    },
+    {
+      "id": "shock-anaphylaxis-q2",
+      "prompt": "Ein 69-jähriger Patient kommt nach Thoraxtrauma kaltschweißig in den Schockraum: RR 72/48 mmHg, HF 134/min, prall gestaute Halsvenen, leise Herztöne, beidseits vesikuläres Atemgeräusch. Welche Schockform liegt vor und was zeigt der Bedside-Ultraschall vermutlich?",
+      "options": [
+        "Distributiver Schock – hyperdynamisches Herz und kollabierte V. cava inferior",
+        "Obstruktiver Schock bei Perikardtamponade – großer Perikarderguss mit diastolischem Kollaps des rechten Ventrikels",
+        "Hypovolämischer Schock – leere Halsvenen und leere Herzkammern",
+        "Neurogener Schock – Bradykardie und warme Haut"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hypotonie + gestaute Halsvenen + leise Herztöne = Beck-Trias der Perikardtamponade (obstruktiver Schock). Bei beidseits erhaltenem Atemgeräusch ist ein Spannungspneumothorax unwahrscheinlicher – das FAST-/Bedside-Echo sichert die Tamponade in Sekunden (Therapie: Perikardiozentese / Chirurgie)."
+    },
+    {
+      "id": "shock-anaphylaxis-q3",
+      "prompt": "Ein 55-jähriger Patient mit schwerer Anaphylaxie nach Wespenstich bessert sich nach Adrenalin 0,5 mg i.m., 1000 ml Vollelektrolytlösung, Dimetinden und Prednisolon rasch (RR 125/75 mmHg, beschwerdefrei). Nach 90 Minuten möchte er sofort nach Hause gehen. Wie beraten Sie ihn?",
+      "options": [
+        "Sofortige Entlassung ist unbedenklich, da er beschwerdefrei ist",
+        "Stationäre Überwachung für mindestens 12–24 Stunden dringend empfehlen, da in bis zu 10–20 % der Fälle eine potenziell lebensbedrohliche biphasische Reaktion auftreten kann",
+        "Nur eine weitere Tablette Cetirizin mitgeben und entlassen",
+        "Nochmals vorsorglich 1 mg Adrenalin i.v. spritzen und dann entlassen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nach einer schweren Anaphylaxie (Grad II/III) können ohne erneuten Allergenkontakt nach 4–12 Stunden (selten bis 24 h) erneut schwere Symptome auftreten (biphasische Anaphylaxie). Deshalb gilt laut Leitlinie eine Überwachungspflicht von 12–24 h sowie die Verordnung eines Notfallsets bei Entlassung."
+    }
+  ],
+  "cards": [
+    {
+      "id": "shock-anaphylaxis-c1",
+      "front": "Wie lautet die exakte Adrenalin-Dosierung und Applikationsart bei Anaphylaxie Grad II/III (Erwachsene)?",
+      "back": "0,5 mg Adrenalin (= 0,5 ml der 1 mg/ml-Lösung) UNVERDÜNNT tief i.m. in die Oberschenkel-Außenseite (M. vastus lateralis).\nBei ausbleibender Besserung nach 5–10 min wiederholen!",
+      "tag": "Anaphylaxie"
+    },
+    {
+      "id": "shock-anaphylaxis-c2",
+      "front": "Welche 4 großen Schockformen gibt es und welche 3 Diagnosen gehören zum obstruktiven Schock?",
+      "back": "4 Schockformen: Hypovolämisch, Distributiv, Kardiogen, Obstruktiv.\nObstruktiver Schock (gestaute Halsvenen!): Spannungspneumothorax, massive Lungenembolie, Perikardtamponade.",
+      "tag": "Schockformen"
+    },
+    {
+      "id": "shock-anaphylaxis-c3",
+      "front": "Welche Rolle spielen Antihistaminika (Dimetinden) und Kortison (Prednisolon) bei der akuten Anaphylaxie?",
+      "back": "Nur Sekundärmedikation NACH Adrenalin! Sie wirken erst nach 30–60 min und retten im akuten Schock oder Larynxödem kein Leben. Dosierung: Dimetinden 4–8 mg i.v. + Prednisolon 250 mg i.v.",
+      "tag": "Anaphylaxie"
+    },
+    {
+      "id": "shock-anaphylaxis-c4",
+      "front": "Woran denken Sie bei einer therapieresistenten Anaphylaxie bei einem Patienten unter Betablocker-Dauertherapie?",
+      "back": "Betablocker blockieren die Beta-Rezeptoren für Adrenalin → zusätzlich Glucagon 1–2 mg langsam i.v. (wirkt über cAMP unabhängig von Beta-Rezeptoren) + großzügig Volumen / Vasopressoren.",
+      "tag": "Spezialfall"
+    },
+    {
+      "id": "shock-anaphylaxis-c5",
+      "front": "Was ist die Zusatzmaßnahme bei Anaphylaxie mit inspiratorischem Stridor (drohendes Larynxödem)?",
+      "back": "Zusätzlich zu Adrenalin 0,5 mg i.m.: Adrenalin 2–4 mg pur inhalativ vernebeln (schwillt Schleimhaut lokal ab) + frühzeitig Anästhesie für schwierigen Atemweg rufen!",
+      "tag": "Atemweg"
+    },
+    {
+      "id": "shock-anaphylaxis-c6",
+      "front": "Wie unterscheiden Sie am Bett grob einen hypovolämischen von einem kardiogenen Schock?",
+      "back": "Beide sind kalt-kaltschweißig, ABER:\nHypovolämisch: Halsvenen flach, Lunge trocken → braucht zügig Volumen/Blut.\nKardiogen: Halsvenen gestaut, feuchte Rasselgeräusche (Lungenödem) → KEIN blindes Volumen, sondern Ursache (HKL) + Noradrenalin/Dobutamin!",
+      "tag": "Differenzialdiagnose"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "emergency-drugs",
+  "title": "Notfallmedikamente griffbereit",
+  "category": "Notfall",
+  "minutes": 12,
+  "clinicalHook": "Nachts um 03:10 Uhr drückt die Pflege den Notfallknopf: Eine Patientin auf deiner Station krampft seit 4 Minuten generalisiert – zwei Zimmer weiter meldet der Monitor eines anderen Patienten plötzlich ein akutes Lungenödem. Jetzt müssen Dosierungen und Verdünnungen ohne Nachschlagen sitzen.",
+  "objective": "Die wichtigsten Notfallmedikamente auf Station und im Schockraum mit exakten Dosierungen, Applikationswegen, typischen Verdünnungen und tödlichen Verwechslungsfallen aus dem Effeff beherrschen.",
+  "keyTakeaways": [
+    "Adrenalin-Regel gegen die tödlichste Verwechslung im Krankenhaus: Anaphylaxie = 0,5 mg i.m. unverdünnt (Oberschenkel lateral!); Reanimation (CPR) = 1 mg i.v. (mit NaCl-Flush); Kreislaufstütze bei Puls = NUR stark verdünnt (1:100 = 10 µg/ml)!",
+    "Krampfanfall > 5 Minuten (Status epilepticus): Sofort Lorazepam 2–4 mg langsam i.v. (oder Midazolam 10 mg i.m./intranasal wenn kein Zugang!) – Unterdosierung verlängert den Status!",
+    "Amiodaron im Notfall: Bei CPR (nach 3. Schock VF/pVT) 300 mg i.v. als Bolus (nach 5. Schock 150 mg); beim Patienten MIT Puls (stabile VT/Tachy-VHF) 300 mg in 250 ml G5% langsam über 20–60 min!",
+    "Immer die Konzentration auf der Ampulle laut vorlesen („Closed-Loop-Kommunikation“): Milligramm (mg) ≠ Milliliter (ml) – besonders bei Adrenalin, Kaliumchlorid, Noradrenalin und Morphin!"
+  ],
+  "redFlags": [
+    "Adrenalin 1 mg unverdünnt i.v. bei einem Patienten MIT Puls (z. B. Anaphylaxie): drohende hypertensive Krise, Koronarspasmus, Kammerflimmern und Hirnblutung – bei Anaphylaxie IMMER 0,5 mg i.m.!",
+    "Kaliumchlorid (KCl) unverdünnt im Bolus i.v. gespritzt: sofortiger Herzstillstand! KCl darf niemals pur i.v. gegeben werden (immer stark verdünnt über Infusomat/Perfusor, peripher max. 40 mmol/l bzw. 10–20 mmol/h).",
+    "Amiodaron mit NaCl 0,9 % verdünnen: fällt chemisch aus! Amiodaron-Kurzinfusionen immer ausschließlich in Glukose 5 % (G5%) verdünnen."
+  ],
+  "sections": [
+    {
+      "title": "Der Notfallwagen-Spickzettel: Die Top-10-Dosierungen",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Notfallmedikamente für Dienst & Reanimation (Erwachsene)",
+          "columns": ["Medikament", "Indikation", "Exakte Dosis & Applikation"],
+          "rows": [
+            ["Adrenalin (Suprarenin 1 mg/1 ml)", "Reanimation (CPR)", "1 mg i.v./i.o. alle 3–5 min (+ 20 ml NaCl-Flush); bei VF/pVT erst nach 3. Schock!"],
+            ["Adrenalin (Suprarenin 1 mg/1 ml)", "Anaphylaxie (Grad II–IV)", "0,5 mg (= 0,5 ml unverdünnt) i.m. in den M. vastus lateralis (ggf. nach 5 min wiederholen)!"],
+            ["Amiodaron (Cordarex 150 mg/3 ml)", "CPR (VF/pVT) vs. stabile VT", "CPR: 300 mg i.v. nach 3. Schock (150 mg nach 5.). Mit Puls: 300 mg in 250 ml G5% über 20–60 min"],
+            ["Atropin (0,5 mg/1 ml)", "Symptomatische Bradykardie", "0,5 mg i.v., wiederholbar alle 3–5 min bis max. 3 mg"],
+            ["Nitroglycerin (Nitrolingual)", "Akutes Lungenödem / ACS + Hypertonie", "1–2 Hübe (0,4–0,8 mg) s.l., wenn RRsys > 100–110 mmHg (KI: PDE-5-Hemmer, RV-Infarkt)"],
+            ["Furosemid (Lasix)", "Akutes Lungenödem / Überwässerung", "20–40 mg i.v. (bei oraler Vormedikation 1–2× orale Tagesdosis i.v.)"],
+            ["Urapidil (Ebrantil)", "Hypertensiver Notfall", "12,5–25 mg langsam i.v. (Wiederholung nach 5 min, ggf. Perfusor 5–40 mg/h)"],
+            ["Lorazepam (Tavor)", "Status epilepticus (> 5 min)", "2–4 mg langsam i.v. (max. 2 mg/min); ohne Zugang: Midazolam 10 mg i.m. oder intranasal"],
+            ["Glukose 20 % / 40 %", "Schwere Hypoglykämie", "40–80 ml G20 % (oder 20–40 ml G40 % langsam über sicheren Zugang) i.v. → 8–16 g Glukose"],
+            ["Calciumgluconat 10 %", "Hyperkaliämie mit EKG-Veränderung", "10 ml (= 1 Amp.) langsam i.v. über 3–5 min am Monitor"]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reanimation & EKG-Trigger: Wann welches Medikament?",
+      "blocks": [
+        {
+          "type": "ecg",
+          "title": "Kammertachykardie (pVT) – schockbarer Rhythmus bei Pulslosigkeit",
+          "ecgPreset": "vtach",
+          "caption": "Ohne Puls: sofort Defibrillation + CPR! Adrenalin 1 mg i.v. und Amiodaron 300 mg i.v. folgen nach dem 3. erfolglosen Schock (ERC-Leitlinie)."
+        },
+        {
+          "type": "bullets",
+          "title": "ERC-Reanimations-Medikation auf einen Blick",
+          "items": [
+            "Nicht-schockbare Rhythmen (Asystolie / PEA): Adrenalin 1 mg i.v./i.o. SO SCHNELL WIE MÖGLICH, danach alle 3–5 Minuten (jeden 2. Zyklus). KEIN Amiodaron, KEIN Atropin!",
+            "Schockbare Rhythmen (Kammerflimmern / pulslose VT): Adrenalin 1 mg i.v. UND Amiodaron 300 mg i.v. erst nach dem 3. Schock; nach dem 5. Schock weitere 150 mg Amiodaron.",
+            "Reversible Ursachen („4 H & HITS“) parallel abarbeiten: Hypoxie, Hypovolämie, Hypo-/Hyperkaliämie, Hypothermie – Herzbeuteltamponade, Intoxikation, Thromboembolie (LAE/STEMI), Spannungspneumothorax.",
+            "Nach jeder i.v.-Notfallgabe über peripheren Zugang 20 ml NaCl nachspülen und Arm kurz anheben, damit das Medikament im Kreislauf ankommt!"
+          ]
+        },
+        {
+          "type": "ecg",
+          "title": "Sinusbradykardie (44/min) – erst Klinik prüfen!",
+          "ecgPreset": "brady",
+          "caption": "Asymptomatisch (z. B. nachts im Schlaf unter Betablocker): nur überwachen/Medikation prüfen. Symptomatisch (Hypotonie, Schwindel): Atropin 0,5 mg i.v.!"
+        }
+      ]
+    },
+    {
+      "title": "Sichere Notfall-Verdünnungen & Closed-Loop-Kommunikation",
+      "blocks": [
+        {
+          "type": "pearl",
+          "title": "Die „Push-Dose“-Falle: Adrenalin & Akrinor im Schock",
+          "content": "Brauchst du bei kritischer Hypotonie (z. B. nach Intubation oder im Schock) kurzfristig eine Kreislaufstütze bis der Noradrenalin-Perfusor läuft, ist im deutschen Klinikalltag Cafedrin/Theodrenalin (Akrinor: 1 Amp. auf 10 ml NaCl, davon 1–2 ml titriert i.v.) verbreitet. Wenn du Adrenalin bei einem Patienten MIT Puls i.v. nutzen musst (Notarzt/ICU-Erfahrung!), dann NUR 1:100 verdünnt (1 mg auf 100 ml NaCl = 10 µg/ml, davon 1–2 ml = 10–20 µg titriert)!"
+        },
+        {
+          "type": "practice",
+          "title": "Closed-Loop-Ansage in der Hektik",
+          "content": "Sage nie „Gib mal Adrenalin!“, sondern klar mit Blickkontakt, Wirkstoff, Dosis und Weg: „Lisa, bitte 0,5 Milligramm Adrenalin unverdünnt intramuskulär in den rechten Oberschenkel.“ Und warte auf das Echo: „0,5 mg Adrenalin i.m. rechts – wird gegeben!“ Das verhindert 90 % aller Stressfehler."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "emergency-drugs-q1",
+      "prompt": "Eine 42-jährige Patientin entwickelt 5 Minuten nach einer Kontrastmittelgabe generalisierte Urtikaria, inspiratorischen Stridor und einen RR von 75/45 mmHg. Welche Adrenalin-Gabe ist sofort korrekt?",
+      "options": [
+        "Adrenalin 1 mg unverdünnt als schnellen i.v.-Bolus",
+        "Adrenalin 0,5 mg (= 0,5 ml unverdünnt) intramuskulär in den lateralen Oberschenkel",
+        "Adrenalin 5 mg oral verabreichen",
+        "Erst Prednisolon und Dimetinden geben – Adrenalin erst bei Herzstillstand"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bei Anaphylaxie mit Atemwegs- oder Kreislaufbeteiligung ist Adrenalin 0,5 mg i.m. in den M. vastus lateralis sofortige Lebensrettung! Unverdünntes i.v.-Adrenalin birgt höchste Gefahr für Kammerflimmern/Hirnblutung; Steroide/Antihistaminika wirken viel zu langsam."
+    },
+    {
+      "id": "emergency-drugs-q2",
+      "prompt": "Du reanimierst einen Patienten im Kammerflimmern. Zwei Schocks waren erfolglos, der dritte Schock wird gerade abgegeben und die Kompressionen laufen weiter. Welche Medikation ordnest du gemäß ERC-Leitlinie jetzt an?",
+      "options": [
+        "Atropin 3 mg i.v. + Calciumgluconat 10 ml i.v.",
+        "Adrenalin 1 mg i.v. UND Amiodaron 300 mg i.v. (jeweils mit NaCl-Flush)",
+        "Nur Amiodaron 300 mg über 60 Minuten in G5%",
+        "Urapidil 25 mg i.v."
+      ],
+      "correctIndex": 1,
+      "explanation": "Bei schockbaren Rhythmen (VF/pVT) werden gemäß ERC-Leitlinie nach dem 3. Schock 1 mg Adrenalin i.v. und 300 mg Amiodaron i.v. als Bolus verabreicht (nach dem 5. Schock ggf. weitere 150 mg Amiodaron)."
+    },
+    {
+      "id": "emergency-drugs-q3",
+      "prompt": "Ein Patient krampft auf Station seit 6 Minuten generalisiert tonisch-klonisch und hat keinen venösen Zugang. Welches Vorgehen entspricht der S2k-Leitlinie Status epilepticus?",
+      "options": [
+        "Zuerst 10 Minuten lang versuchen, einen ZVK zu legen",
+        "Sofort Midazolam 10 mg intramuskulär (oder intranasal/bukkal) verabreichen, Sauerstoff geben und Verletzungsschutz sichern",
+        "Lorazepam 0,5 mg oral zwischen die Zähne schieben",
+        "Phenobarbital als erste Wahl spritzen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ab 5 Minuten Krampfdauer liegt ein Status epilepticus vor. Ohne sicheren i.v.-Zugang ist Midazolam 10 mg i.m. (RAMPART-Studie!) oder intranasal ebenso schnell und wirksam wie Lorazepam i.v. – niemals Zeit mit vergeblicher Venensuche verlieren!"
+    }
+  ],
+  "cards": [
+    {
+      "id": "emergency-drugs-c1",
+      "front": "Adrenalin-Dosierung bei Anaphylaxie vs. Reanimation (Erwachsene)?",
+      "back": "Anaphylaxie: 0,5 mg i.m. unverdünnt (Oberschenkel lateral!). Reanimation (CPR): 1 mg i.v./i.o. alle 3–5 min (+ 20 ml NaCl-Flush). Niemals 1 mg unverdünnt i.v. bei Puls!",
+      "tag": "Notfall"
+    },
+    {
+      "id": "emergency-drugs-c2",
+      "front": "Wann gibst du im ERC-Reanimationsalgorithmus Adrenalin bei Asystolie/PEA vs. Kammerflimmern/pVT?",
+      "back": "Asystolie/PEA: 1 mg i.v. SO SCHNELL WIE MÖGLICH, dann alle 3–5 min. VF/pVT: 1 mg Adrenalin + 300 mg Amiodaron erst NACH dem 3. Schock!",
+      "tag": "Reanimation"
+    },
+    {
+      "id": "emergency-drugs-c3",
+      "front": "In welcher Lösung muss Amiodaron für eine Kurzinfusion zwingend verdünnt werden?",
+      "back": "Ausschließlich in Glukose 5 % (G5%)! In NaCl 0,9 % fällt Amiodaron aus.",
+      "tag": "Notfall"
+    },
+    {
+      "id": "emergency-drugs-c4",
+      "front": "Erstlinien-Benzodiazepin & Dosis bei Status epilepticus (> 5 min) mit vs. ohne i.v.-Zugang?",
+      "back": "Mit i.v.-Zugang: Lorazepam 2–4 mg langsam i.v. (max. 2 mg/min) oder Midazolam 5–10 mg i.v. Ohne i.v.-Zugang: Midazolam 10 mg i.m. (oder intranasal/bukkal)!",
+      "tag": "Neurologie"
+    },
+    {
+      "id": "emergency-drugs-c5",
+      "front": "Welche 8 reversiblen Ursachen („4 H & HITS“) prüfst du bei jeder Reanimation?",
+      "back": "4 H: Hypoxie, Hypovolämie, Hypo-/Hyperkaliämie (Metabolik), Hypothermie. HITS: Herzbeuteltamponade, Intoxikation, Thromboembolie (LAE/ACS), Spannungspneumothorax.",
+      "tag": "Reanimation"
+    },
+    {
+      "id": "emergency-drugs-c6",
+      "front": "Warum darf Kaliumchlorid (KCl) niemals unverdünnt i.v. gespritzt werden?",
+      "back": "Führt sofort zu tödlicher Hyperkaliämie und Herzstillstand (Asystolie/Kammerflimmern)! Peripher-venös immer stark verdünnt (max. 40 mmol/l, meist max. 10–20 mmol/h über Pumpe).",
+      "tag": "Sicherheit"
+    }
+  ]
+}

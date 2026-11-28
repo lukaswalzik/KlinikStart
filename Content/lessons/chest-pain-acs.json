@@ -1,0 +1,189 @@
+{
+  "id": "chest-pain-acs",
+  "title": "Akuter Thoraxschmerz & ACS",
+  "category": "Notaufnahme",
+  "minutes": 14,
+  "clinicalHook": "Notaufnahme, 19:20 Uhr: Ein 58-jähriger Raucher kommt selbstständig herein, hält sich das Brustbein, wirkt blass und kaltschweißig. „Seit einer Stunde drückt es wie ein Stein, zieht in den Kiefer – ich dachte erst, es wäre Sodbrennen.“",
+  "objective": "Bei jedem akuten Thoraxschmerz die „Big Five“ sicher abgrenzen, ein 12-Kanal-EKG binnen 10 Minuten korrekt auswerten, den ESC 0h/1h-hs-Troponin-Algorithmus anwenden und die leitliniengerechte Akuttherapie einleiten.",
+  "keyTakeaways": [
+    "Bei jedem Thoraxschmerz zuerst die „Big Five“ im Kopf haben: ACS, Lungenembolie, Aortendissektion, Spannungspneumothorax und Ösophagusruptur (Boerhaave).",
+    "12-Kanal-EKG innerhalb von ≤ 10 Minuten ab Erstkontakt! Bei unauffälligem Erst-EKG und anhaltendem Schmerz nach 15–30 min wiederholen + V7–V9 / V3R–V4R erwägen.",
+    "STEMI = sofortige Reperfusion (HKL-Alarmierung, Ziel ≤ 90 min, kein Warten auf Troponin!). NSTEMI-Diagnose über dynamisches hs-Troponin (ESC 0h/1h-Algorithmus).",
+    "Akuttherapie ACS: Monitor/Defi, ASS 250 mg i.v. (oder 300 mg p.o.) + Heparin 5000 IE i.v. (beim STEMI; bei V. a. Aortendissektion KEINE Antikoagulation/ASS!), Nitro nur bei RR > 90 mmHg & keinem RV-Infarkt/PDE-5-Hemmer, O₂ nur bei SpO₂ < 90 %."
+  ],
+  "redFlags": [
+    "Reißender, maximal einschießender Schmerz zwischen den Schulterblättern + RR-Differenz > 20 mmHg zwischen beiden Armen oder fokal-neurologisches Defizit → Aortendissektion! KEIN ASS, KEIN Heparin → sofort CT-Angiografie Thorax/Abdomen!",
+    "Thoraxschmerz + hämodynamische Instabilität, rezidivierende VT/Kammerflimmern, akute Herzinsuffizienz oder therapieresistenter Schmerz trotz unauffälliger ST-Hebung → Very-High-Risk-NSTEMI → sofortige Koronarangiografie (< 2 h) wie beim STEMI!",
+    "Atypische ACS-Präsentation bei Frauen, Diabetikern und Älteren (> 75 J.): isolierte Dyspnoe, Übelkeit/Oberbauchschmerz, Synkope oder plötzliche Schwäche ohne klassischen Brustschmerz!"
+  ],
+  "sections": [
+    {
+      "title": "1. Die „Big Five“ des akuten Thoraxschmerzes",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Lebensbedrohliche Differenzialdiagnosen sofort abklären",
+          "columns": ["Diagnose", "Typische Klinik & Red Flags", "Entscheidender Ersttest"],
+          "rows": [
+            ["Akutes Koronarsyndrom (ACS)", "Retrosternaler Druck/Enge, Ausstrahlung Arm/Kiefer/Epigastrium, Kaltschweißigkeit, Übelkeit", "12-Kanal-EKG (≤ 10 min!) + hs-Troponin (0h/1h)"],
+            ["Lungenembolie (LAE)", "Atemabhängiger Schmerz, Dyspnoe, Tachykardie, Synkope, Immobilisation/OP/Tumor", "Wells-Score, D-Dimere / CT-PA, BGA, Echo (RV-Belastung)"],
+            ["Akute Aortendissektion", "Plötzlicher, maximaler „zerreißender“ Schmerz (Brust → Rücken), RR-Seitendifferenz, neurolog. Ausfall", "RR an BEIDEN Armen, fokussierter Echo-Check, sofort CT-Angiografie!"],
+            ["Spannungspneumothorax", "Plötzlicher einseitiger Schmerz + schwere Dyspnoe, fehlendes Atemgeräusch, Hypersonor, Halsvenenstauung, Schock", "Klinische Diagnose (+ Lungensono: fehlendes Lungengleiten) → sofort entlasten!"],
+            ["Ösophagusruptur (Boerhaave)", "Heftigster retrosternaler Schmerz nach massivem Erbrechen, Hautemphysem am Hals, rasch septisch", "CT-Thorax (Pneumomediastinum / Pleuraerguss) + Chirurgie"]
+          ]
+        },
+        {
+          "type": "redFlag",
+          "title": "Goldene Regel vor Heparin & ASS",
+          "content": "Schließen Sie vor der Gabe von ASS und Heparin immer klinisch eine Aortendissektion aus (Schmerzcharakter erfragen, Blutdruck an beiden Armen messen, peripheren Pulsstatus prüfen). Eine Vollantikoagulation bei Typ-A-Dissektion ist fatal!"
+        }
+      ]
+    },
+    {
+      "title": "2. EKG & hs-Troponin: STEMI vs. NSTEMI vs. Instabile Angina",
+      "blocks": [
+        {
+          "type": "ecg",
+          "title": "Akuter Vorderwand-STEMI – sofort Katheterlabor alarmieren!",
+          "ecgPreset": "stemi",
+          "caption": "ST-Hebungen ≥ 0,2 mV (♂ ≥ 40 J.) bzw. ≥ 0,15 mV (♀) in V2–V3 oder ≥ 0,1 mV in ≥ 2 benachbarten anderen Ableitungen. NIEMALS auf das Troponin warten!"
+        },
+        {
+          "type": "lab",
+          "title": "Typischer NSTEMI-Befund im ESC 0h/1h-Algorithmus",
+          "labItems": [
+            { "name": "hs-Troponin T (0 h)", "value": "38", "unit": "ng/l", "reference": "< 14", "status": "high" },
+            { "name": "hs-Troponin T (1 h)", "value": "94", "unit": "ng/l", "reference": "< 14", "status": "criticalHigh" },
+            { "name": "CK", "value": "245", "unit": "U/l", "reference": "< 190", "status": "high" },
+            { "name": "Kreatinin", "value": "1,1", "unit": "mg/dl", "reference": "0,7–1,2", "status": "normal" },
+            { "name": "Hämoglobin", "value": "14,2", "unit": "g/dl", "reference": "13,5–17,5", "status": "normal" }
+          ],
+          "caption": "Deutliche akute Dynamik (Delta +56 ng/l in 1 h) + ischämische Klinik = gesicherter NSTEMI (Rule-in). Ein stabil leicht erhöhtes Troponin ohne Dynamik (z. B. 28 → 29 ng/l bei Niereninsuffizienz oder Herzinsuffizienz) spricht dagegen für einen chronischen Myokardschaden!"
+        },
+        {
+          "type": "pearl",
+          "title": "Typ-1- vs. Typ-2-Myokardinfarkt (für die Übergabe!)",
+          "content": "Nicht jedes erhöhte Troponin ist ein verschlossenes Koronargefäß (Typ-1-Infarkt durch Plaqueruptur). Bei Tachyarrhythmie, schwerer Anämie (Hb 6 g/dl), Sepsis, hypertensiver Entgleisung oder Lungenembolie steigt Troponin durch O₂-Missverhältnis (Typ-2-Infarkt) – hier steht die Behandlung der Grunderkrankung im Vordergrund, nicht die sofortige Lyse oder blindes Prasugrel!"
+        }
+      ]
+    },
+    {
+      "title": "3. Was mache ich in den ersten 10 Minuten beim ACS? (ESC-Leitlinie)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Akutmanagement Schritt für Schritt (Konkrete Dosierungen)",
+          "items": [
+            "1. Monitoring & Sicherheit: Sofort Monitor (EKG, SpO₂, RR alle 5 min), Defibrillator griffbereit (Kammerflimmern in der Frühphase!), Oberkörper 30° hoch, 2 venöse Zugänge + Blutentnahme (BB, Krea, E'lyte, Gerinnung, hs-Troponin, Lipide, HbA1c, TSH).",
+            "2. Sauerstoff NICHT routinemäßig: Nur geben bei SpO₂ < 90 % oder deutlicher Atemnot (Hyperoxie schadet beim unkomplizierten Infarkt!).",
+            "3. Antithrombotische Ersttherapie (nach Ausschluss Dissektion/Blutung): ASS 250 mg i.v. (oder 150–300 mg p.o. kauen) + unfraktioniertes Heparin 5000 IE i.v. (bzw. 70–100 IE/kg bei STEMI vor PCI; bei NSTEMI alternativ Fondaparinux 2,5 mg s.c.). Zweiter Thrombozytenhemmer (Prasugrel/Ticagrelor): beim NSTEMI laut ESC 2023 KEIN routinemäßiges Pre-Treatment vor Koronarangiografie – erst nach Rücksprache mit dem Kardiologen!",
+            "4. Schmerz- & Symptomtherapie: Morphin 2–5 mg titriert i.v. bei starkem Schmerz (dämpft Sympathikus/O₂-Verbrauch; cave Übelkeit → ggf. Metoclopramid/Ondansetron). Nitroglycerin (z. B. 1–2 Hübe = 0,4–0,8 mg s.l.) zur Schmerzlinderung – streng KONTRAINDIZIERT bei RRsys < 90 mmHg, Rechtsherzinfarkt (V3R/V4R) oder Einnahme von PDE-5-Hemmern (Sildenafil/Tadalafil in den letzten 24–48 h)!"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Zeitfenster für die Herzkatheter-Untersuchung (ESC 2023)",
+          "columns": ["Risikogruppe", "Kriterien", "Zielzeit Koronarangiografie"],
+          "rows": [
+            ["STEMI", "Persistierende ST-Hebungen / Posterior-STEMI / Sgarbossa-LSB", "Sofort! (≤ 90 min ab Diagnose; ≤ 60 min im PCI-Zentrum)"],
+            ["Very-High-Risk NSTEMI", "Schock, therapieresistente Angina, maligne Arrhythmie, akute Herzinsuffizienz, mechanische Komplikation", "Sofort (< 2 Stunden, wie STEMI!)"],
+            ["High-Risk NSTEMI", "Gesicherter NSTEMI (dynamisches hs-Troponin), dynamische ST/T-Veränderungen, GRACE-Score > 140", "Früh-invasiv (< 24 Stunden)"]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "4. Was sage ich dem Kardiologen / Oberarzt?",
+      "blocks": [
+        {
+          "type": "practice",
+          "title": "Knackige HKL-Aktivierung per Telefon",
+          "content": "„Hallo Herr Dr. Meyer, ich habe in der ZNA einen 58-jährigen Mann mit typischem retrosternalem Druckschmerz seit 65 Minuten. Das 12-Kanal-EKG zeigt klare ST-Hebungen von 4 mm in V2–V4 mit reziproken Senkungen in II, III, aVF – klassischer Vorderwand-STEMI. Vitalwerte: RR 135/80 beidseits gleich, HF 92, SpO₂ 96 % bei Raumluft, wach, keine Blutungszeichen. ASS 250 mg i.v., Heparin 5000 IE i.v. und 3 mg Morphin sind gelaufen, Defi-Pads liegen bereit. Darf ich ihn direkt ins Katheterlabor fahren?“"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "chest-pain-acs-q1",
+      "prompt": "Ein 61-jähriger Mann kommt mit akutem Thoraxschmerz seit 45 Minuten. RR 130/80 mmHg an beiden Armen, SpO₂ 97 % bei Raumluft. Sie schreiben innerhalb von 5 Minuten dieses EKG. Was ist die korrekte nächste Maßnahme?",
+      "ecgPreset": "stemi",
+      "options": [
+        "Zuerst das 0h- und 1h-hs-Troponin abwarten, um den Infarkt zu sichern",
+        "Sofort 10 l/min Sauerstoff über Maske geben und 300 mg Clopidogrel verabreichen, dann auf Station verlegen",
+        "Sofort Herzkatheterlabor (PCI) aktivieren, Monitor/Defi bereithalten, ASS 250 mg i.v. + Heparin i.v. verabreichen (kein O₂ bei SpO₂ 97 % nötig)",
+        "Belastungs-EKG für den nächsten Morgen anmelden"
+      ],
+      "correctIndex": 2,
+      "explanation": "Es liegt ein akuter STEMI vor: Niemals auf Troponin warten („Time is muscle“)! Sofort HKL alarmieren, Monitor/Defi bereitstellen, ASS + Heparin geben. Bei SpO₂ ≥ 90 % ist routinemäßige Sauerstoffgabe nicht indiziert."
+    },
+    {
+      "id": "chest-pain-acs-q2",
+      "prompt": "Ein 65-jähriger Patient mit inferiorem STEMI (ST-Hebungen in II, III, aVF und V4R) hat RR 92/60 mmHg, gestaute Halsvenen und klare Lungen. Welche Medikation ist in dieser Situation STRENG KONTRAINDIZIERT?",
+      "options": [
+        "ASS 250 mg i.v.",
+        "Nitroglycerin (Nitrospray) sublingual",
+        "Unfraktioniertes Heparin i.v.",
+        "Vorsichtige Volumengabe (z. B. 250–500 ml Vollelektrolytlösung)"
+      ],
+      "correctIndex": 1,
+      "explanation": "ST-Hebung in V4R + Hypotonie + gestaute Halsvenen bei klaren Lungen = Rechtsherzinfarkt (RV-Infarkt)! Der rechte Ventrikel ist extrem vorlastabhängig: Nitroglycerin senkt die Vorlast drastisch und stürzt den Patienten in den schweren kardiogenen Schock!"
+    },
+    {
+      "id": "chest-pain-acs-q3",
+      "prompt": "Ein 54-jähriger Patient mit arterieller Hypertonie wird mit plötzlich aufgetretenem, vernichtendem, „zerreißendem“ Schmerz zwischen den Schulterblättern eingeliefert. RR rechts 185/100 mmHg, RR links 140/80 mmHg, EKG unspezifisch. Was tun Sie?",
+      "options": [
+        "Sofort ASS 250 mg i.v. und Heparin 5000 IE i.v. wegen V. a. NSTEMI geben",
+        "Kein ASS/Heparin! Sofortige CT-Angiografie der Aorta (Ausschluss akute Aortendissektion), vorsichtige RR-/HF-Senkung (z. B. Betablocker i.v.) und Herz-/Gefäßchirurgie alarmieren",
+        "Zuerst Pantoprazol 40 mg i.v. geben und den Verlauf 2 Stunden beobachten",
+        "Systemische Thrombolyse einleiten"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vernichtender Schmerz zwischen den Schulterblättern + RR-Seitendifferenz > 20 mmHg ist klassisch für eine akute Aortendissektion. ASS, Heparin oder Lyse sind streng kontraindiziert! Sofort CT-Angiografie, Schmerz-/Blutdruckkontrolle (Ziel-HF < 60/min, RRsys 100–120 mmHg) und Chirurgie."
+    }
+  ],
+  "cards": [
+    {
+      "id": "chest-pain-acs-c1",
+      "front": "Welche 5 lebensbedrohlichen Diagnosen gehören zu den „Big Five“ des akuten Thoraxschmerzes?",
+      "back": "1. Akutes Koronarsyndrom (ACS)\n2. Lungenembolie (LAE)\n3. Akute Aortendissektion\n4. Spannungspneumothorax\n5. Ösophagusruptur (Boerhaave-Syndrom)",
+      "tag": "Differenzialdiagnose"
+    },
+    {
+      "id": "chest-pain-acs-c2",
+      "front": "Wie lautet die konkrete Erstmedikation beim unkomplizierten STEMI in den ersten 10 Minuten?",
+      "back": "• ASS 250 mg i.v. (oder 300 mg p.o.)\n• Unfraktioniertes Heparin 5000 IE i.v. (bzw. 70–100 IE/kg)\n• Schmerz: Morphin 2–5 mg titriert i.v. (+ ggf. Nitro s.l., wenn RR > 90 & kein RV-Infarkt/PDE-5)\n• O₂ NUR bei SpO₂ < 90 %!\n• Zweiter P2Y12-Hemmer nach Hausstandard/Kardiologie.",
+      "tag": "Akuttherapie"
+    },
+    {
+      "id": "chest-pain-acs-c3",
+      "front": "Wann ist Nitroglycerin beim akuten Thoraxschmerz streng kontraindiziert?",
+      "back": "1. Hypotonie (RRsys < 90 mmHg)\n2. Rechtsherzinfarkt (ST-Hebung V3R/V4R)\n3. Einnahme von PDE-5-Hemmern (Sildenafil < 24 h, Tadalafil < 48 h)\n4. Schwere Aortenklappenstenose.",
+      "tag": "Kontraindikation"
+    },
+    {
+      "id": "chest-pain-acs-c4",
+      "front": "Wann muss ein NSTEMI wie ein STEMI sofort (< 2 h) ins Herzkatheterlabor (Very-High-Risk)?",
+      "back": "• Hämodynamische Instabilität / kardiogener Schock\n• Therapierefraktärer Brustschmerz\n• Lebensbedrohliche Arrhythmien (VT/VF)\n• Akute Herzinsuffizienz / Lungenödem\n• Mechanische Komplikation oder intermittierende ST-Hebungen.",
+      "tag": "ESC-Leitlinie"
+    },
+    {
+      "id": "chest-pain-acs-c5",
+      "front": "Wie lange darf es beim akuten Thoraxschmerz maximal bis zum ersten 12-Kanal-EKG dauern?",
+      "back": "Maximal 10 Minuten ab erstem medizinischen Kontakt! Bei weiter bestehendem Schmerz und unauffälligem Erst-EKG nach 15–30 min wiederholen + V7–V9 und V3R–V4R erwägen.",
+      "tag": "Zeitfenster"
+    },
+    {
+      "id": "chest-pain-acs-c6",
+      "front": "Wie unterscheiden Sie im Labor einen akuten NSTEMI von einem chronischen Myokardschaden?",
+      "back": "Über die akute Dynamik (Anstieg oder Abfall) im seriellen hs-Troponin (ESC 0h/1h-Algorithmus) plus klinische/EKG-Zeichen einer Ischämie. Ein konstant leicht erhöhtes hs-Troponin ohne Delta spricht für einen chronischen Myokardschaden (z. B. CKD, Herzinsuffizienz).",
+      "tag": "Labor"
+    },
+    {
+      "id": "chest-pain-acs-c7",
+      "front": "Welche klinische Trias lässt Sie sofort an eine akute Aortendissektion denken?",
+      "back": "1. Plötzlicher, maximaler „zerreißender“ Thorax-/Rückenschmerz\n2. Blutdruck-Seitendifferenz > 20 mmHg zwischen beiden Armen / Pulsdefizit\n3. Neue fokal-neurologische Ausfälle oder akute Aorteninsuffizienz.\n→ Kein ASS/Heparin, sofort CT-Angiografie!",
+      "tag": "Red Flag"
+    }
+  ]
+}

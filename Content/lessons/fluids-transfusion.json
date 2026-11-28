@@ -1,0 +1,161 @@
+{
+  "id": "fluids-transfusion",
+  "title": "Infusionstherapie & Transfusion",
+  "category": "Pharma",
+  "minutes": 12,
+  "clinicalHook": "Dein 72-jähriger Patient (bekannte KHK, stabile Angina) hat am Morgen nach einer Hüft-OP einen Hb-Wert von 7,6 g/dl, fühlt sich schwindelig und hat eine Sinustachykardie von 112/min. Die Pflege fragt: „Sollen wir ein EK anfordern – und was läuft als Infusion weiter?“",
+  "objective": "Balancierte Vollelektrolytlösungen gezielt von NaCl 0,9 % abgrenzen, Volumenboli sicher steuern und Erythrozytenkonzentrate nach deutschen Querschnitts-Leitlinien inklusive Bedside-Test fehlerfrei transfundieren.",
+  "keyTakeaways": [
+    "Infusionen sind Medikamente: Balancierte Vollelektrolytlösungen (z. B. Jonosteril, Sterofundin, Ringer-Acetat) sind in fast allen Situationen 1. Wahl – große Mengen NaCl 0,9 % verursachen eine hyperchlorämische Azidose und Nierenschädigung!",
+    "Volumenbolus („Fluid Challenge“): 250–500 ml rasch über 15–30 min geben und sofort klinisch reevaluieren (RR, HF, Lunge auskultieren!) – bei Lungenstauung sofort stoppen!",
+    "Restriktive Transfusionsstrategie (BÄK-Leitlinie): Hb < 7,0 g/dl fast immer Indikation; Hb 7–8 g/dl (bzw. bis 8–9 g/dl bei akutem Koronarsyndrom/kardialer Ischämie) nur bei Symptomen oder kardialer Risikokonstellation; Hb > 10 g/dl fast nie! Immer „Single-Unit-Policy“ (1 EK geben, dann Hb + Klinik prüfen).",
+    "Rechtliche Pflicht vor JEDER EK-Transfusion in Deutschland: Der transfundierende ARZT selbst führt den AB0-Bedside-Test mit dem Empfängerblut am Bett durch, prüft Identität + Konservennummer + Verfallsdatum und leitet die Transfusion persönlich ein!"
+  ],
+  "redFlags": [
+    "Verwechslung von Patienten oder EK-Konserven (AB0-Inkompatibilität): Häufigste Ursache tödlicher Transfusionszwischenfälle – Bedside-Test NIEMALS delegieren und NIEMALS am Schreibtisch statt am Bett machen!",
+    "Akute Transfusionsreaktion (Fieber > +1 °C, Schüttelfrost, Rückenschmerzen, Dyspnoe, Urtikaria, Hypotonie): Transfusion SOFORT stoppen, Zugang mit NaCl offen halten, Vitalwerte sichern, Blutbank informieren und Konserve + neue Blutproben einsenden!",
+    "TACO (Transfusions-assoziierte Volumenüberladung): Häufigste schwere Komplikation bei älteren/herzkranken Patienten – langsam transfundieren (2–3 h/EK) und ggf. Furosemid 20 mg i.v. begleiten!"
+  ],
+  "sections": [
+    {
+      "title": "Infusionstherapie: Balancierte VEL statt reflexhaftem NaCl 0,9 %",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Infusionslösungen im klinischen Vergleich",
+          "columns": ["Lösung", "Zusammensetzung (ca.)", "Klinische Indikation / Falle"],
+          "rows": [
+            ["Balancierte VEL (Jonosteril / Sterofundin / Ringer-Laktat)", "Na⁺ ~137–140, Cl⁻ ~106–110, K⁺ 4, Puffer (Acetat/Laktat)", "Standard für fast jede Volumentherapie (Sepsis, Pankreatitis, Exsikkose, OP). Auch bei moderater Hyperkaliämie oft besser als NaCl 0,9 %!"],
+            ["NaCl 0,9 % („physiologisch“)", "Na⁺ 154, Cl⁻ 154 mmol/l (unphysiologisch hoher Chloridgehalt!)", "Fast nur noch als Trägerlösung für Medikamente (z. B. Ceftriaxon/EK-Spülung), bei schwerer Hypochlorämie (Erbrechen) oder schwerem SHT."],
+            ["Glukose 5 % (G5%)", "Elektrolytfreies Wasser + 50 g Glukose/l", "Reiner Wasserersatz bei Hypernatriämie oder Trägerlösung (z. B. Amiodaron). KEIN Volumenersatz (verteilt sich intrazellulär → Hirnödemgefahr!)."],
+            ["Humanalbumin 20 %", "Hyperonkotisches Kolloid", "Klare Indikationen: SBP (Tag 1/3), Großvolumen-Parazentese (> 5 l), hepatorenales Syndrom – nicht als Standard-Volumenersatz!"]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Erhaltungsbedarf vs. Volumenersatz",
+          "content": "Ein nüchterner 70-kg-Patient ohne Verluste braucht ca. 25–30 ml/kg/Tag (≈ 1,5–2 l/Tag) plus Ausgleich von Fieber/Drainagen/Diarrhö. Wer einem herzkranken Patienten ohne Indikation 3 Liter/Tag „laufen lässt“, produziert am Tag 3 ein iatrogenes Lungenödem – Infusionen täglich bei der Visite kritisch hinterfragen und absetzen, sobald der Patient trinkt!"
+        }
+      ]
+    },
+    {
+      "title": "Transfusionsindikationen nach BÄK-Querschnitts-Leitlinie",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Hb-Trigger für Erythrozytenkonzentrate (EK) bei stabilen Patienten",
+          "columns": ["Hb-Bereich", "Klinische Empfehlung (BÄK)", "Erwarteter Anstieg / Strategie"],
+          "rows": [
+            ["< 7,0 g/dl (< 4,3 mmol/l)", "In der Regel klare Transfusionsindikation (bei chronischer Eisen-/B12-Anämie ohne Klinik ggf. kausal therapieren!)", "1 EK hebt den Hb bei 70 kg um ca. 1,0 g/dl (≈ 0,6 mmol/l)"],
+            ["7,0–8,0 g/dl", "Transfusion bei klinischer Anämiesymptomatik (Tachykardie, Dyspnoe, Schwindel) oder kardiovaskulärer Vorerkrankung", "„Single-Unit-Policy“: 1 EK geben, dann Klinik + Hb prüfen!"],
+            ["8,0–9,0 g/dl", "Nur bei akutem Koronarsyndrom (ACS), aktiver Blutung oder deutlicher myokardialer Ischämie", "Bei stabilem Patienten ohne Ischämie KEINE Transfusion!"],
+            ["> 10,0 g/dl", "Keine Transfusionsindikation (außer akute Massivblutung vor Hb-Abfall)", "Achtung: Akuter Blutverlust zeigt sich initial NICHT im Hb – Klinik/RR entscheidet!"]
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Thrombozyten (TK) & FFP kurz gemerkt",
+          "content": "Thrombozytenkonzentrate prophylaktisch erst bei < 10/nl (bei Fieber/Infekt/Blutungsrisiko < 20/nl; vor großen OPs/ZVK/LP meist > 50/nl; bei Neurochirurgie/ZNS-Blutung > 100/nl). FFP (Gefrierplasma) nur bei schwerer plasmatischer Gerinnungsstörung mit aktiver Blutung (z. B. Massivtransfusion 1:1:1) – niemals allein zur Kosmetik einer erhöhten INR bei Leberzirrhose!"
+        }
+      ]
+    },
+    {
+      "title": "Transfusion in der Praxis: Schritt-für-Schritt am Bett",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Rechtssicherer Ablauf nach Transfusionsgesetz (TFG)",
+          "items": [
+            "1. Aufklärung & schriftliche Einwilligung einholen (im vitalen Notfall nachholen und dokumentieren!).",
+            "2. Blutgruppe + Antikörpersuchtest + Kreuzprobe anfordern (gültig 72 Stunden!).",
+            "3. Identitäts- & Konservenkontrolle AM BETT: Name/Geburtsdatum des Patienten aktiv erfragen, Konservennummer, Blutgruppe, Kreuzproben-Begleitschein, Verfallsdatum und visuelle Unversehrtheit (keine Klumpen/Verfärbung!) prüfen.",
+            "4. AB0-Bedside-Test (Empfängerblut!) persönlich am Patientenbett durchführen und auf der Karte dokumentieren (bei Eigenblut auch Konserve testen).",
+            "5. Transfusion über spezielles Transfusionsbesteck (Filter 170–230 µm!) persönlich starten, die ersten 5–10 Minuten engmaschig beobachten (biologische Vorprobe / Vitalwerte vor & nach Transfusion), Laufzeit meist 1–2 h (bei Herzinsuffizienz 2–3 h, max. 6 h!).",
+            "6. Dokumentation (Konserven-Aufkleber mit Chargennummer, Uhrzeit, Arztunterschrift in Kurve) und leeren Beutel 24 Stunden bei 2–6 °C aufbewahren!"
+          ]
+        },
+        {
+          "type": "practice",
+          "title": "Notfall-Blutgruppe bei vitaler Massivblutung",
+          "content": "Wenn keine Zeit für die Kreuzprobe bleibt: Sofort „ungekreuzte Notfall-EKs“ Blutgruppe 0 Rh-negativ (bei Männern und Frauen nach Menopause ggf. 0 Rh-positiv) anfordern – aber unbedingt VOR Beginn noch Blut für Blutgruppe/Kreuzprobe abnehmen!"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "fluids-transfusion-q1",
+      "prompt": "Warum bevorzugen aktuelle Leitlinien bei Sepsis und größeren Volumengaben balancierte Vollelektrolytlösungen (z. B. Jonosteril/Ringer-Acetat) gegenüber NaCl 0,9 %?",
+      "options": [
+        "NaCl 0,9 % enthält zu viel Kalium",
+        "Große Mengen NaCl 0,9 % (154 mmol/l Chlorid) verursachen eine hyperchlorämische metabolische Azidose und erhöhen das Risiko für akutes Nierenversagen",
+        "Balancierte Lösungen enthalten Erythrozyten",
+        "NaCl 0,9 % darf nicht über periphere Venenkanülen laufen"
+      ],
+      "correctIndex": 1,
+      "explanation": "NaCl 0,9 % ist mit 154 mmol/l Chlorid stark hyperchlorämisch (Plasma ~100 mmol/l). Größere Mengen führen zu renaler Vasokonstriktion, AKI und hyperchlorämischer Azidose."
+    },
+    {
+      "id": "fluids-transfusion-q2",
+      "prompt": "Bei einem 72-jährigen Patienten mit stabiler KHK und Hb 7,6 g/dl nach OP (Schwindel, HF 112/min) ist die Indikation zur EK-Transfusion gestellt. Wer darf den AB0-Bedside-Test durchführen?",
+      "options": [
+        "Die Pflegekraft im Stationszimmer vorab",
+        "Der transfundierende Arzt selbst unmittelbar am Patientenbett direkt vor der Transfusion",
+        "Das Labor bereits am Vortag bei der Blutgruppenbestimmung",
+        "Der Bedside-Test entfällt, wenn bereits eine gültige Kreuzprobe vorliegt"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nach deutschem Transfusionsrecht (Richtlinie Hämotherapie) ist der AB0-Identitätstest (Bedside-Test) unmittelbar vor Transfusion am Bett eine nicht delegierbare ärztliche Pflicht des transfundierenden Arztes (Ausnahme nur unter unmittelbarer Aufsicht)."
+    },
+    {
+      "id": "fluids-transfusion-q3",
+      "prompt": "Zehn Minuten nach Start einer EK-Transfusion bekommt der Patient plötzlich Schüttelfrost, Fieber 38,8 °C, Rückenschmerzen und einen Blutdruckabfall auf 85/50 mmHg. Was ist deine ERSTE Maßnahme?",
+      "options": [
+        "Transfusion langsamer laufen lassen und Paracetamol 1 g geben",
+        "Transfusion SOFORT stoppen, venösen Zugang mit NaCl 0,9 % offen halten, Vitalwerte/Kreislauf stabilisieren und Blutbank/Transfusionsreaktions-Protokoll starten",
+        "Furosemid 40 mg i.v. spritzen und das EK zu Ende laufen lassen",
+        "Die Konserve sofort im Müll entsorgen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Schüttelfrost, Rückenschmerzen und Hypotonie sind klassische Zeichen einer akuten hämolytischen Transfusionsreaktion! Sofort stoppen, Zugang offen halten, Kreislauf stabilisieren und die Konserve (niemals wegwerfen!) plus neue Patienten-Blutproben an die Blutbank senden."
+    }
+  ],
+  "cards": [
+    {
+      "id": "fluids-transfusion-c1",
+      "front": "Warum schaden große Mengen NaCl 0,9 % bei Sepsis oder Exsikkose?",
+      "back": "Wegen des unphysiologisch hohen Chloridgehalts (154 mmol/l) → hyperchlorämische metabolische Azidose, renale Vasokonstriktion und erhöhtes AKI-Risiko. Besser: balancierte VEL!",
+      "tag": "Infusion"
+    },
+    {
+      "id": "fluids-transfusion-c2",
+      "front": "Um wie viel hebt 1 Erythrozytenkonzentrat (EK) den Hb bei einem 70-kg-Erwachsenen?",
+      "back": "Um ca. 1,0 g/dl (≈ 0,6 mmol/l). Nach „Single-Unit-Policy“ bei stabilen Patienten erst 1 EK geben, dann Klinik & Hb kontrollieren.",
+      "tag": "Transfusion"
+    },
+    {
+      "id": "fluids-transfusion-c3",
+      "front": "Allgemeine Hb-Transfusionsgrenzen nach deutscher BÄK-Leitlinie (ohne aktive Blutung)?",
+      "back": "< 7,0 g/dl: meist indiziert; 7–8 g/dl (bis 8–9 g/dl bei ACS/Ischämie): bei Symptomen oder kardialem Risiko; > 10 g/dl: fast nie indiziert.",
+      "tag": "Transfusion"
+    },
+    {
+      "id": "fluids-transfusion-c4",
+      "front": "Wie lange ist eine Kreuzprobe gültig und wie lange wird der leere EK-Beutel aufbewahrt?",
+      "back": "Kreuzprobe gültig: maximal 72 Stunden (Tag der Abnahme + 3 Tage). Leerer EK-Beutel mit Restblut: 24 Stunden gekühlt (2–6 °C) aufbewahren!",
+      "tag": "Transfusion"
+    },
+    {
+      "id": "fluids-transfusion-c5",
+      "front": "Was ist der Unterschied zwischen TACO und TRALI nach einer Transfusion?",
+      "back": "TACO = Volumenüberladung (hoher RR, Stauung, NT-proBNP hoch → Diuretika/langsam transfundieren). TRALI = immunogenes Lungenödem binnen 6 h (Hypotonie, Fieber, keine Stauung → O₂/NIV, Blutbank melden!).",
+      "tag": "Transfusion"
+    },
+    {
+      "id": "fluids-transfusion-c6",
+      "front": "Welche Sofortmaßnahmen ergreifst du bei Verdacht auf akute Transfusionsreaktion?",
+      "back": "1. Transfusion sofort STOPPEN, 2. Zugang mit NaCl 0,9 % offen halten, 3. ABCDE/Vitalwerte/Symptomatik behandeln, 4. Identitätsprüfung wiederholen, 5. Beutel + frische Blutproben an Blutbank senden.",
+      "tag": "Notfall"
+    }
+  ]
+}

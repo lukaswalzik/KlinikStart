@@ -1,0 +1,197 @@
+{
+  "id": "nightshift-mastery",
+  "title": "Nachtdienst-Triage & Priorisierung",
+  "category": "Klinikalltag",
+  "minutes": 12,
+  "clinicalHook": "Samstagnacht, 02:45 Uhr, dein Diensttelefon klingelt dreimal hintereinander: Station A meldet akuten Brustschmerz mit Kaltschweißigkeit, Station B bittet um ein Schlafmittel, Station C meldet Blutdruck 188/100 mmHg ohne Beschwerden.",
+  "objective": "Im Nachtdienst parallele Anrufe souverän nach klinischer Dringlichkeit triagieren, typische Nachtdienst-Fallen erkennen, rechtzeitig den Oberarzt nach ISBAR hinzuziehen und auch unter Stress strukturiert handeln.",
+  "keyTakeaways": [
+    "Goldene Nachtdienst-Regel Nr. 1: Bei jedem potenziell kritischen Problem (Dyspnoe, Brustschmerz, neue Verwirrtheit, Hypotonie, Oligurie, Sturz auf den Kopf, 'Patient gefällt mir nicht') IMMER persönlich hingehen – niemals blind am Telefon abwimmeln!",
+    "Priorisiere streng nach ABCDE-Bedrohung in 4 Stufen: 1) Sofort hin (Lebensgefahr), 2) Zeitnah sehen (<15–30 min), 3) Telefonisch vorbereiten & später prüfen, 4) Delegation / auf Tagdienst verschieben.",
+    "Lass dich nie vom 'Telefon-Stress' hetzen: Erst Vitalwerte erfragen (HF, RR, SpO₂, AF, Temp, GCS/Wachheit, Beschwerden) → dann gezielt Sofortmaßnahmen vorab anordnen ('Bitte schon mal 12-Kanal-EKG schreiben, Monitor anlegen, BZ messen – ich bin in 2 Minuten da!').",
+    "Eskalation an den Hintergrund-Oberarzt ist KEIN Versagen, sondern Patientensicherheit! Ruf lieber 10 Minuten zu früh an (gut vorbereitet mit ISBAR) als zu spät."
+  ],
+  "redFlags": [
+    "Akute Verwirrtheit / Unruhe im Nachtdienst ('Patient ist delirant') → NIEMALS blind Haloperidol/Lorazepam am Telefon anordnen! Zuerst Hypoxie, Hypoglykämie, Hypotonie/Sepsis, Harnverhalt und intrakranielle Blutung ausschließen!",
+    "Schwere Bradykardie, Breitkomplextachykardie, STEMI oder unklarer Schock im Nachtdienst → sofort Notfallteam / Intensiv / Oberarzt hinzuziehen statt allein zu kämpfen!",
+    "Sturz im Nachtdienst bei antikoaguliertem Patienten oder Kopfverletzung → immer persönlich Neurostatus + Vitalwerte + Unfallmechanismus prüfen und niederschwellig cCT indizieren!"
+  ],
+  "sections": [
+    {
+      "title": "Triage paralleler Anrufe: Die 4 Prioritätsstufen",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Nachtdienst-Triage-Matrix bei gleichzeitigen Anrufen",
+          "columns": [
+            "Priorität",
+            "Typische Meldungen",
+            "Dein konkretes Handeln"
+          ],
+          "rows": [
+            [
+              "Prio 1: SOFORT HIN\n(Akute ABCDE-Gefahr)",
+              "Akuter Thoraxschmerz + Kaltschweiß, SpO₂ <90 % / schwere Dyspnoe, Bewusstseinsverlust/Krampfanfall, RR <90 mmHg / Schock, akute Blutung, neues Schlaganfallzeichen",
+              "Pflege sofort Vorbereitungen auftragen (EKG, Monitor, O₂, BZ, Zugang) und unmittelbar selbst zum Patienten gehen; ggf. sofort Notfallteam/OA mitrufen."
+            ],
+            [
+              "Prio 2: ZEITNAH SEHEN\n(15–30 Minuten)",
+              "Neues Fieber >38,5 °C, neue Verwirrtheit/Sturz, starke Schmerzen, neu aufgetretene Oligurie/Harnverhalt, kritischer Laborwert (z. B. K⁺ 6,0 oder Hb 6,8)",
+              "Vitalwerte & BZ erfragen, Basisdiagnostik anstoßen (z. B. Blutkulturen/Urin/EKG), zeitnah persönlich untersuchen."
+            ],
+            [
+              "Prio 3: GEORDNET ABARBEITEN\n(30–90 Minuten)",
+              "Asymptomatischer RR 185/100 mmHg, leichte Übelkeit, abgegangene pVK (wenn keine dringende i.v.-Therapie läuft), mäßiger Schmerz",
+              "Kurz Vitalwerte + Symptome abfragen (Red Flags ausschließen!), ggf. kurzes Nachmessen nach 15 min Ruhe oder vorhandene Bedarfsmedikation prüfen."
+            ],
+            [
+              "Prio 4: TAGDIENST / PLANBAR",
+              "Routine-Arztbriefe, elektive Angehörigengespräche, unkritische Dauerrezepte, Schlafmittel-Wunsch ohne Akutproblem",
+              "Freundlich und klar einordnen – deine Kapazität gehört den akut Kranken! (Schlafmittel nur nach Kurvencheck: Sturz-/Delirgefahr bei Älteren bedenken!)."
+            ]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Der Magische Satz am Telefon ('Frontloading')",
+          "content": "Wenn dich die Pflege wegen eines akuten Problems anruft, gewinnst du wertvolle Minuten durch gezieltes Vorbereiten: 'Bitte einmal komplette Vitalwerte inklusive Atemfrequenz und Blutzucker messen, 12-Kanal-EKG schreiben und die Kurve bereitlegen – ich komme sofort!' Wenn du 2 Minuten später ins Zimmer kommst, liegen alle Basisdaten schon vor dir."
+        }
+      ]
+    },
+    {
+      "title": "Klassische Nachtdienst-Notfälle: Sofort erkennen & eskalieren",
+      "blocks": [
+        {
+          "type": "ecg",
+          "title": "02:50 Uhr auf Station A: 12-Kanal-EKG bei akutem Brustschmerz",
+          "ecgPreset": "stemi",
+          "caption": "Ausgeprägte ST-Hebungen (V2–V4) – akuter Vorderwand-STEMI! Keine Zeit verlieren: Monitor/Defi-Bereitschaft, ASS + Heparin (nach Hausstandard/Ausschluss Dissektion), sofort Kardiologie-Hintergrund/Herzkatheter-Rufdienst alarmieren!"
+        },
+        {
+          "type": "bullets",
+          "title": "Die 5 häufigsten Nachtdienst-Fallen (und wie du sie vermeidest)",
+          "items": [
+            "1. 'RR 190/100 mmHg ohne Beschwerden': Keine Panik und KEIN aggressives Herunterknüppeln mit Nifedipin-Kapseln (Ischämiegefahr!). Erst nach Organschaden fragen (Brustschmerz, Dyspnoe, Neurodefizit, Sehstörung?), 15 min ruhen lassen, nachmessen, prüfen ob Hausmedikation vergessen wurde oder Schmerz/Harnverhalt den RR hochtreibt.",
+            "2. 'Patient ist plötzlich verwirrt/agitiert': Immer zuerst an Hypoxie (SpO₂!), Hypoglykämie (BZ!), Sepsis, Harnverhalt oder Blutung denken – niemals blind sedieren!",
+            "3. 'Keine Urinausscheidung seit 6 Stunden': Vor Furosemid-Gabe IMMER erst mit dem Sono (oder Palpation) die Blase prüfen! Bei vollem Harnverhalt macht Furosemid alles nur schlimmer.",
+            "4. 'Neue Tachykardie 125/min': Nicht einfach blind Betablocker geben! Suche die Ursache: Volumenmangel/Blutung, Sepsis/Fieber, Schmerz, Lungenembolie, Hypoxie oder echte Rhythmusstörung (EKG schreiben!).",
+            "5. 'Kalium 6,2 mmol/L aus dem Labor': Sofort EKG schreiben (Zelt-T? QRS verbreitert?) UND prüfen, ob hämolytisch (Parallel-BGA aus frischer Punktion!) – bei EKG-Veränderungen sofort Kalziumglukonat 10 % i.v.!"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Wann und wie du den Oberarzt anrufst (ISBAR)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Klare Indikationen für den sofortigen Anruf beim Hintergrund-OA",
+          "items": [
+            "Jede instabile oder sich rasch verschlechternde Vitalfunktion (Schock, respiratorische Erschöpfung, GCS-Abfall, therapierefraktäre Arrhythmie).",
+            "Jede zeitkritische Interventions- oder OP-Indikation (STEMI, Schlaganfall-Lyse/MT, akutes Abdomen/Peritonitis, Nachblutung, GI-Blutung, obstruktive Urosepsis).",
+            "Jede Situation, in der du unsicher bist oder ein Bauchgefühl hast ('Hier stimmt etwas nicht und ich komme allein nicht weiter').",
+            "Ungeklärte Therapieziel-Eskalation (Verlegung auf ITS/IMC vs. Palliation) oder unerwarteter Todesfall."
+          ]
+        },
+        {
+          "type": "practice",
+          "title": "Perfekter OA-Anruf um 03:00 Uhr in 45 Sekunden (ISBAR)",
+          "content": "I (Identify): 'Hallo Herr Dr. X, hier ist Y vom Innere-Nachtdienst.'\nS (Situation): 'Ich stehe bei Herrn K., 66 J., Station A – er hat seit 20 min akuten drückenden Brustschmerz mit Kaltschweißigkeit und im 12-Kanal-EKG eindeutige ST-Hebungen in V2–V4.'\nB (Background): 'Aufnahme gestern wegen Pneumonie, KHK bekannt, keine Antikoagulation.'\nA (Assessment): 'HF 94/min, RR 135/80, SpO₂ 96 %, klinisch stabiler Vorderwand-STEMI.'\nR (Recommendation): 'Defi steht bereit, 2 Zugänge liegen, ASS 250 mg i.v. + 5.000 IE UFH i.v. sind vorbereitet – soll ich den Katheter-Rufdienst direkt auslösen und Sie kommen dazu?'"
+        }
+      ]
+    },
+    {
+      "title": "Selbstschutz & Ruhe bewahren im ersten Nachtdienst",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Klinische Ruhe ist erlernbar",
+          "content": "Dein Herz darf im ersten Nachtdienst schnell schlagen – entscheidend ist, dass du strukturiert bleibst. Wenn 4 Aufgaben gleichzeitig kommen: 10 Sekunden durchatmen, kurz aufschreiben, Prio 1 zuerst angehen, alle anderen klar und ehrlich rückmelden ('Ich bin gerade bei einem akuten Notfall, ich komme in 20 Minuten zu Ihnen – wenn sich die Vitalwerte ändern, sofort wieder anrufen!'). Und vergiss nicht: Trinken, kurz essen und nach einem schweren Notfall 2 Minuten durchschnaufen – ein übermüdeter Arzt macht vermeidbare Fehler."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "nightshift-mastery-q1",
+      "prompt": "Um 02:45 Uhr erhältst du innerhalb von 2 Minuten vier Anrufe. Welchen Patienten MUSST du als allererstes persönlich aufsuchen?",
+      "options": [
+        "Station A: 67-jähriger Mann mit neu aufgetretenem drückendem Brustschmerz, Kaltschweißigkeit und RR 95/60 mmHg",
+        "Station B: 54-jähriger Patient mit Wunsch nach einer Schlaftablette",
+        "Station C: 72-jährige Patientin mit asymptomatischem Blutdruck von 184/96 mmHg (Wohlbefinden, keine Beschwerden)",
+        "Station D: Abgegangene Venenverweilkanüle bei einem stabilen Patienten, der erst um 08:00 Uhr seine nächste Antibiose braucht"
+      ],
+      "correctIndex": 0,
+      "explanation": "Akuter Brustschmerz + Kaltschweißigkeit + grenzwertige Hypotonie ist ein hochgradiger Verdacht auf ACS/STEMI, Lungenembolie oder Aortendissektion (akute ABCDE-Bedrohung → Prio 1, sofort hin und parallel EKG/Monitor/Zugang anstoßen!)."
+    },
+    {
+      "id": "nightshift-mastery-q2",
+      "prompt": "Die Pflege ruft um 03:30 Uhr an: 'Frau M. (81 J., Z. n. Hüft-OP gestern) ist plötzlich total verwirrt, unruhig und will aus dem Bett klettern. Kann ich ihr 5 mg Haloperidol oder Lorazepam geben?' Was ist dein bestes Vorgehen?",
+      "options": [
+        "Sofort Vitalwerte (inkl. SpO₂, RR, HF, Temp) und Blutzucker messen lassen und selbst hingehen, um Hypoxie, Hypoglykämie, Sepsis, Schmerz/Harnverhalt oder Blutung auszuschließen, bevor irgendetwas sediert wird",
+        "Telefonisch 2 mg Lorazepam i.v. anordnen, damit die Station wieder Ruhe hat",
+        "Patientin ohne Untersuchung sofort fixieren lassen",
+        "Auf die reguläre Morgenvisite um 08:00 Uhr vertrösten"
+      ],
+      "correctIndex": 0,
+      "explanation": "Akute Verwirrtheit im Nachtdienst ist ein häufiges Erstsymptom lebensbedrohlicher Zustände (Hypoxie, Lungenembolie, Hypoglykämie, Sepsis, Nachblutung, Harnverhalt!). Niemals blind sedieren – immer erst Vitalwerte/BZ prüfen und persönlich beurteilen."
+    },
+    {
+      "id": "nightshift-mastery-q3",
+      "prompt": "Du wirst um 04:10 Uhr zu einem 70-jährigen Patienten mit akutem Herzrasen, Schwindel und RR 80/50 mmHg gerufen. Der Monitor zeigt dieses EKG. Welche Handlung ist sofort indiziert?",
+      "ecgPreset": "vtach",
+      "options": [
+        "Hämodynamisch instabile Kammertachykardie (VT) → sofort Notfallteam/OA/Intensiv alarmieren, Defibrillator anlegen und sofortige synchronisierte elektrische Kardioversion (unter Kurznarkose/Analgosedierung) vorbereiten",
+        "Orale Gabe von 25 mg Metoprolol und Kontrolle in 1 Stunde",
+        "Vagusmanöver (Valsalva) und Abwarten bis zum Morgen",
+        "Patienten beruhigen und ein Glas kaltes Wasser trinken lassen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Eine regelmäßige Breitkomplextachykardie (165/min) mit Hypotonie (RR 80/50) und Schwindel ist eine hämodynamisch instabile Kammertachykardie (VT). Sofort Notfallteam/OA/Anästhesie alarmieren und unverzügliche synchronisierte elektrische Kardioversion durchführen!"
+    }
+  ],
+  "cards": [
+    {
+      "id": "nightshift-mastery-c1",
+      "front": "Welche 5 Fragen/Vorbereitungen ('Frontloading') gibst du der Pflege am Telefon mit, bevor du zu einem akuten Patienten läufst?",
+      "back": "Bitte sofort:\n1. Komplette Vitalwerte (HF, RR, SpO₂, AF, Temp)\n2. Kapillären Blutzucker messen\n3. Bei Thoraxschmerz/Arrhythmie/Synkope: 12-Kanal-EKG schreiben & Monitor anlegen\n4. Kurve / Medikationsplan bereitlegen.",
+      "tag": "Nachtdienst"
+    },
+    {
+      "id": "nightshift-mastery-c2",
+      "front": "Warum darfst du bei 'plötzlicher Verwirrtheit/Unruhe' nachts niemals blind ein Sedativum am Telefon anordnen?",
+      "back": "Weil ein akutes Delir oft das erste Zeichen für Hypoxie, Hypoglykämie, Sepsis, Lungenembolie, Nachblutung, Harnverhalt oder Schlaganfall ist – Sedierung verschleiert die Ursache und gefährdet den Atemweg!",
+      "tag": "Nachtdienst Red Flag"
+    },
+    {
+      "id": "nightshift-mastery-c3",
+      "front": "Was prüfst du bei der Nachtdienst-Meldung 'Patient hat seit 6 Stunden keinen Urin gelassen' BEVOR du Furosemid gibst?",
+      "back": "1. Blase tasten/sonografieren (Harnverhalt? DK verstopft? → spülen/wechseln!)\n2. Volumenstatus & Blutdruck prüfen (prärenale Hypovolämie/Schock? → Volumen statt Furosemid!).",
+      "tag": "Nachtdienst"
+    },
+    {
+      "id": "nightshift-mastery-c4",
+      "front": "Wie gehst du bei der Meldung 'Blutdruck 190/100 mmHg, Patient völlig beschwerdefrei' im Nachtdienst vor?",
+      "back": "Ruhe bewahren: Organschäden ausschließen (kein Brustschmerz, Dyspnoe, Neurodefizit, Sehstörung), nach Schmerz/Angst/Harnverhalt/vergessener Hausmedikation fragen, nach 15 min Ruhe nachmessen – kein aggressives Herunterknüppeln!",
+      "tag": "Hypertonie"
+    },
+    {
+      "id": "nightshift-mastery-c5",
+      "front": "Warum solltest du eine neue Sinustachykardie (z. B. 125/min) im Nachtdienst nicht reflexartig mit einem Betablocker 'wegspritzen'?",
+      "back": "Eine Sinustachykardie ist fast immer eine Kompensation (Hypovolämie/Nachblutung, Sepsis, Hypoxie, Lungenembolie, Schmerz). Ein Betablocker kann den kompensatorischen Kreislauf zum Absturz bringen! Erst Ursache suchen + EKG schreiben.",
+      "tag": "Nachtdienst Red Flag"
+    },
+    {
+      "id": "nightshift-mastery-c6",
+      "front": "Wofür steht ISBAR bei der Eskalation an den Hintergrund-Oberarzt?",
+      "back": "I – Identify (Wer ruft an, welcher Patient?)\nS – Situation (Was ist akut passiert?)\nB – Background (Relevante Vorgeschichte)\nA – Assessment (Vitalwerte, Befunde, deine Einschätzung)\nR – Recommendation (Konkreter Vorschlag / Frage an den OA)",
+      "tag": "Eskalation"
+    },
+    {
+      "id": "nightshift-mastery-c7",
+      "front": "Was ist die erste Maßnahme bei einer gemeldeten Hyperkaliämie (z. B. 6,3 mmol/L) aus dem Nachtlabor?",
+      "back": "Sofort zum Patienten + 12-Kanal-EKG schreiben (Zelt-T? QRS-Verbreiterung?) UND frische BGA zur Ausschluss-Prüfung auf Pseudohyperkaliämie (Hämolyse). Bei EKG-Veränderungen sofort Kalziumglukonat 10 % i.v.!",
+      "tag": "Notfall"
+    }
+  ]
+}

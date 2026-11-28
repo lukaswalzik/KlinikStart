@@ -1,40 +1,30 @@
-# Assistenzarzt Lernen
+# Assistenzarzt Lernen 2.0
 
-Native SwiftUI-App für das iPhone ab iOS 16.0. Der 24-Wochen-Plan enthält 118 Unterthemen. Die ersten fünf Wochen sind vollständig lernbar. Hinzu kommen Medikationsabgleich, Paracetamol und Ibuprofen. Insgesamt enthält das Kurspaket 27 Lektionen. Die übrigen Themen sind als geplant gekennzeichnet. Jede Woche hat ein Lernziel und eine Aufgabe für den Anwendungstag. [Wochenplan und Themenübersicht](Lernplan-Assistenzarzt.md)
+Native SwiftUI-App für das iPhone (ab iOS 16.0, optimiert für iOS 16.5) – dein strukturierter 6-Monats-Refresher für einen sicheren, souveränen Start in die Assistenzarztzeit.
 
-## App ausprobieren
+## Highlights
 
-`AssistenzarztLernen.xcodeproj` in Xcode öffnen, das Scheme `AssistenzarztLernen` und einen iPhone-Simulator wählen. Für einen Build als IPA auf einem Mac mit Xcode aus dem Projektordner starten:
+- **Kompletter 6-Monats-Lehrplan (6 Phasen · 36 Lektionen – alles sofort lernbar):**
+  1. **Monat 1 · Klinische Basics:** EKG-Grundlagen & Notfälle, Blutbild & Anämie, Basislabor & Gerinnung, BGA & Säure-Basen, ABCDE & ISBAR.
+  2. **Monat 2 · Notaufnahme & Leitsymptome:** Thoraxschmerz/ACS, Dyspnoe/LE, Fieber & Sepsis, Schock & Anaphylaxie, GI-Blutung, Bewusstseinsstörung & Delir.
+  3. **Monat 3 · Innere Medizin Kernwissen:** Herzinsuffizienz & Hypertensive Krise, Rhythmusstörungen, Pneumonie/COPD/Asthma, ANV & Elektrolyt-Notfälle, Diabetes & Schilddrüse, Leber & Pankreas.
+  4. **Monat 4 · Klinik-Pharmakologie & Verordnen:** Sicher verordnen & Dosisanpassung, Schmerztherapie, Antibiotika-Einmaleins, Antikoagulation, Infusion & Transfusion, Notfallmedikamente.
+  5. **Monat 5 · Chirurgie-Basics, Trauma & Neuro:** Akutes Abdomen, Wunden & Post-OP, Trauma/TVT/pAVK, Schlaganfall/TIA, Krampfanfall/Status, Kopfschmerz-Red-Flags & Meningitis.
+  6. **Monat 6 · Dienst-Reife & Spezial-Basics:** Pädiatrie-Red-Flags, Gyn/Geburtshilfe, Uro/HNO/Auge, Palliativ & Gespräche, Stationsalltag & Nachtdienst-Triage.
+- **Native medizinische Visualisierungen:** Echte Millimeterpapier-EKG-Streifen (9 klinische Muster direkt in SwiftUI gerendert), farbcodierte Labor-Befundblätter und ein Bedside-Vitalmonitor mit automatischer Grenzwertwarnung.
+- **Smarte Karteikarten (SM-2 Spaced Repetition):** Über 230 klinische High-Yield-Karten mit 3D-Flip, Haptik, exakter Intervallvorschau (`Nochmal`, `Schwer`, `Gut`, `Leicht`), Merkliste und Tagesziel-Ring.
+- **12 interaktive Offline-Dienstfälle + optionaler Mistral KI-Falltrainer:** Realistische mehrstufige ZNA- und Nachtdienst-Fälle mit Oberarzt-Debriefing. Optional kannst du in den Einstellungen deinen eigenen Mistral API-Key (lokal in der iOS-Keychain gespeichert) hinterlegen, um unbegrenzt freie KI-Fallsimulationen zu trainieren.
+- **Kitteltasche:** Durchsuchbares klinisches Nachschlagewerk für Laborwerte, BGA, EKG-Normwerte, Notfall-Algorithmen und Standard-Dienstmedikation – komplett offline.
+
+## iPhone-App bauen (IPA)
+
+In GitHub Actions den Workflow **iPhone-App bauen** starten – er prüft alle Inhalte und Core-Tests (`Scripts/check-core.sh`) und erzeugt die unsignierte `AssistenzarztLernen.ipa` als Build-Artefakt.
+
+Auf einem Mac mit Xcode:
 
 ```bash
 bash Scripts/check-core.sh
 bash Scripts/build-ipa.sh
 ```
 
-Die unsignierte IPA für die persönliche Installation liegt unter `build/AssistenzarztLernen.ipa`. Der Build prüft das Mindestbetriebssystem, die Architektur und die mitgelieferten Lerninhalte. Im Wurzelverzeichnis eines GitHub-Repositories kann der Workflow **iPhone-App bauen** manuell gestartet werden. Er veröffentlicht die IPA als Build-Artefakt des Workflows.
-
-Auf dem iPhone zuerst die Lektion öffnen und abschließen. Die Karten erscheinen danach in der Lektion und unter „Karten“. Nach dem Bewerten einer Karte die App neu öffnen und prüfen, ob der Abschluss und der Wiederholungstermin erhalten bleiben. „Im Chat vertiefen“ kopiert die bearbeiteten Fragen und öffnet bei hinterlegter Adresse den Projektchat. Den Link kannst du unter „Heute“ über das Zahnrad eintragen.
-
-Die Wiederholungen verwenden feste Regeln. „Nochmal“ plant die Karte nach zehn Minuten ein. „Unsicher“ behält das bisherige Intervall bei, mindestens einen Tag. „Gewusst“ startet bei drei Tagen und verdoppelt anschließend das Intervall bis maximal 90 Tage. Lektionen, Karten und Lernstand sind offline verfügbar.
-
-## Inhalte am iPhone importieren
-
-Öffne **Heute → Zahnrad → Inhalte importieren** und wähle eine JSON-Datei aus „Dateien“. `Lerninhalte-Assistenzarzt.json` enthält den mitgelieferten Plan und alle verfügbaren Lektionen. Der Lernplan aus `Lernplan-Assistenzarzt.md` ist zum Lesen gedacht und in der JSON-Datei als strukturierte Daten enthalten.
-
-Der Import aktualisiert die enthaltenen Lektionen anhand ihrer IDs. Er speichert die Inhalte lokal, sodass du anschließend offline lernen kannst. Nach einem App-Update kannst du in denselben Einstellungen „Wochenplan und Kurspaket laden“ auswählen. Vorhandene Lernstände und zusätzliche importierte Lektionen bleiben erhalten.
-
-## Lerninhalte vorbereiten
-
-`Content/curriculum.json` enthält die Reihenfolge und die dauerhaften IDs. Eine Lektion wird verfügbar, sobald ihre geprüfte JSON-Datei unter `Content/lessons/` liegt. Die Datei trägt den Namen der Lektion-ID. Karten-IDs bleiben bei Textkorrekturen stabil, damit vorhandene Wiederholungstermine erhalten bleiben.
-
-In 0.6.0 führt eine Lektion abschnittsweise durch Erklärung, Übung und Rückmeldung. Über das Buchsymbol bleibt der vollständige Text mit Quellen zugänglich. Beim Verlassen einer laufenden Lektion bleibt der erreichte Abschnitt gespeichert.
-
-Eine Frage kann mit `afterSection` einem Abschnitt zugewiesen werden (Index ab 0). Ohne Zuordnung erscheint sie im letzten Abschnitt. Das optionale `worksheet` definiert entweder eine Befundauswahl (`correctRow`), eine Zahleneingabe (`number` und `unit`) oder eine Reihenfolge (`order`). Alle drei enthalten `prompt`, `rows`, `hint` und `explanation`. Ein Abschnitt kann mit `recallCardID` eine eigene Karte als kurze mündliche Übung verwenden. Die reguläre Kartenwiederholung beginnt nach dem Lektionsabschluss. Ein Fallbefund kann mit `checkpoint` eine Zwischenentscheidung als Multiple-Choice-Frage enthalten.
-
-Ein optionales Feld `clinicalCase` enthält Titel, Einstieg, einzeln abrufbare Befunde und eine begründete Entscheidung (siehe `cbc-basic.json`). `topic: "pharmacology"` macht eine Lektion im Pharmakologiebereich auffindbar.
-
-Für die Wiederholung unterstützen `cards` kurze Frage-Antwort-Paare. Bei `questions` beginnt `correctIndex` bei null. Die Quellen stehen als Titel und URL in `sources`. Der Core-Check prüft beim Build unter anderem doppelte IDs, die Zuordnung der Dateien zum Lernplan und gültige Antwortindizes.
-
-Eine Importdatei enthält `formatVersion: 1` und das Array `lessons` mit den vollständigen JSON-Objekten der hinzugefügten oder geänderten Lektionen. Wenn sich der Lernplan ändert, enthält sie zusätzlich `levels` aus `Content/curriculum.json`. Ein reines Plan-Update verwendet ein leeres `lessons`-Array.
-
-Lektionsabschnitte können zusätzlich zum `body` ein Array `blocks` mit Absatz, Unterüberschrift, Tabelle, Hinweis, aufklappbarer Einordnung oder Bild enthalten. In `cbc-basic.json` stehen Beispiele. Ein Bildblock enthält ein `image`-Objekt mit `data` als Base64-kodiertem Bild, `alt` und optional `caption`. Ältere Imports mit identischem Abschnittstext verwenden das mitgelieferte Layout. Der `body` dient außerdem als lesbare Darstellung für ältere App-Versionen.
+> Hinweis: Diese App dient der medizinischen Auffrischung und Prüfungsvorbereitung und ersetzt im klinischen Akutfall keine ärztliche Entscheidung, lokale SOP oder Rücksprache mit dem Oberarzt.

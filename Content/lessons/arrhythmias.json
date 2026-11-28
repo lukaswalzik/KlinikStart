@@ -1,0 +1,184 @@
+{
+  "id": "arrhythmias",
+  "title": "Herzrhythmusstörungen im Dienst",
+  "category": "EKG",
+  "minutes": 14,
+  "clinicalHook": "Um 23:40 Uhr ruft die Pflege der Chirurgie an: Ein 71-jähriger Patient (Tag 2 nach Hüft-TEP) hat plötzlich Herzrasen (HF 152/min), fühlt sich leicht schwindelig, RR 115/70 mmHg. Am Monitor siehst du schmale QRS-Komplexe mit absolut arrhythmischen RR-Abständen.",
+  "objective": "Tachy- und Bradyarrhythmien im Dienst anhand der Hämodynamik sofort triagieren, EKG-Muster (VHF, SVT, VT, AV-Block III°) sicher erkennen und gezielt medikamentös oder elektrisch behandeln.",
+  "keyTakeaways": [
+    "Immer zuerst die Hämodynamik prüfen („Instabilität = Strom!“): Schock, Synkope, Myokardischämie oder akute Herzinsuffizienz → sofort synchronisierte elektrische Kardioversion (Tachykardie) bzw. Atropin/Pacing (Bradykardie).",
+    "Bei stabilem tachyarrhythmischem Vorhofflimmern steht initial die Frequenzkontrolle (Metoprolol i.v. oder Verapamil/Amiodaron je nach EF) plus CHA₂DS₂-VA-Antikoagulation im Vordergrund.",
+    "Regelmäßige Schmalkomplextachykardie (SVT): erst modifiziertes Valsalva-Manöver, bei Persistenz Adenosin 6 mg (dann 12 mg) schnell i.v. über großen Zugang unter EKG-Schreibung.",
+    "Jede Breitkomplextachykardie bis zum Beweis des Gegenteils wie eine Kammertachykardie (VT) behandeln – niemals blind Verapamil oder Adenosin geben!"
+  ],
+  "redFlags": [
+    "Instabile Tachykardie (RRsys < 90 mmHg, Bewusstseinstrübung, Angina pectoris, Lungenödem): Keine Zeit mit oralen Betablockern verlieren – Kurznarkose + synchronisierte Kardioversion!",
+    "Präexzitations-VHF (WPW + Vorhofflimmern, extrem schnelle polymorphe Breitkomplexe): AV-Knoten-Blocker (Betablocker, Verapamil, Adenosin, Digitalis) sind kontraindiziert (Kammerflimmern-Gefahr!) – sofort Kardioversion oder Ajmalin/Flecainid.",
+    "AV-Block III° oder symptomatische Bradykardie < 40/min: Atropin hilft bei infranodalem Block oft nicht – Defibrillator mit Pacing-Pads frühzeitig bereithalten und OA/Kardiologie rufen."
+  ],
+  "sections": [
+    {
+      "title": "Erste Frage im Dienst: Stabil oder instabil?",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "ERC-Algorithmus vor jedem Medikament",
+          "content": "Bevor du über Antiarrhythmika nachdenkst, beurteile vier Instabilitätszeichen: (1) Schock (RRsys < 90 mmHg, Blässe, Kaltschweißigkeit), (2) Synkope/Bewusstseinstrübung, (3) akute Myokardischämie (Thoraxschmerz, ST-Veränderungen), (4) akute Herzinsuffizienz (Lungenödem). Liegt auch nur ein Zeichen vor, gilt bei Tachykardien: sofortige synchronisierte elektrische Kardioversion (in Analgosedierung, z. B. Propofol oder Midazolam/Esketamin mit erfahrenem Team)."
+        },
+        {
+          "type": "table",
+          "title": "Systematische EKG-Einordnung stabiler Tachykardien",
+          "columns": ["QRS-Breite & Rhythmik", "Hauptdiagnose", "Akuttherapie (stabil)"],
+          "rows": [
+            ["Schmal (< 120 ms), unregelmäßig", "Vorhofflimmern (Tachyarrhythmia absoluta)", "Frequenzkontrolle: Metoprolol 2,5–5 mg i.v. (EF erhalten) oder Amiodaron 300 mg i.v. (HFrEF); K⁺/Mg²⁺ ausgleichen"],
+            ["Schmal (< 120 ms), regelmäßig", "SVT (AVNRT/AVRT) oder Vorhofflattern (2:1)", "Modifiziertes Valsalva → Adenosin 6 mg (dann 12 mg) schnell i.v. + 20 ml NaCl-Flush"],
+            ["Breit (≥ 120 ms), regelmäßig", "Monomorphe VT (oder SVT mit Schenkelblock)", "Wie VT behandeln! Amiodaron 300 mg i.v. über 20–60 min oder synchronisierte Kardioversion"],
+            ["Breit (≥ 120 ms), unregelmäßig", "Torsades de pointes oder WPW-VHF", "Torsades: Magnesiumsulfat 2 g i.v. über 10 min! Bei Instabilität Defibrillation"]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vorhofflimmern & SVT souverän managen",
+      "blocks": [
+        {
+          "type": "ecg",
+          "title": "Tachyarrhythmia absoluta bei Vorhofflimmern",
+          "ecgPreset": "afib",
+          "caption": "Fehlende P-Wellen, unruhige Grundlinie, absolut unregelmäßige RR-Abstände bei schmalem QRS – häufigster Dienst-Anruf überhaupt."
+        },
+        {
+          "type": "bullets",
+          "title": "Praxis-Fahrplan bei neuem Vorhofflimmern auf Station",
+          "items": [
+            "Auslöser suchen: Infekt/Fieber, Exsikkose, Elektrolyte (K⁺ < 4,0 mmol/l, Mg²⁺!), Hyperthyreose (TSH), Schmerz, Post-OP-Stress, Lungenembolie.",
+            "Frequenzkontrolle (Ziel initial < 110/min): Metoprolol 2,5–5 mg langsam i.v. (bis 15 mg), alternativ Bisoprolol 2,5–5 mg p.o. Bei HFrEF/Dekompensation: Amiodaron 300 mg in 250 ml G5% über 30–60 min (oder Digitoxin).",
+            "Antikoagulation prüfen (ESC 2024: CHA₂DS₂-VA-Score): Ab ≥ 2 Punkten klare Indikation (bei 1 Punkt erwägen), sofern keine Blutungs-KI. Akut oft NMH halb-/volltherapeutisch oder direkt DOAK nach Rücksprache.",
+            "Kardioversions-Fenster: Nur wenn sicher < 48 h (bei hohem Risiko sogar < 12–24 h) ODER mind. 3 Wochen suffizient antikoaguliert ODER nach TEE-Ausschluss eines LAA-Thrombus!"
+          ]
+        },
+        {
+          "type": "ecg",
+          "title": "Paroxysmale supraventrikuläre Tachykardie (AVNRT)",
+          "ecgPreset": "svt",
+          "caption": "Regelmäßige, schnelle Schmalkomplextachykardie (~175/min) ohne sicher abgrenzbare P-Wellen – spricht klassisch auf Valsalva oder Adenosin an."
+        },
+        {
+          "type": "pearl",
+          "title": "Adenosin richtig spritzen (sonst wirkt es nicht!)",
+          "content": "Adenosin hat eine Halbwertszeit < 10 Sekunden. Deshalb: möglichst großer kubitaler Zugang, 3-Wege-Hahn, 6 mg Adenosin im Schuss gefolgt von sofortigem 20-ml-NaCl-Flush und Arm hochhalten. EKG durchgehend mitschreiben! Patienten unbedingt vorwarnen („kurzes Druckgefühl in der Brust / Hitze für 5 Sekunden“). Kontraindikation: schweres Asthma bronchiale!"
+        }
+      ]
+    },
+    {
+      "title": "Kammertachykardie & symptomatische Bradykardie",
+      "blocks": [
+        {
+          "type": "ecg",
+          "title": "Monomorphe Kammertachykardie (VT)",
+          "ecgPreset": "vtach",
+          "caption": "Breite, plumpe QRS-Komplexe bei HF ~165/min. Im Zweifel immer VT annehmen – Defibrillator ans Bett!"
+        },
+        {
+          "type": "text",
+          "title": "Vorgehen bei VT und Torsades de pointes",
+          "content": "Ist der Patient pulslos → sofort CPR und Defibrillation (nicht synchronisiert). Mit Puls, aber instabil → sofort synchronisierte Kardioversion (120–150 J biphasisch). Mit Puls und stabil → Defi-Pads kleben, 12-Kanal-EKG dokumentieren, Elektrolyte (K⁺ Ziel > 4,5 mmol/l, Mg²⁺) optimieren und Amiodaron 300 mg i.v. über 20–60 min geben. Bei polymorpher VT mit langer QTc (Torsades): sofort Magnesiumsulfat 2 g i.v. und QTc-verlängernde Medikamente stoppen."
+        },
+        {
+          "type": "ecg",
+          "title": "AV-Block III° mit langsamem Ersatzrhythmus",
+          "ecgPreset": "avblock3",
+          "caption": "Vollständige AV-Dissoziation: P-Wellen marschieren unabhängig von den langsamen QRS-Komplexen (~38/min)."
+        },
+        {
+          "type": "bullets",
+          "title": "Symptomatische Bradykardie (< 50/min mit Hypotonie/Schwindel/Synkope)",
+          "items": [
+            "Medikamente sofort prüfen & pausieren (Betablocker, Verapamil/Diltiazem, Amiodaron, Digitalis, Donepezil) und Hyperkaliämie per BGA ausschließen!",
+            "Akutmedikation: Atropin 0,5 mg i.v., bei Bedarf alle 3–5 min wiederholen bis max. 3 mg (wirkt gut bei Sinusbradykardie/AV-Block I–II° Typ Wenckebach, schlecht bei AV-Block II° Mobitz II und III°).",
+            "Überbrückung bei Therapieresistenz: Orciprenalin oder Adrenalin-Perfusor (2–10 µg/min) oder transkutanes Pacing (Analgesie/Sedierung nicht vergessen!) bis zum passageren/permanenten Schrittmacher."
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "arrhythmias-q1",
+      "prompt": "Eine 54-jährige Patientin stellt sich mit plötzlich aufgetretenem Herzrasen vor (RR 125/80 mmHg, kein Thoraxschmerz, kein Asthma). Das EKG zeigt folgendes Bild. Ein modifiziertes Valsalva-Manöver bleibt erfolglos. Was ist der nächste Schritt?",
+      "ecgPreset": "svt",
+      "options": [
+        "Adenosin 6 mg schnell i.v. über großen Zugang mit sofortigem 20-ml-NaCl-Flush unter EKG-Aufzeichnung",
+        "Sofortige unsynchronisierte Defibrillation mit 200 Joule",
+        "Amiodaron 300 mg i.v. als Bolus über 30 Sekunden",
+        "Atropin 0,5 mg i.v."
+      ],
+      "correctIndex": 0,
+      "explanation": "Es liegt eine hämodynamisch stabile regelmäßige Schmalkomplextachykardie (SVT) vor. Nach erfolglosem Vagomanöver ist Adenosin 6 mg (ggf. 12 mg) im schnellen Bolus mit NaCl-Flush Mittel der ersten Wahl."
+    },
+    {
+      "id": "arrhythmias-q2",
+      "prompt": "Du wirst zu einem 68-jährigen Patienten mit bekannter KHK gerufen. Er ist kaltschweißig, somnolent (RR 75/45 mmHg, Tastpuls vorhanden). Der Monitor zeigt dieses EKG. Welche Maßnahme hat oberste Priorität?",
+      "ecgPreset": "vtach",
+      "options": [
+        "Orale Aufsättigung mit Bisoprolol 5 mg",
+        "Sofortige synchronisierte elektrische Kardioversion in Kurznarkose",
+        "Verapamil 5 mg langsam i.v.",
+        "Zunächst 24 Stunden warten und ein Langzeit-EKG veranlassen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Eine hämodynamisch instabile Kammertachykardie (Schock, Bewusstseinstrübung) ist eine absolute Indikation für die sofortige synchronisierte elektrische Kardioversion. Verapamil ist bei VT streng kontraindiziert (Gefahr des kardiogenen Schocks/Kammerflimmerns)."
+    },
+    {
+      "id": "arrhythmias-q3",
+      "prompt": "Ein 79-jähriger Patient kommt nach Synkope in die Notaufnahme (HF 36/min, RR 88/50 mmHg, Schwindel). Das EKG zeigt einen AV-Block III°. Nach 1 mg Atropin i.v. steigt die Herzfrequenz nicht an. Was ist am sinnvollsten?",
+      "ecgPreset": "avblock3",
+      "options": [
+        "Sofort Metoprolol 5 mg i.v. zur Rhythmusstabilisierung",
+        "Transkutanes Pacing vorbereiten/starten (mit Analgosedierung) bzw. Katecholamin-Perfusor und sofortige Kardiologie-Konsultation zur Schrittmacheranlage",
+        "Adenosin 12 mg i.v. zum Durchbrechen des Blocks",
+        "Entlassung mit Empfehlung zum ambulanten Langzeit-EKG"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bei infranodalem AV-Block III° wirkt Atropin häufig nicht, da der Vagus kaum unterhalb des AV-Knotens innerviert. Bei symptomatischer Bradykardie folgen rasch transkutanes Pacing oder ein Adrenalin-/Orciprenalin-Perfusor sowie dringliche Schrittmacherversorgung (zudem Hyperkaliämie/Medikamente prüfen!)."
+    }
+  ],
+  "cards": [
+    {
+      "id": "arrhythmias-c1",
+      "front": "Welche 4 Instabilitätszeichen erfordern bei Tachykardien eine sofortige elektrische Kardioversion?",
+      "back": "1. Schock (RRsys < 90 mmHg, Kaltschweißigkeit), 2. Synkope / Bewusstseinstrübung, 3. akute Myokardischämie, 4. akute Herzinsuffizienz / Lungenödem.",
+      "tag": "Notfall"
+    },
+    {
+      "id": "arrhythmias-c2",
+      "front": "Dosierung und Applikation von Adenosin bei stabiler SVT?",
+      "back": "6 mg (bei Bedarf 12 mg, ggf. 18 mg) im schnellen Bolus über großen kubitalen Zugang + sofort 20 ml NaCl nachspülen, EKG mitschreiben. KI: schweres Asthma, AV-Block II°/III°, WPW-VHF.",
+      "tag": "EKG"
+    },
+    {
+      "id": "arrhythmias-c3",
+      "front": "Wann darf man ein Vorhofflimmern ohne vorherige TEE sicher kardiovertieren?",
+      "back": "Nur bei sicherem Beginn < 48 h (bei hohem Thromboembolierisiko konservativ < 12–24 h) ODER durchgehender suffizienter Antikoagulation seit ≥ 3 Wochen. Sonst erst TEE zum LAA-Thrombus-Ausschluss!",
+      "tag": "VHF"
+    },
+    {
+      "id": "arrhythmias-c4",
+      "front": "Warum darf bei einer unklaren Breitkomplextachykardie NIEMALS Verapamil gegeben werden?",
+      "back": "Handelt es sich um eine VT oder WPW-VHF, führt Verapamil durch negative Inotropie, Vasodilatation und Akzeleration über akzessorische Bahnen zu schwerem Schock oder Kammerflimmern.",
+      "tag": "EKG"
+    },
+    {
+      "id": "arrhythmias-c5",
+      "front": "Mittel der ersten Wahl bei Torsades de pointes (polymorphe VT bei langer QTc)?",
+      "back": "Magnesiumsulfat 2 g i.v. über 10 Minuten (auch bei normalem Serum-Mg²⁺!), Kalium auf > 4,5 mmol/l anheben und alle QTc-verlängernden Medikamente absetzen.",
+      "tag": "Notfall"
+    },
+    {
+      "id": "arrhythmias-c6",
+      "front": "Atropin-Dosierung bei symptomatischer Bradykardie und wichtige Einschränkung?",
+      "back": "0,5 mg i.v., wiederholbar alle 3–5 min bis max. 3 mg. Einschränkung: Bei infranodalem Block (AV-Block II° Typ Mobitz II, AV-Block III°) oft wirkungslos → Pacing/Katecholamine vorbereiten.",
+      "tag": "Bradykardie"
+    }
+  ]
+}

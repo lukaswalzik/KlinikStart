@@ -1,0 +1,195 @@
+{
+  "id": "safe-prescribing",
+  "title": "Sicher verordnen & Dosisanpassung",
+  "category": "Pharma",
+  "minutes": 12,
+  "clinicalHook": "Stationsaufnahme einer 82-jährigen Patientin (48 kg, eGFR 28 ml/min) mit Pneumonie und 11 Hausmedikamenten: Im Medikationsplan stehen Metformin, Ibuprofen 600 mg bei Bedarf, Citalopram 40 mg, Ramipril und Spironolacton – du sollst nun noch ein Antibiotikum und ein Antiemetikum ansetzen.",
+  "objective": "Typische Medikationsfehler auf Station vermeiden, Nieren- und Leberdosisanpassungen sicher prüfen, QTc- und Hyperkaliämie-Fallen abfangen sowie die „Sick-Day“-Pausierregeln konsequent anwenden.",
+  "keyTakeaways": [
+    "Die 5-Sekunden-Prüfung vor jeder Verordnung: Nierenfunktion (eGFR!), Leberfunktion, Allergien (echt vs. Unverträglichkeit), Elektrolyte/QTc und Körpergewicht (Frailty!).",
+    "„Sick-Day-Rules“ bei Exsikkose, Fieber, Durchfall, Erbrechen oder akutem AKI: sofort DAMN-Medikamente pausieren (Diuretika, ACE-I/ARB, Metformin, NSAR + SGLT2-Hemmer!).",
+    "QTc-Kumulation verhindern: Makrolide (Clarithromycin), Fluorchinolone, Haloperidol, Ondansetron, Citalopram und Amiodaron nie unreflektiert kombinieren – EKG + K⁺/Mg²⁺ prüfen!",
+    "Niemals dauerhaft Cortison, Betablocker, Parkinson-Medikation (L-Dopa!) oder Antiepileptika abrupt pausieren – bei Nüchternheit/OP aktiv nach parenteralen Alternativen suchen."
+  ],
+  "redFlags": [
+    "„Triple Whammy“ (NSAR + ACE-Hemmer/Sartan + Diuretikum): extrem hohes Risiko für akutes Nierenversagen und Hyperkaliämie – NSAR gehören bei multimorbiden Älteren fast immer gestrichen!",
+    "Methotrexat (MTX) bei Rheuma versehentlich TÄGLICH statt 1× WÖCHENTLICH in die Stationskurve übertragen: klassischer, tödlicher Klinik-Kunstfehler (Panzytopenie, Mukositis)!",
+    "L-Dopa-Pause bei Parkinson-Patienten (z. B. „nüchtern für OP“): akinetische Krise mit Rhabdomyolyse und Aspirationspneumonie – L-Dopa pünktlich mit kleinem Schluck Wasser oder über Sonde/Pflaster (Rotigotin) weitergeben!"
+  ],
+  "sections": [
+    {
+      "title": "Nieren- & Leberinsuffizienz: Dosisanpassung am Bett",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Welche eGFR zählt? Und warum Kreatinin täuscht!",
+          "content": "Bei einer 85-jährigen, 46 kg schweren Frau kann ein „normales“ Kreatinin von 1,1 mg/dl bereits einer eGFR < 40 ml/min entsprechen (geringe Muskelmasse!). Nutze im Zweifel die Cockcroft-Gault-Formel (besonders für DOAKs!) oder Dosisdatenbanken wie Dosing.de (Uniklinik Heidelberg) – in deutschen Kliniken der Goldstandard."
+        },
+        {
+          "type": "table",
+          "title": "Häufige Klinikmedikamente bei eGFR < 30 ml/min",
+          "columns": ["Medikament", "Risiko bei AKI / CKD IV", "Konkretes Vorgehen"],
+          "rows": [
+            ["Metformin", "Laktatazidose (selten, aber letal!)", "Kontraindiziert ab eGFR < 30 ml/min sowie akut bei Sepsis, Hypoxie, KM-Gabe bei eGFR < 30 oder AKI pausieren"],
+            ["Enoxaparin (Clexane)", "Akkumulation → schwere Blutung", "Prophylaxe 20 mg statt 40 mg; therapeutisch auf 1×/d 1 mg/kg reduzieren oder auf UFH/Tinzaparin umstellen"],
+            ["Piperacillin/Tazobactam", "ZNS-Toxizität (Myoklonien/Krampfanfall)", "1. Dosis immer voll (4,5 g!), ab eGFR < 20 ml/min auf 4,5 g alle 12 h anpassen"],
+            ["Morphin", "Aktive Metaboliten (M6G) akkumulieren → Atemdepression!", "Bei eGFR < 30 ml/min meiden → Hydromorphon, Fentanyl oder Buprenorphin bevorzugen"],
+            ["Allopurinol / Gabapentin / Pregabalin", "Schwere Hautreaktionen / Sedierung, Stürze", "Konsequent dosisreduzieren! Gabapentin/Pregabalin machen bei AKI akute Verwirrtheit"]
+          ]
+        },
+        {
+          "type": "lab",
+          "title": "Hochrisiko-Labor vor Neuverordnung (Kurven-Check)",
+          "caption": "Bei eGFR 26 ml/min und Kalium 5,4 mmol/l: Spironolacton, Ramipril, Metformin und NSAR sofort stoppen bzw. pausieren – und QTc prüfen!",
+          "labItems": [
+            {
+              "name": "eGFR (CKD-EPI)",
+              "value": "26",
+              "unit": "ml/min/1,73m²",
+              "reference": "> 60",
+              "status": "criticalLow"
+            },
+            {
+              "name": "Kalium",
+              "value": "5,4",
+              "unit": "mmol/l",
+              "reference": "3,5–5,0",
+              "status": "high"
+            },
+            {
+              "name": "Magnesium",
+              "value": "0,58",
+              "unit": "mmol/l",
+              "reference": "0,70–1,05",
+              "status": "low"
+            },
+            {
+              "name": "ALT (GPT)",
+              "value": "142",
+              "unit": "U/l",
+              "reference": "< 35",
+              "status": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Gefährliche Interaktionen: QTc, Serotonin, Kalium & CYP",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Die 4 häufigsten Interaktions-Fallen im Klinikalltag",
+          "items": [
+            "QTc-Verlängerung (> 500 ms oder Anstieg > 60 ms = Torsades-Gefahr!): Klassische Klinik-Kombinationen wie Citalopram + Clarithromycin + Ondansetron/Haloperidol vermeiden; K⁺ (> 4,0) und Mg²⁺ ausgleichen!",
+            "Hyperkaliämie-Kombination: ACE-Hemmer/Sartan + Spironolacton + Cotrimoxazol (Trimethoprim blockiert ENaC wie Amilorid!) oder NSAR → K⁺-Kontrolle nach 3 Tagen!",
+            "CYP3A4-Inhibition: Clarithromycin oder Azol-Antimykotika + Simvastatin/Atorvastatin → Rhabdomyolyse (Statin pausieren!) oder + DOAK/Tacrolimus → lebensbedrohliche Spiegelanstiege!",
+            "Serotonin-Syndrom: SSRI/SNRI + Tramadol, Linezolid oder Triptane → Unruhe, Schwitzen, Hyperreflexie, Klonus, Fieber."
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Erste Dosis (Loading Dose) bei Antibiotika immer voll!",
+          "content": "Bei akuter Infektion/Sepsis wird die ERSTE Gabe eines renal eliminierten Antibiotikums (z. B. Piperacillin/Tazobactam, Meropenem, Vancomycin) IMMER in voller Standarddosis gegeben – das Verteilungsvolumen ändert sich bei AKI nicht! Erst ab der zweiten Gabe (Erhaltungsdosis) wird das Intervall/die Dosis an die eGFR angepasst."
+        }
+      ]
+    },
+    {
+      "title": "Pausieren vs. Weitergeben: Perioperativ & Akutkrankheit",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Praxis-Matrix: Was pausiere ich – was gebe ich weiter?",
+          "columns": ["Sofort pausieren bei AKI / Exsikkose / OP", "NIEMALS abrupt absetzen!"],
+          "rows": [
+            ["Metformin (24–48 h vor großer OP / bei AKI)", "Betablocker (Rebound-Tachykardie/Ischämie!)"],
+            ["SGLT2-Hemmer (mind. 48–72 h vor OP wegen euglykämischer DKA!)", "Dauer-Kortikosteroide (> 5–7,5 mg Prednisolon-Äquiv. > 3 Wochen → Stressdosis Hydrocortison!)"],
+            ["NSAR (Nephrotoxizität, Ulkus, Blutung)", "Antiepileptika & Parkinson-Medikamente (L-Dopa!)"],
+            ["ACE-Hemmer/Sartane & Diuretika (bei Hypovolämie/OP-Tag)", "Immunsuppressiva nach Organtransplantation (immer Rücksprache Transplant-Zentrum!)"]
+          ]
+        },
+        {
+          "type": "practice",
+          "title": "Die goldene Kurven-Regel bei der Aufnahme",
+          "content": "Schreibe bei jeder neuen Bedarfsmedikation („PRN“) IMMER vier Dinge in die Kurve: (1) exakte Indikation (z. B. „bei Schmerz NRS > 4“), (2) Einzeldosis & Applikationsweg, (3) Mindestabstand (z. B. alle 6 h) und (4) Tageshöchstdosis (z. B. „max. 4 g/24 h“). So verhinderst du Überdosierungen im Schichtwechsel."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "safe-prescribing-q1",
+      "prompt": "Eine 80-jährige Patientin (eGFR 24 ml/min) wird wegen akuter Exsikkose bei Gastroenteritis aufgenommen. Welche Medikamente aus ihrer Hausmedikation (Ramipril, Metformin, Bisoprolol, Empagliflozin, Ibuprofen) solltest du jetzt akut pausieren?",
+      "options": [
+        "Nur Bisoprolol",
+        "Ramipril, Metformin, Empagliflozin und Ibuprofen (Bisoprolol bei stabilem RR/HF fortführen)",
+        "Alle fünf Medikamente dauerhaft absetzen",
+        "Nur Ibuprofen – alle anderen weitergeben"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nach den „Sick-Day-Rules“ werden bei Exsikkose/AKI nephrotoxische und kumulierende Medikamente (ACE-I, Metformin, SGLT2-Hemmer, NSAR) pausiert. Betablocker werden wegen der Rebound-Gefahr nur bei Schock/Bradykardie pausiert."
+    },
+    {
+      "id": "safe-prescribing-q2",
+      "prompt": "Ein Patient mit schwerer Niereninsuffizienz (eGFR 18 ml/min) benötigt ein starkes Opioid zur Schmerztherapie. Welches Opioid ist wegen Akkumulation aktiver Metaboliten hier am UNGÜNSTIGSTEN?",
+      "options": [
+        "Hydromorphon",
+        "Fentanyl",
+        "Morphin",
+        "Buprenorphin"
+      ],
+      "correctIndex": 2,
+      "explanation": "Morphin wird zu Morphin-6-Glucuronid (M6G) metabolisiert, das stark analgetisch/atemdepressiv wirkt und renal eliminiert wird. Bei eGFR < 30 ml/min droht schwere Akkumulation; Hydromorphon, Fentanyl oder Buprenorphin sind deutlich sicherer."
+    },
+    {
+      "id": "safe-prescribing-q3",
+      "prompt": "Ein Patient nimmt dauerhaft Citalopram 40 mg/d und Amiodaron 200 mg/d ein (Ausgangs-QTc 485 ms). Er entwickelt eine Pneumonie und Übelkeit. Welche Kombination birgt das HÖCHSTE Risiko für Torsades de pointes?",
+      "options": [
+        "Ampicillin/Sulbactam + Dimenhydrinat",
+        "Clarithromycin + Ondansetron + Haloperidol bei gleichzeitigem Kalium von 3,1 mmol/l",
+        "Ceftriaxon + Pantoprazol",
+        "Doxycyclin + Metoclopramid niedrigdosiert"
+      ],
+      "correctIndex": 1,
+      "explanation": "Clarithromycin (zusätzlich CYP3A4-Inhibitor!), Ondansetron und Haloperidol verlängern alle die QTc-Zeit additiv; zusammen mit Hypokaliämie (3,1 mmol/l), Citalopram und Amiodaron entsteht ein maximales Torsades-Risiko."
+    }
+  ],
+  "cards": [
+    {
+      "id": "safe-prescribing-c1",
+      "front": "Wofür steht die „DAMN“-Regel (Sick-Day-Rules) bei AKI oder Exsikkose?",
+      "back": "Pausieren von: D = Diuretika, A = ACE-Hemmer/ARBs, M = Metformin, N = NSAR (plus SGLT2-Hemmer wegen euglykämischer DKA!).",
+      "tag": "Sicherheit"
+    },
+    {
+      "id": "safe-prescribing-c2",
+      "front": "Was ist der „Triple Whammy“ in der Arzneimitteltherapie?",
+      "back": "Die gleichzeitige Einnahme von NSAR + ACE-Hemmer/Sartan + Diuretikum – senkt die glomeruläre Filtration drastisch und verursacht häufig ein akutes Nierenversagen.",
+      "tag": "Niere"
+    },
+    {
+      "id": "safe-prescribing-c3",
+      "front": "Warum wird die ERSTE Antibiotikadosis (Loading Dose) bei Niereninsuffizienz NICHT reduziert?",
+      "back": "Weil die Anfangskonzentration vom Verteilungsvolumen abhängt (das bei Sepsis oft sogar vergrößert ist) – erst ab der 2. Gabe wird an die eGFR angepasst.",
+      "tag": "Niere"
+    },
+    {
+      "id": "safe-prescribing-c4",
+      "front": "Wann müssen SGLT2-Hemmer (Empa-/Dapagliflozin) vor einer elektiven Operation pausiert werden?",
+      "back": "Mindestens 48–72 Stunden präoperativ wegen des Risikos einer euglykämischen diabetischen Ketoazidose.",
+      "tag": "Perioperativ"
+    },
+    {
+      "id": "safe-prescribing-c5",
+      "front": "Welcher klassische Medikationsfehler bei Methotrexat (MTX) endet im Krankenhaus oft tödlich?",
+      "back": "Versehentliche TÄGLICHE statt 1× WÖCHENTLICHER Verordnung bei Rheuma/Psoriasis → schwere Panzytopenie, Mukositis und Sepsis.",
+      "tag": "Sicherheit"
+    },
+    {
+      "id": "safe-prescribing-c6",
+      "front": "Nenne 5 klassische QTc-verlängernde Klinikmedikamente.",
+      "back": "Amiodaron, Makrolide (Clarithromycin/Azithromycin), Fluorchinolone (Moxi-/Ciprofloxacin), Haloperidol, Ondansetron, Citalopram/Escitalopram.",
+      "tag": "Interaktionen"
+    }
+  ]
+}

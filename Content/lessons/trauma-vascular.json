@@ -1,0 +1,243 @@
+{
+  "id": "trauma-vascular",
+  "title": "Trauma-Basics, Fraktur, TVT & pAVK",
+  "category": "Chirurgie",
+  "minutes": 14,
+  "clinicalHook": "Ein 72-jähriger Mann wird wegen plötzlich aufgetretener heftigster Schmerzen im rechten Unterschenkel gebracht. Der Fuß ist kalkweiß, eiskalt, die Fußpulse fehlen, und das EKG zeigt ein Vorhofflimmern.",
+  "objective": "Extremitäten- und lebensbedrohliche Trauma- und Gefäßnotfälle (Kompartmentsyndrom, offene Fraktur, SHT unter Antikoagulation, TVT, akuter arterieller Gefäßverschluss) rasch erkennen und korrekt erstversorgen.",
+  "keyTakeaways": [
+    "Akuter arterieller Gefäßverschluss = 6 P nach Pratt (Pain, Paleness, Pulselessness, Paresthesia, Paralysis, Prostration). Bei motorischem oder sensiblem Defizit (Stadium IIb) zählt jede Minute → sofort Gefäßchirurgie + 5.000 IE UFH i.v.!",
+    "Kompartmentsyndrom ist eine klinische Diagnose: 'Pain out of proportion' (Schmerz trotz Opiaten, besonders bei passiver Dehnung) und prall-gespannte Loge – NICHT auf den Pulsverlust warten!",
+    "Jeder Patient mit Schädel-Hirn-Trauma (SHT) unter Antikoagulation (DOAK/Marcumar) oder mit GCS <15/Erbrechen/Amnesie braucht ein cCT zum Ausschluss einer intrakraniellen Blutung.",
+    "Tiefe Venenthrombose (TVT): Wahrscheinlichkeit per Wells-Score bestimmen → bei niedriger Wahrscheinlichkeit D-Dimere, bei hoher Wahrscheinlichkeit direkt Kompressionssonografie und therapeutische Antikoagulation."
+  ],
+  "redFlags": [
+    "Akut blasses, kaltes Bein mit Sensibilitäts- oder Kraftverlust → komplette Ischämie (Ischämietoleranz der Muskulatur ca. 6 Stunden!) → Notfall-Revaskularisation.",
+    "Unerträglicher, analgetikarefraktärer Schmerz nach Unterschenkelfraktur oder Gipsanlage → akutes Kompartmentsyndrom → Gips sofort spalten bis auf die Haut, keine Hochlagerung, sofortige Dermatofasziotomie prüfen!",
+    "Kopfverletzung unter Marcumar/DOAK/Plättchenhemmern oder sekundäre Vigilanzminderung ('freies Intervall') → sofortiges cCT (Epidural-/Subduralhämatom!)."
+  ],
+  "sections": [
+    {
+      "title": "Trauma-Basics: Fraktur, SHT & Kompartmentsyndrom",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Strukturierte Erstversorgung bei Extremitätentrauma",
+          "items": [
+            "Immer zuerst pDMS (Durchblutung, Motorik, Sensibilität) prüfen und dokumentieren – vor und nach jeder Reposition oder Ruhigstellung.",
+            "Offene Fraktur: Steril abdecken (keine wiederholte Exploration in der ZNA!), Fotodokumentation für OP-Team, sofort i.v.-Antibiose (z. B. Cefazolin 2 g oder Ampicillin/Sulbactam 3 g i.v. innerhalb von 60 min), Tetanus-Status prüfen, zeitnahe OP.",
+            "Frakturen immer mit beiden angrenzenden Gelenken röntgen (z. B. Unterschenkel inkl. Knie und OSG) und schmerzarm ruhigstellen.",
+            "SHT-Check (Canadian CT Head Rule): cCT obligat bei GCS <15 (nach 2 h), V. a. Schädelbasisfraktur (Brillenhämatom, Oto-/Rhinoliquorrhö), ≥2× Erbrechen, Alter ≥65 J., Amnesie >30 min, gefährlichem Unfallmechanismus oder Antikoagulation!"
+          ]
+        },
+        {
+          "type": "redFlag",
+          "title": "Falle akutes Kompartmentsyndrom",
+          "content": "Periphere Pulse sind beim akuten Kompartmentsyndrom oft noch TASTBAR, weil der Gewebedruck die Kapillaren abdrückt, lange bevor er den systolischen arteriellen Druck übersteigt! Warnzeichen sind: unerträglicher Schmerz trotz starker Analgesie, heftigster Schmerz bei passiver Zehen-/Fingerdehnung und prall-gespannte Muskulatur. Sofort: alle Verbände/Gipse bis auf die Haut spalten, Extremität auf Herzhöhe lagern (NICHT hochlagern, das senkt den Perfusionsdruck!) und chirurgischen OA für die Notfall-Fasziotomie rufen."
+        }
+      ]
+    },
+    {
+      "title": "Akute arterielle Extremitätenischämie vs. chronische pAVK",
+      "blocks": [
+        {
+          "type": "ecg",
+          "title": "Häufige Ursache der akuten Beinischämie: Vorhofflimmern",
+          "ecgPreset": "afib",
+          "caption": "Absolute Arrhythmie ohne abgrenzbare P-Wellen – häufigster Auslöser einer kardioembolischen arteriellen Extremitätenischämie (oft an Gefäßbifurkationen wie der A. femoralis communis)."
+        },
+        {
+          "type": "table",
+          "title": "Die 6 P und Erstmaßnahmen beim akuten arteriellen Verschluss",
+          "columns": [
+            "Kriterium",
+            "Bedeutung / Befund",
+            "Klinische Konsequenz"
+          ],
+          "rows": [
+            [
+              "Pain & Paleness",
+              "Plötzlicher heftiger Schmerz, Blässe, Kälte (oft Demarkationsgrenze)",
+              "Sofort Pulsstatus beidseits (A. femoralis, poplitea, dorsalis pedis, tibialis post.) + Doppler"
+            ],
+            [
+              "Pulselessness",
+              "Fehlende Pulse distal des Verschlusses",
+              "Kontralaterales Bein vergleichen (chronische pAVK vs. Embolie!)"
+            ],
+            [
+              "Paresthesia & Paralysis",
+              "Taubheit, Kribbeln, Zehen-/Fußheberparese",
+              "Bedrohte Extremität (Rutherford IIb)! Sofortige Gefäßchirurgie/Intervention ohne Umwege"
+            ],
+            [
+              "Ersttherapie in der ZNA",
+              "Tieflagerung, Watteverband (keine Wärme/Kälte!), Analgesie, 5.000 IE UFH i.v.",
+              "Kein i.m.-Spritzen! Gerinnung/CK/Kalium/Kreatinin abnehmen, Gefäßchirurgie informieren, CT-Angio"
+            ]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Lagerung merken: Arterie tief, Vene hoch!",
+          "content": "Bei akuter arterieller Ischämie das Bein tief lagern (Schwerkraft hilft der Restperfusion) und weich in Watte polstern – keine Wärmflasche (Verbrennungsgefahr bei Hypästhesie + erhöhter O₂-Bedarf!). Bei TVT hingegen darf das Bein leicht hochgelagert und früh mobilisiert werden."
+        }
+      ]
+    },
+    {
+      "title": "Tiefe Venenthrombose (TVT) sicher abklären",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Wells-Score steuert die Diagnostik",
+          "content": "Klinische Zeichen allein (einseitige Schwellung, Umfangsdifferenz >3 cm, Spannungsgefühl, Druckschmerz entlang der tiefen Venen, Überwärmung) sind weder sensibel noch spezifisch genug. Deshalb bestimmt man zuerst die klinische Wahrscheinlichkeit mittels Wells-Score (Risikofaktoren: aktives Malignom, Immobilisation/OP, Schwellung des ganzen Beins, Umfangsdifferenz ≥3 cm, eindrückbares Ödem, Kollateralvenen, frühere TVT; −2 Punkte wenn Alternativdiagnose mindestens ebenso wahrscheinlich)."
+        },
+        {
+          "type": "bullets",
+          "title": "Diagnostischer Algorithmus & Akuttherapie der TVT",
+          "items": [
+            "Wells-Score < 2 (niedrige Wahrscheinlichkeit): D-Dimere bestimmen. Sind sie negativ (altersadjustiert ab 50 J.: Alter × 10 µg/L bzw. 0,01 mg/L), ist die TVT sicher ausgeschlossen.",
+            "Wells-Score ≥ 2 (hohe Wahrscheinlichkeit) ODER positive D-Dimere: Kompressionssonografie (KUS) der Beinvenen (keine alleinige D-Dimer-Bestimmung bei hohem Risiko!).",
+            "Therapie sofort nach Bestätigung (oder bereits bei hohem Verdacht, wenn KUS sich verzögert): Therapeutische Antikoagulation – z. B. Apixaban 10 mg 2×/d für 7 Tage (dann 5 mg 2×/d), Rivaroxaban 15 mg 2×/d für 21 Tage (dann 20 mg 1×/d) oder NMH (z. B. Enoxaparin 1 mg/kg 2×/d s.c.).",
+            "Keine strenge Bettruhe bei unkomplizierter TVT! Frühzeitige Mobilisation und Kompressionstherapie (Klasse II bei Symptomen, vorher pAVK ausschließen!)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reperfusionssyndrom & Rhabdomyolyse im Blick behalten",
+      "blocks": [
+        {
+          "type": "lab",
+          "title": "Gefürchtetes Labor nach längerer Extremitätenischämie / Kompartmentsyndrom",
+          "caption": "Rhabdomyolyse + Reperfusion setzen massiv Kalium, Myoglobin und Säuren frei → akute Hyperkaliämie und akutes Nierenversagen (Crush-Niere) drohen!",
+          "labItems": [
+            {
+              "name": "CK (Kreatinkinase)",
+              "value": "16.400",
+              "unit": "U/L",
+              "reference": "< 190",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Kalium",
+              "value": "6,2",
+              "unit": "mmol/L",
+              "reference": "3,6–5,0",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Kreatinin",
+              "value": "2,3",
+              "unit": "mg/dL",
+              "reference": "0,7–1,2",
+              "status": "high"
+            },
+            {
+              "name": "Laktat",
+              "value": "4,1",
+              "unit": "mmol/L",
+              "reference": "< 2,0",
+              "status": "high"
+            },
+            {
+              "name": "pH (venös)",
+              "value": "7,29",
+              "unit": "",
+              "reference": "7,32–7,42",
+              "status": "low"
+            }
+          ]
+        },
+        {
+          "type": "practice",
+          "title": "Dienst-Check nach Revaskularisation oder Fasziotomie",
+          "content": "Nach erfolgreicher Thrombektomie oder Fasziotomie endet deine Verantwortung nicht am OP-Tisch: Überwache engmaschig Kalium/BGA, CK, Kreatinin und Urinausscheidung (Ziel-Diurese >100–200 ml/h mit reichlich balancierter Vollelektrolytlösung bei Rhabdomyolyse), prüfe regelmäßig die peripheren Pulse und achte auf ein sekundäres Reperfusions-Kompartmentsyndrom."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "trauma-vascular-q1",
+      "prompt": "Ein 28-jähriger Fußballer liegt 10 Stunden nach Marknagelosteosynthese einer Unterschenkelfraktur auf Station. Trotz 15 mg Piritramid i.v. schreit er vor Schmerzen, die Unterschenkelloge ist prall-hart, passive Zehendehnung ist extrem schmerzhaft. Die Fußpulse sind noch schwach tastbar. Was ist sofort zu tun?",
+      "options": [
+        "Sofortige Spaltung aller Verbände bis auf die Haut, Lagerung auf Herzhöhe und sofortige Benachrichtigung des chirurgischen OA zur Notfall-Fasziotomie",
+        "Entwarnung geben, da tastbare Fußpulse ein Kompartmentsyndrom ausschließen, und Bein hochlagern",
+        "Eisbeutel auflegen, Morphin-Perfusor starten und Kontrolle bei der Morgenvisite",
+        "Kompressionsstrumpf anziehen und D-Dimere bestimmen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ein akutes Kompartmentsyndrom tritt oft bei noch tastbaren Pulsen auf! 'Pain out of proportion', Dehnungsschmerz und pralle Loge sind sofortige Handlungsindikationen: Verbände komplett öffnen, auf Herzhöhe lagern (nicht hochlagern!) und notfallmäßige Fasziotomie veranlassen."
+    },
+    {
+      "id": "trauma-vascular-q2",
+      "prompt": "Ein 74-jähriger Patient mit bekanntem Vorhofflimmern stellt sich mit einem seit 3 Stunden blassen, kalten rechten Unterschenkel, fehlenden Fußpulsen und neu aufgetretener Zehenheberschwäche vor. Welche Sofortmaßnahmen sind korrekt?",
+      "ecgPreset": "afib",
+      "options": [
+        "5.000 IE unfraktioniertes Heparin i.v., Analgesie, Tieflagerung + Watteverband und sofortige gefäßchirurgische Vorstellung zur Revaskularisation",
+        "Hochlagerung des Beins, Wärmflasche auf den Fuß und ambulante Duplexsonografie nächste Woche",
+        "Kompressionsverband Klasse II und orale Gabe von ASS 100 mg",
+        "Abwarten unter Mobilisation, ob sich Kollateralen bilden"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bei akuter kompletter Extremitätenischämie mit motorischem Defizit (Rutherford IIb) ist die Extremität akut bedroht (Ischämietoleranz der Muskulatur ~6 h). Sofortige Heparinisierung (5.000 IE UFH i.v. zur Verhinderung appositioneller Thromben), Analgesie, Tieflagerung, Watteverband (keine Wärme!) und unverzügliche Revaskularisation sind indiziert."
+    },
+    {
+      "id": "trauma-vascular-q3",
+      "prompt": "Eine 81-jährige Patientin stürzt zu Hause unter Rivaroxaban (wegen VHF) auf den Hinterkopf. In der ZNA ist sie wach, voll orientiert (GCS 15) und klagt nur über leichte Kopfschmerzen ohne fokal-neurologisches Defizit. Wie gehst du vor?",
+      "options": [
+        "Durchführung eines nativen cCT zum Ausschluss einer intrakraniellen Blutung (und ggf. stationäre Überwachung)",
+        "Sofortige Entlassung nach Hause mit Schmerzmitteln, da GCS 15 eine Blutung ausschließt",
+        "Lediglich Röntgen des Schädels in zwei Ebenen",
+        "Sofortige Gabe von PPSB ohne vorherige Bildgebung"
+      ],
+      "correctIndex": 0,
+      "explanation": "Patienten unter Antikoagulation (DOAK/VKA) haben nach Kopftrauma ein deutlich erhöhtes Risiko für intrakranielle Blutungen – auch bei GCS 15 und fehlenden Ausfällen. Ein natives cCT ist zwingend indiziert; PPSB/Antidote werden erst bei nachgewiesener Blutung verabreicht."
+    }
+  ],
+  "cards": [
+    {
+      "id": "trauma-vascular-c1",
+      "front": "Wie lauten die 6 P nach Pratt beim akuten arteriellen Gefäßverschluss?",
+      "back": "Pain (Schmerz), Paleness (Blässe), Pulselessness (Pulslosigkeit), Paresthesia (Gefühlsstörung), Paralysis (Lähmung), Prostration (Schock).",
+      "tag": "Gefäßnotfall"
+    },
+    {
+      "id": "trauma-vascular-c2",
+      "front": "Warum schließen tastbare Fußpulse ein akutes Kompartmentsyndrom NICHT aus?",
+      "back": "Weil der steigende Logendruck zunächst die venöse/kapilläre Mikrozirkulation abdrosselt (Muskelnekrose!), lange bevor er den systolischen arteriellen Druck in den großen Arterien übersteigt.",
+      "tag": "Trauma"
+    },
+    {
+      "id": "trauma-vascular-c3",
+      "front": "Wie wird eine Extremität bei akutem arteriellem Verschluss vs. Kompartmentsyndrom gelagert?",
+      "back": "Akuter arterieller Verschluss: Tieflagerung + Watteverband (keine Wärme!).\nKompartmentsyndrom: Herzhöhe (NICHT hochlagern, sonst sinkt der Perfusionsdruck weiter!) + sofort alle Verbände/Gipse bis auf die Haut spalten.",
+      "tag": "Lagerung"
+    },
+    {
+      "id": "trauma-vascular-c4",
+      "front": "Welche Sofortmedikation gibst du in der ZNA bei V. a. akuten arteriellen Extremitätenverschluss (ohne Kontraindikation)?",
+      "back": "5.000 IE unfraktioniertes Heparin (UFH) i.v. als Bolus (verhindert appositionelles Thrombuswachstum) + adäquate i.v.-Analgesie (z. B. Opioid).",
+      "tag": "Gefäßnotfall"
+    },
+    {
+      "id": "trauma-vascular-c5",
+      "front": "Wie funktioniert der diagnostische Pfad bei V. a. tiefe Venenthrombose (TVT)?",
+      "back": "1. Wells-Score bestimmen.\n2. Niedrige Wahrscheinlichkeit (<2): D-Dimere → wenn negativ, TVT ausgeschlossen.\n3. Hohe Wahrscheinlichkeit (≥2) oder positive D-Dimere: Kompressionssonografie (KUS) → bei Bestätigung sofort therapeutische Antikoagulation.",
+      "tag": "TVT"
+    },
+    {
+      "id": "trauma-vascular-c6",
+      "front": "Welche Patienten mit leichtem Schädel-Hirn-Trauma (GCS 15) brauchen dennoch zwingend ein cCT?",
+      "back": "U. a. bei Antikoagulation (DOAK/Marcumar), Alter ≥65 J. (mit Risikomechanismus), ≥2× Erbrechen, Amnesie >30 min, Zeichen einer Schädelbasisfraktur oder Krampfanfall.",
+      "tag": "SHT"
+    },
+    {
+      "id": "trauma-vascular-c7",
+      "front": "Welche sofortigen Maßnahmen gehören zur Erstversorgung einer offenen Fraktur in der ZNA?",
+      "back": "pDMS dokumentieren, Wunde steril abdecken (nicht mehrfach öffnen!), Foto dokumentieren, frühzeitige i.v.-Antibiose (z. B. Cefazolin oder Ampicillin/Sulbactam innerhalb 60 min), Tetanus prüfen, Ruhigstellung, zeitnahe OP.",
+      "tag": "Trauma"
+    }
+  ]
+}

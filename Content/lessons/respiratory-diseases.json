@@ -1,0 +1,236 @@
+{
+  "id": "respiratory-diseases",
+  "title": "Pneumonie, COPD & Asthmaanfall",
+  "category": "Innere",
+  "minutes": 12,
+  "clinicalHook": "Aufnahme in der ZNA: Ein 67-jähriger Patient mit bekannter COPD GOLD III hat seit 3 Tagen zunehmende Luftnot und purulenten Auswurf. AF 28/min, SpO₂ 84 % unter Raumluft; nach 6 l/min O₂ durch den Rettungsdienst wird er zunehmend schläfrig.",
+  "objective": "Ambulant erworbene Pneumonien nach CRB-65 risikostratifizieren und kalkuliert behandeln, COPD-Exazerbationen mit zielgerichteter O₂-Gabe und NIV steuern sowie den schweren Asthmaanfall sicher durchbrechen.",
+  "keyTakeaways": [
+    "Pneumonie (CAP): CRB-65 + Oxygenierung (SpO₂ < 90 %) + instabile Komorbiditäten entscheiden über ambulant vs. stationär vs. IMC/ICU; Antibiose bei Sepsis innerhalb 1 Stunde starten.",
+    "COPD-Exazerbation: Ziel-SpO₂ ist strikt 88–92 %! Unkontrollierter High-Flow-O₂ führt zu CO₂-Narkose – immer rasch BGA kontrollieren.",
+    "NIV (nicht-invasive Beatmung) ist die lebensrettende Standardtherapie bei hyperkapnischer COPD-Exazerbation mit respiratorischer Azidose (pH < 7,35 und PaCO₂ > 45 mmHg).",
+    "Schwerer Asthmaanfall: Ein „normaler“ oder steigender PaCO₂ bei erschöpftem Asthmatiker ist ein alarmierendes Zeichen drohender Atemerschöpfung (Intubationsbereitschaft!)."
+  ],
+  "redFlags": [
+    "„Silent Chest“ (aufgehobenes Atemgeräusch), Sprechdyspnoe, Zyanose oder pCO₂-Anstieg beim Asthmaanfall: akute Lebensgefahr – sofort ICU/Anästhesie alarmieren!",
+    "COPD-Patient unter O₂-Gabe wird somnolent: Sofort BGA (respiratorische Azidose?), O₂ auf Ziel-SpO₂ 88–92 % titrieren und unverzüglich NIV einleiten.",
+    "Pneumonie mit Hypotonie, Verwirrtheit oder Laktat > 2 mmol/l: nicht als „banale Pneumonie“ auf Normalstation legen – Sepsis-Bundle & Überwachungspflicht!"
+  ],
+  "sections": [
+    {
+      "title": "Ambulant erworbene Pneumonie (CAP): Triage & Therapie",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Risikostratifizierung nach S3-Leitlinie CAP",
+          "content": "Der CRB-65-Score (Confusion, Respiratory rate ≥ 30/min, Blood pressure < 90/60 mmHg, Alter ≥ 65 Jahre) liefert eine schnelle Ersteinschätzung. Entscheidend für die stationäre Aufnahme sind zusätzlich SpO₂ < 90 % (bzw. neu O₂-pflichtig) und dekompensierte Begleiterkrankungen (z. B. Herzinsuffizienz, Niereninsuffizienz)."
+        },
+        {
+          "type": "table",
+          "title": "Kalkulierte Antibiotikatherapie der CAP (deutsche S3-Leitlinie)",
+          "columns": ["Schweregrad", "Standardtherapie (1. Wahl)", "Hinweise für die Praxis"],
+          "rows": [
+            ["Leicht, ohne Komorbidität (ambulant)", "Amoxicillin 1 g 1-1-1 p.o. (5 Tage)", "Bei Penicillinallergie: Doxycyclin 200 mg d1, dann 100 mg/d oder Clarithromycin"],
+            ["Leicht, mit Komorbidität", "Amoxicillin/Clavulansäure 875/125 mg 1-0-1 p.o.", "Alternativ Moxifloxacin nur bei Unverträglichkeit"],
+            ["Mittelschwer (Normalstation)", "Ampicillin/Sulbactam 3 g 1-1-1 i.v. (oder Ceftriaxon 2 g 1-0-0 i.v.) ± Makrolid", "Vor Start 2× Blutkulturen + Urin-Antigentest (Legionellen/Pneumokokken bei Bedarf); Makrolid nach 3 d bei gutem Verlauf absetzen"],
+            ["Schwer (IMC/ICU, Sepsis)", "Piperacillin/Tazobactam 4,5 g 1-1-1 i.v. (oder Ceftriaxon 2 g) + Clarithromycin 500 mg 1-0-1 i.v.", "Pseudomonas-Risiko prüfen! Therapiedauer meist 5–7 Tage nach klinischer Stabilisierung"]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Wann auf p.o. umstellen (Sequentialtherapie)?",
+          "content": "Sobald der Patient ≥ 24 h fieberfrei ist, klinisch stabil (HF < 100/min, AF < 24/min, RR stabil, SpO₂ ≥ 90 %), oral schlucken kann und CRP/Leukozyten fallen, sollte aktiv von i.v. auf p.o. umgestellt werden (z. B. Ampicillin/Sulbactam i.v. → Amoxicillin/Clavulansäure p.o.). Das verkürzt die Liegedauer und senkt Katheterinfektionen."
+        }
+      ]
+    },
+    {
+      "title": "Akute COPD-Exazerbation (AECOPD) & NIV",
+      "blocks": [
+        {
+          "type": "lab",
+          "title": "Typische BGA bei hyperkapnischer COPD-Exazerbation",
+          "caption": "Respiratorische Azidose (pH < 7,35, PaCO₂ deutlich erhöht) mit teilweiser metabolischer Kompensation (hohes HCO₃⁻) → klare Indikation zur sofortigen NIV!",
+          "labItems": [
+            {
+              "name": "pH (arteriell)",
+              "value": "7,27",
+              "unit": "",
+              "reference": "7,35–7,45",
+              "status": "criticalLow"
+            },
+            {
+              "name": "PaCO₂",
+              "value": "68",
+              "unit": "mmHg",
+              "reference": "35–45",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "PaO₂",
+              "value": "61",
+              "unit": "mmHg",
+              "reference": "75–100",
+              "status": "low"
+            },
+            {
+              "name": "HCO₃⁻ (aktuell)",
+              "value": "31",
+              "unit": "mmol/l",
+              "reference": "22–26",
+              "status": "high"
+            },
+            {
+              "name": "Laktat",
+              "value": "1,6",
+              "unit": "mmol/l",
+              "reference": "< 2,0",
+              "status": "normal"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Das 5-Punkte-Paket bei AECOPD",
+          "items": [
+            "Kontrollierte Sauerstoffgabe: Ziel-SpO₂ 88–92 % (Nasenbrille 1–2 l/min oder Venturi-Maske 24–28 %); BGA nach 30–60 min wiederholen.",
+            "Bronchodilatation inhalativ: Salbutamol 2,5 mg + Ipratropiumbromid 0,5 mg über Vernebler (mit Druckluft oder low-flow O₂), initial alle 20–30 min, dann alle 4–6 h.",
+            "Systemisches Steroid: Prednisolon 40 mg p.o. (oder i.v.) 1×/d für 5 Tage (nicht länger, kein Ausschleichen nötig!).",
+            "Antibiotikum nur bei purulentem Sputum + vermehrter Dyspnoe/Sputummenge oder bei NIV-/Beatmungspflicht (z. B. Amoxicillin/Clavulansäure oder Ampicillin/Sulbactam).",
+            "NIV (BiPAP) bei pH < 7,35 und PaCO₂ > 45 mmHg trotz optimaler Ersttherapie: senkt Intubationsrate und Mortalität drastisch!"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Akuter schwerer Asthmaanfall",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Stufentherapie ohne Zeitverlust",
+          "content": "Beim schweren Asthmaanfall (AF > 25/min, HF > 110/min, Sprechdyspnoe, PEF < 50 %) sind hochdosierte kurzwirksame Bronchodilatatoren und frühzeitige systemische Kortikosteroide entscheidend. Im Gegensatz zur COPD ist der Ziel-SpO₂ beim Asthma 93–95 %."
+        },
+        {
+          "type": "bullets",
+          "title": "Akutmedikation im Schockraum / der ZNA",
+          "items": [
+            "Salbutamol 2,5–5 mg + Ipratropiumbromid 0,5 mg vernebelt (in der 1. Stunde bis zu 3× alle 20 min).",
+            "Prednisolon 50–100 mg i.v. (oder p.o.) sofort – der Wirkeintritt dauert 2–4 Stunden, daher keine Verzögerung!",
+            "Bei unzureichendem Ansprechen nach 20–30 min: Magnesiumsulfat 2 g i.v. über 20 min (bronchodilatatorisch!).",
+            "Bei lebensbedrohlichem Anfall / Erschöpfung: Reproterol 90 µg langsam i.v. (oder Terbutalin s.c./Adrenalin i.m. bei Anaphylaxie-Verdacht) und frühzeitig Anästhesie/ICU zur kontrollierten Intubation hinzuziehen."
+          ]
+        },
+        {
+          "type": "practice",
+          "title": "BGA-Falle beim Asthmaanfall",
+          "content": "Ein akut hyperventilierender Asthmatiker hat initial fast immer einen NIEDRIGEN PaCO₂ (z. B. 28–32 mmHg, respiratorische Alkalose). Misst du bei einem schwer tachypnoeischen Asthmatiker plötzlich einen „normalen“ PaCO₂ von 42 mmHg, bedeutet das KEINE Besserung, sondern beginnende Atemmuskelerschöpfung!"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "respiratory-diseases-q1",
+      "prompt": "Ein 70-jähriger Patient mit bekannter COPD wird mit Dyspnoe und Somnolenz eingeliefert. Die arterielle BGA zeigt untenstehende Werte. Welche Maßnahme hat höchste Priorität?",
+      "labItems": [
+        {
+          "name": "pH",
+          "value": "7,26",
+          "unit": "",
+          "reference": "7,35–7,45",
+          "status": "criticalLow"
+        },
+        {
+          "name": "PaCO₂",
+          "value": "72",
+          "unit": "mmHg",
+          "reference": "35–45",
+          "status": "criticalHigh"
+        },
+        {
+          "name": "PaO₂",
+          "value": "94",
+          "unit": "mmHg",
+          "reference": "75–100",
+          "status": "normal"
+        },
+        {
+          "name": "HCO₃⁻",
+          "value": "32",
+          "unit": "mmol/l",
+          "reference": "22–26",
+          "status": "high"
+        }
+      ],
+      "options": [
+        "Sauerstoff auf 10 l/min über Reservoir-Maske erhöhen",
+        "O₂ auf Ziel-SpO₂ 88–92 % reduzieren, Bronchodilatation + Prednisolon geben und sofort NIV einleiten",
+        "Natriumbikarbonat 8,4 % 100 ml i.v. zur Azidosekorrektur spritzen",
+        "Abwarten und BGA in 6 Stunden kontrollieren"
+      ],
+      "correctIndex": 1,
+      "explanation": "Die Hyperoxie (PaO₂ 94 mmHg!) bei COPD hat die Hyperkapnie verschärft. Bei pH < 7,35 und PaCO₂ > 45 mmHg ist die sofortige NIV (BiPAP) bei kontrollierter O₂-Titration (SpO₂ 88–92 %) die lebensrettende Therapie; Bikarbonat würde das CO₂ weiter erhöhen."
+    },
+    {
+      "id": "respiratory-diseases-q2",
+      "prompt": "Eine 29-jährige Asthmatikerin sitzt nach 40 Minuten schwerer Dyspnoe erschöpft auf der Trage, AF 32/min, Atemgeräusch kaum noch hörbar („Silent Chest“). Die BGA zeigt pH 7,36 und PaCO₂ 44 mmHg. Wie bewertest du diesen Befund?",
+      "options": [
+        "Entwarnung, da pH und PaCO₂ im Normbereich liegen",
+        "Hochgradiges Warnsignal für drohende Atemerschöpfung – sofort Magnesium i.v. und Intensiv/Anästhesie alarmieren",
+        "Typischer Befund einer psychogenen Hyperventilation – Beruhigung genügt",
+        "Indikation zur sofortigen Gabe von Lorazepam 2 mg i.v."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ein „normaler“ PaCO₂ trotz schwerer Tachypnoe und „Silent Chest“ zeigt eine akut dekompensierende Atempumpe an. Sedativa wie Benzodiazepine sind ohne Atemwegssicherung absolut kontraindiziert!"
+    },
+    {
+      "id": "respiratory-diseases-q3",
+      "prompt": "Ein 72-jähriger Patient mit ambulant erworbener Pneumonie (CRB-65 = 2, SpO₂ 88 %, kein Pseudomonas-Risiko, keine Allergien) wird auf Normalstation aufgenommen. Welche kalkulierte Initialtherapie entspricht der deutschen S3-Leitlinie?",
+      "options": [
+        "Ciprofloxacin 500 mg p.o. 1-0-1 als Monotherapie",
+        "Ampicillin/Sulbactam 3 g i.v. 1-1-1 (ggf. plus Makrolid) nach Abnahme von Blutkulturen",
+        "Vancomycin 1 g i.v. 1-0-1 als Monotherapie",
+        "Prednisolon 40 mg p.o. ohne Antibiotikum"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bei mittelschwerer stationärer CAP ist ein Aminopenicillin/BLI (Ampicillin/Sulbactam 3 g 3×/d i.v.) oder ein Cephalosporin Gr. 3a (Ceftriaxon 2 g 1×/d i.v.), optional kombiniert mit einem Makrolid, Standard. Ciprofloxacin hat eine Pneumokokkenlücke!"
+    }
+  ],
+  "cards": [
+    {
+      "id": "respiratory-diseases-c1",
+      "front": "Wofür steht der CRB-65-Score bei Pneumonie?",
+      "back": "C = Confusion (Verwirrtheit), R = Respiratory rate ≥ 30/min, B = Blood pressure (< 90 mmHg sys oder ≤ 60 mmHg dia), 65 = Alter ≥ 65 Jahre (je 1 Punkt).",
+      "tag": "Pneumonie"
+    },
+    {
+      "id": "respiratory-diseases-c2",
+      "front": "Standard-Sauerstoffzielbereich bei akuter COPD-Exazerbation?",
+      "back": "Strikt 88–92 % SpO₂! Höhere Sättigungen verschlechtern das V/Q-Mismatch und den Haldane-Effekt und drohen eine Hyperkapnie/CO₂-Narkose auszulösen.",
+      "tag": "COPD"
+    },
+    {
+      "id": "respiratory-diseases-c3",
+      "front": "Wann ist bei AECOPD eine nicht-invasive Beatmung (NIV) klar indiziert?",
+      "back": "Bei akuter respiratorischer Azidose: pH < 7,35 und PaCO₂ > 45 mmHg trotz optimierter medikamentöser Therapie (sofern keine KI wie Koma/Aspirationsgefahr vorliegt).",
+      "tag": "COPD"
+    },
+    {
+      "id": "respiratory-diseases-c4",
+      "front": "Prednisolon-Dosierung und -Dauer bei akuter COPD-Exazerbation?",
+      "back": "Prednisolon 40 mg 1×/Tag p.o. (oder i.v.) für genau 5 Tage – danach direkt absetzen, kein Ausschleichen nötig.",
+      "tag": "COPD"
+    },
+    {
+      "id": "respiratory-diseases-c5",
+      "front": "Welche Zusatzmedikation gibst du i.v., wenn ein schwerer Asthmaanfall nicht ausreichend auf Salbutamol/Ipratropium + Prednisolon anspricht?",
+      "back": "Magnesiumsulfat 2 g i.v. als Kurzinfusion über 20 Minuten (wirkt glattmuskulär bronchodilatatorisch).",
+      "tag": "Asthma"
+    },
+    {
+      "id": "respiratory-diseases-c6",
+      "front": "Warum ist Ciprofloxacin als Monotherapie bei ambulant erworbener Pneumonie (CAP) ein Kunstfehler?",
+      "back": "Ciprofloxacin besitzt eine Pneumokokken-Lücke – und Streptococcus pneumoniae ist der häufigste Erreger der CAP!",
+      "tag": "Pneumonie"
+    }
+  ]
+}

@@ -19,7 +19,9 @@ xcodebuild -project "$root/AssistenzarztLernen.xcodeproj" \
 app="$derived_data/Build/Products/Release-iphoneos/AssistenzarztLernen.app"
 plist="$app/Info.plist"
 test -f "$app/Content/curriculum.json"
-test -f "$app/Content/lessons/cbc-basic.json"
+test -f "$app/Content/cases.json"
+test -f "$app/Content/reference.json"
+test -f "$app/Content/lessons/ecg-basics.json"
 test "$(/usr/libexec/PlistBuddy -c 'Print :MinimumOSVersion' "$plist")" = "16.0"
 xcrun lipo "$app/AssistenzarztLernen" -verify_arch arm64
 

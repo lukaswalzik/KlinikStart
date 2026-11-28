@@ -1,0 +1,206 @@
+{
+  "id": "diabetes-endocrine",
+  "title": "Diabetes-Notfälle & Schilddrüse",
+  "category": "Innere",
+  "minutes": 14,
+  "clinicalHook": "Ein 24-jähriger Patient mit Typ-1-Diabetes kommt mit Übelkeit, Bauchschmerzen und tiefer, schneller Atmung (Kussmaul-Atmung) in die ZNA. Der Schnelltest zeigt BZ „HI“ (> 500 mg/dl), die BGA einen pH von 7,14 und Kalium von 3,4 mmol/l.",
+  "objective": "Hypoglykämie, diabetische Ketoazidose (DKA) und hyperosmolares Syndrom (HHS) mit exakter Flüssigkeits-, Kalium- und Insulin-Steuerung behandeln sowie die thyreotoxische Krise sicher erkennen und notfallmäßig blockieren.",
+  "keyTakeaways": [
+    "Hypoglykämie (< 70 mg/dl bzw. schwer mit Bewusstseinsstörung): Bei erhaltenem Schlucken 20 g schnelle Kohlenhydrate, bei Bewusstseinsstörung sofort Glukose 20 % 40–80 ml (oder G40 % 20–40 ml verdünnt) i.v. – BZ nach 15 min kontrollieren.",
+    "Diabetische Ketoazidose (DKA): Reihenfolge der Therapie ist VOLUMEN zuerst, dann KALIUM prüfen/ausgleichen, erst danach INSULIN-Perfusor (0,1 IE/kg/h; bei K⁺ < 3,3 mmol/l Insulin verzögern!).",
+    "Euglykämische DKA unter SGLT2-Hemmern: Normaler/leicht erhöhter BZ schließt eine Ketoazidose NICHT aus – immer BGA + Ketone messen!",
+    "Thyreotoxische Krise: Nicht auf Laborbestätigung warten – klinische Verdachtsdiagnose sofort mit Thiamazol i.v., Betablocker (Propranolol), Hydrocortison und Kühlung behandeln."
+  ],
+  "redFlags": [
+    "Insulinstart bei DKA trotz Serum-Kalium < 3,3 mmol/l: Insulin treibt Kalium in die Zellen → akute tödliche Hypokaliämie/Kammerflimmern! Erst Kalium substituieren.",
+    "Subkutanes Insulin-Basisschema bei DKA oder HHS: Unzuverlässige Resorption bei Zentralisation – akute Entgleisungen brauchen einen i.v.-Insulin-Perfusor auf IMC/ICU!",
+    "Thyreotoxische Krise (Fieber > 39 °C, Tachyarrhythmie > 140/min, Agitation/Delir, Diarrhö): Letalität 10–30 % – sofort IMC/ICU und niemals Jod-Kontrastmittel ohne Blockade!"
+  ],
+  "sections": [
+    {
+      "title": "Hypoglykämie: Sofort handeln & Ursache klären",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Akuttherapie nach Bewusstseinslage",
+          "items": [
+            "Wach & schluckfähig (BZ < 70 mg/dl): 20 g schnelle Glukose (z. B. 200 ml Fruchtsaft oder 4 Täfelchen Traubenzucker), BZ-Kontrolle nach 15 min, anschließend langsame Kohlenhydrate (Brot/Joghurt).",
+            "Bewusstseinsgetrübt / nicht schluckfähig: Sofort 8–16 g Glukose i.v. (= 40–80 ml G20 % oder 20–40 ml G40 % über sicheren venösen Zugang langsam i.v., Nekrosegefahr bei Paravasat!).",
+            "Kein i.v.-Zugang möglich: Glukagon 1 mg i.m./s.c. oder 3 mg nasal (wirkt bei Alkoholismus/Leberzirrhose mangels Glykogenspeichern oft unzureichend!).",
+            "Wichtiger Merksatz bei Sulfonylharnstoffen (z. B. Glimepirid, Glibenclamid) oder langwirksamem Insulin: Stationäre Überwachung ≥ 24 h mit G5%/G10%-Dauerinfusion wegen protrahierter Rezidiv-Hypoglykämien!"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Diabetische Ketoazidose (DKA) & HHS",
+      "blocks": [
+        {
+          "type": "lab",
+          "title": "Typisches DKA-Aufnahmelabor (High-Anion-Gap-Azidose)",
+          "caption": "Merke: Trotz oft initial normalem oder leicht erhöhtem Kalium besteht ein massives Gesamtkörper-Kaliumdefizit! Hier ist K⁺ sogar schon erniedrigt → erst K⁺ substituieren, dann Insulin starten!",
+          "labItems": [
+            {
+              "name": "pH (venös)",
+              "value": "7,14",
+              "unit": "",
+              "reference": "7,35–7,45",
+              "status": "criticalLow"
+            },
+            {
+              "name": "HCO₃⁻",
+              "value": "9,5",
+              "unit": "mmol/l",
+              "reference": "22–26",
+              "status": "criticalLow"
+            },
+            {
+              "name": "Glukose",
+              "value": "540",
+              "unit": "mg/dl",
+              "reference": "70–100",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Kalium",
+              "value": "3,2",
+              "unit": "mmol/l",
+              "reference": "3,5–5,0",
+              "status": "low"
+            },
+            {
+              "name": "Beta-Hydroxybutyrat",
+              "value": "6,4",
+              "unit": "mmol/l",
+              "reference": "< 0,6",
+              "status": "criticalHigh"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "DKA-Therapieprotokoll (DDG-Leitlinie, IMC/ICU)",
+          "columns": ["Säule", "Konkrete Anordnung", "Ziel / Sicherheitsgrenze"],
+          "rows": [
+            ["1. Volumen (sofort)", "1000 ml balancierte VEL (oder NaCl 0,9 %) in der 1. Stunde, dann 250–500 ml/h nach Volumenstatus", "Gesamtdefizit oft 4–6 l (bei HHS 8–10 l); Herzinsuffizienz beachten"],
+            ["2. Kalium (vor/mit Insulin)", "K⁺ < 3,3: Insulin pausieren, 20–40 mmol KCl/h! K⁺ 3,3–5,2: 20–30 mmol KCl pro Liter Infusion. K⁺ > 5,2: kein K⁺, stündlich prüfen", "Ziel-Kalium 4,0–5,0 mmol/l"],
+            ["3. Insulin i.v.", "Normalinsulin-Perfusor 0,05–0,1 IE/kg/h (kein Bolus nötig bei DKA!)", "BZ-Abfall max. 50–75 mg/dl pro Stunde (Hirnödem-Schutz!)"],
+            ["4. Glukose-Zugabe", "Sobald BZ < 250 mg/dl: G5% oder G10% parallel infundieren und Insulin weiterlaufen lassen!", "Insulin erst beenden, wenn Azidose & Ketone behoben (pH > 7,3, HCO₃⁻ > 18) – 1–2 h überlappend s.c.-Basalinsulin geben!"]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Stationäres Insulin-Schema: Basal-Bolus statt reinem „Korrektur-Schema“",
+          "content": "Ein isoliertes „Sliding Scale“-Korrekturschema (nur spritzen, wenn BZ schon > 200 mg/dl ist) jagt dem Blutzucker hinterher und verursacht gefährliche Schwankungen. Im Krankenhaus gilt bei insulinpflichtigen Patienten: Basalinsulin (z. B. Glargin) weiterführen (bei Nüchternheit um 20 % reduzieren) plus kurzwirksames Insulin zu den Mahlzeiten/Korrektur. Ziel-BZ stationär: 140–180 mg/dl."
+        }
+      ]
+    },
+    {
+      "title": "Schilddrüsen-Notfälle: Thyreotoxische Krise & Myxödemkoma",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Thyreotoxische Krise erkennen (Burch-Wartofsky-Kriterien)",
+          "content": "Auslöser sind oft Jodexposition (CT-Kontrastmittel, Amiodaron!), Infekte, OP oder abgesetzte Thyreostatika bei bekannter Hyperthyreose. Leitsymptome: hohes Fieber, ausgeprägte Tachykardie/Tachy-VHF, Agitation/Delir bis Koma, Erbrechen/Diarrhö, Herzinsuffizienz."
+        },
+        {
+          "type": "bullets",
+          "title": "Soforttherapie der thyreotoxischen Krise (IMC/ICU)",
+          "items": [
+            "Thyreostase (Syntheseblock): Thiamazol 40 mg i.v. alle 6–8 h (initial bis 120–160 mg/d).",
+            "Sympathikolyse + T4→T3-Konversionshemmung: Propranolol 40–80 mg alle 4–6 h p.o./Sonde (oder Esmolol-Perfusor i.v. bei schwerer Tachyarrhythmie).",
+            "Glukokortikoid (Konversionshemmung + Nebennieren-Schutz): Hydrocortison 100 mg i.v. alle 8 h.",
+            "Supportiv: Volumen, physikalische Kühlung + Paracetamol (KEIN ASS – verdrängt T4 aus Eiweißbindung!), ggf. Natriumperchlorat bei Jodinduktion; Ultima Ratio: Plasmapherese / Notfall-Thyreoidektomie."
+          ]
+        },
+        {
+          "type": "practice",
+          "title": "Kurzcheck Myxödemkoma (schwerste Hypothyreose)",
+          "content": "Hypothermie, Bradykardie, Hypoventilation (Hyperkapnie!), Hyponatriämie und Somnolenz bei altem Patienten im Winter? TSH + fT4 abnehmen und schon bei dringendem Verdacht ZUERST Hydrocortison 100 mg i.v. (Ausschluss sekundärer Nebenniereninsuffizienz!) und dann Levothyroxin 200–400 µg langsam i.v. geben."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "diabetes-endocrine-q1",
+      "prompt": "Bei einem 28-jährigen Patienten mit Typ-1-Diabetes zeigt das Aufnahmelabor eine schwere DKA (pH 7,12, BZ 490 mg/dl, Ketone 5,8 mmol/l, Serum-Kalium 3,1 mmol/l). Was ordnest du ZUERST an?",
+      "options": [
+        "Sofort 20 IE Normalinsulin im Bolus i.v. spritzen",
+        "Vollelektrolytlösung + Kaliumsubstitution (20–40 mmol KCl/h) beginnen und Insulin-Perfusor erst starten, wenn Kalium ≥ 3,3–3,5 mmol/l erreicht",
+        "Natriumbikarbonat 200 ml i.v. als alleinige Erstmaßnahme",
+        "Subkutanes Basalinsulin 30 IE spritzen und BZ in 4 Stunden messen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bei Kalium < 3,3 mmol/l ist der sofortige Insulinstart kontraindiziert, da der intrazelluläre Kaliumshift eine tödliche Hypokaliämie auslöst. Zuerst Volumen und Kalium zuführen, dann den Insulin-Perfusor (ohne Bolus, 0,05–0,1 IE/kg/h) starten."
+    },
+    {
+      "id": "diabetes-endocrine-q2",
+      "prompt": "Ein 62-jähriger Patient mit Typ-2-Diabetes (Medikation: Metformin + Empagliflozin) wird nach einer Bauch-OP übel und tachypnoeisch. BZ ist 175 mg/dl, die BGA zeigt pH 7,21, HCO₃⁻ 12 mmol/l, Laktat 1,5 mmol/l. Woran musst du sofort denken?",
+      "options": [
+        "Eine DKA ist wegen des BZ < 250 mg/dl sicher ausgeschlossen",
+        "Euglykämische diabetische Ketoazidose unter SGLT2-Hemmer – sofort Ketone bestimmen und DKA-Therapie einleiten",
+        "Reine Laktatazidose durch Metformin",
+        "Hypoglykämischer Schock"
+      ],
+      "correctIndex": 1,
+      "explanation": "SGLT2-Hemmer können perioperativ, bei Infekten oder Nahrungskarenz eine euglykämische Ketoazidose mit BZ < 200 mg/dl auslösen. Das normale Laktat schließt eine Laktatazidose als Hauptursache aus – sofort Ketone bestimmen und SGLT2-Hemmer pausieren!"
+    },
+    {
+      "id": "diabetes-endocrine-q3",
+      "prompt": "Welches Medikament ist bei einer thyreotoxischen Krise zur Fiebersenkung KONTRAINDIZIERT?",
+      "options": [
+        "Paracetamol 1 g i.v.",
+        "Acetylsalicylsäure (ASS)",
+        "Physikalische Kühlung mit Wadenwickeln",
+        "Hydrocortison 100 mg i.v."
+      ],
+      "correctIndex": 1,
+      "explanation": "Salicylate (ASS) verdrängen Schilddrüsenhormone (T4/T3) aus ihrer Plasmaproteinbindung und erhöhen so das freie, biologisch aktive Hormon – sie verschlimmern eine thyreotoxische Krise!"
+    }
+  ],
+  "cards": [
+    {
+      "id": "diabetes-endocrine-c1",
+      "front": "Akuttherapie einer schweren Hypoglykämie bei bewusstlosem Patienten mit i.v.-Zugang?",
+      "back": "40–80 ml Glukose 20 % (oder 20–40 ml G40 % langsam über sicheren Zugang) i.v., BZ-Kontrolle nach 15 min, anschließend langsame Kohlenhydrate bzw. G5%/G10%-Infusion.",
+      "tag": "Diabetes"
+    },
+    {
+      "id": "diabetes-endocrine-c2",
+      "front": "Ab welchem Serum-Kalium darf bei DKA der Insulin-Perfusor NICHT sofort gestartet werden?",
+      "back": "Bei K⁺ < 3,3 mmol/l! Zuerst Volumen + Kalium (20–40 mmol/h) substituieren, erst ab K⁺ ≥ 3,3–3,5 mmol/l Insulin starten.",
+      "tag": "DKA"
+    },
+    {
+      "id": "diabetes-endocrine-c3",
+      "front": "Warum wird bei DKA ab einem BZ < 250 mg/dl Glukose (G5%/G10%) parallel infundiert?",
+      "back": "Weil der Insulin-Perfusor weiterlaufen muss, bis die Ketoazidose (pH > 7,3, HCO₃⁻ > 18, Ketone negativ) behoben ist – Glukose verhindert dabei eine Hypoglykämie.",
+      "tag": "DKA"
+    },
+    {
+      "id": "diabetes-endocrine-c4",
+      "front": "Was ist eine euglykämische Ketoazidose und welches Medikament löst sie klassisch aus?",
+      "back": "Metabolische Azidose mit hoher Anionenlücke und positiven Ketonen trotz BZ < 250 mg/dl; klassischer Auslöser sind SGLT2-Hemmer (Empa-/Dapagliflozin) bei OP, Infekt oder Fasten.",
+      "tag": "DKA"
+    },
+    {
+      "id": "diabetes-endocrine-c5",
+      "front": "Nenne die 3 medikamentösen Hauptsäulen der thyreotoxischen Krise.",
+      "back": "1. Thiamazol 40 mg i.v. alle 6–8 h (Syntheseblock), 2. Propranolol/Betablocker (Sympathikolyse + T4→T3-Hemmung), 3. Hydrocortison 100 mg i.v. alle 8 h (T4→T3-Hemmung). KEIN ASS!",
+      "tag": "Schilddrüse"
+    },
+    {
+      "id": "diabetes-endocrine-c6",
+      "front": "Welches Medikament gibst du beim Myxödemkoma zwingend VOR oder MIT Levothyroxin i.v.?",
+      "back": "Hydrocortison 100 mg i.v. – eine begleitende Nebennierenrindeninsuffizienz könnte sonst durch den plötzlich steigenden Kortisolbedarf eine Addison-Krise auslösen.",
+      "tag": "Schilddrüse"
+    },
+    {
+      "id": "diabetes-endocrine-c7",
+      "front": "Welcher Blutzucker-Zielbereich gilt für die meisten stationären Patienten auf Normalstation?",
+      "back": "140–180 mg/dl (vermeidet sowohl gefährliche Hypoglykämien als auch ausgeprägte Hyperglykämien/Infektionsrisiken).",
+      "tag": "Diabetes"
+    }
+  ]
+}

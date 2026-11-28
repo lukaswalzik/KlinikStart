@@ -1,0 +1,284 @@
+{
+  "id": "obgyn-emergencies",
+  "title": "Gynäkologie & Geburtshilfe im Dienst",
+  "category": "Spezial",
+  "minutes": 12,
+  "clinicalHook": "Eine 31-jährige Schwangere in der 34. SSW kommt nachts wegen rechtsseitiger Oberbauchschmerzen, Übelkeit und Kopfschmerzen in die ZNA. Der Blutdruck beträgt 168/104 mmHg.",
+  "objective": "Lebensbedrohliche gynäkologisch-geburtshilfliche Notfälle (Extrauteringravidität, Präeklampsie/HELLP/Eklampsie, postpartale Blutung) sicher erkennen, erstversorgen und sichere Medikamente in der Schwangerschaft auswählen.",
+  "keyTakeaways": [
+    "Jeder rechtsseitige Oberbauchschmerz in der 2. Schwangerschaftshälfte (>20. SSW) ist ein HELLP-Syndrom bis zum Beweis des Gegenteils (Kapselspannung der Leber!) – auch bei nur mäßig erhöhtem oder normalem Blutdruck!",
+    "Eklampsie (Krampfanfall in der Schwangerschaft/im Wochenbett): Mittel der ERSTEN Wahl ist Magnesiumsulfat i.v. (4–6 g Bolus über 15–20 min, dann 1–2 g/h) – NICHT primär ein normales Antikonvulsivum!",
+    "Bei jeder Frau im gebärfähigen Alter mit Unterbauchschmerz, vaginaler Blutung oder Synkope: sofort β-HCG + Sono (freie Flüssigkeit im Douglas?) zum Ausschluss einer rupturierten Extrauteringravidität (EUG)!",
+    "Medikamente in der Schwangerschaft niemals aus dem Bauch heraus verordnen – immer gezielt auf embryotox.de prüfen (z. B. NSAR im 3. Trimenon streng kontraindiziert!)."
+  ],
+  "redFlags": [
+    "Schwangere >20. SSW mit RR ≥160/110 mmHg, Kopfschmerz, Sehstörungen (Augenflimmern), Hyperreflexie oder Oberbauchschmerz → schwere Präeklampsie / drohende Eklampsie / HELLP (sofort Gynäkologie + Kreißsaal!).",
+    "Frau im gebärfähigen Alter mit positivem β-HCG, einseitigem Unterbauchschmerz, Schulterschmerz (Phrenikusreizung!) oder Schockzeichen → rupturierte Extrauteringravidität → sofort OP-Bereitschaft!",
+    "Starke vaginale Blutung nach der Geburt (>500 ml vaginal / >1.000 ml Sectio) → postpartale Hämorrhagie (4 T: Tonus, Trauma, Tissue, Thrombin) → sofort Uterusmassage, Oxytocin, Tranexamsäure 1 g i.v., Volumen/Kreuzblut."
+  ],
+  "sections": [
+    {
+      "title": "Extrauteringravidität (EUG) & Ovarialtorsion",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Die klassische Dienstfalle in der ZNA",
+          "content": "Eine rupturierte Extrauteringravidität (meist Tubargravidität) kann innerhalb von Minuten zu massivem intraabdominellem Blutverlust führen – auch wenn die Patientin sagt, sie verhüte oder habe 'nur eine verspätete Periode' gehabt. Typisch sind einseitige Unterbauchschmerzen, Schmierblutung, ggf. Synkope und ausstrahlender Schulterschmerz durch Blut unter dem Zwerchfell."
+        },
+        {
+          "type": "bullets",
+          "title": "Erstmanagement bei V. a. EUG oder akuten gynäkologischen Unterbauchschmerz",
+          "items": [
+            "Sofort β-HCG (Urin-Schnelltest + quantitatives Serum-β-HCG), Vitalwerte, 2 großlumige i.v.-Zugänge, Blutbild, Gerinnung, Blutgruppe & Rhesusfaktor (Anti-D-Prophylaxe bei Rhesus-negativen Frauen nicht vergessen!).",
+            "Fast-Track-Abdomensono in der ZNA: Freie Flüssigkeit im Morison-Pouch oder Douglas-Raum bei positivem β-HCG + instabilen Vitalwerten = sofortige Notfall-Laparoskopie/Laparotomie!",
+            "Ist die Patientin stabil: zeitnahe gynäkologische Transvaginalsonografie (intrauterine Fruchthöhle ab β-HCG ~1.500–2.000 IU/L sichtbar).",
+            "Bei negativem β-HCG und schlagartigem heftigstem einseitigem Unterbauchschmerz mit Übelkeit: an Ovarialtorsion denken (zeitkritische gynäkologische Notfall-Laparoskopie zur Organerhaltung!)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Präeklampsie, HELLP-Syndrom & Eklampsie",
+      "blocks": [
+        {
+          "type": "lab",
+          "title": "Typisches Notfall-Labor beim HELLP-Syndrom (34. SSW, Oberbauchschmerz)",
+          "caption": "HELLP = Hemolysis (LDH↑, Haptoglobin↓, Bilirubin↑, Fragmentozyten), Elevated Liver enzymes (GOT/GPT↑), Low Platelets (Thrombozyten <100/nL).",
+          "labItems": [
+            {
+              "name": "Thrombozyten",
+              "value": "58",
+              "unit": "/nL",
+              "reference": "150–400",
+              "status": "criticalLow"
+            },
+            {
+              "name": "GOT (AST)",
+              "value": "312",
+              "unit": "U/L",
+              "reference": "< 35",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "GPT (ALT)",
+              "value": "264",
+              "unit": "U/L",
+              "reference": "< 35",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "LDH",
+              "value": "890",
+              "unit": "U/L",
+              "reference": "< 250",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Haptoglobin",
+              "value": "< 0,1",
+              "unit": "g/L",
+              "reference": "0,3–2,0",
+              "status": "criticalLow"
+            },
+            {
+              "name": "Hämoglobin (Hb)",
+              "value": "9,6",
+              "unit": "g/dL",
+              "reference": "11,0–15,0",
+              "status": "low"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Akuttherapie bei hypertensiven Schwangerschaftserkrankungen (DGGG-Leitlinie)",
+          "columns": [
+            "Therapieziel",
+            "Medikament der Wahl",
+            "Konkrete Dosierung & Überwachung"
+          ],
+          "rows": [
+            [
+              "Blutdrucksenkung akut (ab RR ≥160/110 mmHg)",
+              "Urapidil i.v. ODER Nifedipin p.o. (unretardiert/kurzwirksam) ODER Dihydralazin",
+              "Ziel-RR ca. 140–150 / 90–100 mmHg (NICHT zu steil senken → Plazentaminderperfusion!). Dauertherapie: Alpha-Methyldopa oder Metoprolol."
+            ],
+            [
+              "Krampfprophylaxe (schwere Präeklampsie/HELLP) & Eklampsie-Therapie",
+              "Magnesiumsulfat i.v.",
+              "Bolus 4–6 g i.v. über 15–20 min, danach Erhaltung 1–2 g/h Perfusor (bis mind. 24–48 h postpartal). Überwachen: Patellarsehnenreflex, Atemfrequenz (>12/min), Diurese (>30 ml/h)! Antidot: Kalziumglukonat 10 % 10 ml i.v."
+            ],
+            [
+              "Kausale Therapie",
+              "Entbindung (nach Stabilisierung der Mutter!)",
+              "Erst Mutter stabilisieren (RR + Magnesium + Gerinnung), dann geburtshilfliche Entbindung (oft Sectio bei HELLP/Eklampsie)."
+            ]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Lagerung der Schwangeren ab dem 2. Trimenon",
+          "content": "Schwangere ab ca. der 20. SSW immer in Linksseitenlage (ca. 15–30° gekippt) lagern! In Rückenlage drückt der schwere Uterus die V. cava inferior ab (Vena-cava-Kompressionssyndrom) → akuter Blutdruckabfall und fetale Minderperfusion."
+        }
+      ]
+    },
+    {
+      "title": "Medikamente in der Schwangerschaft – sicher im Dienst verordnen",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Schnellübersicht häufiger Klinikmedikamente in der Schwangerschaft (immer embryotox.de gegenchecken!)",
+          "columns": [
+            "Indikation",
+            "Mittel der Wahl (sicher)",
+            "Vermeiden / Kontraindiziert"
+          ],
+          "rows": [
+            [
+              "Schmerz / Fieber",
+              "Paracetamol (alle Trimenons; so kurz/niedrig wie nötig); Ibuprofen nur 1.–2. Trimenon (bis 28. SSW)",
+              "NSAR/Ibuprofen/Diclofenac ab 28. SSW (vorzeitiger Verschluss des Ductus arteriosus Botalli + Oligohydramnion!), Metamizol"
+            ],
+            [
+              "Antibiose",
+              "Penicilline (Amoxicillin, Ampicillin), Cephalosporine (Cefuroxim, Ceftriaxon), Fosfomycin (HWI)",
+              "Tetrazykline/Doxycyclin (ab 16. SSW), Fluorchinolone (Ciprofloxacin), Cotrimoxazol (1. Trimenon/Termin)"
+            ],
+            [
+              "Antihypertensiva",
+              "Alpha-Methyldopa, Metoprolol, Nifedipin, Urapidil (akut)",
+              "ACE-Hemmer, Sartane (AT1-Blocker), Aliskiren – streng kontraindiziert (Fetotoxizität/Nierenfehlbildung)!"
+            ],
+            [
+              "Antikoagulation",
+              "Niedermolekulares Heparin (NMH, nicht plazentagängig)",
+              "Marcumar (Teratogenität/Blutung), DOAK (unzureichende Daten/plazentagängig)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Praxis: Erstmaßnahmen bei der eklamptischen Patientin in der ZNA",
+      "blocks": [
+        {
+          "type": "practice",
+          "title": "Ruhe bewahren im interdisziplinären Notfall",
+          "content": "Wenn eine Schwangere >20. SSW oder eine junge Wöchnerin krampft: 1) Sofort Gynäkologie + Anästhesie/Pädiatrie alarmieren. 2) Linksseitenlage, O₂ über Maske, Verletzungsschutz, 2 Zugänge, BZ prüfen. 3) Magnesiumsulfat 4–6 g i.v. über 15–20 min starten (dann 1–2 g/h). 4) RR >160/110 mmHg vorsichtig senken (Urapidil). 5) HELLP-Labor abnehmen (BB, GOT/GPT, LDH, Haptoglobin, Gerinnung, Kreatinin, Urin-Eiweiß). Erst stabilisieren, dann Kreißsaal/OP!"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "obgyn-emergencies-q1",
+      "prompt": "Eine 32-jährige Frau in der 35. SSW stellt sich wegen rechtsseitiger Oberbauchschmerzen und Kopfschmerzen vor. RR 166/102 mmHg. Du erhältst das untenstehende Labor. Welche Diagnose liegt vor und was ist sofort einzuleiten?",
+      "labItems": [
+        {
+          "name": "Thrombozyten",
+          "value": "64",
+          "unit": "/nL",
+          "reference": "150–400",
+          "status": "criticalLow"
+        },
+        {
+          "name": "GOT (AST)",
+          "value": "295",
+          "unit": "U/L",
+          "reference": "< 35",
+          "status": "criticalHigh"
+        },
+        {
+          "name": "LDH",
+          "value": "810",
+          "unit": "U/L",
+          "reference": "< 250",
+          "status": "criticalHigh"
+        },
+        {
+          "name": "Haptoglobin",
+          "value": "< 0,1",
+          "unit": "g/L",
+          "reference": "0,3–2,0",
+          "status": "criticalLow"
+        }
+      ],
+      "options": [
+        "HELLP-Syndrom → sofortige gynäkologische/geburtshilfliche Übernahme (Kreißsaal), Magnesiumsulfat i.v., vorsichtige RR-Senkung (Urapidil) und Entbindungsplanung",
+        "Harmlose Schwangerschaftsgastritis → Pantoprazol p.o. und Entlassung nach Hause",
+        "Unkomplizierte Gallenkolik → Ibuprofen 600 mg p.o. und Wiedervorstellung bei Beschwerden",
+        "Sofortige Gabe von Ramipril 10 mg p.o. zur Blutdrucksenkung"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hämolyse (LDH↑, Haptoglobin↓), Transaminasenanstieg und Thrombozytopenie (<100/nL) bei rechtsseitigem Oberbauchschmerz in der 35. SSW sichern das HELLP-Syndrom. Sofortige Stabilisierung (Magnesiumsulfat, Urapidil) und geburtshilfliche Übernahme zur zeitnahen Entbindung sind lebensrettend. ACE-Hemmer und NSAR im 3. Trimenon sind streng kontraindiziert."
+    },
+    {
+      "id": "obgyn-emergencies-q2",
+      "prompt": "Eine 29-jährige Schwangere (33. SSW, bekannte Präeklampsie) erleidet in der Notaufnahme plötzlich einen generalisierten tonisch-klonischen Krampfanfall (Eklampsie). Welches Medikament ist Mittel der ERSTEN Wahl zur Durchbrechung und Rezidivprophylaxe?",
+      "options": [
+        "Magnesiumsulfat i.v. (4–6 g Bolus über 15–20 min, dann 1–2 g/h Perfusor)",
+        "Valproat 40 mg/kg i.v.",
+        "Phenytoin i.v. als Monotherapie",
+        "Ibuprofen 800 mg i.v."
+      ],
+      "correctIndex": 0,
+      "explanation": "Bei der Eklampsie ist Magnesiumsulfat i.v. nach nationalen und internationalen Leitlinien eindeutig Mittel der ersten Wahl (überlegen gegenüber Benzodiazepinen/Phenytoin zur Rezidivprophylaxe). Unter Magnesium-Therapie stets Atemfrequenz, Patellarsehnenreflex und Diurese überwachen (Antidot: Kalziumglukonat)."
+    },
+    {
+      "id": "obgyn-emergencies-q3",
+      "prompt": "Eine Schwangere in der 32. SSW stellt sich nachts mit starken Rückenschmerzen vor. Welches Schmerzmittel ist in der 32. SSW streng zu VERMEIDEN?",
+      "options": [
+        "Ibuprofen / Diclofenac (NSAR – Risiko des vorzeitigen Verschlusses des Ductus arteriosus Botalli und Oligohydramnion)",
+        "Paracetamol in üblicher Dosierung über 1–2 Tage",
+        "Lokale Wärmeanwendung und physikalische Entlastung",
+        "Physiotherapeutische Lagerung in Linksseitenlage"
+      ],
+      "correctIndex": 0,
+      "explanation": "NSAR (Ibuprofen, Diclofenac, Naproxen) sind ab der 28. SSW (3. Trimenon) streng kontraindiziert, da sie den fetalen Ductus arteriosus Botalli vorzeitig verschließen und die fetale Nierenfunktion (Oligohydramnion) schädigen können."
+    }
+  ],
+  "cards": [
+    {
+      "id": "obgyn-emergencies-c1",
+      "front": "Wofür steht das Akronym HELLP-Syndrom?",
+      "back": "H – Hemolysis (LDH↑, Haptoglobin↓, Fragmentozyten)\nEL – Elevated Liver enzymes (GOT/GPT↑, rechtsseitiger Oberbauchschmerz!)\nLP – Low Platelets (Thrombozyten <100/nL)",
+      "tag": "Geburtshilfe"
+    },
+    {
+      "id": "obgyn-emergencies-c2",
+      "front": "Wie dosierst du Magnesiumsulfat bei Eklampsie / schwerer Präeklampsie und was ist das Antidot bei Überdosierung?",
+      "back": "Bolus: 4–6 g Magnesiumsulfat i.v. über 15–20 min, dann 1–2 g/h Perfusor.\nMonitoring: Patellarsehnenreflex, Atemfrequenz (>12/min), Urinausscheidung.\nAntidot: Kalziumglukonat 10 % (10 ml langsam i.v.).",
+      "tag": "Eklampsie"
+    },
+    {
+      "id": "obgyn-emergencies-c3",
+      "front": "Welche Antihypertensiva sind in der Schwangerschaft sicher – und welche streng kontraindiziert?",
+      "back": "Sicher: Alpha-Methyldopa, Metoprolol, Nifedipin, akut Urapidil i.v.\nStreng kontraindiziert: ACE-Hemmer und Sartane (AT1-Blocker) wegen schwerer Fetotoxizität!",
+      "tag": "Schwangerschaft Pharma"
+    },
+    {
+      "id": "obgyn-emergencies-c4",
+      "front": "Warum dürfen NSAR (z. B. Ibuprofen, Diclofenac) ab der 28. SSW nicht mehr gegeben werden?",
+      "back": "Gefahr des vorzeitigen Verschlusses des fetalen Ductus arteriosus Botalli (pulmonale Hypertonie) sowie fetale Nierenfunktionsstörung mit Oligohydramnion.",
+      "tag": "Schwangerschaft Pharma"
+    },
+    {
+      "id": "obgyn-emergencies-c5",
+      "front": "Welche Symptome sprechen für eine rupturierte Extrauteringravidität (EUG)?",
+      "back": "Frau im gebärfähigen Alter mit positivem β-HCG + akuten einseitigen Unterbauchschmerzen, ggf. Schmierblutung, Schulterschmerz (Phrenikusreizung durch Hämoperitoneum), Tachykardie/Synkope und freier Flüssigkeit im Sono.",
+      "tag": "Gynäkologie"
+    },
+    {
+      "id": "obgyn-emergencies-c6",
+      "front": "Warum werden Schwangere ab dem 2. Trimenon in Linksseitenlage gelagert?",
+      "back": "Zur Vermeidung des Vena-cava-Kompressionssyndroms: In Rückenlage drückt der Uterus die V. cava inferior ab → venöser Rückstrom↓ → mütterliche Hypotonie und fetale Minderperfusion.",
+      "tag": "Geburtshilfe"
+    },
+    {
+      "id": "obgyn-emergencies-c7",
+      "front": "Was bedeuten die '4 T' als Ursachen einer postpartalen Blutung (PPH)?",
+      "back": "Tonus (Uterusatonie – häufigste Ursache!), Trauma (Geburtsverletzung/Ruptur), Tissue (Plazentarest), Thrombin (Gerinnungsstörung).",
+      "tag": "Geburtshilfe"
+    }
+  ]
+}

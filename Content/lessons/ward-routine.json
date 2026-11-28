@@ -1,0 +1,222 @@
+{
+  "id": "ward-routine",
+  "title": "Stationsalltag, Visite & Entlassmanagement",
+  "category": "Klinikalltag",
+  "minutes": 10,
+  "clinicalHook": "Dein erster Montagmorgen auf Station: 16 Patienten, um 08:00 Uhr startet die Visite, zwei Entlassungen sind für 11:00 Uhr geplant, ein Labor ruft mit Kalium 6,1 mmol/L an und der Oberarzt fragt nach dem aktuellen Stand von Zimmer 12.",
+  "objective": "Den Stationsalltag mit klarer Morgenstruktur, sicherer Kurvenvisite, präzisen Konsilanforderungen, rechtzeitigen Entlassbriefen und strukturierter Dienstübergabe stressfrei und sicher organisieren.",
+  "keyTakeaways": [
+    "Die goldene Morgenregel: Vor der Visite in 15–20 Minuten alle Patienten kurz 'vorchecken' (Nachtbericht, neue Laborwerte/Mikrobiologie, Vitalkurve, auffällige Befunde) – wer vorbereitet in die Visite geht, spart nachmittags 2 Stunden!",
+    "Auf jeder Kurvenvisite die 'FAST-HUG'-Station-Routine prüfen: Vitalwerte/Bilanz, Antikoagulation/Thromboseprophylaxe, Antibiotika-Tag (Deeskalation/Stopp?), Zugänge (pVK/DK noch nötig?), Schmerz/Stuhlgang und Entlassperspektive.",
+    "Entlassmanagement beginnt am Aufnahmetag (nicht erst um 10:30 Uhr am Entlasstag!): Sozialdienst/Reha früh einschalten, vorläufigen Arztbrief am Vortag vorbereiten und Medikationsplan vollständig abgleichen.",
+    "Ein gutes Konsil enthält genau eine klare klinische Fragestellung + relevante Vorbefunde – nie einfach 'bitte um Mitbeurteilung'."
+  ],
+  "redFlags": [
+    "Vergessene, noch ausstehende Befunde nach Entlassung (Histologie, Blutkulturen, CT-Endbefund) → immer ein klares Nachverfolgungs-System führen und offene Befunde im Arztbrief transparent benennen!",
+    "Unkritisch weiterlaufende Hochrisikomedikamente (therapeutische Antikoagulation + Sturz/OP, Doppelverordnung, Antibiose an Tag 14 ohne Indikation, vergessene Dauerkatheter) → täglicher 20-Sekunden-Kurvencheck verhindert schwere Zwischenfälle!",
+    "Unvollständige Übergabe vor dem Nachtdienst/Wochenende ('alle stabil') → Patienten mit drohender Verschlechterung ('Watchlist') und ausstehende wichtige Labore/Konsile immer schriftlich mit konkretem 'Wenn–Dann'-Plan übergeben."
+  ],
+  "sections": [
+    {
+      "title": "Tagesstruktur & die sichere Kurvenvisite",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Bewährter Tagesrhythmus auf einer Normalstation",
+          "columns": [
+            "Zeitfenster",
+            "Kernaufgaben",
+            "Effizienz-Tipp"
+          ],
+          "rows": [
+            [
+              "07:30–08:15\nPre-Rounding",
+              "Übergabe vom Nachtdienst, neue Laborwerte/Mibi/Radiologie sichten, kritische Patienten zuerst kurz sehen",
+              "Schreib dir pro Zimmer eine kurze Checkbox-Liste (z. B. ▢ Sono, ▢ Brief, ▢ K+ kontrollieren)."
+            ],
+            [
+              "08:15–10:00\nVisite",
+              "Strukturierte Zimmer- & Kurvenvisite mit Pflege, Entscheidungen direkt mit Anordnung umsetzen",
+              "Anordnungen möglichst SOFORT während oder direkt nach jedem Zimmer digital eintragen – nichts im Kopf parken!"
+            ],
+            [
+              "10:00–12:30\nAktion & Entlassungen",
+              "Dringende Untersuchungen/Konsile anmelden, Blutentnahmen/Aufklärungen, Entlassungen & Briefe fertigstellen",
+              "Aufklärungen für Untersuchungen am Folgetag (Endoskopie, Herzkatheter, OP) immer mind. 24 h vorher erledigen!"
+            ],
+            [
+              "13:30–16:00\nBefunde & Vorbereitung",
+              "Tagesbefunde/Röntgen/Mibi prüfen, Angehörigengespräche, Briefe für morgen vorschreiben, Dienstübergabe vorbereiten",
+              "15 Minuten vor Feierabend: Alle neuen Laborwerte nochmal gegenchecken (Kalium, Hb, INR, Troponin, positive Blutkulturen!)."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Die 6-Punkte-Kurvenvisite (dauert 30 Sekunden pro Patient, rettet Leben)",
+          "items": [
+            "1. Trends & Vitalwerte: Fieber, HF, RR, SpO₂, Gewicht/Bilanz, Stuhlgang (>3 Tage kein Stuhl → Laxans!).",
+            "2. Labor & Mibi: Kreatinin/eGFR (Dosisanpassung!), Elektrolyte (K⁺/Na⁺), Hb, CRP/PCT-Trend, Antibiogramme.",
+            "3. Fremdmaterial-Check: Braucht der Patient den DK, ZVK oder die pVK heute noch? Alles Unnötige sofort raus (Infekt- & Delirprophylaxe!).",
+            "4. Medikations-Check: Thromboseprophylaxe angesetzt? Antibiotika-Tag zählen (Oralisierung/Beendigung möglich?)? Bedarfsmedikation (Schmerz/Übelkeit/Fieber) sinnvoll hinterlegt?",
+            "5. Offene Diagnostik: Steht ein Befund aus (Echo, CT, Konsil, Patho)?",
+            "6. Entlassperspektive: Was fehlt konkret noch zur Entlassung (häusliche Versorgung, Pflegegrad, Reha, Angehörige informieren)?"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Konsile, Arztbriefe & sicheres Entlassmanagement",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Konsile, die wirklich weiterhelfen",
+          "content": "Schlechte Konsile kosten alle Beteiligten Zeit. Ein gutes Konsil hat 4 Bausteine in maximal 5 Zeilen: 1) Kurzer Kontext (Alter, Hauptdiagnose), 2) Aktuelles Problem/Befund, 3) Bisherige Diagnostik/Therapie, 4) Präzise Fragestellung (z. B. 'Neu aufgetretene Mikrohämaturie + Harnstau II° rechts bei Nierenkolik ohne Fieber – Frage nach Indikation zur DJ-Einlage oder konservativem Procedere'). Bei dringenden Konsilen zusätzlich kurz anrufen!"
+        },
+        {
+          "type": "bullets",
+          "title": "Checkliste für einen exzellenten Arztbrief & sichere Entlassung",
+          "items": [
+            "Diagnosen klar gegliedert: Hauptdiagnose (Aufnahmegrund) ganz oben, relevante Nebendiagnosen darunter – sauber und aktuell.",
+            "Epikrise kurz und klinisch lesbar: Aufnahmegrund → wichtigste Befunde → Verlauf/Therapie → Zustand bei Entlassung (kein Kopieren von 5 Seiten unkommentierter Laborlisten!).",
+            "Konkrete Weiterbehandlungs-Empfehlungen für den Hausarzt: Was muss wann kontrolliert werden? (z. B. 'Kreatinin & Kalium in 5 Tagen nach Ramipril-Erhöhung', 'Antibiose Amoxi/Clav noch bis 04.12., insgesamt 7 Tage', 'Fadenzug am 10. post-OP Tag').",
+            "Medikationsplan (BMP): Jede Änderung gegenüber der Hausmedikation explizit markieren (NEU / DOSIS GEÄNDERT / PAUSIERT + Grund!).",
+            "Entlass-Logistik: Entlassrezept (kleinste Packung N1 zur Überbrückung, v. a. vor dem Wochenende!), Arbeitsunfähigkeitsbescheinigung (AU) falls nötig, Transportschein, Medikamente fürs Wochenende mitgeben."
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Die Patienten-Verständnisfrage ('Teach-Back')",
+          "content": "Am Ende des Entlassgesprächs nicht fragen 'Haben Sie alles verstanden?' (fast jeder nickt höflich), sondern: 'Können Sie mir kurz in eigenen Worten sagen, welche Tablette neu ist und wann Sie sofort wiederkommen sollten?' So deckst du Missverständnisse in 30 Sekunden auf!"
+        }
+      ]
+    },
+    {
+      "title": "Die strukturierte Dienstübergabe (I-PASS / ISBAR)",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Was in die Übergabe an den Dienst gehört – und was nicht",
+          "columns": [
+            "Element (I-PASS)",
+            "Inhalt",
+            "Beispiel"
+          ],
+          "rows": [
+            [
+              "I – Illness Severity",
+              "Stabil / Watchlist / Kritisch",
+              "'Zimmer 14, Herr M., Watchlist (instabile Grenze)!'"
+            ],
+            [
+              "P – Patient Summary",
+              "1–2 Sätze: Diagnose & Verlauf",
+              "'78 J., Pneumonie mit Sepsis, seit heute Mittag Pip/Tazo + 2 L Volumen.'"
+            ],
+            [
+              "A – Action List",
+              "Konkrete To-dos für den Dienst",
+              "'Bitte um 20:00 Uhr Kontroll-BGA (Laktat) und Kalium ansehen.'"
+            ],
+            [
+              "S – Situational Awareness",
+              "Wenn–Dann-Notfallplan & Therapieziel",
+              "'Wenn RR <90 mmHg oder Laktat >3 → bitte OA + Intensiv informieren. Volltherapie, kein DNR.'"
+            ],
+            [
+              "S – Synthesis",
+              "Rückfrage durch Diensthabenden",
+              "'Alles klar, 20 Uhr BGA/K+ und bei Verschlechterung früh OA/ITS.'"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Praxis-Reflexion: Umgang mit Überforderung in den ersten Wochen",
+      "blocks": [
+        {
+          "type": "practice",
+          "title": "Drei goldene Überlebensregeln für Monat 1",
+          "content": "1) Du musst nicht alles wissen, aber du musst wissen, wann du fragst – eine frühe, vorbereitete Frage an den Oberarzt ist ein Zeichen von Professionalität, keine Schwäche. 2) Pflegekräfte sind deine wichtigsten Verbündeten: Hör genau zu, wenn eine erfahrene Pflegekraft sagt 'Der Patient gefällt mir heute nicht' – sie hat fast immer recht! 3) Schreib Aufgaben sofort auf deine Stationsliste statt sie dir zu merken; dein Arbeitsgedächtnis brauchst du für klinisches Denken."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ward-routine-q1",
+      "prompt": "Ein 74-jähriger Patient wird am Freitagmittag nach einer stationären Therapie wegen dekompensierter Herzinsuffizienz entlassen. Dabei wurden Torasemid neu angesetzt, Ramipril hochdosiert und die alte NSAR-Dauermedikation (Ibuprofen) abgesetzt. Was darf im Entlassmanagement keinesfalls fehlen?",
+      "options": [
+        "Aktualisierter Medikationsplan mit klarer Kennzeichnung der Änderungen, Überbrückungsmedikation/Entlassrezept fürs Wochenende sowie konkrete Empfehlung zur Hausarzt-Kontrolle von Kreatinin/Kalium in wenigen Tagen",
+        "Entlassung ohne vorläufigen Arztbrief mit dem Hinweis, der endgültige Brief komme in 4 Wochen per Post",
+        "Verzicht auf ein Gespräch über die abgesetzte NSAR-Medikation, da der Patient das selbst im Kleingedruckten liest",
+        "Mündliche Empfehlung, ab Montag wieder die alte Hausmedikation unverändert einzunehmen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sicheres Entlassmanagement vor einem Wochenende braucht zwingend einen vorläufigen Arztbrief mit klar markierten Medikationsänderungen, Überbrückung der neuen Medikamente (Entlassrezept/Mitgabe) und klare Kontrollhinweise (hier Nierenfunktion & Kalium nach Diuretikum/ACE-Hemmer-Anpassung)."
+    },
+    {
+      "id": "ward-routine-q2",
+      "prompt": "Bei der täglichen Kurvenvisite siehst du einen 79-jährigen Patienten, der vor 5 Tagen wegen Pneumonie aufgenommen wurde. Er ist seit 2 Tagen fieberfrei, stabil, mobil und isst normal – hat aber noch einen Dauerkatheter (ohne Harnverhalt-Anamnese) und zwei pVKs, obwohl die Antibiose bereits oralisiert wurde. Was ist die sinnvollste Maßnahme?",
+      "options": [
+        "Entfernung des nicht mehr indizierten Dauerkatheters und der überflüssigen Venenverweilkanülen zur Vermeidung von katheterassoziierten Infektionen und Delir",
+        "Belassen des Dauerkatheters bis zur Entlassung aus Bequemlichkeitsgründen",
+        "Prophylaktische Verlängerung der Antibiose um 7 Tage wegen des liegenden Katheters",
+        "Anlage eines zusätzlichen ZVK für den Notfall"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jeder Tag mit einem nicht indizierten Dauerkatheter erhöht das Risiko für katheterassoziierte Harnwegsinfekte (CAUTI), Sepsis, Immobilisation und Delir deutlich. Tägliches Prüfen und zügiges Entfernen unnötiger Zugänge/Katheter ist Kern guter Stationsmedizin."
+    },
+    {
+      "id": "ward-routine-q3",
+      "prompt": "Du übergibst am Freitagnachmittag deine 16 Stationspatienten an den diensthabenden Kollegen. Welche Art der Übergabe ist am sichersten und hilfreichsten?",
+      "options": [
+        "Fokussierte, schriftlich gestützte Übergabe nach I-PASS mit klarer Markierung der 'Watchlist'-Patienten, offenen To-dos (inkl. Uhrzeit), Therapiezielstatus und konkretem 'Wenn–Dann'-Plan",
+        "Ausführliches Vorlesen der kompletten Lebensgeschichte aller 16 Patienten inklusive unauffälliger Laborwerte der letzten Woche",
+        "Kurzes 'Alle sind stabil, ruf mich an wenn was ist' ohne schriftliche Liste",
+        "Übergabe von 8 offenen Routinerezepten und nicht diktierten Entlassbriefen an den Nachtdienst"
+      ],
+      "correctIndex": 0,
+      "explanation": "Eine strukturierte I-PASS-Übergabe fokussiert sich auf die kritischen/instabilen Patienten, konkrete zeitgebundene Aufgaben, Therapiezielstatus und Wenn–Dann-Pläne. Das schützt Patienten vor Informationsverlust und überlastet den Diensthabenden nicht."
+    }
+  ],
+  "cards": [
+    {
+      "id": "ward-routine-c1",
+      "front": "Was sind die 6 Checkpunkte einer sicheren täglichen Kurvenvisite?",
+      "back": "1. Vitalwerte/Bilanz/Stuhlgang\n2. Labor-Trends & Mikrobiologie\n3. Fremdmaterial (DK/pVK/ZVK noch nötig?)\n4. Medikation (Thromboseprophylaxe, AB-Tag, Bedarf)\n5. Offene Befunde/Konsile\n6. Entlassperspektive",
+      "tag": "Visite"
+    },
+    {
+      "id": "ward-routine-c2",
+      "front": "Wann sollte eine ärztliche Aufklärung für eine elektive invasive Untersuchung (z. B. Endoskopie, Koronarangiografie) spätestens erfolgen?",
+      "back": "Rechtzeitig vorab – in der Regel mindestens 24 Stunden vorher (bei stationären elektiven Eingriffen), damit der Patient Bedenkzeit hat und am Untersuchungstag nichts verschoben werden muss.",
+      "tag": "Stationsalltag"
+    },
+    {
+      "id": "ward-routine-c3",
+      "front": "Aus welchen 4 Elementen besteht eine präzise Konsilanforderung?",
+      "back": "1. Kurzer Kontext (Alter, Hauptdiagnose)\n2. Aktuelles Problem / Befund\n3. Relevante Vorbefunde / bisherige Therapie\n4. Eine klare, konkrete Fragestellung (bei Dringlichkeit zusätzlich anrufen!).",
+      "tag": "Kommunikation"
+    },
+    {
+      "id": "ward-routine-c4",
+      "front": "Was gehört zwingend zu einer sicheren Medikationsübergabe im Arztbrief?",
+      "back": "Ein aktueller Medikationsplan, in dem JEDE Änderung gegenüber der Vormedikation klar markiert ist (NEU, DOSIS GEÄNDERT, PAUSIERT/ABGESETZT + Grund) sowie konkrete Hinweise zu Kontrollintervallen (z. B. Labor, AB-Stoppdatum).",
+      "tag": "Entlassmanagement"
+    },
+    {
+      "id": "ward-routine-c5",
+      "front": "Wofür steht das Übergabe-Schema I-PASS?",
+      "back": "I – Illness Severity (Stabil/Watchlist/Kritisch)\nP – Patient Summary (kurze Zusammenfassung)\nA – Action List (konkrete To-dos)\nS – Situational Awareness (Wenn–Dann-Plan & Therapieziel)\nS – Synthesis (Zusammenfassung/Rückfrage durch Empfänger)",
+      "tag": "Übergabe"
+    },
+    {
+      "id": "ward-routine-c6",
+      "front": "Was ist die 'Teach-Back'-Methode im Entlassgespräch?",
+      "back": "Den Patienten bitten, die wichtigsten Änderungen (neue Medikamente, Warnzeichen für Wiedervorstellung) kurz in eigenen Worten zu wiederholen – deutlich wirksamer als 'Haben Sie noch Fragen?'.",
+      "tag": "Kommunikation"
+    }
+  ]
+}

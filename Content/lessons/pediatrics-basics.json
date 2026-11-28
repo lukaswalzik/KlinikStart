@@ -1,0 +1,256 @@
+{
+  "id": "pediatrics-basics",
+  "title": "Pädiatrie-Notfälle & Red Flags",
+  "category": "Spezial",
+  "minutes": 12,
+  "clinicalHook": "Um 01:30 Uhr tragen besorgte Eltern ihren 2-jährigen Sohn in die ZNA: Er bellt wie ein Seehund, hat inspiratorischen Stridor in Ruhe, juguläre Einziehungen und ist ängstlich unruhig.",
+  "objective": "Die wichtigsten pädiatrischen Notfallbilder (fiebernder Säugling, Pseudokrupp vs. Epiglottitis, Exsikkose, Fieberkrampf) sicher erkennen, altersgerechte Vitalwerte einschätzen und gezielt erstbehandeln.",
+  "keyTakeaways": [
+    "Goldene Säuglingsregel: Jedes Fieber ≥38,0 °C (rektal) bei einem Säugling <3 Monate ist ein Notfall (hohes Risiko für okkulte Sepsis/Meningitis/HWI) → zwingend stationäre Abklärung & frühzeitige Pädiatrie!",
+    "Kinder kompensieren einen Schock extrem lange durch Tachykardie und Vasokonstriktion – Hypotonie ist ein spätes, präterminales Zeichen! Achte immer auf Rekapillarisierungszeit (>2 s!), Hautkolorit, Vigilanz und Herzfrequenz.",
+    "Pseudokrupp (bellender Husten, Heiserkeit, inspiratorischer Stridor): Kind beruhigen (auf dem Arm der Eltern lassen!), Prednisolon 100 mg rektal (oder Dexamethason 0,15–0,6 mg/kg p.o.) und bei Ruhestridor Adrenalin-Inhalation!",
+    "Atemnot-Red-Flags beim Kind: Nasenflügeln, juguläre/interkostale Einziehungen, exspiratorisches Stöhnen ('Grunting'), Kopfnicken und Erschöpfung/Schweigen der Lunge."
+  ],
+  "redFlags": [
+    "Nicht wegdrückbare Petechien (Glastest!) bei fieberndem Kind → sofortiger V. a. Meningokokkensepsis → unverzüglich Ceftriaxon i.v. (oder i.o.) + Schocktherapie!",
+    "Fieber ≥38,0 °C beim Säugling <3 Monate oder schrilles Schreien / vorgewölbte Fontanelle / Trinkschwäche / apathisches Kind ('schlechter Allgemeinzustand') → sofortige pädiatrische Eskalation!",
+    "Hohes Fieber + Speichelfluss (Drooling) + kloßige Sprache + sitzende vorgebeugte Haltung → V. a. akute Epiglottitis (Kind NICHT hinlegen, NICHT in den Rachen schauen/Spatel meiden, sofort Anästhesie/HNO!)."
+  ],
+  "sections": [
+    {
+      "title": "Altersabhängige Vitalwerte & das Pädiatrische Beurteilungsdreieck",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Erster Eindruck in 10 Sekunden (PAT – Pediatric Assessment Triangle)",
+          "content": "Bevor du ein Kind überhaupt anfasst, beurteilst du aus Distanz auf dem Arm der Eltern drei Dinge: 1) Erscheinungsbild (Muskeltonus, Blickkontakt, Interaktion, Tröstbarkeit – ein schlaffes, stilles Kind ist viel kritischer als ein kräftig schreiendes!). 2) Atemarbeit (Stridor, Giemen, Nasenflügeln, Einziehungen, Stöhnen). 3) Hautzirkulation (Blässe, Marmorierung, Zyanose, Petechien)."
+        },
+        {
+          "type": "table",
+          "title": "Orientierende Vitalwert-Normen im Kindesalter",
+          "columns": [
+            "Altersgruppe",
+            "Herzfrequenz (/min)",
+            "Atemfrequenz (/min)",
+            "Systolischer RR-Untergrenze (5. Perzentile)"
+          ],
+          "rows": [
+            [
+              "Neugeborenes (<1 Mon.)",
+              "110–160",
+              "30–60",
+              "> 60 mmHg"
+            ],
+            [
+              "Säugling (1–12 Mon.)",
+              "100–160",
+              "30–50",
+              "> 70 mmHg"
+            ],
+            [
+              "Kleinkind (1–5 J.)",
+              "80–130",
+              "20–35",
+              "> 70 + (2 × Alter in Jahren)"
+            ],
+            [
+              "Schulkind (6–12 J.)",
+              "70–110",
+              "18–25",
+              "> 70 + (2 × Alter in Jahren)"
+            ]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Faustformel Körpergewicht für Notfalldosierungen",
+          "content": "Für Kinder von 1–10 Jahren gilt als schnelle Schätzformel (wenn kein aktuelles Gewicht bekannt ist): Gewicht (kg) ≈ (Alter in Jahren + 4) × 2. Noch besser: immer Eltern fragen oder Kinder-Notfalllineal / Pedi-Tape nutzen!"
+        }
+      ]
+    },
+    {
+      "title": "Akute Atemnot: Pseudokrupp, Epiglottitis & Bronchiolitis",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Differenzierung akuter kindlicher Atemwegsnotfälle",
+          "columns": [
+            "Krankheitsbild",
+            "Typische Klinik",
+            "Soforttherapie"
+          ],
+          "rows": [
+            [
+              "Pseudokrupp (Laryngitis subglottica)",
+              "6 Mon.–5 J., abends/nachts, bellender Husten, Heiserkeit, inspiratorischer Stridor, meist subfebril",
+              "Beruhigen (Elternarm!), kühle Luft, Prednisolon 100 mg Supp. (oder Dexamethason 0,15–0,6 mg/kg p.o.); bei Ruhestridor/Einziehungen Adrenalin-Inhalation (z. B. 2–4 mg vernebelt) + ≥2–4 h Überwachung (Rebound!)"
+            ],
+            [
+              "Akute Epiglottitis (selten seit Hib-Impfung, aber lebensgefährlich!)",
+              "Plötzlich hohes Fieber, toxisch krank, Speichelfluss, kloßige Sprache, KEIN bellender Husten, aufrechte Haltung",
+              "KEINE Racheninspektion mit Spatel! Kind nicht aufregen/hinlegen! Sofort Anästhesie + HNO für Intubation im OP, danach Ceftriaxon i.v."
+            ],
+            [
+              "RSV-Bronchiolitis / obstruktive Bronchitis",
+              "Säugling/Kleinkind, Tachypnoe, Einziehungen, exspiratorisches Giemen/Knisterrasseln, Trinkschwäche, Apnoen bei jungen Säuglingen",
+              "Nase absaugen/NaCl-Tropfen, O₂ bei SpO₂ <90–92 %, Flüssigkeit (ggf. Magensonde/i.v.), bei obstruktiver Bronchitis (>1 J.) Salbutamol-Inhalation"
+            ]
+          ]
+        },
+        {
+          "type": "redFlag",
+          "title": "Nach Adrenalin-Inhalation bei Pseudokrupp niemals sofort entlassen!",
+          "content": "Inhaliertes Adrenalin wirkt rasch abschwellend, aber die Wirkung lässt nach 1–2 Stunden nach (Rebound-Ödem möglich), während das Steroid 1–2 Stunden bis zum Wirkeintritt braucht. Kinder nach Adrenalin-Inhalation müssen mindestens 2–4 Stunden überwacht werden!"
+        }
+      ]
+    },
+    {
+      "title": "Exsikkose, Gastroenteritis & Fieberkrampf",
+      "blocks": [
+        {
+          "type": "lab",
+          "title": "BGA & Elektrolyte eines 14 Monate alten Kindes mit schwerer Gastroenteritis & Exsikkose",
+          "caption": "Klassische hypernatriäme Exsikkose mit metabolischer Azidose und beginnender Hypoglykämie (Kinder haben kleine Glykogenspeicher → immer BZ messen!).",
+          "labItems": [
+            {
+              "name": "Natrium",
+              "value": "153",
+              "unit": "mmol/L",
+              "reference": "135–145",
+              "status": "high"
+            },
+            {
+              "name": "pH (kapillär/venös)",
+              "value": "7,26",
+              "unit": "",
+              "reference": "7,35–7,45",
+              "status": "low"
+            },
+            {
+              "name": "Base Excess (BE)",
+              "value": "-11,2",
+              "unit": "mmol/L",
+              "reference": "-2 bis +2",
+              "status": "criticalLow"
+            },
+            {
+              "name": "Blutzucker",
+              "value": "54",
+              "unit": "mg/dL",
+              "reference": "70–120",
+              "status": "low"
+            },
+            {
+              "name": "Kalium",
+              "value": "3,4",
+              "unit": "mmol/L",
+              "reference": "3,6–5,0",
+              "status": "low"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Exsikkose & Fieberkrampf – das Wichtigste auf den Punkt",
+          "items": [
+            "Exsikkose-Zeichen: Trockene Schleimhäute, fehlende Tränen, halonierte Augen, eingesunkene Fontanelle, stehende Hautfalten, wenig nasse Windeln (<3–4/Tag), verlängerte Rekapillarisierungszeit (>2 s), Lethargie.",
+            "Rehydratation: Leicht–mittelgradig → orale Rehydratationslösung (ORS) in kleinen häufigen Schlucken (ggf. einmalig Ondansetron 0,15 mg/kg bei unstillbarem Erbrechen). Schwer/Schock → i.v. Vollelektrolytlösung-Bolus 10–20 ml/kg KG, BZ-Ausgleich (Glukose 10 % 2 ml/kg bei Hypoglykämie!).",
+            "Einfacher Fieberkrampf (6 Mon.–5 J.): Generalisiert, Dauer <15 min, einmalig in 24 h, rasche Erholung, Infektfokus außerhalb des ZNS. Bei Dauer >3–5 min: Midazolam bukkal oder Diazepam rektal (5 mg <15 kg, 10 mg >15 kg). Komplizierter Fieberkrampf (fokal, >15 min, Rezidiv <24 h) oder Meningismus → stationäre pädiatrische Abklärung!"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Praxis: Fiebersenkung & Elternkommunikation im Dienst",
+      "blocks": [
+        {
+          "type": "practice",
+          "title": "Konkrete Antipyretika-Dosierungen für Kinder",
+          "content": "Fieber wird nach Befinden des Kindes behandelt (nicht nur nach Thermometerzahl!). Paracetamol: 10–15 mg/kg alle 6 h (max. 60 mg/kg/d). Ibuprofen (ab 3–6 Monate, nicht bei schwerer Exsikkose oder Windpocken!): 10 mg/kg alle 6–8 h (max. 30 mg/kg/d). NIEMALS ASS bei Kindern mit viralen Infekten (Reye-Syndrom!). Eltern vor Entlassung klare 'Wiedervorstellungs-Red-Flags' mitgeben (Trinkverweigerung, trockene Windeln, Apathie, Atemnot, Hauteinblutungen)."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "pediatrics-basics-q1",
+      "prompt": "Eine Mutter bringt ihren 6 Wochen alten Säugling nachts um 03:00 Uhr in die Notaufnahme, weil er seit 2 Stunden 38,4 °C rektal fiebert und etwas unruhiger trinkt. Die Untersuchung zeigt noch keine eindeutige Fokusquelle. Was ist das korrekte Vorgehen?",
+      "options": [
+        "Sofortige pädiatrische Vorstellung und stationäre Aufnahme zur Sepsis-/Infektabklärung (Labor, Urin, Blutkulturen, ggf. LP und kalkulierte i.v.-Antibiose)",
+        "Entlassung mit Paracetamol-Zäpfchen und hausärztlicher Kontrolle in 2 Tagen",
+        "Gabe von ASS 100 mg zur Fiebersenkung und Abwarten zu Hause",
+        "Lediglich Nasentropfen verordnen, da 38,4 °C bei Säuglingen unbedenklich ist"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fieber ≥38,0 °C (rektal) bei einem Säugling <3 Monate gilt immer als potenzieller Notfall (signifikantes Risiko für schwere bakterielle Infektionen wie Sepsis, Meningitis oder Pyelonephritis trotz noch unauffälliger Frühklinik) und erfordert eine sofortige pädiatrische stationäre Abklärung."
+    },
+    {
+      "id": "pediatrics-basics-q2",
+      "prompt": "Ein 2-jähriges Kind kommt um Mitternacht mit laut bellendem Husten, Heiserkeit und deutlichem inspiratorischem Stridor bereits in Ruhe sowie jugulären Einziehungen. Temperatur 37,9 °C, kein Speichelfluss. Was ist die leitliniengerechte Akuttherapie?",
+      "options": [
+        "Kind beruhigt auf dem Arm der Eltern lassen, Prednisolon 100 mg rektal (oder Dexamethason p.o.) UND Adrenalin-Inhalation mit anschließender mindestens 2–4-stündiger Überwachung",
+        "Sofortige Racheninspektion mit Holzspatel und Beginn von Amoxicillin p.o.",
+        "Alleinige Entlassung mit kühler Nachtluft ohne Medikamente",
+        "Gabe von Hustensaft (Codein) zur Unterdrückung des bellenden Hustens"
+      ],
+      "correctIndex": 0,
+      "explanation": "Es liegt ein mittelschwerer bis schwerer Pseudokrupp (Ruhestridor + Einziehungen) vor. Basistherapie ist ein systemisches Glukokortikoid (z. B. Prednisolon 100 mg Supp.) plus bei Ruhestridor Adrenalin-Inhalation zur sofortigen Abschwellung – gefolgt von mind. 2–4 h Überwachung wegen möglicher Rebound-Schwellung."
+    },
+    {
+      "id": "pediatrics-basics-q3",
+      "prompt": "Ein 4-jähriges Kind kommt mit 39,8 °C Fieber, Apathie und mehreren kleinen dunkelroten Hautflecken am Rumpf, die sich beim Aufdrücken eines durchsichtigen Trinkglases NICHT wegdrücken lassen. Was ist deine sofortige Verdachtsdiagnose und Priorität?",
+      "options": [
+        "V. a. Meningokokkensepsis → sofort ABCDE/Schocktherapie, Blutkulturen und unverzügliche i.v.-Gabe von Ceftriaxon (+ Isolation)",
+        "Harmloses Dreitagefieber (Exanthema subitum) → ambulante Kontrolle morgen",
+        "Urtikaria → Gabe eines oralen Antihistaminikums und Entlassung",
+        "Scharlach → orales Penicillin V nach Hause mitgeben"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nicht wegdrückbare Petechien (positiver Glastest) bei einem fiebernden, kranken Kind sind bis zum Beweis des Gegenteils eine lebensbedrohliche Meningokokkensepsis! Hier zählt jede Minute: sofort Pädiatrie/Intensiv alarmieren, i.v./i.o.-Zugang, Ceftriaxon i.v. und Volumentherapie."
+    }
+  ],
+  "cards": [
+    {
+      "id": "pediatrics-basics-c1",
+      "front": "Ab welcher Temperatur ist Fieber bei einem Säugling unter 3 Monaten ein absoluter Notfall?",
+      "back": "Ab ≥ 38,0 °C rektal! Zwingend sofortige pädiatrische Vorstellung und stationäre Abklärung wegen hohem Risiko für okkulte Sepsis, Meningitis oder HWI.",
+      "tag": "Pädiatrie Red Flag"
+    },
+    {
+      "id": "pediatrics-basics-c2",
+      "front": "Warum ist ein niedriger Blutdruck beim Kind im Schock ein extrem gefährliches Spätzeichen?",
+      "back": "Kinder kompensieren Volumenverlust sehr lange über Tachykardie und starke Vasokonstriktion. Wenn der Blutdruck schließlich abfällt, steht die Dekompensation unmittelbar bevor! Immer Rekapillarisierungszeit (>2 s), Herzfrequenz und Vigilanz beachten.",
+      "tag": "Kindlicher Schock"
+    },
+    {
+      "id": "pediatrics-basics-c3",
+      "front": "Wie therapierst du einen Pseudokrupp mit Ruhestridor akut?",
+      "back": "1. Beruhigen auf dem Elternarm + kühle Luft\n2. Prednisolon 100 mg Supp. (oder Dexamethason 0,15–0,6 mg/kg p.o.)\n3. Adrenalin-Inhalation (vernebelt)\n4. Mindestens 2–4 h überwachen (Rebound-Gefahr!).",
+      "tag": "Atemnot Kind"
+    },
+    {
+      "id": "pediatrics-basics-c4",
+      "front": "Woran erkennst du eine akute Epiglottitis – und was darfst du auf KEINEN Fall tun?",
+      "back": "Klinik: Hohes Fieber, toxischer Zustand, Speichelfluss (Drooling), kloßige Sprache, sitzend vorgebeugt, kein bellender Husten.\nTABU: Kind nicht hinlegen, nicht reizen und NIEMALS mit dem Spatel in den Rachen schauen (akuter Atemwegsverschluss!). Sofort Anästhesie/HNO!",
+      "tag": "Pädiatrie Red Flag"
+    },
+    {
+      "id": "pediatrics-basics-c5",
+      "front": "Wie lautet der 'Glastest' bei einem fiebernden Kind mit Hautausschlag?",
+      "back": "Ein klares Glas fest auf die Hautflecken drücken: Bleiben die roten/bläulichen Punkte sichtbar (nicht wegdrückbar = Petechien/Purpura), besteht hochgradiger V. a. Meningokokkensepsis → sofort Ceftriaxon i.v.!",
+      "tag": "Meningokokken"
+    },
+    {
+      "id": "pediatrics-basics-c6",
+      "front": "Wie dosierst du Paracetamol und Ibuprofen zur Fiebersenkung bei Kindern – und welches Schmerzmittel ist tabu?",
+      "back": "Paracetamol: 10–15 mg/kg alle 6 h (max. 60 mg/kg/d).\nIbuprofen (ab 3–6 Mon., nicht bei Exsikkose/Varizellen): 10 mg/kg alle 6–8 h.\nTABU: ASS bei viralen Infekten im Kindesalter (Reye-Syndrom!).",
+      "tag": "Pädiatrie Pharma"
+    },
+    {
+      "id": "pediatrics-basics-c7",
+      "front": "Wie lautet die Gewichts-Schätzformel für Kinder von 1–10 Jahren im Notfall?",
+      "back": "Geschätztes Gewicht (kg) ≈ (Alter in Jahren + 4) × 2. Beispiel: 4-jähriges Kind ≈ (4 + 4) × 2 = 16 kg.",
+      "tag": "Notfallformel"
+    }
+  ]
+}

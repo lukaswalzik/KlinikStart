@@ -1,0 +1,204 @@
+{
+  "id": "blood-count",
+  "title": "Blutbild & Anämie-Diagnostik",
+  "category": "Labor",
+  "minutes": 12,
+  "clinicalHook": "Stationsalltag, 15:40 Uhr: Das Labor ruft Sie an – „Herr Weber hat ein Hb von 6,8 g/dl und 28/nl Thrombozyten.“ Bevor Sie Blutkonserven anfordern, müssen Sie in 3 Minuten klären: Akute Blutung, Hämolyse, Knochenmarkproblem oder ein EDTA-Artefakt?",
+  "objective": "Das kleine und große Blutbild klinisch sicher einordnen, Anämien anhand von MCV und Retikulozyten systematisch abklären und hämatologische Notfälle sowie Laborartefakte sofort erkennen.",
+  "keyTakeaways": [
+    "Eine Anämie ist keine Diagnose, sondern ein Symptom: Immer zuerst klinisch stabilisieren (Blutungszeichen? Vorwert?), dann über MCV und Retikulozyten einteilen.",
+    "Bei isolierter Thrombozytopenie ohne Blutungszeichen immer an eine EDTA-Pseudothrombozytopenie denken → Zitratblut-Kontrolle schützt vor unnötiger Panik und Transfusion!",
+    "Panzytopenie, Blasten im Ausstrich, Fieber in Neutropenie (< 0,5/nl) und Fragmentozyten (TMA/HUS/TTP) sind hämatologische Notfälle.",
+    "Der Hb fällt bei akuter Blutung zeitverzögert – ein normaler Initial-Hb schließt eine massive Blutung niemals aus!"
+  ],
+  "redFlags": [
+    "Fieber ≥ 38,3 °C (einmalig) oder ≥ 38,0 °C (> 1 h) bei Neutropenie (< 0,5/nl Granulozyten) → Febrile Neutropenie! Sofort Blutkulturen + Breitspektrum-Antibiose (z. B. Piperacillin/Tazobactam) innerhalb von 60 Minuten.",
+    "Anämie + Thrombozytopenie + Fragmentozyten (Schistozyten) + LDH↑/Haptoglobin↓ → V. a. thrombotische Mikroangiopathie (TTP/HUS) → KEINE Thrombozyten transfundieren, sofort Hämatologie/Plasmapherese!",
+    "Thrombozyten < 10/nl (oder < 50/nl mit aktiver Blutung) bzw. rascher Thrombozytenabfall > 50 % ab Tag 5 unter Heparin → HIT Typ II abklären (4T-Score, sofort Heparin stoppen, auf Argatroban/Danaparoid umstellen)."
+  ],
+  "sections": [
+    {
+      "title": "1. Anämie-Algorithmus: MCV & Retikulozyten sind Ihr Kompass",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Schritt 1: Akut oder chronisch?",
+          "content": "Schauen Sie immer zuerst auf die Vorwerte im KIS und auf den Patienten (Tachykardie, Dyspnoe, Meläna, orthostatischer Schwindel). Ein Hb von 7,5 g/dl bei seit Monaten bestehendem Eisenmangel wird oft erstaunlich gut toleriert; ein Hb-Abfall von 13 auf 9 g/dl in 6 Stunden ist eine akute Blutung!"
+        },
+        {
+          "type": "lab",
+          "title": "Typisches Muster: Eisenmangelanämie (mikrozytär, hypochrom)",
+          "labItems": [
+            { "name": "Hämoglobin (Hb)", "value": "7,9", "unit": "g/dl", "reference": "12,0–16,0", "status": "criticalLow" },
+            { "name": "MCV", "value": "71", "unit": "fl", "reference": "80–96", "status": "low" },
+            { "name": "MCH", "value": "23", "unit": "pg", "reference": "28–33", "status": "low" },
+            { "name": "Ferritin", "value": "6", "unit": "ng/ml", "reference": "15–150", "status": "low" },
+            { "name": "Retikulozyten", "value": "35", "unit": "/nl", "reference": "30–100", "status": "normal" },
+            { "name": "Thrombozyten", "value": "485", "unit": "/nl", "reference": "150–400", "status": "high" }
+          ],
+          "caption": "Klassische Befundkonstellation: Mikrozytäre hypochrome Anämie mit niedrigem Ferritin und reaktiver Thrombozytose. Bei Männern und postmenopausalen Frauen gilt: Eisenmangel = GI-Blutung/Tumor bis zum Beweis des Gegenteils (ÖGD + Koloskopie!)."
+        },
+        {
+          "type": "table",
+          "title": "Anämie-Einteilung nach MCV & sinnvolles Nachfordern",
+          "columns": ["Typ (MCV)", "Häufigste Ursachen", "Gezielte Diagnostik"],
+          "rows": [
+            ["Mikrozytär (< 80 fl)", "Eisenmangel (Nr. 1!), chron. Entzündung (ACD), Thalassämie", "Ferritin, Transferrinsättigung (TSAT), CRP; bei normalem Ferritin: Hämoglobin-Elektrophorese"],
+            ["Normozytär (80–96 fl)", "Akute Blutung, renale Anämie, ACD, Hämolyse, Knochenmark", "Retikulozyten (RPI)! Hoch → Blutung/Hämolyse (LDH, Haptoglobin, Bilirubin). Niedrig → Niere/Entzündung/KM"],
+            ["Makrozytär (> 96 fl)", "Vitamin-B12- oder Folsäuremangel, Alkohol, MDS, Hypothyreose", "Vit. B12, Holotranscobalamin, Folsäure, TSH, GGT, Blutausstrich (hypersegmentierte Neutrophile)"]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Ferritin-Falle bei Entzündung",
+          "content": "Ferritin ist ein Akute-Phase-Protein! Bei erhöhtem CRP (z. B. Infekt, Herzinsuffizienz, Tumor) kann ein Eisenmangel trotz „normalem“ Ferritin bis 100 ng/ml vorliegen. Bestimmen Sie deshalb immer die Transferrinsättigung (TSAT < 20 % spricht für Eisenmangel) mit."
+        }
+      ]
+    },
+    {
+      "title": "2. Hämolyse & Panzytopenie sofort entlarven",
+      "blocks": [
+        {
+          "type": "lab",
+          "title": "Alarm-Konstellation: Hämolyse + Thrombozytopenie (V. a. TMA/TTP)",
+          "labItems": [
+            { "name": "Hämoglobin (Hb)", "value": "7,4", "unit": "g/dl", "reference": "13,5–17,5", "status": "criticalLow" },
+            { "name": "Thrombozyten", "value": "24", "unit": "/nl", "reference": "150–400", "status": "criticalLow" },
+            { "name": "LDH", "value": "1240", "unit": "U/l", "reference": "< 250", "status": "criticalHigh" },
+            { "name": "Haptoglobin", "value": "< 0,1", "unit": "g/l", "reference": "0,3–2,0", "status": "low" },
+            { "name": "Ind. Bilirubin", "value": "3,4", "unit": "mg/dl", "reference": "< 1,0", "status": "high" },
+            { "name": "Retikulozyten", "value": "195", "unit": "/nl", "reference": "30–100", "status": "high" }
+          ],
+          "caption": "LDH stark erhöht + Haptoglobin verbraucht + Retikulozyten hoch = sichere Hämolyse. Sofort manuellen Blutausstrich (Fragmentozyten?) und Coombs-Test (DAT) anfordern!"
+        },
+        {
+          "type": "bullets",
+          "title": "Wann muss ein manueller Blutausstrich angefordert werden?",
+          "items": [
+            "Bei jeder unklaren Panzytopenie (Hb↓ + Leukos↓ + Thrombos↓) → Suche nach Blasten (akute Leukämie) oder Dysplasien.",
+            "Bei Hämolyse + Thrombozytopenie → Suche nach Fragmentozyten (TMA/TTP/HUS).",
+            "Bei extremer Leukozytose (> 30–50/nl) oder unklarem Differentialblutbild-Flag des Automaten.",
+            "Bei schwerer Thrombozytopenie → Ausschluss von Thrombozytenaggregaten (Pseudothrombozytopenie)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "3. Leukozyten & Thrombozyten: Typische Dienst-Fallen",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Leukozyten- und Thrombozyten-Veränderungen pragmatisch deuten",
+          "columns": ["Befund", "Typische Ursachen im Klinikalltag", "Konkrete Erstmaßnahme"],
+          "rows": [
+            ["Neutrophile Leukozytose + Linksverschiebung", "Bakterielle Infektion, aber auch Steroide (Prednisolon!), Stress, Blutung", "CRP/PCT & Klinik korrelieren; Steroid-Leukozytose hat meist normales CRP/PCT"],
+            ["Neutropenie (< 1,5/nl; schwer < 0,5/nl)", "Chemotherapie, Metamizol-Agranulozytose (!), Carbimazol, Sepsis", "Auslöser (v. a. Metamizol!) sofort absetzen! Bei Fieber sofort empirische Antibiose i.v."],
+            ["Isolierte Thrombozytopenie ohne Blutung", "EDTA-Pseudothrombozytopenie, ITP, Leberzirrhose/Hypersplenismus", "Zitrat- oder ThromboExact-Röhrchen abnehmen + Haut/Schleimhäute (Petechien?) prüfen"],
+            ["Thrombozytenabfall > 50 % unter Heparin", "Heparin-induzierte Thrombozytopenie Typ II (HIT II, meist Tag 5–10)", "4T-Score berechnen; bei mittlerer/hoher Wahrscheinlichkeit Heparin SOFORT stoppen + Ersatzantikoagulation"]
+          ]
+        },
+        {
+          "type": "redFlag",
+          "title": "Metamizol-Agranulozytose nicht übersehen!",
+          "content": "In Deutschland ist Metamizol (Novaminsulfon) extrem verbreitet. Entwickelt ein Patient unter Metamizol plötzlich Fieber, Halsschmerzen (Angina agranulocytotica) oder Schleimhautulzerationen, bestimmen Sie sofort ein Differentialblutbild! Bei Agranulozytose Metamizol lebenslang sperren, Notfallausweis ausstellen und wie eine febrile Neutropenie behandeln."
+        }
+      ]
+    },
+    {
+      "title": "4. Praxis: Transfusionsgrenzen & Übergabe",
+      "blocks": [
+        {
+          "type": "practice",
+          "title": "Wann transfundiere ich Erythrozytenkonzentrate (EK)? (Querschnitts-Leitlinien BÄK)",
+          "content": "Grundsatz: Nicht den Laborwert, sondern den Patienten behandeln – restriktiv transfundieren (Einzel-EK-Strategie, danach Kontrolle)!\n• Hb < 7 g/dl: In der Regel Transfusionsindikation.\n• Hb 7–8 g/dl: Bei kardiovaskulärer Vorerkrankung (KHK, ACS), symptomatischer Anämie (Dyspnoe, Angina, Tachykardie) oder aktiver Blutung.\n• Hb > 8–9 g/dl: Meist KEINE Indikation (Ausnahme: akutes Koronarsyndrom mit Ischämiezeichen oder massive akute Blutung).\n• Immer vorher: Aufklärung (wenn möglich), Blutgruppe + AK-Suchtest + Kreuzblut, Bedside-Test direkt am Patientenbett (AB0-Identität)!"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "blood-count-q1",
+      "prompt": "Bei einem 54-jährigen, beschwerdefreien Patienten zur präoperativen Vorbereitung zeigt das EDTA-Blutbild überraschend 19/nl Thrombozyten bei normalem Hb und normalen Leukozyten. Petechien oder Hämatome fehlen komplett. Was tun Sie zuerst?",
+      "labItems": [
+        { "name": "Hämoglobin", "value": "14,6", "unit": "g/dl", "reference": "13,5–17,5", "status": "normal" },
+        { "name": "Leukozyten", "value": "6,8", "unit": "/nl", "reference": "4,0–10,0", "status": "normal" },
+        { "name": "Thrombozyten (EDTA)", "value": "19", "unit": "/nl", "reference": "150–400", "status": "criticalLow" }
+      ],
+      "options": [
+        "Sofort 2 Thrombozytenkonzentrate transfundieren",
+        "Kontroll-Blutbild aus Zitrat- oder ThromboExact-Röhrchen abnehmen und Ausstrich auf Aggregate prüfen",
+        "Hochdosiert Prednisolon 100 mg i.v. wegen V. a. ITP starten",
+        "Sofort eine Knochenmarkpunktion anmelden"
+      ],
+      "correctIndex": 1,
+      "explanation": "Eine schwer erniedrigte Thrombozytenzahl ohne jegliche Blutungszeichen bei unauffälligem übrigen Blutbild ist hochverdächtig auf eine EDTA-induzierte Pseudothrombozytopenie. Die schnelle Kontrolle im Zitrat-/ThromboExact-Röhrchen klärt das Artefakt sofort auf."
+    },
+    {
+      "id": "blood-count-q2",
+      "prompt": "Ein 62-jähriger Patient kommt 9 Tage nach Chemotherapie mit 38,6 °C Fieber in die Notaufnahme. Das Blutbild zeigt 0,7/nl Leukozyten (0,2/nl Granulozyten). Blutdruck 105/65 mmHg, HF 108/min. Welche Maßnahme hat höchste zeitliche Priorität?",
+      "labItems": [
+        { "name": "Leukozyten", "value": "0,7", "unit": "/nl", "reference": "4,0–10,0", "status": "criticalLow" },
+        { "name": "Neutrophile", "value": "0,2", "unit": "/nl", "reference": "1,8–7,7", "status": "criticalLow" },
+        { "name": "CRP", "value": "68", "unit": "mg/l", "reference": "< 5", "status": "high" }
+      ],
+      "options": [
+        "Zuerst Röntgen-Thorax, Urinstatus und Abdomensonografie abwarten, dann gezielt antibiotisch behandeln",
+        "Paracetamol 1 g i.v. geben und Fieberverlauf über 6 Stunden beobachten",
+        "Unverzüglich 2 Paar Blutkulturen abnehmen und innerhalb von 60 min eine pseudomonaswirksame Breitspektrum-Antibiose i.v. (z. B. Piperacillin/Tazobactam) starten",
+        "Sofort G-CSF s.c. spritzen und den Patienten ambulant weiterbetreuen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fieber in schwerer Neutropenie (< 0,5/nl) ist ein akut lebensbedrohlicher Notfall. Nach rascher Abnahme von Blutkulturen muss innerhalb von 60 Minuten („Golden Hour“) eine empirische pseudomonaswirksame i.v.-Antibiose (z. B. Piperacillin/Tazobactam oder Meropenem) laufen."
+    },
+    {
+      "id": "blood-count-q3",
+      "prompt": "Bei einem 71-jährigen Mann wird im Rahmen der Abklärung von Müdigkeit eine mikrozytäre, hypochrome Anämie (Hb 9,2 g/dl, MCV 73 fl, Ferritin 8 ng/ml) festgestellt. Welche weiterführende Abklärung ist obligat?",
+      "options": [
+        "Lediglich orale Eisensubstitution und Kontrolle in 6 Monaten",
+        "Ausschluss einer gastrointestinalen Blutungsquelle bzw. Neoplasie mittels ÖGD und Koloskopie",
+        "Sofortige Vitamin-B12-Injektion i.m.",
+        "Ausschluss einer Hämolyse mittels Knochenmarkpunktion"
+      ],
+      "correctIndex": 1,
+      "explanation": "Eine Eisenmangelanämie beim Mann (und bei postmenopausalen Frauen) gilt bis zum Beweis des Gegenteils als Folge einer chronischen gastrointestinalen Blutung (z. B. Kolonkarzinom, Ulkus, Angiodysplasien). Eine bidirektionale Endoskopie (ÖGD + Koloskopie) ist zwingend indiziert."
+    }
+  ],
+  "cards": [
+    {
+      "id": "blood-count-c1",
+      "front": "Wie grenzen Sie eine Pseudothrombozytopenie rasch ab?",
+      "back": "Kontroll-Blutbild im Zitrat- oder ThromboExact-Röhrchen (statt EDTA) abnehmen und manuellen Ausstrich auf Thrombozytenaggregate ansehen.",
+      "tag": "Artefakte"
+    },
+    {
+      "id": "blood-count-c2",
+      "front": "Welche 4 Laborparameter sichern eine Hämolyse?",
+      "back": "1. LDH ↑\n2. Indirektes Bilirubin ↑\n3. Haptoglobin ↓ (verbraucht)\n4. Retikulozyten ↑ (kompensatorisch).\nDanach: Ausstrich (Fragmentozyten?) + Coombs-Test (DAT).",
+      "tag": "Anämie"
+    },
+    {
+      "id": "blood-count-c3",
+      "front": "Warum reicht Ferritin allein bei Patienten mit erhöhtem CRP nicht zum Ausschluss eines Eisenmangels?",
+      "back": "Ferritin ist ein Akute-Phase-Protein und kann trotz echtem Eisenmangel falsch-normal (bis ~100 ng/ml) sein. Immer zusätzlich Transferrinsättigung (TSAT < 20 %) bestimmen.",
+      "tag": "Eisenmangel"
+    },
+    {
+      "id": "blood-count-c4",
+      "front": "Was definiert eine febrile Neutropenie und wie lange haben Sie Zeit bis zur Antibiose?",
+      "back": "Neutrophile < 0,5/nl (oder < 1,0/nl mit erwartetem Abfall) + Fieber ≥ 38,3 °C (einmalig) oder ≥ 38,0 °C (> 1 h).\nZiel: Blutkulturen + pseudomonaswirksame i.v.-Antibiose (z. B. Piperacillin/Tazobactam) innerhalb ≤ 60 min!",
+      "tag": "Notfall"
+    },
+    {
+      "id": "blood-count-c5",
+      "front": "Welche typischen Auslöser und Warnsignale hat die medikamentöse Agranulozytose in Deutschland?",
+      "back": "Häufigster Auslöser: Metamizol (Novaminsulfon), außerdem Carbimazol/Thiamazol, Clozapin.\nWarnsignale: Fieber, Halsschmerzen/Tonsillitis, Schleimhautulzerationen → sofort Diff-BB, Medikament lebenslang sperren!",
+      "tag": "Red Flag"
+    },
+    {
+      "id": "blood-count-c6",
+      "front": "Wann besteht typischerweise eine Indikation zur Erythrozytentransfusion (EK)?",
+      "back": "Hb < 7 g/dl meist indiziert; Hb 7–8 g/dl bei KHK/ACS, klinischer Anämiesymptomatik oder aktiver Blutung. Restriktiv vorgehen (1 EK geben, dann Hb + Klinik reevaluieren). Vor jeder Gabe: Bedside-Test!",
+      "tag": "Transfusion"
+    }
+  ]
+}

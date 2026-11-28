@@ -1,0 +1,272 @@
+{
+  "id": "acute-abdomen",
+  "title": "Akutes Abdomen, Appendizitis & Ileus",
+  "category": "Chirurgie",
+  "minutes": 14,
+  "clinicalHook": "Um 23:15 Uhr stellt sich ein 68-jähriger Mann mit plötzlich einsetzenden, vernichtenden Oberbauchschmerzen vor. Er liegt stocksteif mit angezogenen Beinen auf der Trage, der Bauch ist bretthart.",
+  "objective": "Lebensbedrohliche Ursachen des akuten Abdomens (Perforation, Mesenterialischämie, rupturiertes BAA, Strangulationsileus) sofort erkennen, strukturiert erstversorgen und ohne Zeitverlust chirurgisch vorstellen.",
+  "keyTakeaways": [
+    "Die 5 lebensbedrohlichen Sofort-Diagnosen: Hohlorganperforation, rupturiertes BAA, akute Mesenterialischämie, Strangulationsileus und rupturierte Extrauteringravidität.",
+    "Frühe Analgesie (z. B. Metamizol, Piritramid) ist erlaubt und indiziert – sie verschleiert keine Peritonitis, sondern ermöglicht erst eine verlässliche Untersuchung.",
+    "Frauen im gebärfähigen Alter mit Unterbauchschmerz brauchen zwingend einen β-HCG-Test, bevor die Chirurgie allein übernimmt.",
+    "Starke Schmerzen bei zunächst weichem Bauch ('Diskrepanz zwischen Klinik und Palpation') + Vorhofflimmern + Laktatanstieg = akute Mesenterialischämie bis zum Beweis des Gegenteils."
+  ],
+  "redFlags": [
+    "Brettharte Abwehrspannung (Peritonismus), Schockzeichen (HF >110/min, RR <90 mmHg) oder freie Luft im Sono/CT → Notfall-OP-Indikation.",
+    "Vernichtender Bauchschmerz mit Ausstrahlung in den Rücken + Hypotonie + pulsierender Tumor bei >60-Jährigen → rupturiertes Bauchaortenaneurysma (sofort CT-Angio bzw. direkt OP).",
+    "Starker Bauchschmerz ohne Abwehrspannung + hohes Laktat + Vorhofflimmern → akute Mesenterialischämie (kein Zuwarten bis zum 'faulen Frieden'!)."
+  ],
+  "sections": [
+    {
+      "title": "Strukturierte Ersteinschätzung & Diagnostik-Kaskade",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Blickdiagnose vor Palpation",
+          "content": "Beim akuten Abdomen zählt der Gesamteindruck oft mehr als ein einzelner Laborwert: Patienten mit Peritonitis liegen reglos mit angezogenen Beinen (jeder Stoß schmerzt), Patienten mit Kolik (Galle, Niere) wälzen sich unruhig umher. Erst ABCDE stabilisieren (2 großlumige Zugänge, BZ, Monitoring, venöse BGA mit Laktat), dann gezielt nach Quadranten untersuchen."
+        },
+        {
+          "type": "bullets",
+          "title": "Basisdiagnostik in den ersten 20 Minuten",
+          "items": [
+            "Anamnese fokussiert: Beginn (schlagartig = Perforation/Gefäß vs. ansteigend = Entzündung), Wanderung (Appendizitis), letzter Stuhl/Windabgang, Vor-OPs (Bridenileus!), Antikoagulation, NSAR/Steroide.",
+            "Untersuchung: Inspektion (Narben, Hernienpforten zwingend abtasten!), Auskultation (hochgestellte/metallische Geräusche = mechanischer Ileus; Totenstille = paralytischer Ileus/Peritonitis), sanfte Palpation aller 4 Quadranten + Loslassschmerz.",
+            "Labor: BB, CRP, Gerinnung (OP-Vorbereitung!), Kreatinin, Elektrolyte, Leber/Cholestase (GOT, GPT, γ-GT, AP, Bilirubin), Lipase, venöse BGA (Laktat!), Blutgruppe/Kreuzblut bei Schock oder OP-Wahrscheinlichkeit, β-HCG bei jeder Frau im gebärfähigen Alter.",
+            "Bildgebung: Fast-Track-Abdomensonografie (freie Flüssigkeit, Gallenblase, Aorta, Nierenstau, Kokarde/Appendizitis). Bei instabilem oder unklarem akutem Abdomen ohne Verzögerung CT-Abdomen (mit KM, bei Mesenterialischämie/BAA zwingend arteriell + portalvenös)."
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Analgesie ist kein Tabu",
+          "content": "Der alte Mythos 'erst der Chirurg, dann Schmerzmittel' ist durch Leitlinien längst widerlegt. Eine titrierte Analgesie (z. B. Piritramid 3,75–7,5 mg i.v. langsam oder Metamizol 1 g Kurzinfusion) senkt Sympathikusstress und erleichtert die Untersuchung – eine echte Abwehrspannung bleibt bestehen."
+        }
+      ]
+    },
+    {
+      "title": "Die großen Differenzialdiagnosen im Überblick",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Klinische Muster beim akuten Abdomen",
+          "columns": [
+            "Krankheitsbild",
+            "Leitsymptom & Befund",
+            "Schlüsseldiagnostik",
+            "Erstmaßnahmen"
+          ],
+          "rows": [
+            [
+              "Akute Appendizitis",
+              "Schmerzwanderung periumbilikal → rechter UB, McBurney/Lanz/Blumberg, subfebril",
+              "Sono (nicht komprimierbare Appendix >6 mm, Kokarde), Labor, Score (Alvarado/AIR)",
+              "Nüchtern, i.v.-Zugang, Analgesie, Chirurgie-Konsil (OP-Aufklärung)"
+            ],
+            [
+              "Cholezystitis / Gallenkolik",
+              "Rechter OB, Ausstrahlung rechte Schulter, positives Murphy-Zeichen, ggf. Fieber",
+              "Sono (Konkrement, Dreischichtung/Wand >4 mm, pericholezystische Flüssigkeit), Cholestase-Labor",
+              "Kolik: Butylscopolamin 20 mg + Metamizol 1 g i.v.; Cholezystitis: frühzeitige OP + Antibiose (z. B. Ceftriaxon + Metronidazol)"
+            ],
+            [
+              "Akute Divertikulitis",
+              "Linker Unterbauch ('Linksappendizitis'), Fieber, CRP↑, Stuhlunregelmäßigkeiten",
+              "Sono und/oder CT-Abdomen mit KM zur CDD-Klassifikation (Abszess/Perforation?)",
+              "Unkompliziert (CDD 1a) ohne Risikofaktoren oft ohne Antibiose; kompliziert (Abszess/Perforation): stationär, Ampicillin/Sulbactam oder Ceftriaxon+Metronidazol, Chirurgie"
+            ],
+            [
+              "Mechanischer Ileus",
+              "Kolikartige Schmerzen, Erbrechen (spät fäkulent), Stuhl-/Windverhalt, hochgestellte DG, Vor-OPs/Hernie",
+              "CT-Abdomen mit KM (Kalibersprung, Strangulation, Pneumatosis intestinalis?)",
+              "Nüchtern, Magensonde (Entlastung & Aspirationsschutz!), Volumen + Elektrolyte, sofort Chirurgie bei Strangulation/Peritonismus"
+            ],
+            [
+              "Hohlorganperforation",
+              "Schlagartiger Vernichtungsschmerz, bretthartes Abdomen, Totenstille",
+              "CT-Abdomen (freie Luft) oder Röntgen/Sono; keine Zeit mit Endoskopie verlieren",
+              "Sofort Chirurgie/OP, Volumen, i.v.-Breitspektrum-Antibiose (z. B. Pip/Tazo oder Ceftriaxon+Metronidazol), Pantoprazol 40–80 mg i.v."
+            ]
+          ]
+        },
+        {
+          "type": "redFlag",
+          "title": "Inkarzerierte Hernie nicht übersehen!",
+          "content": "Bei jedem Patienten mit Ileus-Symptomatik oder unklarem Bauchschmerz gehören Leisten-, Femoral- und Nabelregion zwingend entkleidet und palpiert. Besonders schlanke ältere Frauen haben oft kleine, schmerzhafte Femoralhernien unterhalb des Leistenbandes – eine Strangulation erfordert die sofortige OP."
+        }
+      ]
+    },
+    {
+      "title": "Labor-Interpretation & Falle Mesenterialischämie",
+      "blocks": [
+        {
+          "type": "lab",
+          "title": "Typisches Notfall-Labor bei V. a. akute Mesenterialischämie (74 J., VHF, pausiertes DOAK)",
+          "caption": "Merke: Ein noch normales Laktat in den ersten 2–4 Stunden schließt eine Mesenterialischämie NICHT aus – ein hohes Laktat zeigt bereits drohende Darmgangrän an!",
+          "labItems": [
+            {
+              "name": "Laktat (venöse BGA)",
+              "value": "5,4",
+              "unit": "mmol/L",
+              "reference": "< 2,0",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "pH (venös)",
+              "value": "7,28",
+              "unit": "",
+              "reference": "7,32–7,42",
+              "status": "low"
+            },
+            {
+              "name": "Leukozyten",
+              "value": "21,3",
+              "unit": "/nL",
+              "reference": "4,0–10,0",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "CRP",
+              "value": "68",
+              "unit": "mg/L",
+              "reference": "< 5",
+              "status": "high"
+            },
+            {
+              "name": "Lipase",
+              "value": "42",
+              "unit": "U/L",
+              "reference": "< 60",
+              "status": "normal"
+            },
+            {
+              "name": "D-Dimere",
+              "value": "4,8",
+              "unit": "mg/L",
+              "reference": "< 0,5",
+              "status": "criticalHigh"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Der dreiphasige Verlauf der Mesenterialischämie",
+          "content": "1. Initialstadium (0–6 h): Heftigste Schmerzen bei noch weichem Abdomen. 2. 'Fauler Frieden' (6–12 h): Schmerzen lassen nach, weil die Darmwandnerven ischämisch absterben – extrem trügerisch! 3. Durchwanderungsperitonitis (>12 h): Ileus, septischer Schock, extrem hohe Letalität. Diagnostik der Wahl ist die sofortige CT-Angiografie (arterielle + venöse Phase), Therapie ist unverzügliche Revaskularisation/OP + Heparin."
+        }
+      ]
+    },
+    {
+      "title": "Das perfekte Chirurgie-Konsil im Dienst",
+      "blocks": [
+        {
+          "type": "practice",
+          "title": "Was der chirurgische Dienstarzt von dir hören will",
+          "content": "Bevor du anrufst, halte bereit: 1) Aktuelle Vitalwerte & Schockzeichen, 2) Tastbefund (weich vs. lokaler/diffuser Peritonismus, Hernienpforten), 3) Nüchtern-Status & Antikoagulation (wann letzte Einnahme?), 4) Labor inkl. Gerinnung/Laktat/Lipase/β-HCG und 5) Bildgebung (Sono/CT schon gelaufen oder angemeldet?). Beispiel: '68-jähriger Mann, NSAR-Anamnese, seit 2 h schlagartiger Oberbauchschmerz, Abdomen bretthart, HF 118, RR 95/60, Laktat 3,8, freie Luft im CT bestätigt, nüchtern, keine Antikoagulation, 2 Zugänge liegen, Pip/Tazo läuft – bitte sofortige OP-Übernahme.'"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "acute-abdomen-q1",
+      "prompt": "Eine 76-jährige Patientin mit Vorhofflimmern (Apixaban wegen geplanter Zahn-OP vor 4 Tagen pausiert) stellt sich mit stärksten, seit 4 Stunden bestehenden diffusen Bauchschmerzen vor. Das Abdomen ist erstaunlich weich ohne Abwehrspannung. Was ist die wichtigste sofortige Maßnahme?",
+      "labItems": [
+        {
+          "name": "Laktat",
+          "value": "4,9",
+          "unit": "mmol/L",
+          "reference": "< 2,0",
+          "status": "criticalHigh"
+        },
+        {
+          "name": "Leukozyten",
+          "value": "19,6",
+          "unit": "/nL",
+          "reference": "4,0–10,0",
+          "status": "high"
+        },
+        {
+          "name": "Lipase",
+          "value": "38",
+          "unit": "U/L",
+          "reference": "< 60",
+          "status": "normal"
+        }
+      ],
+      "options": [
+        "Sofortige CT-Angiografie des Abdomens und chirurgisches/gefäßchirurgisches Konsil bei V. a. akute Mesenterialischämie",
+        "Stationäre Aufnahme zur Verlaufskontrolle mit Spasmolytika und Kontrolle des Laktats am nächsten Morgen",
+        "Ösophagogastroduodenoskopie (ÖGD) zum Ausschluss einer akuten Gastritis",
+        "Entlassung mit Pantoprazol und ambulanter Koloskopie, da kein Peritonismus vorliegt"
+      ],
+      "correctIndex": 0,
+      "explanation": "Die Diskrepanz zwischen vernichtendem Bauchschmerz und noch weichem Abdomen bei VHF (pausierte Antikoagulation) und Laktatanstieg ist das Lehrbuchbild der akuten Mesenterialischämie. Jede Verzögerung führt zur Darmnekrose; sofortige CT-Angiografie (arteriell + portalvenös) und chirurgische Vorstellung sind lebensrettend."
+    },
+    {
+      "id": "acute-abdomen-q2",
+      "prompt": "Eine 26-jährige Patientin kommt mit akuten rechtsseitigen Unterbauchschmerzen, Übelkeit und leichtem Schwindel in die ZNA. RR 100/65 mmHg, HF 108/min, lokaler Druckschmerz im rechten Unterbauch. Welche Diagnostik darf vor der chirurgischen Entscheidung keinesfalls fehlen?",
+      "options": [
+        "Sofortiger Schwangerschaftstest (Urin-/Serum-β-HCG) zum Ausschluss einer Extrauteringravidität",
+        "CT-Abdomen mit intravenösem und oralem Kontrastmittel als erste Maßnahme",
+        "Verzicht auf jegliche Analgesie bis zur operativen Laparoskopie",
+        "Routine-Koloskopie innerhalb von 24 Stunden"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bei jeder Frau im gebärfähigen Alter mit Unterbauchschmerzen (insbesondere bei Tachykardie/Hypotonie) muss sofort ein β-HCG-Test erfolgen, um eine lebensbedrohliche rupturierte Extrauteringravidität auszuschließen."
+    },
+    {
+      "id": "acute-abdomen-q3",
+      "prompt": "Ein 58-jähriger Patient mit Z. n. Sigmaresektion vor 3 Jahren stellt sich mit krampfartigen Bauchschmerzen, rezidivierendem galligem Erbrechen und seit 24 Stunden fehlendem Stuhl- und Windabgang vor. Auskultatorisch hörst du hochgestellte, klingende Darmgeräusche. Welche Erstmaßnahme ist neben Volumen/Elektrolyten und CT-Abdomen am wichtigsten?",
+      "options": [
+        "Anlage einer nasogastralen Magensonde zur Dekompression und Aspirationsprophylaxe sowie Nüchternheit",
+        "Orale Gabe von Macrogol und Lactulose zur Anregung der Darmpassage",
+        "Sofortige Gabe von Loperamid zur Beruhigung der hochgestellten Darmgeräusche",
+        "Entlassung mit ambulanter Abdomensonografie in 3 Tagen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Beim mechanischen Ileus (häufig Bridenileus nach Vor-OP) droht Erbrechen mit Aspiration sowie Darmischämie. Sofortige Nüchternheit, Magensonde zur Entlastung, Volumen-/Elektrolytausgleich, CT-Abdomen (Strangulationszeichen?) und chirurgische Mitbeurteilung sind essenziell. Laxanzien sind absolut kontraindiziert."
+    }
+  ],
+  "cards": [
+    {
+      "id": "acute-abdomen-c1",
+      "front": "Welche 5 lebensbedrohlichen Sofort-Diagnosen musst du bei jedem akuten Abdomen im Kopf haben?",
+      "back": "1. Hohlorganperforation\n2. Rupturiertes Bauchaortenaneurysma (BAA)\n3. Akute Mesenterialischämie\n4. Strangulationsileus (inkl. inkarzerierte Hernie)\n5. Rupturierte Extrauteringravidität (EUG)",
+      "tag": "Akutes Abdomen"
+    },
+    {
+      "id": "acute-abdomen-c2",
+      "front": "Wie unterscheidet sich das klinische Bild einer Peritonitis von einer Kolik?",
+      "back": "Peritonitis: Patient liegt reglos mit angezogenen Beinen, jeder Stoß/Husten schmerzt, Abwehrspannung.\nKolik (Galle/Niere): Patient ist motorisch unruhig, wälzt sich hin und her, Bauch zwischen den Wellen weich.",
+      "tag": "Klinische Untersuchung"
+    },
+    {
+      "id": "acute-abdomen-c3",
+      "front": "Darf man beim akuten Abdomen bereits vor dem chirurgischen Konsil Analgetika geben?",
+      "back": "Ja! Frühe, titrierte Analgesie (z. B. Piritramid oder Metamizol i.v.) ist leitliniengerecht, reduziert Stress und verschleiert eine echte Peritonitis/OP-Indikation nicht.",
+      "tag": "Akuttherapie"
+    },
+    {
+      "id": "acute-abdomen-c4",
+      "front": "Was bezeichnet der 'faule Frieden' bei der akuten Mesenterialischämie?",
+      "back": "Das trügerische symptomärmere Intervall nach ca. 6–12 Stunden, wenn die Darmwandnerven ischämisch absterben. Danach folgt rasch die letale Durchwanderungsperitonitis. Bei Verdacht sofort CT-Angio!",
+      "tag": "Mesenterialischämie"
+    },
+    {
+      "id": "acute-abdomen-c5",
+      "front": "Welcher Basis-Laborwert ist bei jeder Frau im gebärfähigen Alter mit Unterbauchschmerz obligat?",
+      "back": "β-HCG (Urin- oder Serum-Schwangerschaftstest) zum Ausschluss einer Extrauteringravidität (EUG) – unabhängig von Verhütungsangaben.",
+      "tag": "Red Flags"
+    },
+    {
+      "id": "acute-abdomen-c6",
+      "front": "Was sind die 4 sofortigen Basismaßnahmen bei V. a. mechanischen Ileus?",
+      "back": "1. Nüchtern lassen (keine oralen Laxanzien!)\n2. Magensonde legen (Dekompression + Aspirationsschutz)\n3. i.v.-Volumen- und Elektrolytausgleich (v. a. Kalium!)\n4. CT-Abdomen + chirurgisches Konsil (Ausschluss Strangulation/Hernie)",
+      "tag": "Ileus"
+    },
+    {
+      "id": "acute-abdomen-c7",
+      "front": "Wie lautet die empirische i.v.-Antibiose bei schwerer sekundärer Peritonitis / Hohlorganperforation?",
+      "back": "Breite Abdeckung von Enterobakterien und Anaerobiern: z. B. Piperacillin/Tazobactam 4,5 g i.v. oder Ceftriaxon 2 g + Metronidazol 500 mg i.v. (nach Hausstandard/AB-Stewardship).",
+      "tag": "Antibiose"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "pain-management",
+  "title": "Schmerztherapie im Klinikalltag",
+  "category": "Pharma",
+  "minutes": 12,
+  "clinicalHook": "Nachtdienst auf der Viszeralchirurgie: Ein 66-jähriger Patient (Tag 1 nach Hemikolektomie, Kreatinin 1,9 mg/dl, koronare Herzkrankheit) stöhnt vor Schmerzen (NRS 8/10). In der Kurve steht bisher nur „Paracetamol 1 g bei Bedarf“.",
+  "objective": "Akute und chronische Schmerzen nach dem WHO-Stufenschema zielgerichtet, sicher und patientenindividuell (Niere, Leber, Herz) mit Nicht-Opioiden, Opioiden und Begleitmedikation anordnen.",
+  "keyTakeaways": [
+    "Akutschmerz wird NICHT „von Stufe 1 langsam hochskaliert“ – bei starken Schmerzen (NRS ≥ 7) direkt mit Stufe 3 (Opioid i.v. titriert) plus Nicht-Opioid kombinieren!",
+    "Metamizol (Novalgin) 1 g als Kurzinfusion ist im deutschen Klinikalltag das Arbeitspferd bei viszeralen/postoperativen Schmerzen – aber immer langsam infundieren (Hypotonie!) und über Agranulozytose-Warnzeichen aufklären.",
+    "NSAR (Ibuprofen, Diclofenac, Etoricoxib) sind bei eGFR < 60, Herzinsuffizienz, KHK, GI-Ulkus und Antikoagulation extrem risikoreich – bei Älteren fast immer meiden!",
+    "Jede Opioid-Dauertherapie braucht von Tag 1 an eine feste Obstipationsprophylaxe (Macrogol/Natriumpicosulfat) und anfangs ein Bedarfs-Antiemetikum (z. B. Metoclopramid/Haloperidol/Ondansetron)."
+  ],
+  "redFlags": [
+    "Metamizol als schneller i.v.-Bolus gespritzt: Gefahr des akuten anaphylaktoiden/vasodilatatorischen Schocks – IMMER als Kurzinfusion über mind. 15–30 min in 100 ml NaCl!",
+    "Opioid-Überdosierung (Atemfrequenz < 8–10/min, Miosis, Somnolenz): sofort O₂, Atemweg sichern und Naloxon 0,04–0,1 mg fraktioniert langsam i.v. titrieren (nicht blind 0,4 mg schießen → akutes Entzugsdelir/Lungenödem!).",
+    "Halsschmerzen, Fieber oder Mundschleimhautulzera unter Metamizol: sofort Metamizol absetzen und Differenzialblutbild (Agranulozytose!) bestimmen."
+  ],
+  "sections": [
+    {
+      "title": "WHO-Stufe 1: Nicht-Opioide differenziert auswählen",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Nicht-Opioide im deutschen Krankenhaus (Dosierung & Grenzen)",
+          "columns": ["Wirkstoff", "Klinik-Standarddosis & Max/24 h", "Stärken & Kontraindikationen"],
+          "rows": [
+            ["Metamizol (Novalgin)", "500–1000 mg p.o. oder 1 g i.v. (Kurzinfusion ≥ 15 min) alle 6 h; max. 4 g/d", "Stark analgetisch + spasmolytisch (Koliken!) + antipyretisch; sicher bei Niere/Herz/Magen. Cave: Hypotonie bei schnellem i.v., Agranulozytose."],
+            ["Paracetamol", "1 g p.o. oder i.v. alle 6–8 h; max. 4 g/d (bei < 50 kg, Alkohol, Leberzirrhose max. 2 g/d!)", "Gut verträglich bei Niere/Magen/Herz; schwach antiphlogistisch. Cave: Lebertoxizität bei Überdosierung!"],
+            ["Ibuprofen", "400–600 mg p.o. alle 8 h; max. 1800–2400 mg/d (+ PPI-Schutz!)", "Stark bei entzündlichen/muskuloskelettalen Schmerzen. KI: eGFR < 60/AKI, Herzinsuffizienz, KHK, GI-Blutung, Antikoagulation."],
+            ["Parecoxib (COX-2 i.v.)", "40 mg i.v., dann 20–40 mg alle 12 h (max. 80 mg/d, kurzzeitig post-OP)", "Weniger GI-Blutung/Thrombozytenhemmung, aber GLEICHE kardiovaskuläre & renale KI wie Ibuprofen!"]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Diclofenac & KHK: Finger weg!",
+          "content": "Diclofenac besitzt das höchste kardiovaskuläre Risiko aller klassischen NSAR (ähnlich wie Coxibe) und ist bei KHK, Herzinsuffizienz, pAVK und zerebrovaskulärer Erkrankung kontraindiziert. Nutze bei multimorbiden internistischen Patienten primär Metamizol und/oder Paracetamol."
+        }
+      ]
+    },
+    {
+      "title": "WHO-Stufe 2 & 3: Opioide sicher titrieren & umrechnen",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Akutschmerz im Dienst: i.v.-Titration statt Unterdosierung",
+          "content": "Bei starken akuten Schmerzen (z. B. post-OP, Fraktur, Nierenkolik, Pankreatitis) ist die fraktionierte i.v.-Titration der sicherste und schnellste Weg: Piritramid (Dipidolor) 3,75 mg langsam i.v. (oder Morphin 2–3 mg langsam i.v.) geben, nach 5–10 min Wirkung & Atemfrequenz prüfen und bei Bedarf nachspritzen, bis NRS < 4. Auf Normalstation bei Opioid-naiven Patienten engmaschig überwachen!"
+        },
+        {
+          "type": "table",
+          "title": "Klinisch relevante Opioide & Äquivalenz (Orientierung)",
+          "columns": ["Opioid", "Klinik-Startdosis (Opioid-naiv)", "Praxis-Besonderheiten"],
+          "rows": [
+            ["Tilidin/Naloxon ret. (Stufe 2)", "50/4 mg 1-0-1 p.o.", "Kaum Obstipation, gut bei Niereninsuffizienz; Prodrug (unwirksam bei schwerster Leberinsuffizienz)."],
+            ["Tramadol (Stufe 2)", "50–100 mg p.o./i.v. alle 6–8 h", "Häufig Übelkeit/Delir bei Älteren! Senkt Krampfschwelle; Serotonin-Syndrom mit SSRI!"],
+            ["Piritramid (Dipidolor, Stufe 3)", "3,75–7,5 mg langsam i.v. (in 10 ml NaCl) oder 7,5–15 mg s.c.", "Deutscher Standard-Akutopioid post-OP/ZNA! Weniger Übelkeit als Morphin, reine i.v./s.c.-Gabe."],
+            ["Morphin (Stufe 3)", "2–5 mg i.v. oder 10 mg p.o. ret. 1-0-1", "Referenzsubstanz (oral:i.v. ≈ 3:1); bei eGFR < 30 ml/min MEIDEN (M6G-Akkumulation!)."],
+            ["Oxycodon (Stufe 3)", "5–10 mg ret. 1-0-1 p.o. (oft mit Naloxon: Targin)", "Etwa 1,5–2× stärker als Morphin p.o.; gut steuerbar."],
+            ["Hydromorphon (Stufe 3)", "2–4 mg ret. 1-0-1 p.o. (oder 0,5–1 mg i.v./s.c.)", "5–7,5× stärker als Morphin! Sehr gut bei Niereninsuffizienz (wenig aktive Metaboliten)."]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Drei Pflichtregeln bei jeder Opioid-Therapie",
+          "items": [
+            "Basis + Bedarf: Dauerhafte Basismedikation (retardiert, fest nach Uhrzeit) PLUS unretardierte Bedarfsdosis (= 1/6 der Tagesdosis) für Durchbruchschmerzen anordnen.",
+            "Begleitmedikation mitdenken: Obstipationsprophylaxe (z. B. Macrogol 1–2 Beutel/d) ab Tag 1 dauerhaft (keine Toleranzentwicklung!), Antiemetikum (z. B. Metoclopramid 10 mg oder Ondansetron 4 mg) für die ersten 3–5 Tage bei Bedarf.",
+            "Fentanyl-Pflaster sind NICHT für akute oder instabile Schmerzen geeignet (Wirkeintritt erst nach 12–24 h, extrem hohes Überdosierungsrisiko bei Opioid-naiven!)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Notfall: Opioid-Intoxikation & Naloxon richtig anwenden",
+      "blocks": [
+        {
+          "type": "practice",
+          "title": "Naloxon titrieren statt schießen",
+          "content": "Ziehe 1 Ampulle Naloxon (0,4 mg/1 ml) mit 9 ml NaCl 0,9 % auf (= 0,04 mg/ml). Spritze davon alle 2–3 Minuten 1–2 ml (0,04–0,08 mg) langsam i.v., bis der Patient wieder suffizient atmet (AF > 10/min, SpO₂ normal). Ziel ist NICHT sofortiges schmerzschreiendes Erwachen! Achtung: Naloxon wirkt nur 30–60 min – kürzer als fast alle Opioide → Patient zwingend weiter überwachen (Rebound-Atemdepression!)."
+        },
+        {
+          "type": "redFlag",
+          "title": "Delir-Risiko bei geriatrischen Patienten",
+          "content": "Unbehandelter Schmerz löst Delir aus – aber Tramadol, Pethidin und unkontrollierte NSAR ebenfalls! Bei älteren, niereninsuffizienten Patienten ist die Kombination aus Metamizol (oder Paracetamol) + vorsichtig titriertem Hydromorphon oder Oxycodon am sichersten."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "pain-management-q1",
+      "prompt": "Ein 68-jähriger Patient mit KHK und chronischer Niereninsuffizienz (eGFR 32 ml/min) klagt 6 Stunden nach Bauch-OP über starke Schmerzen (NRS 8/10). Welche Akutkombination ist am sinnvollsten?",
+      "options": [
+        "Diclofenac 75 mg i.v. + Ibuprofen 800 mg p.o.",
+        "Metamizol 1 g als Kurzinfusion über 20 min PLUS Piritramid 3,75 mg fraktioniert langsam i.v. unter Überwachung",
+        "Fentanyl-Pflaster 50 µg/h sofort aufkleben",
+        "Tramadol 200 mg als schnellen i.v.-Bolus"
+      ],
+      "correctIndex": 1,
+      "explanation": "NSAR/Diclofenac sind bei KHK und eGFR 32 ml/min kontraindiziert; Fentanyl-Pflaster sind für Akutschmerzen ungeeignet und bei Opioid-naiven gefährlich. Metamizol als Kurzinfusion plus titriertes Piritramid i.v. ist der sichere deutsche Klinikstandard."
+    },
+    {
+      "id": "pain-management-q2",
+      "prompt": "Ein 79-jähriger Patient unter neuer Oxycodon-Therapie wird nachts somnolent aufgefunden, Atemfrequenz 6/min, Stecknadelkopfpupillen, SpO₂ 84 %. Wie verabreichst du Naloxon korrekt?",
+      "options": [
+        "Sofort 2 mg Naloxon unverdünnt im schnellen Bolus und danach auf Normalstation schlafen lassen",
+        "Atemweg sichern/O₂ geben und Naloxon verdünnt in kleinen Schritten (0,04–0,08 mg i.v. alle 2–3 min) bis zur suffizienten Atmung titrieren, danach weiter überwachen",
+        "Naloxon 0,4 mg oral geben",
+        "Erst 1 Stunde abwarten, ob sich die Atmung spontan bessert"
+      ],
+      "correctIndex": 1,
+      "explanation": "Titriertes Naloxon (0,04–0,08 mg i.v.) hebt die Atemdepression auf, ohne eine akute Schmerzexplosion oder ein Entzugs-Lungenödem auszulösen. Wegen der kurzen HWZ (30–60 min) ist eine engmaschige Nachüberwachung Pflicht!"
+    },
+    {
+      "id": "pain-management-q3",
+      "prompt": "Welche Begleitmaßnahme darf bei Einleitung einer dauerhaften Opioid-Therapie (z. B. Hydromorphon ret. 1-0-1) NIEMALS vergessen werden?",
+      "options": [
+        "Dauerhafte prophylaktische Antibiotikagabe",
+        "Feste Obstipationsprophylaxe (z. B. Macrogol/Natriumpicosulfat) ab Tag 1",
+        "Routinemäßige Gabe von Naloxon i.v. jeden Morgen",
+        "Tägliche Bestimmung des Metamizol-Spiegels"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gegen Übelkeit und Sedierung unter Opioiden entwickelt sich meist nach wenigen Tagen eine Toleranz – gegen die Opioid-induzierte Obstipation jedoch NIE! Daher von Tag 1 an ein Laxans fest verordnen."
+    }
+  ],
+  "cards": [
+    {
+      "id": "pain-management-c1",
+      "front": "Wie wird Metamizol (Novalgin) 1 g i.v. korrekt verabreicht und warum?",
+      "back": "Immer als Kurzinfusion (z. B. in 100 ml NaCl über mind. 15–30 min), niemals als schneller Bolus → sonst Gefahr eines schweren Blutdruckabfalls / Schocks! Max. Tagesdosis: 4 g/24 h.",
+      "tag": "Schmerz"
+    },
+    {
+      "id": "pain-management-c2",
+      "front": "Maximaldosis Paracetamol bei normalgewichtigen Erwachsenen vs. Risikopatienten (< 50 kg, Leberzirrhose, Alkohol)?",
+      "back": "Standard: max. 4 g/24 h (1 g alle 6 h). Bei Untergewicht (< 50 kg), chronischem Alkoholabusus oder Leberzirrhose: max. 2 g/24 h!",
+      "tag": "Schmerz"
+    },
+    {
+      "id": "pain-management-c3",
+      "front": "Wichtige Warnzeichen einer Metamizol-induzierten Agranulozytose?",
+      "back": "Plötzliches Fieber, Schüttelfrost, Halsschmerzen, Schluckbeschwerden oder schmerzhafte Mundschleimhautulzera → Metamizol sofort stoppen und Differenzialblutbild bestimmen!",
+      "tag": "Sicherheit"
+    },
+    {
+      "id": "pain-management-c4",
+      "front": "Warum sind Fentanyl-Pflaster bei akuten Schmerzen oder Opioid-naiven Patienten kontraindiziert?",
+      "back": "Sehr langsamer Wirkeintritt (12–24 h), langes Nachwirken nach Abziehen (Depot in der Haut) und hohes Risiko einer verzögerten, tödlichen Atemdepression.",
+      "tag": "Opioide"
+    },
+    {
+      "id": "pain-management-c5",
+      "front": "Faustregel für die Bedarfsdosis (Durchbruchschmerz) bei fester Opioid-Basistherapie?",
+      "back": "Etwa 1/6 der gesamten 24-Stunden-Opioid-Tagesdosis als unretardierte Einzeldosis (z. B. bei 60 mg Morphin ret./Tag → 10 mg Morphin unretardiert bei Bedarf).",
+      "tag": "Opioide"
+    },
+    {
+      "id": "pain-management-c6",
+      "front": "Wie dosierst du Naloxon bei Opioid-bedingter Atemdepression richtig?",
+      "back": "1 Amp. (0,4 mg) auf 10 ml NaCl verdünnen (= 0,04 mg/ml) und fraktioniert 0,04–0,08 mg i.v. alle 2–3 min bis zur ausreichenden Atmung titrieren. Achtung: HWZ nur 30–60 min → nachüberwachen!",
+      "tag": "Notfall"
+    }
+  ]
+}

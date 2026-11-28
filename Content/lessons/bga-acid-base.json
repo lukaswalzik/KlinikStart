@@ -1,0 +1,212 @@
+{
+  "id": "bga-acid-base",
+  "title": "BGA & Säure-Basen-Haushalt",
+  "category": "Labor",
+  "minutes": 12,
+  "clinicalHook": "Zentrale Notaufnahme, 23:15 Uhr: Eine 29-jährige Patientin atmet tief und schnell (AF 30/min), riecht leicht fruchtig und wirkt somnolent. 2 Minuten nach der venösen Blutentnahme druckt das BGA-Gerät den Streifen aus: pH 7,12, pCO₂ 22 mmHg, HCO₃⁻ 7 mmol/l, Glukose 460 mg/dl, K⁺ 5,4 mmol/l.",
+  "objective": "Jede arterielle oder venöse BGA in 4 klaren Schritten unter 60 Sekunden befunden, die Anionenlücke sicher berechnen und kritische Befunde (Hyperkapnie, Laktatazidose, DKA, respiratorische Insuffizienz) sofort behandeln.",
+  "keyTakeaways": [
+    "Immer die 4-Schritte-Regel: (1) pH (Azidämie vs. Alkalämie), (2) pCO₂ & HCO₃⁻ (primär respiratorisch vs. metabolisch), (3) Kompensation (adäquat oder gemischte Störung?), (4) Anionenlücke & Laktat/Glukose/K⁺/Hb.",
+    "Eine venöse BGA reicht für pH, HCO₃⁻, Laktat, K⁺, Na⁺, Glukose und Hb völlig aus (venöser pH ca. 0,03–0,04 niedriger) – nur für die Oxygenierung (pO₂) brauchen Sie eine arterielle BGA.",
+    "Bei jeder metabolischen Azidose Anionenlücke berechnen (Na⁺ – Cl⁻ – HCO₃⁻; Norm 8–12 mmol/l): Erhöht = GOLDMARK/KUSMAUL (Laktat, Ketone, Urämie, Intoxikation).",
+    "Ein Laktat > 2 mmol/l (v. a. > 4 mmol/l) ist ein starkes Warnsignal für Gewebehypoperfusion (Sepsis, Schock, Mesenterialischämie) – immer zeitnah kontrollieren (Laktat-Clearance!)."
+  ],
+  "redFlags": [
+    "pH < 7,25 mit pCO₂ > 55–60 mmHg und Somnolenz/Erschöpfung (z. B. COPD-Exazerbation) → akute hyperkapnische respiratorische Azidose → sofort NIV-Indikation prüfen bzw. Intubationsbereitschaft!",
+    "Laktat > 4 mmol/l trotz scheinbar „normalem“ Blutdruck (okkulter Schock / kryptische Sepsis oder Mesenterialischämie) → sofort Volumentherapie, Fokussuche und Oberarzt-Info.",
+    "Respiratorische Azidose bei schwerem Asthmaanfall: Ein „normaler“ pCO₂ (40 mmHg) bei einem schwer erschöpften Asthmatiker ist KEINE Entwarnung, sondern Zeichen der drohenden Atemmuskelerschöpfung!"
+  ],
+  "sections": [
+    {
+      "title": "1. Das 4-Schritte-Schema für jeden BGA-Ausdruck",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Normwerte der arteriellen BGA (muss im Schlaf sitzen)",
+          "columns": ["Parameter", "Normwert (arteriell)", "Klinischer Schnellblick"],
+          "rows": [
+            ["pH", "7,35 – 7,45", "< 7,35 = Azidämie · > 7,45 = Alkalämie"],
+            ["pCO₂", "35 – 45 mmHg", "Respiratorische Komponente (Lunge/Ventilation)"],
+            ["HCO₃⁻ (aktuell/std.)", "22 – 26 mmol/l", "Metabolische Komponente (Niere/Stoffwechsel)"],
+            ["Base Excess (BE)", "–2 bis +2 mmol/l", "< –2 = Basendefizit (met. Azidose) · > +2 = Basenüberschuss"],
+            ["pO₂", "75 – 100 mmHg (altersabhängig)", "< 60 mmHg = respiratorische Partialinsuffizienz (Hypoxämie)"],
+            ["Laktat", "< 2,0 mmol/l", "> 2,0 Warnzeichen · > 4,0 schwerer Schock/Ischämie"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Die 4 Schritte (immer in dieser Reihenfolge!)",
+          "items": [
+            "Schritt 1 – pH ansehen: Ist es sauer (< 7,35) oder alkalisch (> 7,45)? (Der Körper überkompensiert fast nie – die pH-Richtung verrät die Primärstörung!)",
+            "Schritt 2 – Wer passt zum pH? (ROME-Regel: Respiratory Opposite, Metabolic Equal): Bei pH↓ und pCO₂↑ = primär respiratorische Azidose. Bei pH↓ und HCO₃⁻↓ = primär metabolische Azidose.",
+            "Schritt 3 – Kompensation prüfen: Bei metabolischer Azidose Winter-Formel: Erwarteter pCO₂ ≈ (1,5 × HCO₃⁻) + 8 (± 2). Ist der gemessene pCO₂ höher, liegt zusätzlich eine respiratorische Azidose (Erschöpfung!) vor.",
+            "Schritt 4 – Anionenlücke & Zusatzwerte: AL = Na⁺ – (Cl⁻ + HCO₃⁻). Dann IMMER den Rest des Zettels lesen: Laktat, K⁺, Na⁺, ionisiertes Ca²⁺, Glukose, Hb, CO-Hb/Met-Hb!"
+          ]
+        },
+        {
+          "type": "lab",
+          "title": "Beispiel 1: Diabetische Ketoazidose (High-Anion-Gap metabolische Azidose)",
+          "labItems": [
+            { "name": "pH (venös)", "value": "7,12", "unit": "", "reference": "7,32–7,42", "status": "criticalLow" },
+            { "name": "pCO₂", "value": "22", "unit": "mmHg", "reference": "38–50", "status": "low" },
+            { "name": "HCO₃⁻", "value": "7,0", "unit": "mmol/l", "reference": "22–26", "status": "criticalLow" },
+            { "name": "Natrium (Na⁺)", "value": "134", "unit": "mmol/l", "reference": "135–145", "status": "low" },
+            { "name": "Chlorid (Cl⁻)", "value": "101", "unit": "mmol/l", "reference": "98–107", "status": "normal" },
+            { "name": "Glukose", "value": "462", "unit": "mg/dl", "reference": "70–100", "status": "criticalHigh" },
+            { "name": "Kalium (K⁺)", "value": "5,4", "unit": "mmol/l", "reference": "3,5–5,1", "status": "high" }
+          ],
+          "caption": "Anionenlücke = 134 – (101 + 7) = 26 mmol/l (stark erhöht!). Respiratorisch über Kußmaul-Atmung (pCO₂ 22 mmHg, Winter-Formel: 1,5 × 7 + 8 = 18,5 ± 2) teilkompensiert. Cave: Trotz K⁺ 5,4 besteht ein massives Gesamtkörper-Kaliumdefizit!"
+        }
+      ]
+    },
+    {
+      "title": "2. Anionenlücke & die wichtigsten Ursachen (Merkhilfe KUSMAUL)",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Metabolische Azidose: Erhöhte vs. normale Anionenlücke",
+          "columns": ["Typ", "Anionenlücke", "Typische klinische Ursachen"],
+          "rows": [
+            ["High-Anion-Gap (HAGMA)", "> 12 mmol/l (unmessbare Säuren hinzugekommen)", "KUSMAUL / GOLDMARK: Ketoazidose (DKA, Alkohol, Hunger), Urämie, Salicylate/Methanol/Ethylen-Glykol, Laktatazidose (Sepsis, Schock, Metformin, Ischämie)"],
+            ["Normal-Anion-Gap (NAGMA, hyperchlorämisch)", "8–12 mmol/l (Bikarbonatverlust oder Cl⁻-Überschuss)", "Schwere Diarrhö (HCO₃⁻-Verlust im Stuhl), renal-tubuläre Azidose (RTA), massive Infusion von NaCl 0,9 %"]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Albumin-Korrektur der Anionenlücke nicht vergessen",
+          "content": "Bei kritisch Kranken mit niedrigem Albumin (z. B. Sepsis, Zirrhose) erscheint die Anionenlücke falsch-normal. Pro 1 g/dl Albumin unter 4 g/dl addieren Sie 2,5 mmol/l zur berechneten Anionenlücke."
+        }
+      ]
+    },
+    {
+      "title": "3. Respiratorische Störungen & Sauerstoff-Management",
+      "blocks": [
+        {
+          "type": "lab",
+          "title": "Beispiel 2: Dekompensierte COPD (akut-auf-chronische respiratorische Azidose)",
+          "labItems": [
+            { "name": "pH (arteriell)", "value": "7,24", "unit": "", "reference": "7,35–7,45", "status": "criticalLow" },
+            { "name": "pCO₂", "value": "74", "unit": "mmHg", "reference": "35–45", "status": "criticalHigh" },
+            { "name": "pO₂", "value": "54", "unit": "mmHg", "reference": "75–100", "status": "low" },
+            { "name": "HCO₃⁻", "value": "31", "unit": "mmol/l", "reference": "22–26", "status": "high" },
+            { "name": "SaO₂", "value": "84", "unit": "%", "reference": "95–99", "status": "low" }
+          ],
+          "caption": "Hohes HCO₃⁻ (31 mmol/l) verrät die chronische renale Kompensation einer bekannten COPD – der pH von 7,24 zeigt aber die akute Dekompensation! Ziel-SpO₂ 88–92 % und rascher Start einer nicht-invasiven Beatmung (NIV)."
+        },
+        {
+          "type": "bullets",
+          "title": "Arteriell vs. venös & Partial- vs. Globalinsuffizienz",
+          "items": [
+            "Respiratorische Partialinsuffizienz: pO₂ < 60 mmHg bei normalem/erniedrigtem pCO₂ (z. B. Pneumonie, LAE, Lungenödem) → O₂-Therapie + Ursache behandeln.",
+            "Respiratorische Globalinsuffizienz: pO₂ < 60 mmHg UND pCO₂ > 45 mmHg (Atempumpversagen, z. B. COPD, Opiatüberdosierung, Erschöpfung) → Ventilation unterstützen (NIV / Antidot / Intubation)!",
+            "O₂-Zielwerte (AWMF S3-Leitlinie): Standard-Patient SpO₂ 92–96 %; Risiko für Hyperkapnie (COPD, Obesitas-Hypoventilation, neuromuskulär) SpO₂ 88–92 %!"
+          ]
+        },
+        {
+          "type": "redFlag",
+          "title": "Kein blindes Natriumbikarbonat bei jeder Azidose!",
+          "content": "Bei Laktatazidose oder DKA behandeln Sie die URSACHE (Volumen, Sepsistherapie, Insulin) – blindes Puffern mit NaBic 8,4 % erhöht den pCO₂ (schlechte Ventilation!), senkt ionisiertes Kalzium und verschiebt Kalium. Bikarbonat nur gezielt bei pH < 7,10–7,15 (oder schwerem HCO₃⁻-Verlust/Intoxikation) nach Rücksprache mit dem Oberarzt."
+        }
+      ]
+    },
+    {
+      "title": "4. Praxis: BGA-Befund strukturiert ansagen",
+      "blocks": [
+        {
+          "type": "practice",
+          "title": "So übergeben Sie eine BGA souverän am Telefon",
+          "content": "„Arterielle BGA von Herrn Klein unter 4 l O₂/min: pH 7,24, pCO₂ 74 mmHg, pO₂ 54 mmHg, HCO₃⁻ 31 mmol/l, Laktat 1,4 mmol/l. Es liegt eine akute-auf-chronische respiratorische Azidose mit Globalinsuffizienz bei COPD-Exazerbation vor. Der Patient ist noch wach und kooperativ, ich stelle O₂ auf Ziel-SpO₂ 88–92 % ein, lasse Salbutamol/Ipratropium inhalieren und würde jetzt direkt die NIV-Therapie auf der IMC starten – einverstanden?“"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "bga-acid-base-q1",
+      "prompt": "Ein 71-jähriger Patient mit heftigsten, diffusen Bauchschmerzen bei erstaunlich weichem Bauch und bekanntem Vorhofflimmern (Marcumar vor 2 Wochen abgesetzt) hat folgende venöse BGA. Welche Diagnose müssen Sie SOFORT ausschließen?",
+      "labItems": [
+        { "name": "pH (venös)", "value": "7,26", "unit": "", "reference": "7,32–7,42", "status": "criticalLow" },
+        { "name": "pCO₂", "value": "30", "unit": "mmHg", "reference": "38–50", "status": "low" },
+        { "name": "HCO₃⁻", "value": "13", "unit": "mmol/l", "reference": "22–26", "status": "criticalLow" },
+        { "name": "Laktat", "value": "6,8", "unit": "mmol/l", "reference": "< 2,0", "status": "criticalHigh" },
+        { "name": "Glukose", "value": "118", "unit": "mg/dl", "reference": "70–100", "status": "normal" }
+      ],
+      "options": [
+        "Hyperventilationssyndrom mit respiratorischer Alkalose",
+        "Akute Mesenterialischämie mit schwerer Laktatazidose – sofort CT-Angiografie Abdomen und Chirurgie hinzuziehen",
+        "Diabetische Ketoazidose – sofort Insulinperfusor starten",
+        "Chronische kompensierte COPD-Exazerbation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Heftigste Bauchschmerzen bei (noch) weichem Abdomen + Vorhofflimmern ohne Antikoagulation + schwere Laktatazidose (pH 7,26, Laktat 6,8 mmol/l) ist der klassische Hochrisiko-Verdacht auf eine akute Mesenterialischämie! Jede Stunde zählt: Sofort KM-CT-Angiografie Abdomen + Viszeral-/Gefäßchirurgie!"
+    },
+    {
+      "id": "bga-acid-base-q2",
+      "prompt": "Eine 68-jährige COPD-Patientin kommt mit zunehmender Atemnot. Unter 6 l/min O₂ per Maske wird sie plötzlich schläfrig. Die arterielle BGA zeigt pH 7,23, pCO₂ 78 mmHg, pO₂ 95 mmHg, HCO₃⁻ 32 mmol/l. Welche Kombination ist jetzt korrekt?",
+      "labItems": [
+        { "name": "pH (arteriell)", "value": "7,23", "unit": "", "reference": "7,35–7,45", "status": "criticalLow" },
+        { "name": "pCO₂", "value": "78", "unit": "mmHg", "reference": "35–45", "status": "criticalHigh" },
+        { "name": "pO₂", "value": "95", "unit": "mmHg", "reference": "75–100", "status": "normal" },
+        { "name": "HCO₃⁻", "value": "32", "unit": "mmol/l", "reference": "22–26", "status": "high" }
+      ],
+      "options": [
+        "Sauerstoff sofort komplett abnehmen und abwarten",
+        "Sauerstoff auf 12 l/min erhöhen, um den CO₂-Abtransport zu beschleunigen",
+        "O₂ kontrolliert reduzieren (Ziel-SpO₂ 88–92 %), rasch NIV-Beatmung initiieren und nach 30–60 min BGA kontrollieren (bei weiterer Eintrübung Intubation)",
+        "Natriumbikarbonat 8,4 % 200 ml i.v. zum Ausgleich des pH geben"
+      ],
+      "correctIndex": 2,
+      "explanation": "Überhöhte O₂-Gabe bei COPD verstärkt das V/Q-Mismatch und die Hyperkapnie. Den Sauerstoff aber niemals komplett wegnehmen (Hypoxie tötet schneller!), sondern auf SpO₂ 88–92 % titrieren und bei pH < 7,35 rasch eine nicht-invasive Beatmung (NIV) beginnen."
+    },
+    {
+      "id": "bga-acid-base-q3",
+      "prompt": "Berechnen Sie die Anionenlücke aus folgenden Werten: Na⁺ 140 mmol/l, Cl⁻ 102 mmol/l, HCO₃⁻ 12 mmol/l, K⁺ 4,2 mmol/l. Wie ordnen Sie den Befund ein?",
+      "options": [
+        "Anionenlücke 26 mmol/l → deutlich erhöhte Anionenlücke (HAGMA)",
+        "Anionenlücke 10 mmol/l → normale Anionenlücke (NAGMA)",
+        "Anionenlücke 30 mmol/l → metabolische Alkalose",
+        "Anionenlücke 14 mmol/l → reine respiratorische Azidose"
+      ],
+      "correctIndex": 0,
+      "explanation": "AL = Na⁺ – (Cl⁻ + HCO₃⁻) = 140 – (102 + 12) = 26 mmol/l (Norm 8–12 mmol/l). Eine stark erhöhte Anionenlücke spricht für akkumulierte Säuren (Laktat, Ketone, Urämie, Intoxikation)."
+    }
+  ],
+  "cards": [
+    {
+      "id": "bga-acid-base-c1",
+      "front": "Wie lauten die 4 Schritte zur systematischen BGA-Interpretation?",
+      "back": "1. pH prüfen (Azidämie < 7,35 vs. Alkalämie > 7,45)\n2. Primärstörung bestimmen (pCO₂ vs. HCO₃⁻)\n3. Kompensation prüfen (z. B. Winter-Formel)\n4. Anionenlücke berechnen + Laktat, Elektrolyte, Glukose, Hb checken.",
+      "tag": "Schema"
+    },
+    {
+      "id": "bga-acid-base-c2",
+      "front": "Wie berechnen Sie die Anionenlücke und wie lautet der Normbereich?",
+      "back": "Anionenlücke = Na⁺ – (Cl⁻ + HCO₃⁻)\nNormbereich: 8–12 mmol/l (ohne Kalium).\n> 12 mmol/l = High-Anion-Gap metabolische Azidose (HAGMA).",
+      "tag": "Formel"
+    },
+    {
+      "id": "bga-acid-base-c3",
+      "front": "Wofür steht die Merkhilfe KUSMAUL bei metabolischer Azidose mit erhöhter Anionenlücke?",
+      "back": "K – Ketoazidose (DKA, Alkohol, Hunger)\nU – Urämie (Nierenversagen)\nS – Salicylate\nM – Methanol\nA – Äthylenglykol (Ethylen-Glykol)\nU – (Urämie)\nL – Laktatazidose (Sepsis, Schock, Ischämie, Metformin)",
+      "tag": "Differenzialdiagnose"
+    },
+    {
+      "id": "bga-acid-base-c4",
+      "front": "Wie lautet die Winter-Formel zur Prüfung der respiratorischen Kompensation einer metabolischen Azidose?",
+      "back": "Erwarteter pCO₂ (mmHg) = (1,5 × HCO₃⁻) + 8 (± 2).\nGemessener pCO₂ deutlich höher → zusätzliche respiratorische Azidose (drohende Erschöpfung!).",
+      "tag": "Formel"
+    },
+    {
+      "id": "bga-acid-base-c5",
+      "front": "Welche SpO₂-Zielbereiche gelten laut S3-Leitlinie für Standardpatienten vs. Hyperkapnie-Risikopatienten (z. B. COPD)?",
+      "back": "Standardpatient: SpO₂ 92–96 %.\nHyperkapnie-Risiko (COPD, Obesitas-Hypoventilation, neuromuskulär): SpO₂ 88–92 %.",
+      "tag": "Sauerstoff"
+    },
+    {
+      "id": "bga-acid-base-c6",
+      "front": "Wann reicht eine venöse BGA (vBGA) aus und wann brauchen Sie zwingend eine arterielle BGA (aBGA)?",
+      "back": "vBGA reicht für: pH (ca. 0,03 niedriger), HCO₃⁻, Laktat, K⁺, Na⁺, Glukose, Hb und zum Ausschluss einer Hyperkapnie (ven. pCO₂ < 45 mmHg schließt art. Hyperkapnie zuverlässig aus).\naBGA nötig für: exakten pO₂ (Oxygenierung) und exakten pCO₂ bei schwerer respiratorischer Insuffizienz/NIV.",
+      "tag": "Praxis"
+    }
+  ]
+}

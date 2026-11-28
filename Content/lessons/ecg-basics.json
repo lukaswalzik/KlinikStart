@@ -1,67 +1,210 @@
 {
   "id": "ecg-basics",
-  "objective": "Du übersetzt Kästchen in Zeit und Spannung und liest ein EKG in fester Reihenfolge.",
+  "title": "EKG-Grundlagen & Leseschema",
+  "category": "EKG",
+  "minutes": 12,
+  "clinicalHook": "Nachtdienst, 02:30 Uhr: Die Pflege drückt Ihnen ein frisch geschriebenes 12-Kanal-EKG eines 68-jährigen Patienten mit Schwindel in die Hand und fragt: „Sieht das normal aus oder soll ich den Monitor holen?“",
+  "objective": "Jedes 12-Kanal-EKG in unter 60 Sekunden nach einem festen 6-Schritte-Schema sicher befunden und sofort entscheiden, ob unmittelbarer Handlungsbedarf besteht.",
+  "keyTakeaways": [
+    "Immer zuerst Technik prüfen: 25 mm/s vs. 50 mm/s Papierlauf und 10 mm/mV Eichung – sonst verrechnen Sie sich bei Frequenz und Zeiten um den Faktor 2.",
+    "Mit dem festen 6-Schritte-Schema (Rhythmus → Frequenz → Lagetyp → Zeiten → QRS-Morphologie → ST/T) übersehen Sie weder AV-Blöcke noch QTc-Verlängerungen.",
+    "Normzeiten sitzen im Schlaf: PQ 120–200 ms, QRS < 120 ms, QTc < 450 ms (Mann) bzw. < 460 ms (Frau); ab QTc > 500 ms droht Torsade de Pointes.",
+    "Ein EKG wird niemals ohne Patienten befundet – vergleichen Sie immer mit einem Vor-EKG aus dem KIS."
+  ],
+  "redFlags": [
+    "Unregelmäßiger oder extrem langsamer/schneller Rhythmus (< 40/min oder > 150/min) bei symptomatischem Patienten (Schwindel, Synkope, RR < 90 mmHg) → sofort Monitor & Defibrillator ans Bett.",
+    "QTc > 500 ms (z. B. unter Haloperidol, Amiodaron, Ciprofloxacin oder Hypokaliämie) → akutes Risiko für Torsade de Pointes; sofort K⁺/Mg²⁺ prüfen und Auslöser pausieren.",
+    "Plötzliche Änderung gegenüber dem Vor-EKG (neuer Schenkelblock, neuer Lagetyp wie SIQIII-Typ, neue T-Negativierungen) → immer bis zum Beweis des Gegenteils akut abklären."
+  ],
   "sections": [
     {
-      "title": "Vor dem Ausmessen",
-      "body": "Prüfe Person, Zeitpunkt, Vollständigkeit und Signalqualität. Die zwölf Ableitungen zeigen elektrische Aktivität aus verschiedenen Richtungen. Ableitung und Kalibrierung stehen auf dem Ausdruck."
+      "title": "1. Technik-Check & das 6-Schritte-Leseschema",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Bevor Sie eine einzige Zacke bewerten",
+          "content": "In deutschen Kliniken laufen EKGs standardmäßig mit 50 mm/s (oft auf Station) oder 25 mm/s (häufig im Rettungsdienst und Monitorstreifen). Wer blind Kästchen zählt, hält eine 100/min-Tachykardie für 50/min oder übersieht einen breiten QRS-Komplex. Prüfen Sie daher immer zuerst die Fußzeile und das Eichrechteck (10 mm Höhe = 1 mV) sowie mögliche Elektrodenvertauschungen (z. B. P und QRS in I komplett negativ bei Armvertauschung)."
+        },
+        {
+          "type": "ecg",
+          "title": "Referenz: Normaler Sinusrhythmus",
+          "ecgPreset": "sinus",
+          "caption": "Regelmäßige R-R-Abstände, vor jedem QRS eine positive P-Welle in II, PQ konstant (~160 ms), schmaler QRS (< 100 ms), isoelektrische ST-Strecke."
+        },
+        {
+          "type": "bullets",
+          "title": "Das 6-Schritte-Schema für jedes EKG",
+          "items": [
+            "1. Rhythmus: Regelmäßig? P-Welle vor jedem QRS (positiv in II, negativ in aVR)? Konstante PQ-Zeit?",
+            "2. Frequenz: Bei 25 mm/s → 300 / große Kästchen (5 mm). Bei 50 mm/s → 600 / große Kästchen. Bei Arrhythmie: QRS in 6 Sekunden zählen × 10.",
+            "3. Lagetyp: Hauptausschlag in I und II/aVF prüfen (beide positiv = Indifferenz-/Linkstyp; I negativ, aVF positiv = Rechtstyp).",
+            "4. Zeiten: PQ (120–200 ms), QRS (< 120 ms), QTc (Bazett-Formel, Norm < 450/460 ms).",
+            "5. QRS-Morphologie: R-Progression V1→V6 (Umschlagzone V3/V4), pathologische Q-Zacken (> 40 ms oder > 1/4 R), Hypertrophiezeichen (Sokolow-Lyon).",
+            "6. Repolarisation (ST/T): ST-Hebungen oder -Senkungen am J-Punkt, T-Wellen-Morphologie (zeltförmig, terminal negativ, biphasisch)."
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Oberarzt-Tipp: Immer die Maschine anzweifeln",
+          "content": "Die automatische EKG-Auswertung liegt bei Vorhofflimmern mit Artefakten, Schrittmacher-EKGs und subtiler Ischämie regelmäßig daneben. Verlassen Sie sich auf die automatisch gemessenen Millisekunden nur als Plausibilitätscheck – Rhythmus und ST-Strecke lesen Sie immer selbst."
+        }
+      ]
     },
     {
-      "title": "Die beiden Achsen",
-      "body": "Horizontal läuft die Zeit. Bei 25 mm/s dauert 1 mm 40 ms, bei 50 mm/s 20 ms. Vertikal wird Spannung gemessen. Bei 10 mm/mV entspricht 1 mm genau 0,1 mV.",
-      "recallCardID": "ecg-basics-spannung"
+      "title": "2. Papierlauf, Frequenz & Normzeiten griffbereit",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Papierlauf & Umrechnung auf einen Blick",
+          "columns": ["Parameter", "25 mm/s (Standard internat. / RD)", "50 mm/s (oft Klinik-Standard)"],
+          "rows": [
+            ["1 kleines Kästchen (1 mm)", "40 ms (0,04 s)", "20 ms (0,02 s)"],
+            ["1 großes Kästchen (5 mm)", "200 ms (0,20 s)", "100 ms (0,10 s)"],
+            ["Frequenz-Faustregel", "300 / Anzahl großer Kästchen", "600 / Anzahl großer Kästchen"],
+            ["PQ-Norm (120–200 ms)", "3–5 kleine Kästchen", "6–10 kleine Kästchen"],
+            ["QRS-Norm (< 120 ms)", "< 3 kleine Kästchen", "< 6 kleine Kästchen"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Klinisch entscheidende EKG-Zeiten & Konsequenzen",
+          "columns": ["Intervall", "Normbereich", "Pathologisch & Sofortgedanke"],
+          "rows": [
+            ["PQ-Zeit", "120–200 ms", "> 200 ms: AV-Block I° (Betablocker/Digitalis prüfen). < 120 ms + Delta-Welle: WPW-Syndrom."],
+            ["QRS-Breite", "< 120 ms (ideal < 100 ms)", "≥ 120 ms: Schenkelblock (LSB/RSB), ventrikulärer Rhythmus, Hyperkaliämie oder Intoxikation (Na-Kanalblocker)."],
+            ["QTc-Zeit", "♂ < 450 ms, ♀ < 460 ms", "> 480 ms kritisch, > 500 ms Torsade-Gefahr! Elektrolyte (K⁺, Mg²⁺, Ca²⁺) + Medikamentenliste prüfen."]
+          ]
+        },
+        {
+          "type": "ecg",
+          "title": "Sinusbradykardie vs. kritische Bradykardie",
+          "ecgPreset": "brady",
+          "caption": "Regelmäßige Sinusbradykardie (~44/min) mit normaler P-Welle vor jedem QRS. Beim jungen Sportler nachts harmlos, beim 80-Jährigen mit Schwindel und Betablocker/Digoxin abklärungsbedürftig."
+        }
+      ]
     },
     {
-      "title": "Immer dieselbe Reihenfolge",
-      "body": "Frequenz und Regelmäßigkeit, P-Wellen und Beziehung zum QRS, Achse, Intervalle und QRS-Breite, dann ST-Strecke und T-Wellen prüfen. Zum Schluss mit Symptomen und Vor-EKG verbinden."
-    }
-  ],
-  "cards": [
-    {
-      "id": "ecg-basics-zeit",
-      "prompt": "Wie viel Zeit repräsentieren fünf kleine Kästchen bei 25 mm/s?",
-      "answer": "5 mm entsprechen 200 ms."
+      "title": "3. Lagetyp & Cabrera-Kreis pragmatisch lesen",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Die 2-Ableitungen-Methode für den Dienst",
+          "content": "Sie müssen im Dienst keine Winkelgrad-Berechnungen anstellen. Schauen Sie auf Ableitung I und aVF (Daumen-Regel): Sind beide positiv, liegt der Lagetyp normal (Indifferenz- bis Steiltyp). Ist I positiv und aVF negativ, schauen Sie auf II: II positiv = noch Linkstyp (bei Älteren oft normal); II negativ = überdrehter Linkstyp (V. a. linksanteriorer Hemiblock). Ist I negativ und aVF positiv = Rechtstyp (bei Erwachsenen immer abklären: Rechtsherzbelastung, Lungenembolie, COPD, alter Lateralinfarkt oder Armvertauschung!)."
+        },
+        {
+          "type": "table",
+          "title": "Lagetyp-Schnellcheck (Ableitungen I, II, aVF)",
+          "columns": ["Lagetyp", "I", "II", "aVF", "Klinische Bedeutung"],
+          "rows": [
+            ["Überdrehter Linkstyp", "+", "–", "–", "Linksanteriorer Hemiblock (LAH), oft bei KHK/Hypertonie"],
+            ["Linkstyp", "+", "+", "–", "Häufig ab 50 J. physiologisch oder bei LV-Hypertrophie"],
+            ["Indifferenztyp", "+", "+", "+", "Normalbefund"],
+            ["Steiltyp", "+", "+", "+", "Schlanke/junge Patienten; aVL oft negativ"],
+            ["Rechtstyp", "–", "+/–", "+", "Red Flag beim Erwachsenen: LAE? COPD? Elektroden vertauscht?"]
+          ]
+        },
+        {
+          "type": "redFlag",
+          "title": "Vorsicht bei neuem Rechtstyp oder SIQIII-Typ",
+          "content": "Tritt bei einem Patienten mit Dyspnoe plötzlich ein Rechtstyp oder ein SIQIII-Muster (tiefes S in I, Q und negatives T in III) auf, denken Sie sofort an eine akute Rechtsherzbelastung bei Lungenembolie – auch wenn das EKG allein eine LAE niemals ausschließt."
+        }
+      ]
     },
     {
-      "id": "ecg-basics-spannung",
-      "prompt": "Wie viel Spannung sind 5 mm bei 10 mm/mV?",
-      "answer": "0,5 mV."
-    },
-    {
-      "id": "ecg-basics-tempo",
-      "prompt": "Wie ändert sich die Dauer eines Kästchens bei 50 statt 25 mm/s?",
-      "answer": "Sie halbiert sich auf 20 ms pro Millimeter."
+      "title": "4. Was sage ich dem Oberarzt? (Befund-Formulierung)",
+      "blocks": [
+        {
+          "type": "practice",
+          "title": "Muster-Formulierung für Kurve & Übergabe",
+          "content": "Schlechte Ansage: „Das EKG sieht irgendwie komisch aus, bisschen langsam.“\n\nSouveräne Oberarzt-Ansage: „12-Kanal-EKG von Frau Müller (50 mm/s): Sinusrhythmus, HF 44/min, Linkstyp, PQ 210 ms (AV-Block I°), schmaler QRS 92 ms, QTc 430 ms, regelrechte R-Progression, keine akuten ST-Streckenveränderungen im Vergleich zum Vor-EKG. Die Patientin ist aktuell wach, RR 105/65 mmHg, kein Schwindel – sie nimmt seit gestern neu Metoprolol 95 mg, ich würde die Dosis pausieren und die Elektrolyte kontrollieren.“"
+        },
+        {
+          "type": "bullets",
+          "title": "Checkliste: Wann Vor-EKG & Verlauf zwingend sind",
+          "items": [
+            "Bei jedem Thoraxschmerz: EKG innerhalb von 10 Minuten schreiben und bei anhaltender Beschwerde nach 15–30 Minuten wiederholen.",
+            "Bei unklaren T-Negativierungen oder grenzwertigen ST-Veränderungen: Altes EKG aus dem Archiv ziehen – altbekannt vs. neu ändert das gesamte Management.",
+            "Nach Gabe QTc-verlängernder Medikamente (z. B. Amiodaron, Haloperidol, Makrolide): Kontroll-EKG nach 24–48 h dokumentieren."
+          ]
+        }
+      ]
     }
   ],
   "questions": [
     {
-      "id": "ecg-basics-mc",
-      "prompt": "Der QRS misst 4 mm bei 50 mm/s. Wie lange dauert er?",
+      "id": "ecg-basics-q1",
+      "prompt": "Auf Ihrer Station läuft das EKG mit 50 mm/s. Sie zählen zwischen zwei R-Zacken genau 5 große Kästchen (25 mm) bei regelmäßigem Rhythmus. Welche Herzfrequenz liegt vor?",
       "options": [
-        "80 ms",
-        "160 ms",
-        "200 ms"
+        "60/min",
+        "120/min",
+        "75/min",
+        "100/min"
       ],
-      "correctIndex": 0,
-      "explanation": "4 × 20 ms = 80 ms. Der Papierlauf gehört zur Messung.",
-      "afterSection": 1,
-      "worksheet": {
-        "prompt": "Wie lange dauert dieser QRS-Komplex?",
-        "rows": [
-          "Papierlauf   50 mm/s",
-          "QRS-Breite   4 kleine Kästchen (4 mm)"
-        ],
-        "hint": "Bei diesem Papierlauf entspricht ein Kästchen 20 ms.",
-        "explanation": "4 × 20 ms ergibt 80 ms.",
-        "number": 80,
-        "unit": "ms"
-      }
+      "correctIndex": 1,
+      "explanation": "Bei 50 mm/s gilt die Formel 600 / Anzahl großer Kästchen (5 mm). 600 / 5 = 120/min. Wer fälschlich mit 300 rechnet (gilt nur bei 25 mm/s), unterschätzt die Tachykardie um die Hälfte!"
+    },
+    {
+      "id": "ecg-basics-q2",
+      "prompt": "Sie sehen dieses Monitor-EKG (25 mm/s) bei einem 78-jährigen Patienten unter Bisoprolol 10 mg, der über leichten Schwindel beim Aufstehen klagt (RR 110/65 mmHg, wach, orientiert). Was ist Ihre korrekte Erstbefundung?",
+      "ecgPreset": "brady",
+      "options": [
+        "AV-Block III° mit ventrikulärem Ersatzrhythmus – sofortige Schrittmacheranlage",
+        "Sinusbradykardie (~44/min) – Betablocker-Überdosierung/Elektrolyte prüfen und Patienten engmaschig überwachen",
+        "Vorhofflimmern mit langsamer Überleitung – sofortige Kardioversion",
+        "Normaler Sinusrhythmus – keine weiteren Maßnahmen nötig"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vor jedem schmalen QRS-Komplex steht eine regelmäßige P-Welle mit konstanter PQ-Zeit: Es handelt sich um eine Sinusbradykardie (~44/min). Bei noch stabilem RR stehen Ursachenklärung (Betablocker, K⁺, TSH, Ischämie), Pausieren bradykardisierender Medikation und Monitoring im Vordergrund."
+    },
+    {
+      "id": "ecg-basics-q3",
+      "prompt": "Bei einer 74-jährigen Patientin mit Delir unter Haloperidol i.v. und Ciprofloxacin messen Sie im Kontroll-EKG eine QTc-Zeit von 535 ms. Welches Risiko steht akut im Vordergrund und was tun Sie zuerst?",
+      "options": [
+        "AV-Block III° – Atropin 0,5 mg i.v. bereitlegen",
+        "Torsade-de-Pointes-Tachykardie – Auslöser sofort absetzen, Monitor anlegen, K⁺ (> 4,0 mmol/l) und Mg²⁺ hoch-normal einstellen",
+        "Vorhofflattern – sofortige therapeutische Antikoagulation starten",
+        "Akuter STEMI – unverzügliche Herzkatheter-Aktivierung"
+      ],
+      "correctIndex": 1,
+      "explanation": "Eine QTc > 500 ms birgt ein hohes Risiko für polymorphe Kammertachykardien (Torsade de Pointes). Sofortmaßnahmen: QTc-verlängernde Medikamente pausieren, Telemetrie/Monitor anlegen und Kalium sowie Magnesium (z. B. Magnesiumsulfat 2 g i.v.) optimieren."
     }
   ],
-  "sources": [
+  "cards": [
     {
-      "title": "Elektrokardiographie",
-      "url": "https://www.msdmanuals.com/de/profi/herz-kreislauf-krankheiten/kardiovaskul%C3%A4re-tests-und-verfahren/elektrokardiographie"
+      "id": "ecg-basics-c1",
+      "front": "Wie lautet die Frequenz-Faustregel bei 25 mm/s vs. 50 mm/s Papierlauf?",
+      "back": "25 mm/s: 300 / Anzahl großer Kästchen (5 mm).\n50 mm/s: 600 / Anzahl großer Kästchen (5 mm).\nBei unregelmäßigem Rhythmus: QRS in 6 s zählen × 10.",
+      "tag": "EKG-Technik"
+    },
+    {
+      "id": "ecg-basics-c2",
+      "front": "Nennen Sie das 6-Schritte-Schema zur systematischen EKG-Befundung.",
+      "back": "1. Rhythmus\n2. Frequenz\n3. Lagetyp\n4. Zeiten (PQ, QRS, QTc)\n5. QRS-Morphologie (R-Progression, Q-Zacken)\n6. Repolarisation (ST-Strecke, T-Welle)",
+      "tag": "Schema"
+    },
+    {
+      "id": "ecg-basics-c3",
+      "front": "Wie lauten die Normbereiche für PQ-, QRS- und QTc-Zeit?",
+      "back": "PQ: 120–200 ms\nQRS: < 120 ms (ideal < 100 ms)\nQTc: ♂ < 450 ms, ♀ < 460 ms (kritisch ab > 500 ms → Torsade-Risiko).",
+      "tag": "Normwerte"
+    },
+    {
+      "id": "ecg-basics-c4",
+      "front": "Woran erkennen Sie eine Armelektroden-Vertauschung im 12-Kanal-EKG?",
+      "back": "Ableitung I ist komplett „auf den Kopf gestellt“ (negative P-Welle, negativer QRS, negatives T), während aVR positiv wird – bei normaler R-Progression in den Brustwandableitungen.",
+      "tag": "Artefakte"
+    },
+    {
+      "id": "ecg-basics-c5",
+      "front": "Welche Kombination in I, II und aVF spricht für einen überdrehten Linkstyp?",
+      "back": "I positiv, II negativ, aVF negativ → typisch für einen linksanterioren Hemiblock (LAH).",
+      "tag": "Lagetyp"
+    },
+    {
+      "id": "ecg-basics-c6",
+      "front": "Ab welcher QTc-Zeit droht akut eine Torsade de Pointes und welche 3 Sofortmaßnahmen leiten Sie ein?",
+      "back": "Ab QTc > 500 ms.\n1. QTc-verlängernde Medikamente sofort pausieren (z. B. Haloperidol, Makrolide, Fluorchinolone, Amiodaron).\n2. Monitorüberwachung anlegen.\n3. K⁺ (> 4,0 mmol/l) und Mg²⁺ (z. B. 2 g MgSO₄ i.v.) substituieren.",
+      "tag": "Red Flag"
     }
   ]
 }

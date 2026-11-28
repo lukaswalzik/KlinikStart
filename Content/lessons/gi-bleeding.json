@@ -1,0 +1,175 @@
+{
+  "id": "gi-bleeding",
+  "title": "Gastrointestinale Blutung",
+  "category": "Notaufnahme",
+  "minutes": 12,
+  "clinicalHook": "Nachtdienst ZNA, 01:50 Uhr: Ein 68-jähriger Mann mit Arthrose (tägliche Ibuprofen-Einnahme) und Vorhofflimmern (Apixaban) erbricht im Wartebereich eine große Schale kaffeesatzartiger, teils hellroter Flüssigkeit. RR 92/58 mmHg, HF 118/min, auf dem Weg zur Liege setzt er pechschwarzen Teerstuhl ab.",
+  "objective": "Obere und untere gastrointestinale Blutungen sicher einordnen, in den ersten 10 Minuten hämodynamisch stabilisieren, die richtige Akutmedikation (PPI, bei Zirrhose Terlipressin + Ceftriaxon!) starten und den Endoskopie-Zeitpunkt bestimmen.",
+  "keyTakeaways": [
+    "Stabilisierung schlägt Endoskopie: Zuerst ABCDE, 2 großlumige Zugänge (mind. 18G), Kreuzblut/4 EKs anfordern, Vollelektrolytlösung und Gerinnungsstatus (inkl. DOAK-/Marcumar-Anamnese!) – erst den stabilen Patienten endoskopieren.",
+    "Ein normaler Initial-Hb schließt eine massive akute GI-Blutung NIEMALS aus (Hämodilution dauert Stunden!) – klinische Schockzeichen (HF, RR, Laktat) zählen!",
+    "Obere GI-Blutung (oberhalb Lig. Treitz, ~85 %): Hämatemesis, Kaffeesatzerbrechen, Meläna (auch Hämatochezie bei massiver OGIB!). Therapie: Pantoprazol 80 mg i.v. Bolus, dann Perfusor (8 mg/h) bzw. 2×40 mg i.v. + ÖGD innerhalb ≤ 24 h (bei Instabilität/Varizen ≤ 12 h).",
+    "Bei bekanntem/vermutetem Leberzirrhose-Patienten mit OGIB IMMER an Ösophagusvarizen denken: Zusätzlich Terlipressin 2 mg i.v. (dann 1–2 mg alle 4–6 h) UND Ceftriaxon 1–2 g i.v. als Infektprophylaxe – senkt nachweislich die Mortalität!"
+  ],
+  "redFlags": [
+    "Bluterbrechen + hämodynamischer Schock (RR < 90, HF > 120) oder Eintrübung → Aspirationsgefahr! Anästhesie zur Schutzintubation vor Notfall-ÖGD einbinden + Massivtransfusion vorbereiten.",
+    "Hellroter Blutabgang per anum (Hämatochezie) + Schock/Tachykardie: In 10–15 % steckt dahinter eine MASSIVE obere GI-Blutung mit rascher Darmpassage → im Zweifel zuerst ÖGD!",
+    "Bekannte Leberzirrhose + GI-Blutung → restriktive Transfusion (Ziel-Hb 7–8 g/dl! Übertransfusion erhöht den Pfortaderdruck und sprengt die Varizen erneut auf!) + Terlipressin + Ceftriaxon!"
+  ],
+  "sections": [
+    {
+      "title": "1. Obere vs. untere GI-Blutung & die wichtigsten Ursachen",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Klinische Einordnung am Patientenbett",
+          "columns": ["Merkmal", "Obere GI-Blutung (OGIB, ~85 %)", "Untere GI-Blutung (UGIB, ~15 %)"],
+          "rows": [
+            ["Anatomische Grenze", "Proximal des Lig. Treitz (Ösophagus, Magen, Duodenum)", "Distal des Lig. Treitz (Jejunum, Ileum, Kolon, Rektum)"],
+            ["Leitsymptom", "Hämatemesis (hellrot), Kaffeesatzerbrechen, Meläna (Teerstuhl – typischer Geruch!)", "Hämatochezie (hell- bis dunkelrotes Blut per anum); cave: massive OGIB macht auch Hämatochezie!"],
+            ["Häufigste Ursachen", "Ulcus ventriculi/duodeni (NSAR! H. pylori), Ösophagusvarizen (Zirrhose), Mallory-Weiss, Erosionen, Tumoren", "Divertikelblutung (Nr. 1, schmerzlos!), Angiodysplasien, Kolitis, Tumoren, Hämorrhoiden"],
+            ["Labor-Hinweis", "Harnstoff steigt oft disproportional zu Kreatinin (verdautes Blutprotein im Darm!)", "Harnstoff/Kreatinin-Verhältnis meist normal"]
+          ]
+        },
+        {
+          "type": "lab",
+          "title": "Typisches Labor bei akuter oberer GI-Blutung unter Marcumar",
+          "labItems": [
+            { "name": "Hämoglobin (Hb)", "value": "8,1", "unit": "g/dl", "reference": "13,5–17,5", "status": "criticalLow" },
+            { "name": "Harnstoff", "value": "94", "unit": "mg/dl", "reference": "17–43", "status": "high" },
+            { "name": "Kreatinin", "value": "1,0", "unit": "mg/dl", "reference": "0,7–1,2", "status": "normal" },
+            { "name": "INR", "value": "4,2", "unit": "", "reference": "0,85–1,15", "status": "criticalHigh" },
+            { "name": "Thrombozyten", "value": "188", "unit": "/nl", "reference": "150–400", "status": "normal" },
+            { "name": "Laktat (vBGA)", "value": "3,4", "unit": "mmol/l", "reference": "< 2,0", "status": "high" }
+          ],
+          "caption": "Klassischer Hinweis auf eine obere GI-Blutung: Isoliert stark erhöhter Harnstoff bei normalem Kreatinin! Bei INR 4,2 und aktiver Blutung sofort PPSB + Vitamin K i.v.!"
+        }
+      ]
+    },
+    {
+      "title": "2. Was mache ich in den ersten 10 Minuten? (S2k-Leitlinie DGVS)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Der 10-Minuten-Notfallplan bei akuter GI-Blutung",
+          "items": [
+            "1. ABCDE & Monitoring: Nüchtern lassen! Monitor (EKG, SpO₂, RR alle 5 min), O₂ bei SpO₂ < 92 %, Atemweg bei Somnolenz/massivem Erbrechen sichern.",
+            "2. Zugänge & Blutabnahme: 2 großlumige venöse Zugänge (mind. 18G, besser 16G). Sofort BB, Gerinnung (Quick/INR, aPTT, Fibrinogen), Krea/Harnstoff/E'lyte/Leber, vBGA (Hb & Laktat in 2 min!) und SOFORT Blutgruppe + Kreuzblut (z. B. 2–4 EKs bereithalten!).",
+            "3. Volumentherapie: Balancierte Vollelektrolytlösung zügig infundieren (500–1000 ml Bolus bei Hypotonie/Tachykardie), aber keine unkritische Überwässerung.",
+            "4. Medikamentöse Ersttherapie OGIB: Pantoprazol 80 mg i.v. als Bolus (danach 8 mg/h Perfusor oder 2×40 mg i.v.). Bei V. a. Varizenblutung (Leberzirrhose/Ikterus/Aszites/Spider Naevi) ZUSÄTZLICH: Terlipressin 2 mg i.v. (cave KHK/Ischämie!) + Ceftriaxon 1–2 g i.v.!",
+            "5. Antikoagulation & Gerinnung korrigieren: Antikoagulanzien & NSAR sofort pausieren! Marcumar mit aktiver Blutung → PPSB (25–50 IE/kg) + Vitamin K 10 mg i.v.; Dabigatran → Idarucizumab (Praxbind); Faktor-Xa-Hemmer bei lebensbedrohlicher Blutung → Andexanet alfa oder PPSB nach Hausstandard. (Cave: Bei Koronarstent ASS meist NICHT absetzen – mit Kardiologie/OA abstimmen!).",
+            "6. Prokinetikum vor Notfall-ÖGD: Erythromycin 250 mg i.v. 30–60 min vor ÖGD (entleert Blutkoagel aus dem Magen für bessere Sicht – nur nach Rücksprache mit Endoskopie und QTc-Check!)."
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Restriktive Transfusion rettet Leben!",
+          "content": "Studien zeigen klar: Zu liberales Transfundieren (Ziel-Hb > 9–10 g/dl) verschlechtert die Prognose bei GI-Blutungen (höhere Rezidivblutungsrate und Sterblichkeit!). Ziel-Hb ist in der Regel 7–8 g/dl (nur bei akuter KHK/ACS oder unkontrollierbarer Massivblutung höher, ca. 8–9 g/dl)."
+        }
+      ]
+    },
+    {
+      "title": "3. Endoskopie-Timing & Risikostratifizierung (Glasgow-Blatchford & Forrest)",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Wann muss der Endoskopie-Hintergrund nachts aus dem Bett?",
+          "columns": ["Situation", "Empfohlenes Zeitfenster", "Klinische Begründung"],
+          "rows": [
+            ["Hämodynamisch instabil trotz Volumengabe / aktive Hämatemesis", "Unverzüglich nach Kreislaufstabilisierung (sofort / < 6–12 h)", "Hohe Verblutungsgefahr – oft auf Intensivstation/mit Schutzintubation"],
+            ["V. a. Ösophagusvarizenblutung (Leberzirrhose)", "Frühzeitig ≤ 12 Stunden (nach Stabilisierung + Terlipressin + Antibiose)", "Gummibandligatur stoppt die Blutung definitiv"],
+            ["Hämodynamisch stabile nicht-variköse OGIB", "Frühelektiv innerhalb ≤ 24 Stunden", "Keine Mortalitätssenkung durch übereilte Nacht-ÖGD um 03:00 Uhr beim stabilen Patienten!"],
+            ["Stabile untere GI-Blutung (UGIB)", "Nach Darmvorbereitung (Koloskopie i. d. R. innerhalb 24–48 h); bei massiver UGIB: CT-Angiografie!", "CT-Angio findet arterielle Blutungsquelle ab ~0,5 ml/min → radiologische Embolisation"]
+          ]
+        },
+        {
+          "type": "practice",
+          "title": "Was sage ich dem Gastroenterologen am Telefon?",
+          "content": "„Hallo Herr Dr. Weber, in der ZNA liegt ein 68-jähriger Patient mit akuter oberer GI-Blutung (frisches Kaffeesatzerbrechen + Meläna unter Ibuprofen und Apixaban, letzte Einnahme vor 6 h). Vitalwerte initial RR 92/58, HF 118, nach 1000 ml Vollelektrolytlösung jetzt RR 115/70, HF 98. vBGA-Hb 8,4 g/dl, Laktat 2,9 mmol/l, keine Zirrhose-Zeichen. 2×18G liegen, Kreuzblut und 4 EKs sind bestellt, Pantoprazol 80 mg i.v. ist gelaufen, Apixaban pausiert. Der Patient ist nüchtern und kreislaufstabil – wann können wir die ÖGD planen und soll ich Erythromycin vorbereiten?“"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "gi-bleeding-q1",
+      "prompt": "Ein 59-jähriger Patient mit bekannter alkoholtoxischer Leberzirrhose Child B erbricht schwallartig hellrotes Blut. RR 95/60 mmHg, HF 114/min, Hb in der vBGA 7,6 g/dl. Welche medikamentöse Kombination starten Sie sofort nach Anlage von 2 Zugängen?",
+      "labItems": [
+        { "name": "Hämoglobin (vBGA)", "value": "7,6", "unit": "g/dl", "reference": "13,5–17,5", "status": "criticalLow" },
+        { "name": "Thrombozyten", "value": "68", "unit": "/nl", "reference": "150–400", "status": "low" },
+        { "name": "INR", "value": "1,7", "unit": "", "reference": "0,85–1,15", "status": "high" },
+        { "name": "Bilirubin", "value": "3,1", "unit": "mg/dl", "reference": "< 1,2", "status": "high" }
+      ],
+      "options": [
+        "Nur Pantoprazol 40 mg oral und 4 Erythrozytenkonzentrate bis Hb > 11 g/dl",
+        "Terlipressin 2 mg i.v. + Ceftriaxon 1–2 g i.v. + Pantoprazol i.v. + vorsichtige Volumentherapie (restriktive Transfusion Ziel-Hb 7–8 g/dl) und ÖGD ≤ 12 h",
+        "Sofort Tranexamsäure 3 g i.v. und Laktulose-Einlauf, keine Endoskopie nötig",
+        "Hochdosiert Furosemid i.v. zur Senkung des Pfortaderdrucks"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bei V. a. Ösophagusvarizenblutung senken Terlipressin (splanchnische Vasokonstriktion → Pfortaderdruck↓) und prophylaktische Antibiose (Ceftriaxon i.v. gegen SBP/Sepsis) nachweislich Rezidivblutung und Mortalität! Wichtig: restriktiv transfundieren (Ziel-Hb 7–8 g/dl), sonst steigt der Pfortaderdruck wieder an."
+    },
+    {
+      "id": "gi-bleeding-q2",
+      "prompt": "Ein 73-jähriger Patient stellt sich mit zweimaligem Absetzen von Teerstuhl vor 3 Stunden vor. Aktuell HF 124/min, RR 88/54 mmHg, blass, kaltschweißig. Der erste venöse Hb beträgt 12,8 g/dl. Wie interpretieren Sie den Hb-Wert?",
+      "options": [
+        "Bei Hb 12,8 g/dl liegt keine relevante Blutung vor – ambulante ÖGD beim Hausarzt",
+        "Im Frühstadium einer akuten Blutung bleibt der Hb durch gleichmäßigen Verlust von Plasma und Erythrozyten zunächst falsch-normal! Die Schockzeichen (HF 124, RR 88) zeigen eine akut bedrohliche Blutung",
+        "Es muss sich um eine Hämolyse handeln",
+        "Teerstuhl beweist eine harmlose Hämorrhoidalblutung"
+      ],
+      "correctIndex": 1,
+      "explanation": "In den ersten Stunden einer akuten Blutung verliert der Patient Vollblut – erst durch Flüssigkeitsverschiebung aus dem Interstitium und Infusionen fällt der Hb ab. Entscheidend für die Schwere sind immer Hämodynamik (HF, RR, Schockindex) und Laktat!"
+    },
+    {
+      "id": "gi-bleeding-q3",
+      "prompt": "Ein 77-jähriger Patient unter Phenprocoumon (Marcumar) wegen Vorhofflimmern (kein mechanischer Klappenersatz) hat eine aktive Ulkusblutung mit Hb 7,2 g/dl und INR 4,8. Wie antagonisieren Sie die Gerinnung leitliniengerecht?",
+      "options": [
+        "Nur Marcumar pausieren und abwarten, bis der INR in 5 Tagen von selbst fällt",
+        "Nur Vitamin K 10 mg oral geben",
+        "Sofort PPSB (25–50 IE/kg i.v.) + Vitamin K 10 mg langsam i.v.",
+        "Protamin i.v. spritzen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vitamin K allein wirkt erst nach 6–12 Stunden. Bei einer aktiven GI-Blutung unter Cumarinen ist die Kombination aus sofort wirksamem PPSB (Faktoren II, VII, IX, X) plus Vitamin K i.v. (nachhaltige Wirkung) Standard."
+    }
+  ],
+  "cards": [
+    {
+      "id": "gi-bleeding-c1",
+      "front": "Welche 2 Spezialmedikamente geben Sie bei GI-Blutung + bekannter Leberzirrhose (V. a. Varizenblutung) zusätzlich zum PPI?",
+      "back": "1. Terlipressin 2 mg i.v. (dann 1–2 mg alle 4–6 h; senkt Pfortaderdruck – cave KHK/Ischämie!)\n2. Ceftriaxon 1–2 g i.v. für 5–7 Tage (Infekt-/SBP-Prophylaxe – senkt Mortalität!).",
+      "tag": "Varizenblutung"
+    },
+    {
+      "id": "gi-bleeding-c2",
+      "front": "Warum schließt ein normaler Initial-Hb eine schwere akute GI-Blutung nicht aus?",
+      "back": "Bei akuter Blutung geht Vollblut (Erythrozyten + Plasma im gleichen Verhältnis) verloren. Der Hb fällt erst verzögert nach Stunden durch Hämodilution (Flüssigkeitseinstrom / Infusionen). Entscheidend sind Klinik, HF, RR und Laktat!",
+      "tag": "Pathophysiologie"
+    },
+    {
+      "id": "gi-bleeding-c3",
+      "front": "Welcher Ziel-Hb gilt bei der Transfusion von Patienten mit akuter GI-Blutung?",
+      "back": "Restriktive Transfusionsstrategie: Ziel-Hb 7–8 g/dl (v. a. bei Varizenblutung nicht übertransfundieren → Pfortaderdruck↑!).\nAusnahme: Akutes Koronarsyndrom / KHK oder unkontrollierbare Massivblutung (Ziel ~8–9 g/dl).",
+      "tag": "Transfusion"
+    },
+    {
+      "id": "gi-bleeding-c4",
+      "front": "Wie dosieren Sie den Protonenpumpenhemmer (PPI) akut bei oberer GI-Blutung?",
+      "back": "Pantoprazol 80 mg i.v. als Bolus, danach kontinuierlich 8 mg/h über 72 h (oder 2×40 mg i.v. täglich nach Endoskopie je nach Forrest-Stadium).",
+      "tag": "Therapie"
+    },
+    {
+      "id": "gi-bleeding-c5",
+      "front": "Welcher Routine-Laborwert steigt bei einer oberen GI-Blutung typischerweise isoliert an (bei normalem Kreatinin)?",
+      "back": "Harnstoff! Durch die Verdauung und Resorption großer Mengen Blutproteine im Dünndarm steigt der Harnstoff disproportional zum Kreatinin.",
+      "tag": "Labor"
+    },
+    {
+      "id": "gi-bleeding-c6",
+      "front": "Was ist die häufigste Ursache einer oberen vs. einer unteren GI-Blutung?",
+      "back": "Obere GI-Blutung: Ulcus ventriculi / duodeni (häufig durch NSAR oder H. pylori).\nUntere GI-Blutung: Kolondivertikelblutung (typischerweise schmerzloser, plötzlicher hellroter Blutabgang).",
+      "tag": "Ätiologie"
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "id": "headache-meningitis",
+  "title": "Kopfschmerz-Red-Flags & Meningitis",
+  "category": "Neuro",
+  "minutes": 12,
+  "clinicalHook": "Ein 42-jähriger Mann kommt mit rasch zunehmenden Kopfschmerzen, 39,4 °C Fieber, Lichtscheu und neuer Verwirrtheit in die ZNA. Bei der Untersuchung zeigt sich ein deutlicher Meningismus.",
+  "objective": "Gefährliche sekundäre Kopfschmerzen (SAB, bakterielle Meningitis, Sinusvenenthrombose, Arteriitis temporalis) anhand der SNOOP-Red-Flags sicher herausfiltern und die bakterielle Meningitis ohne Zeitverlust therapieren.",
+  "keyTakeaways": [
+    "Bei klinischem Verdacht auf bakterielle Meningitis gilt absolut: Dexamethason 10 mg i.v. + Ceftriaxon 2 g i.v. + Ampicillin 2 g i.v. sofort nach Blutkulturen – innerhalb von max. 60 Minuten! Niemals auf ein cCT warten!",
+    "Donnerschlagkopfschmerz ('schlimmster Kopfschmerz meines Lebens', Maximum in <1 Minute) = Subarachnoidalblutung (SAB) bis zum Beweis des Gegenteils → sofort natives cCT (Sensitivität in ersten 6 h >98 %, danach ggf. LP auf Xanthochromie/Ferritin!).",
+    "Kopfschmerz + Bewusstseinsstörung + fokal-neurologisches Defizit/Krampfanfall + Fieber → neben bakterieller Meningitis immer an Herpes-simplex-Enzephalitis denken → Aciclovir 10 mg/kg i.v. (3×/d) dazugeben!",
+    "Neuer einseitiger Schläfenkopfschmerz bei Patienten >50 Jahre + Kauschmerz + Sehstörungen + BSG/CRP↑ = Riesenzellarteriitis (Arteriitis temporalis) → sofort hochdosiert Prednisolon/Methylprednisolon zur Erblindungsprophylaxe!"
+  ],
+  "redFlags": [
+    "Fieber + Kopfschmerz + Meningismus/Vigilanzminderung/Petechien → bakterielle Meningitis (Meningokokken/Pneumokokken) → sofort Blutkulturen, Dexamethason + Antibiose, Isolation bei V. a. Meningokokken!",
+    "Schlagartiger Donnerschlagkopfschmerz (Maximum <60 s), ggf. mit Übelkeit/Synkope/Nackensteife → sofortiges natives cCT zum Ausschluss einer SAB!",
+    "Progredienter Kopfschmerz bei Schwangeren/Wöchnerinnen oder unter Östrogenen, ggf. mit Stauungspapille/Anfall/fokalem Defizit → zerebrale Sinus- und Venenthrombose (cMRT oder CT-Venografie!)."
+  ],
+  "sections": [
+    {
+      "title": "Kopfschmerz-Red-Flags systematisch erkennen (SNOOP)",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Die 5 gefährlichsten sekundären Kopfschmerz-Ursachen im Dienst",
+          "columns": [
+            "Diagnose",
+            "Typische Klinik (Red Flag)",
+            "Schlüsseldiagnostik",
+            "Sofortmaßnahme"
+          ],
+          "rows": [
+            [
+              "Subarachnoidalblutung (SAB)",
+              "Donnerschlagkopfschmerz (<1 min Maximum), Erbrechen, Meningismus, ggf. Bewusstseinsverlust",
+              "Sofort natives cCT; falls unauffällig und >6 h nach Beginn: Lumbalpunktion (Xanthochromie, 3-Gläser-Probe)",
+              "Neurochirurgie/Intensiv, RR kontrollieren (syst. <160 mmHg), Nimodipin, keine Antikoagulation/ASS"
+            ],
+            [
+              "Bakterielle Meningitis",
+              "Fieber, Kopfschmerz, Meningismus, Vigilanzstörung, ggf. Petechien",
+              "2× Blutkulturen + Lumbalpunktion (cCT vor LP nur bei Red Flags – dann Antibiose VOR dem CT!)",
+              "Dexamethason 10 mg + Ceftriaxon 2 g + Ampicillin 2 g i.v. sofort!"
+            ],
+            [
+              "Sinusvenenthrombose (SVT)",
+              "Subakut/akut zunehmender Kopfschmerz, Krampfanfall, fokale Ausfälle, Schwangerschaft/Pille/Infekt",
+              "MRT mit venöser Angiografie (oder CT-Venografie); D-Dimere schließen SVT nicht sicher aus!",
+              "Therapeutische Antikoagulation (NMH/UFH) – auch bei venöser Stauungsblutung!"
+            ],
+            [
+              "Riesenzellarteriitis (Arteriitis temporalis)",
+              "Alter >50 J., neuer Schläfenkopfschmerz, Kauschmerz (Claudicatio masticatoria), Amaurosis fugax, CRP/BSG↑",
+              "BSG/CRP, Farbduplex A. temporalis ('Halo-Zeichen'), Biopsie verzögert Therapie NICHT",
+              "Sofort Steroide: ohne Sehstörung 40–60 mg Prednisolon p.o., bei Sehstörung 500–1.000 mg Methylprednisolon i.v.!"
+            ],
+            [
+              "Karotis-/Vertebralisdissektion",
+              "Einseitiger Kopf-/Nackenschmerz nach Trauma/Chiropraktik + Horner-Syndrom oder Schlaganfallzeichen",
+              "CT-Angiografie oder MRT (fettsupprimiert T1: Wandhämatom)",
+              "Stroke-Unit, Thrombozytenhemmung/Antikoagulation nach Neuro-Standard"
+            ]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Donnerschlagkopfschmerz + normales CT nach 12 Stunden",
+          "content": "Die Sensitivität des nativen cCT für eine SAB liegt in den ersten 6 Stunden bei >98 %, fällt danach aber ab (Blut wird im Liquor verdünnt/abgebaut). Kommt der Patient erst nach >6–12 Stunden mit glaubhaftem Donnerschlagkopfschmerz und unauffälligem cCT, braucht er zwingend eine Lumbalpunktion (frühestens 6–12 h nach Schmerzbeginn für Xanthochromie/Bilirubin)!"
+        }
+      ]
+    },
+    {
+      "title": "Bakterielle Meningitis: Antibiose vor CT/LP!",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Der goldene Algorithmus nach DGN-Leitlinie (Ziel: Therapie <60 Minuten)",
+          "items": [
+            "Schritt 1: 2 Paar Blutkulturen abnehmen + Basislabor (inkl. Gerinnung/Thrombos, PCT, BZ für Liquor-Serum-Quotient!).",
+            "Schritt 2: Gibt es Indikationen für ein cCT VOR der Lumbalpunktion? Ja, bei: neuem fokal-neurologischem Defizit, Bewusstseinstrübung (GCS <10–12), neuem Krampfanfall in den letzten Tagen oder schwerer Immunsuppression.",
+            "Schritt 3A (cCT vor LP nötig ODER LP verzögert sich): SOFORT vor dem CT Dexamethason 10 mg i.v. (mit oder unmittelbar vor erster Antibiotikagabe!) + Ceftriaxon 2 g i.v. + Ampicillin 2 g i.v. (deckt Pneumokokken, Meningokokken UND Listerien ab!).",
+            "Schritt 3B (keine cCT-Indikation, LP sofort in <15–30 min machbar): LP direkt durchführen, Liquor einschicken, unmittelbar danach Dexamethason + Ceftriaxon + Ampicillin i.v.",
+            "Schritt 4: Bei klinischem Verdacht auf Enzephalitis (Wesensänderung, Aphasie, fokale Anfälle, ausgeprägte Vigilanzstörung) zusätzlich Aciclovir 10 mg/kg i.v. alle 8 h. Bei V. a. Meningokokken (Petechien!) sofort Tröpfchen-Isolation für 24 h nach Antibiosestart + Gesundheitsamt melden!"
+          ]
+        },
+        {
+          "type": "redFlag",
+          "title": "Niemals auf das CT warten, bevor die Antibiose läuft!",
+          "content": "Jede Stunde Verzögerung bis zur ersten Antibiotikagabe erhöht die Letalität der bakteriellen Meningitis dramatisch. Selbst wenn die LP erst nach der Antibiose erfolgt, bleiben Zellzahl, Glukose, Laktat, Eiweiß und PCR noch über Stunden diagnostisch wegweisend!"
+        }
+      ]
+    },
+    {
+      "title": "Liquordiagnostik sicher interpretieren",
+      "blocks": [
+        {
+          "type": "lab",
+          "title": "Klassischer Liquorbefund bei akuter bakterieller Meningitis (Serum-Glukose 115 mg/dL)",
+          "caption": "Trüber/eitriger Liquor mit massiver granulozytärer Pleozytose, stark erhöhtem Laktat (>3,5 mmol/L), hohem Eiweiß und massiv erniedrigter Glukose (Quotient <0,4).",
+          "labItems": [
+            {
+              "name": "Liquor-Zellzahl",
+              "value": "2.450",
+              "unit": "/µL",
+              "reference": "< 5",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Granulozyten-Anteil",
+              "value": "91",
+              "unit": "%",
+              "reference": "< 5",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Liquor-Laktat",
+              "value": "8,4",
+              "unit": "mmol/L",
+              "reference": "< 2,1",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Liquor-Glukose",
+              "value": "18",
+              "unit": "mg/dL",
+              "reference": "50–80",
+              "status": "criticalLow"
+            },
+            {
+              "name": "Liquor-Gesamteiweiß",
+              "value": "2.350",
+              "unit": "mg/L",
+              "reference": "< 450",
+              "status": "criticalHigh"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Liquorbefunde im direkten Vergleich",
+          "columns": [
+            "Parameter",
+            "Bakterielle Meningitis",
+            "Virale Meningitis / Enzephalitis",
+            "Tuberkulöse / Pilzmeningitis"
+          ],
+          "rows": [
+            [
+              "Zellzahl & Zellbild",
+              "> 1.000 /µL, granulozytär",
+              "10–500 /µL, lymphozytär (ganz früh auch gemischt)",
+              "50–500 /µL, lymphozytär / gemischt"
+            ],
+            [
+              "Liquor-Laktat",
+              "Stark erhöht (> 3,5 mmol/L)",
+              "Normal (< 2,5–3,0 mmol/L)",
+              "Erhöht (> 3,5 mmol/L)"
+            ],
+            [
+              "Liquor/Serum-Glukose",
+              "Stark erniedrigt (< 0,4)",
+              "Normal (> 0,5)",
+              "Erniedrigt (< 0,4)"
+            ],
+            [
+              "Gesamteiweiß",
+              "Stark erhöht (> 1.000 mg/L)",
+              "Normal bis leicht erhöht (< 1.000 mg/L)",
+              "Stark erhöht (> 1.000 mg/L)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Praxis: Lumbalpunktion-Checkliste im Dienst",
+      "blocks": [
+        {
+          "type": "practice",
+          "title": "Was du vor jeder LP kontrollierst",
+          "content": "1) Kontraindikationen prüfen: Hirndruckzeichen/cCT-Indikation? Gerinnung (Thrombozyten >50/nL, INR <1,5, therapeutisches NMH/DOAK pausiert?), lokale Hautinfektion an der Punktionsstelle? 2) Serum-Glukose zeitgleich mit der LP abnehmen (für den Quotienten!). 3) Atraumatische Nadel (z. B. Sprotte 22G) zwischen L3/4 oder L4/5 nutzen → reduziert postpunktionelle Kopfschmerzen drastisch! 4) Röhrchen direkt ins Labor schicken (Zellen zerfallen binnen 1–2 Stunden!)."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "headache-meningitis-q1",
+      "prompt": "Ein 51-jähriger Patient stellt sich mit Fieber (39,6 °C), heftigen Kopfschmerzen, Nackensteife und neu aufgetretener Bewusstseinstrübung (GCS 11) vor. Du ordnest ein cCT vor der Lumbalpunktion an. Wann startest du die medikamentöse Therapie?",
+      "options": [
+        "Sofort nach Blutkultur-Abnahme und noch VOR dem cCT: Dexamethason 10 mg i.v. + Ceftriaxon 2 g i.v. + Ampicillin 2 g i.v.",
+        "Erst nach Auswertung des cCT und vollständiger Liquormikroskopie",
+        "Erst nach Eingang der Blutkulturergebnisse nach 24 Stunden",
+        "Zunächst nur Paracetamol 1 g i.v. und Beobachtung für 3 Stunden"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bei klinischem Verdacht auf bakterielle Meningitis und Indikation für ein cCT vor LP (hier GCS 11!) darf die Therapie niemals durch die Bildgebung verzögert werden: Blutkulturen abnehmen, sofort Dexamethason 10 mg i.v. + Ceftriaxon 2 g i.v. + Ampicillin 2 g i.v. starten, dann cCT und LP."
+    },
+    {
+      "id": "headache-meningitis-q2",
+      "prompt": "Ein 36-jähriger Mann kommt mit akuten Kopfschmerzen, Fieber (38,5 °C) und leichtem Meningismus in die ZNA. Bei GCS 15 und unauffälligem Neurostatus wird direkt punktiert. Wie interpretierst du diesen Liquorbefund (Serum-Glukose 100 mg/dL)?",
+      "labItems": [
+        {
+          "name": "Liquor-Zellzahl",
+          "value": "140",
+          "unit": "/µL",
+          "reference": "< 5",
+          "status": "high"
+        },
+        {
+          "name": "Lymphozyten-Anteil",
+          "value": "88",
+          "unit": "%",
+          "reference": "60–80",
+          "status": "high"
+        },
+        {
+          "name": "Liquor-Laktat",
+          "value": "1,9",
+          "unit": "mmol/L",
+          "reference": "< 2,1",
+          "status": "normal"
+        },
+        {
+          "name": "Liquor-Glukose",
+          "value": "64",
+          "unit": "mg/dL",
+          "reference": "50–80",
+          "status": "normal"
+        },
+        {
+          "name": "Liquor-Eiweiß",
+          "value": "620",
+          "unit": "mg/L",
+          "reference": "< 450",
+          "status": "high"
+        }
+      ],
+      "options": [
+        "Typische Konstellation einer viralen Meningitis (lymphozytäre Pleozytose, normales Laktat, normale Glukose)",
+        "Sicherer Nachweis einer foudroyanten bakteriellen Pneumokokken-Meningitis",
+        "Normaler, völlig unauffälliger Liquorbefund ohne Entzündungszeichen",
+        "Beweis für eine Subarachnoidalblutung"
+      ],
+      "correctIndex": 0,
+      "explanation": "Moderate lymphozytäre Pleozytose (140/µL), normales Laktat (<2,1 mmol/L), normale Glukose (Quotient 0,64) und nur leicht erhöhtes Eiweiß sind klassisch für eine virale Meningitis (z. B. Enteroviren). Bei Enzephalitis-Zeichen (Verwirrtheit/fokale Ausfälle) trotzdem Aciclovir bis HSV-PCR negativ!"
+    },
+    {
+      "id": "headache-meningitis-q3",
+      "prompt": "Eine 71-jährige Frau stellt sich wegen seit 10 Tagen bestehender neuer, starker rechtsseitiger Schläfenkopfschmerzen, Schmerzen beim Kauen und heute morgen zweimaligem kurzzeitigem 'Schleiersehen' rechts vor. CRP 92 mg/L, BSG 88 mm/h. Was tust du sofort?",
+      "options": [
+        "Sofortige hochdosierte i.v.-Glukokortikoidtherapie (z. B. Methylprednisolon 500–1.000 mg i.v.) bei V. a. Riesenzellarteriitis mit drohender Erblindung – ohne auf eine Biopsie zu warten",
+        "Abwarten und Termin zur Temporalarterien-Biopsie in 2 Wochen vereinbaren, erst danach Steroide",
+        "Therapie mit Sumatriptan 50 mg p.o. bei V. a. Erstmanifestation einer Migräne",
+        "Entlassung mit Ibuprofen 400 mg bei Bedarf"
+      ],
+      "correctIndex": 0,
+      "explanation": "Alter >50, neuer Schläfenkopfschmerz, Kauschmerz (Claudicatio masticatoria), Sehstörungen (drohender ischämischer Visusverlust!) und hohe Entzündungswerte sind pathognomonisch für eine Riesenzellarteriitis. Sofort hochdosierte Steroide i.v. retten das Augenlicht; die Diagnostik (Duplex/Biopsie) folgt zeitnah nach Therapiestart."
+    }
+  ],
+  "cards": [
+    {
+      "id": "headache-meningitis-c1",
+      "front": "Wie lautet die empirische Akuttherapie der ambulant erworbenen bakteriellen Meningitis bei Erwachsenen (DGN)?",
+      "back": "Sofort nach Blutkulturen:\n• Dexamethason 10 mg i.v. (mit oder unmittelbar vor erster Antibiose)\n• Ceftriaxon 2 g i.v. (2×/d)\n• Ampicillin 2 g i.v. (6×/d, zur Listerien-Abdeckung)",
+      "tag": "Meningitis"
+    },
+    {
+      "id": "headache-meningitis-c2",
+      "front": "Wann muss vor einer Lumbalpunktion zwingend ein cCT erfolgen – und was passiert dabei mit der Antibiose?",
+      "back": "cCT vor LP bei: Bewusstseinstrübung (GCS <10–12), fokal-neurologischem Defizit, frischem Krampfanfall oder schwerer Immunsuppression.\nWICHTIG: Dexamethason + Antibiose laufen SOFORT vor dem cCT!",
+      "tag": "Meningitis"
+    },
+    {
+      "id": "headache-meningitis-c3",
+      "front": "Wie unterscheidet sich der Liquor bei bakterieller vs. viraler Meningitis?",
+      "back": "Bakteriell: >1.000 Zellen/µL (granulozytär), Laktat >3,5 mmol/L, Glukose stark↓ (Quotient <0,4), Eiweiß stark↑.\nViral: 10–500 Zellen/µL (lymphozytär), Laktat normal, Glukose normal, Eiweiß normal–leicht↑.",
+      "tag": "Liquor"
+    },
+    {
+      "id": "headache-meningitis-c4",
+      "front": "Was ist das Vorgehen bei akutem Donnerschlagkopfschmerz (Maximum <1 Minute)?",
+      "back": "V. a. Subarachnoidalblutung (SAB) → sofort natives cCT! Ist das cCT unauffällig und der Beginn >6 Stunden her, folgt zwingend eine Lumbalpunktion (Xanthochromie/Bilirubin).",
+      "tag": "SAB"
+    },
+    {
+      "id": "headache-meningitis-c5",
+      "front": "Wann gibst du bei V. a. ZNS-Infektion zusätzlich Aciclovir 10 mg/kg i.v.?",
+      "back": "Bei jedem Verdacht auf eine virale (Herpes-simplex-)Enzephalitis: Fieber + Wesensänderung/Verwirrtheit, Aphasie, fokale Krampfanfälle oder ausgeprägte Vigilanzstörung (bis HSV-PCR im Liquor negativ).",
+      "tag": "Enzephalitis"
+    },
+    {
+      "id": "headache-meningitis-c6",
+      "front": "Welche Soforttherapie rettet das Augenlicht bei V. a. Riesenzellarteriitis mit Sehstörungen?",
+      "back": "Sofortige hochdosierte Glukokortikoid-Stoßtherapie (z. B. Methylprednisolon 500–1.000 mg i.v. über 3 Tage) – niemals auf Duplexsonografie oder Temporalarterien-Biopsie warten!",
+      "tag": "Red Flags"
+    },
+    {
+      "id": "headache-meningitis-c7",
+      "front": "Welche Hygienemaßnahme gilt sofort bei V. a. Meningokokken-Meningitis (z. B. Fieber + Petechien)?",
+      "back": "Sofortige Tröpfchen-Isolation (Mund-Nasen-Schutz) für 24 Stunden nach Beginn wirksamer Antibiose, Meldung an das Gesundheitsamt und Chemoprophylaxe (z. B. Rifampicin/Ciprofloxacin) für enge Kontaktpersonen.",
+      "tag": "Hygiene"
+    }
+  ]
+}

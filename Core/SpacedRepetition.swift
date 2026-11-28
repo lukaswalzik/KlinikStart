@@ -1,0 +1,258 @@
+import Foundation
+
+// MARK: - Spaced Repetition (SM-2)
+
+enum CardRating: String, CaseIterable, Codable, Identifiable {
+    case again
+    case hard
+    case good
+    case easy
+
+    var id: String { rawValue }
+
+    var title: String {
+        switch self {
+        case .again: return "Nochmal"
+        case .hard: return "Schwer"
+        case .good: return "Gut"
+        case .easy: return "Leicht"
+        }
+    }
+}
+
+struct CardSchedule: Codable, Equatable {
+    var dueAt: Date
+    var intervalDays: Double
+    var easeFactor: Double
+    var repetitions: Int
+    var lapses: Int
+
+    static func next(after rating: CardRating, previous: CardSchedule?, at now: Date) -> CardSchedule {
+        let prevEase = previous?.easeFactor ?? 2.5
+        let prevInterval = previous?.intervalDays ?? 0
+        let prevReps = previous?.repetitions ?? 0
+        let prevLapses = previous?.lapses ?? 0
+
+        switch rating {
+        case .again:
+            return CardSchedule(
+                dueAt: now.addingTimeInterval(600), // 10 minutes
+                intervalDays: 0,
+                easeFactor: max(1.3, prevEase - 0.20),
+                repetitions: 0,
+                lapses: prevLapses + 1
+            )
+
+        case .hard:
+            let days = prevReps == 0 ? 1.0 : max(1.0, min(90.0, round(prevInterval * 1.2)))
+            return CardSchedule(
+                dueAt: now.addingTimeInterval(days * 86_400),
+                intervalDays: days,
+                easeFactor: max(1.3, prevEase - 0.15),
+                repetitions: max(1, prevReps),
+                lapses: prevLapses
+            )
+
+        case .good:
+            let days: Double
+            if prevReps == 0 {
+                days = 2.0
+            } else if prevReps == 1 {
+                days = 5.0
+            } else {
+                days = min(120.0, max(prevInterval + 1, round(prevInterval * prevEase)))
+            }
+            return CardSchedule(
+                dueAt: now.addingTimeInterval(days * 86_400),
+                intervalDays: days,
+                easeFactor: min(3.0, prevEase),
+                repetitions: prevReps + 1,
+                lapses: prevLapses
+            )
+
+        case .easy:
+            let days: Double
+            if prevReps == 0 {
+                days = 5.0
+            } else {
+                days = min(180.0, max(prevInterval + 2, round(prevInterval * prevEase * 1.3)))
+            }
+            return CardSchedule(
+                dueAt: now.addingTimeInterval(days * 86_400),
+                intervalDays: days,
+                easeFactor: min(3.0, prevEase + 0.15),
+                repetitions: prevReps + 1,
+                lapses: prevLapses
+            )
+        }
+    }
+
+    static func previewLabel(for rating: CardRating, previous: CardSchedule?, at now: Date = Date()) -> String {
+        let candidate = next(after: rating, previous: previous, at: now)
+        if candidate.intervalDays < 1 {
+            return "10 Min."
+        }
+        let d = Int(round(candidate.intervalDays))
+        return d == 1 ? "1 Tag" : "\(d) Tage"
+    }
+}
+
+// MARK: - User Study Progress
+
+struct StudyProgress: Codable {
+    var completedLessonIDs: Set<String> = []
+    var completedCaseIDs: Set<String> = []
+    var quizBestScores: [String: Int] = [:]
+    var schedules: [String: CardSchedule] = [:]
+    var flaggedCardIDs: Set<String> = []
+    var activeDays: Set<String> = []
+    var dailyReviewCounts: [String: Int] = [:]
+    var dailyCardGoal: Int = 15
+    var residencyStartDate: Date? = nil
+    var hasSeenOnboarding: Bool = false
+
+    // MARK: Day Formatting
+
+    static func dayKey(for date: Date, calendar: Calendar = .current) -> String {
+        let comps = calendar.dateComponents([.year, .month, .day], from: date)
+        return String(format: "%04d-%02d-%02d", comps.year ?? 2026, comps.month ?? 1, comps.day ?? 1)
+    }
+
+    mutating func recordActivity(at date: Date = Date(), reviewedCards: Int = 0) {
+        let key = Self.dayKey(for: date)
+        activeDays.insert(key)
+        if reviewedCards > 0 {
+            dailyReviewCounts[key, default: 0] += reviewedCards
+        }
+    }
+
+    func reviewsToday(at date: Date = Date()) -> Int {
+        dailyReviewCounts[Self.dayKey(for: date)] ?? 0
+    }
+
+    func currentStreak(at date: Date = Date(), calendar: Calendar = .current) -> Int {
+        var streak = 0
+        var cursor = calendar.startOfDay(for: date)
+        // If user hasn't studied today yet, check starting from yesterday so streak isn't lost mid-day
+        if !activeDays.contains(Self.dayKey(for: cursor, calendar: calendar)) {
+            guard let yesterday = calendar.date(byAdding: .day, value: -1, to: cursor) else {
+                return 0
+            }
+            cursor = yesterday
+        }
+        while activeDays.contains(Self.dayKey(for: cursor, calendar: calendar)) {
+            streak += 1
+            guard let prev = calendar.date(byAdding: .day, value: -1, to: cursor) else { break }
+            cursor = prev
+        }
+        return streak
+    }
+
+    func daysUntilResidencyStart(from now: Date = Date(), calendar: Calendar = .current) -> Int? {
+        guard let target = residencyStartDate else { return nil }
+        let start = calendar.startOfDay(for: now)
+        let end = calendar.startOfDay(for: target)
+        let diff = calendar.dateComponents([.day], from: start, to: end).day ?? 0
+        return max(0, diff)
+    }
+
+    // MARK: Lesson & Card Queries
+
+    func nextRecommendedLesson(in bundle: CurriculumBundle) -> LessonSummary? {
+        bundle.allLessonSummaries.first { !completedLessonIDs.contains($0.id) }
+    }
+
+    func unlockedCards(in bundle: CurriculumBundle) -> [DeckCard] {
+        bundle.allDeckCards.filter { completedLessonIDs.contains($0.lessonID) }
+    }
+
+    func dueCards(in bundle: CurriculumBundle, at now: Date = Date()) -> [DeckCard] {
+        // Cards from completed lessons that are either new (not reviewed yet) or past due,
+        // PLUS any card manually reviewed before that is now due again!
+        let eligible = bundle.allDeckCards.filter { item in
+            if let schedule = schedules[item.id] {
+                return schedule.dueAt <= now
+            }
+            return completedLessonIDs.contains(item.lessonID)
+        }
+        return eligible.sorted { lhs, rhs in
+            let lDate = schedules[lhs.id]?.dueAt ?? Date.distantPast
+            let rDate = schedules[rhs.id]?.dueAt ?? Date.distantPast
+            return lDate < rDate
+        }
+    }
+
+    func masteredCardCount(in bundle: CurriculumBundle) -> Int {
+        bundle.allDeckCards.filter { item in
+            guard let s = schedules[item.id] else { return false }
+            return s.repetitions >= 2 && s.intervalDays >= 5
+        }.count
+    }
+
+    func phaseProgress(for phase: Phase) -> Double {
+        guard !phase.lessons.isEmpty else { return 0 }
+        let done = phase.lessons.filter { completedLessonIDs.contains($0.id) }.count
+        return Double(done) / Double(phase.lessons.count)
+    }
+
+    func completedCount(in phase: Phase) -> Int {
+        phase.lessons.filter { completedLessonIDs.contains($0.id) }.count
+    }
+
+    // MARK: Mutations
+
+    mutating func markLessonCompleted(_ lessonID: String, at date: Date = Date()) {
+        completedLessonIDs.insert(lessonID)
+        recordActivity(at: date)
+    }
+
+    mutating func recordQuizScore(lessonID: String, score: Int, at date: Date = Date()) {
+        let prev = quizBestScores[lessonID] ?? 0
+        if score > prev {
+            quizBestScores[lessonID] = score
+        }
+        recordActivity(at: date)
+    }
+
+    mutating func rateCard(_ cardID: String, as rating: CardRating, at date: Date = Date()) {
+        schedules[cardID] = CardSchedule.next(after: rating, previous: schedules[cardID], at: date)
+        recordActivity(at: date, reviewedCards: 1)
+    }
+
+    mutating func toggleFlag(for cardID: String) {
+        if flaggedCardIDs.contains(cardID) {
+            flaggedCardIDs.remove(cardID)
+        } else {
+            flaggedCardIDs.insert(cardID)
+        }
+    }
+
+    mutating func markCaseCompleted(_ caseID: String, at date: Date = Date()) {
+        completedCaseIDs.insert(caseID)
+        recordActivity(at: date)
+    }
+}
+
+struct StudyProgressStore {
+    private static let key = "klinikstart-progress-v2"
+    let defaults: UserDefaults
+
+    func load() -> StudyProgress {
+        guard let data = defaults.data(forKey: Self.key),
+              let decoded = try? JSONDecoder().decode(StudyProgress.self, from: data) else {
+            var initial = StudyProgress()
+            initial.residencyStartDate = Calendar.current.date(byAdding: .day, value: 180, to: Date())
+            return initial
+        }
+        return decoded
+    }
+
+    func save(_ progress: StudyProgress) {
+        guard let data = try? JSONEncoder().encode(progress) else { return }
+        defaults.set(data, forKey: Self.key)
+    }
+
+    func reset() {
+        defaults.removeObject(forKey: Self.key)
+    }
+}

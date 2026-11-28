@@ -1,0 +1,275 @@
+{
+  "id": "seizure-status",
+  "title": "Krampfanfall & Status epilepticus",
+  "category": "Neuro",
+  "minutes": 12,
+  "clinicalHook": "Um 02:10 Uhr ruft die Innere Station im Eiltempo: Ein 56-jähriger Patient mit Alkoholentzug krampft seit 6 Minuten generalisiert tonisch-klonisch und hört nicht von selbst auf.",
+  "objective": "Einen Status epilepticus nach dem DGN-Stufenplan ausreichend hoch dosiert durchbrechen, akute Auslöser (Hypoglykämie, Hyponatriämie, ICB, Meningitis, Entzug) rasch identifizieren und Erstanfälle sicher abklären.",
+  "keyTakeaways": [
+    "Ein generalisierter tonisch-klonischer Anfall >5 Minuten (oder Serie ohne Bewusstseinserholung) ist ein Status epilepticus – ab Minute 5 sofort Benzodiazepine in voller Dosis geben!",
+    "Häufigster Anfängerfehler: Benzodiazepine unterdosieren! Leitliniengerecht (DGN): Lorazepam 2–4 mg i.v. (0,1 mg/kg, max. 4 mg/Gabe, ggf. 1× wiederholen) ODER Midazolam 10 mg i.m. (falls noch kein i.v.-Zugang liegt!).",
+    "Parallel zum Durchbrechen immer Blutzucker, venöse BGA/Elektrolyte (Na⁺!), Temperatur und Anamnese (Alkohol, Antiepileptika-Compliance, Trauma/ICB) prüfen – bei Alkohol/Mangelernährung Thiamin 100–200 mg i.v. vor/mit Glukose!",
+    "Stufe 2 (falls nach Benzodiazepin weiter krampfend): Levetiracetam 60 mg/kg i.v. (max. 4.500 mg über 10 min) ODER Valproat 40 mg/kg i.v. (nicht bei Schwangeren/Leberversagen!) ODER Lacosamid."
+  ],
+  "redFlags": [
+    "Anfallsdauer >5 Minuten oder rezidivierende Anfälle ohne Aufklaren dazwischen → Status epilepticus (sofortige Stufentherapie + Intensiv/Anästhesie informieren!).",
+    "Anhaltende Vigilanzminderung nach scheinbarem Ende der Krämpfe ('Patient wacht nicht auf') → non-konvulsiven Status epilepticus (NCSE), Hypoglykämie oder intrakranielle Blutung ausschließen!",
+    "Krampfanfall + Fieber + Kopfschmerz/Nackensteife → akute Meningitis/Enzephalitis; Krampfanfall in der Schwangerschaft (>20. SSW) → Eklampsie (Magnesiumsulfat i.v.!)."
+  ],
+  "sections": [
+    {
+      "title": "Akutmanagement & DGN-Stufenplan beim Status epilepticus",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Die ersten Sekunden am Bett",
+          "content": "Bleib ruhig und schau sofort auf die Uhr! Verletzungsschutz (Polstern, nichts zwischen die Zähne schieben!), Atemweg sichern (Seitenlage sobald möglich, O₂ über Maske, Absaugbereitschaft), i.v.-Zugang legen und Blutzucker messen. Selbstlimitierende Anfälle enden meist nach 1–2 Minuten – dauert der Anfall ≥5 Minuten (oder sind es Serienanfälle), startet sofort Stufe 1."
+        },
+        {
+          "type": "table",
+          "title": "DGN-Stufenschema des konvulsiven Status epilepticus (Erwachsene)",
+          "columns": [
+            "Stufe & Zeitfenster",
+            "Medikamente der Wahl",
+            "Konkrete Dosierung & Hinweis"
+          ],
+          "rows": [
+            [
+              "Stufe 1 (ab 5 min)\nInitialtherapie",
+              "Lorazepam i.v. ODER\nMidazolam i.m. / intranasal / bukkal ODER\nDiazepam i.v.",
+              "Lorazepam 4 mg i.v. (0,1 mg/kg, langsam 2 mg/min; nach 5 min 1× wiederholbar)\nMidazolam 10 mg i.m. (Mittel der Wahl ohne i.v.-Zugang!)\nDiazepam 10 mg i.v."
+            ],
+            [
+              "Stufe 2 (ca. 15–30 min)\nEtablierter Status",
+              "Levetiracetam i.v. ODER\nValproat i.v. ODER\nFosphenytoin / Lacosamid",
+              "Levetiracetam 60 mg/kg (max. 4.500 mg über 10 min; sehr verträglich!)\nValproat 40 mg/kg (max. 3.000 mg; KI: Schwangerschaft, Leberinsuffizienz, Mitochondriopathie)\nLacosamid 200–400 mg i.v. (EKG: AV-Block prüfen)"
+            ],
+            [
+              "Stufe 3 (>30–60 min)\nRefraktärer Status",
+              "Narkose auf Intensivstation (Intubation + EEG-Monitoring)",
+              "Midazolam-, Propofol- oder Thiopental-Perfusor (frühzeitig Anästhesie/Intensiv hinzuziehen!)"
+            ]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Keine Angst vor Atemdepression durch Stufe-1-Benzodiazepine",
+          "content": "Studien (z. B. RAMPART) zeigen klar: Unbehandelter Status epilepticus führt häufiger zur Intubationspflicht als eine korrekt hoch dosierte erste Benzodiazepin-Gabe! Zu kleine 'homöopathische' Dosen (z. B. 0,5 mg Lorazepam) verlängern den Status und erhöhen die Morbidität."
+        }
+      ]
+    },
+    {
+      "title": "Akut symptomatische Ursachen & Labor-Check",
+      "blocks": [
+        {
+          "type": "lab",
+          "title": "Klassisches Labor unmittelbar nach einem generalisierten Krampfanfall (mit Ursache!)",
+          "caption": "Merke: Eine transiente Laktatazidose direkt nach einem tonisch-klonischen Anfall ist normal und fällt binnen 60–90 min ab. Ein Natrium von 118 mmol/L hingegen ist eine akute metabolische Anfallsursache!",
+          "labItems": [
+            {
+              "name": "Natrium",
+              "value": "118",
+              "unit": "mmol/L",
+              "reference": "135–145",
+              "status": "criticalLow"
+            },
+            {
+              "name": "Laktat (venöse BGA)",
+              "value": "8,2",
+              "unit": "mmol/L",
+              "reference": "< 2,0",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Blutzucker",
+              "value": "98",
+              "unit": "mg/dL",
+              "reference": "70–140",
+              "status": "normal"
+            },
+            {
+              "name": "CK (initial / nach 12 h↑)",
+              "value": "640",
+              "unit": "U/L",
+              "reference": "< 190",
+              "status": "high"
+            },
+            {
+              "name": "Kalzium",
+              "value": "2,25",
+              "unit": "mmol/L",
+              "reference": "2,15–2,55",
+              "status": "normal"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Behandelbare Trigger immer aktiv suchen",
+          "items": [
+            "Metabolisch: Hypoglykämie (sofort Glukose 20 %/40 % i.v.), schwere Hyponatriämie (<120 mmol/L → 100–150 ml NaCl 3 % über 20 min!), Hypokalzämie, Urämie.",
+            "Toxisch / Entzug: Alkoholentzug (Thiamin 100–200 mg i.v. + Benzodiazepine), Benzodiazepin-Entzug, Kokain/Amphetamine, Medikamente (Tramadol, Bupropion, Carbapeneme/Cefepim bei Niereninsuffizienz!).",
+            "Strukturell / Infektiös: Intrakranielle Blutung (Trauma/Antikoagulation!), Schlaganfall, Hirntumor, Sinusvenenthrombose, Meningitis/Enzephalitis.",
+            "Bekannte Epilepsie: Medikamenten-Spiegel prüfen (Non-Compliance, Erbrechen, Schlafentzug, Infekt)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Erstanfall, Synkope vs. Anfall & Postiktalphase",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Klinische Unterscheidung: Epileptischer Anfall vs. Synkope",
+          "columns": [
+            "Merkmal",
+            "Epileptischer Anfall",
+            "Synkope (konvulsive Synkope möglich!)"
+          ],
+          "rows": [
+            [
+              "Auslöser / Prodromi",
+              "Oft aus dem Schlaf oder plötzlich; ggf. Aura (epigastrisch, Déjà-vu)",
+              "Langes Stehen, Schmerz, Aufstehen; Schwarzwerden vor Augen, Schweißausbruch"
+            ],
+            [
+              "Motorik & Dauer",
+              "Rhythmische tonisch-klonische Zuckungen (30–120 s), Augen meist offen, Zyanose",
+              "Kurz (<20 s), ggf. wenige asymmetrische Myoklonien ('konvulsive Synkope'), Blässe"
+            ],
+            [
+              "Zungenbiss",
+              "Typisch: lateraler Zungenbiss (Zungenrand)",
+              "Selten (falls, eher Zungenspitze durch Sturz)"
+            ],
+            [
+              "Erholung (Postiktalphase)",
+              "Verwirrtheit, Müdigkeit, Amnesie für 10–60 min; ggf. Todd-Parese",
+              "Rasche, vollständige Reorientierung innerhalb von Sekunden bis <1–2 min"
+            ]
+          ]
+        },
+        {
+          "type": "redFlag",
+          "title": "Fahrtauglichkeit beim Erstanfall zwingend aufklären & dokumentieren!",
+          "content": "Nach einem ersten unprovozierten epileptischen Anfall besteht in Deutschland (FeV) in der Regel ein Fahrverbot (PKW meist 6–12 Monate, LKW/Bus länger) – das musst du dem Patienten unmissverständlich erklären und in der Akte/im Arztbrief dokumentieren!"
+        }
+      ]
+    },
+    {
+      "title": "Praxis: Erstbefundung nach einem abgelaufenen Erstanfall",
+      "blocks": [
+        {
+          "type": "practice",
+          "title": "Was gehört ins Workup eines ersten Krampfanfalls?",
+          "content": "1) Fremdanamnese (Augenzeuge ist Gold wert: Beginn fokal oder generalisiert? Dauer? Reorientierungszeit?). 2) Kompletter Neurostatus inkl. Suche nach lateraler Zungenbissverletzung, Schulterluxation/Wirbelkörperfraktur (Sturz/Muskelzug!) und Todd-Parese. 3) 12-Kanal-EKG (QTc-Verlängerung / Arrhythmie als Synkopen-Ursache ausschließen!). 4) Labor (BZ, Elektrolyte inkl. Na⁺/Ca²⁺/Mg²⁺, BB, CRP, Leber/Niere, CK im Verlauf, ggf. Tox-Screen). 5) Zerebrale Bildgebung (notfallmäßig cCT zum Ausschluss Blutung/Raumforderung, im Verlauf MRT nach Epilepsie-Protokoll) + EEG + Neurologie-Konsil."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "seizure-status-q1",
+      "prompt": "Du wirst auf Station zu einer 61-jährigen Patientin gerufen, die seit 6 Minuten generalisiert tonisch-klonisch krampft. Ein i.v.-Zugang liegt noch nicht, die Venen sind unter der motorischen Unruhe nicht sicher punktierbar. Was ist die beste sofortige medikamentöse Maßnahme (Stufe 1)?",
+      "options": [
+        "Midazolam 10 mg intramuskulär (z. B. in den M. vastus lateralis) sofort applizieren",
+        "Warten, bis ein ZVK gelegt wurde, um Lorazepam zentral zu verabreichen",
+        "10 Minuten auf einen spontanen Anfallsstopp warten",
+        "Orale Gabe von 1.000 mg Levetiracetam als Tablette"
+      ],
+      "correctIndex": 0,
+      "explanation": "Liegt kein sicherer i.v.-Zugang vor, ist Midazolam 10 mg i.m. (alternativ intranasal/bukkal) nach DGN-Leitlinie Mittel der ersten Wahl der Stufe 1 – es wirkt schnell, zuverlässig und vermeidet lebensbedrohliche Verzögerungen durch schwierige Venenpunktionen."
+    },
+    {
+      "id": "seizure-status-q2",
+      "prompt": "Bei einem 54-jährigen Patienten im Status epilepticus wurden bereits insgesamt 8 mg Lorazepam i.v. verabreicht. Nach 15 Minuten krampft er weiter. Der BZ ist 112 mg/dL, Elektrolyte unauffällig, keine Schwangerschaft/Lebererkrankung. Welches Medikament in welcher Dosis entspricht Stufe 2 der DGN-Leitlinie?",
+      "options": [
+        "Levetiracetam 60 mg/kg i.v. (max. 4.500 mg) als Kurzinfusion über 10 Minuten",
+        "Levetiracetam 250 mg i.v. als Einmaldosis",
+        "Paracetamol 1 g i.v. zur Krampfschwellenerhöhung",
+        "Weitere 12 mg Lorazepam i.v. ohne Antikonvulsivum der Stufe 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "In Stufe 2 (etablierter Status epilepticus) wird ein gewichtsadaptiert hochdosiertes i.v.-Antikonvulsivum gegeben: z. B. Levetiracetam 60 mg/kg (max. 4.500 mg), Valproat 40 mg/kg oder Fosphenytoin/Lacosamid. Zu niedrige Standard-Erhaltungsdosen (250–500 mg) sind im Status unwirksam."
+    },
+    {
+      "id": "seizure-status-q3",
+      "prompt": "Ein 72-jähriger Patient mit Herzinsuffizienz (Thiaziddiuretikum neu angesetzt) erleidet erstmals einen generalisierten Krampfanfall. Im Notfalllabor zeigt sich ein Natrium von 116 mmol/L (BZ 105 mg/dL). Was ist die spezifische Akuttherapie der Ursache?",
+      "labItems": [
+        {
+          "name": "Natrium",
+          "value": "116",
+          "unit": "mmol/L",
+          "reference": "135–145",
+          "status": "criticalLow"
+        },
+        {
+          "name": "Blutzucker",
+          "value": "105",
+          "unit": "mg/dL",
+          "reference": "70–140",
+          "status": "normal"
+        },
+        {
+          "name": "Laktat",
+          "value": "6,5",
+          "unit": "mmol/L",
+          "reference": "< 2,0",
+          "status": "criticalHigh"
+        }
+      ],
+      "options": [
+        "Kontrollierte Gabe von 100–150 ml hypertoner NaCl 3 %-Lösung i.v. über 20 min zur raschen Anhebung um ca. 4–6 mmol/L (dann strenges Ausgleichslimit ≤8–10 mmol/L in 24 h)",
+        "Sofortige Normalisierung des Natriums auf 140 mmol/L innerhalb von 4 Stunden",
+        "Gabe von 2 Litern Glukose 5 %-Infusion",
+        "Ausschließlich dauerhafte Einstellung auf Carbamazepin ohne Elektrolytkorrektur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bei schwer symptomatischer Hyponatriämie (Krampfanfall/Koma) droht ein Hirnödem: Sofort 100–150 ml NaCl 3 % über 20 min anheben (Ziel +4–6 mmol/L akut), danach engmaschig kontrollieren und das Tageslimit (max. 8–10 mmol/L in 24 h) nicht überschreiten (Gefahr der osmotischen Demyelinisierung)."
+    }
+  ],
+  "cards": [
+    {
+      "id": "seizure-status-c1",
+      "front": "Ab welcher Anfallsdauer spricht man beim generalisierten tonisch-klonischen Anfall von einem Status epilepticus?",
+      "back": "Ab 5 Minuten anhaltender Krampfaktivität – ODER bei rezidivierenden Anfällen ohne Wiedererlangen des Bewusstseins dazwischen.",
+      "tag": "Status epilepticus"
+    },
+    {
+      "id": "seizure-status-c2",
+      "front": "Wie lautet die leitliniengerechte Stufe-1-Dosierung im Status epilepticus (mit vs. ohne i.v.-Zugang)?",
+      "back": "Mit i.v.-Zugang: Lorazepam 4 mg i.v. (0,1 mg/kg, langsam; nach 5 min 1× wiederholbar).\nOhne i.v.-Zugang: Midazolam 10 mg i.m. (oder intranasal/bukkal).",
+      "tag": "Status epilepticus"
+    },
+    {
+      "id": "seizure-status-c3",
+      "front": "Wie dosierst du Levetiracetam in Stufe 2 des Status epilepticus?",
+      "back": "60 mg/kg KG i.v. (maximal 4.500 mg) als Kurzinfusion über 10 Minuten.",
+      "tag": "Status epilepticus"
+    },
+    {
+      "id": "seizure-status-c4",
+      "front": "Wie bewertest du ein Laktat von 8 mmol/L unmittelbar nach einem generalisierten Krampfanfall?",
+      "back": "Häufig eine vorübergehende Laktatazidose durch maximale Muskelarbeit – sie klärt sich innerhalb von 60–90 Minuten spontan auf. Wenn das Laktat nicht fällt, nach Sepsis/Ischämie suchen!",
+      "tag": "Labor"
+    },
+    {
+      "id": "seizure-status-c5",
+      "front": "Was unterscheidet eine konvulsive Synkope klinisch am zuverlässigsten von einem generalisierten epileptischen Anfall?",
+      "back": "Die Erholungsphase: Nach einer Synkope ist der Patient binnen Sekunden bis <1–2 min voll reorientiert. Nach einem epileptischen Anfall besteht typischerweise eine minuten- bis einstündige Postiktalphase (Verwirrtheit/Amnesie) sowie oft ein lateraler Zungenbiss.",
+      "tag": "Differenzialdiagnose"
+    },
+    {
+      "id": "seizure-status-c6",
+      "front": "Was musst du bei einem Alkohol-assoziierten Krampfanfall vor oder mit i.v.-Glukose unbedingt verabreichen?",
+      "back": "Thiamin (Vitamin B1) 100–200 mg i.v. zur Prophylaxe einer akuten Wernicke-Enzephalopathie!",
+      "tag": "Notfall"
+    },
+    {
+      "id": "seizure-status-c7",
+      "front": "Welche wichtige rechtliche Aufklärung darf nach einem ersten epileptischen Anfall niemals vergessen werden?",
+      "back": "Aufklärung über das gesetzliche Fahrverbot (FeV, beim ersten unprovozierten Anfall meist 6–12 Monate PKW) inkl. schriftlicher Dokumentation in Akte und Arztbrief.",
+      "tag": "Klinikalltag"
+    }
+  ]
+}

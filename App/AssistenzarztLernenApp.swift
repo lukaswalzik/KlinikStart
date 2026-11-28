@@ -1,228 +1,380 @@
 import SwiftUI
-import UIKit
 
 @main
 struct AssistenzarztLernenApp: App {
-    @StateObject private var model = StudyModel()
+    @StateObject private var store = StudyStore()
 
     var body: some Scene {
         WindowGroup {
-            if let curriculum = model.curriculum {
-                StudyTabs(model: model, curriculum: curriculum)
-                    .tint(StudyColor.accent)
+            if let bundle = store.bundle {
+                MainTabView(store: store, bundle: bundle)
+                    .tint(Theme.primary)
             } else {
-                VStack(alignment: .leading, spacing: 12) {
-                    Text("Lernplan konnte nicht geöffnet werden")
-                        .font(.title2.bold())
-                    Text("Schließe die App und öffne sie erneut. Wenn die Meldung wieder erscheint, prüfe das Paket oder den gespeicherten Lernstand.")
-                        .foregroundStyle(.secondary)
+                VStack(spacing: 16) {
+                    Image(systemName: "exclamationmark.triangle.fill")
+                        .font(.system(size: 42))
+                        .foregroundStyle(Theme.amber)
+                    Text("Lernpaket konnte nicht geladen werden")
+                        .font(.title3.bold())
+                        .foregroundStyle(Theme.textPrimary)
+                    if let error = store.loadError {
+                        Text(error)
+                            .font(.subheadline)
+                            .foregroundStyle(Theme.textSecondary)
+                            .multilineTextAlignment(.center)
+                    }
                 }
-                .padding(24)
+                .padding(32)
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .background(Theme.canvas)
             }
         }
     }
 }
 
-final class StudyModel: ObservableObject {
-    @Published private(set) var curriculum: Curriculum? = nil
-    @Published private(set) var progress = LearningProgress()
-    @Published private(set) var showsContentLoadError = false
-    @Published var showsSaveError = false
-    private let storage: ProgressStorage
-    private let contentStorage: ContentPackStorage?
-    private var bundledCurriculum: Curriculum?
-    var bundledContent: [String: Lesson] { bundledCurriculum?.content ?? [:] }
+// MARK: - Central App State
+
+@MainActor
+final class StudyStore: ObservableObject {
+    @Published private(set) var bundle: CurriculumBundle? = nil
+    @Published private(set) var loadError: String? = nil
+    @Published private(set) var progress: StudyProgress
+
+    private let progressStore: StudyProgressStore
 
     init() {
-        let initialStorage = ProgressStorage(defaults: .standard)
-        let appSupport = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask).first
-        let initialContentStorage = appSupport.map {
-            ContentPackStorage(directory: $0.appendingPathComponent("Lerninhalte", isDirectory: true))
+        let storage = StudyProgressStore(defaults: .standard)
+        self.progressStore = storage
+        self.progress = storage.load()
+        loadBundledContent()
+    }
+
+    private func loadBundledContent() {
+        guard let contentURL = Bundle.main.resourceURL?.appendingPathComponent("Content", isDirectory: true) else {
+            loadError = "Der Ordner Content fehlt im App-Bundle."
+            return
         }
-        storage = initialStorage
-        contentStorage = initialContentStorage
         do {
-            guard let directory = Bundle.main.resourceURL?.appendingPathComponent("Content") else {
-                return
-            }
-            let loadedCurriculum = try Curriculum(directory: directory)
-            let savedProgress = try initialStorage.load()
-            bundledCurriculum = loadedCurriculum
-            do {
-                curriculum = try initialContentStorage?.load() ?? loadedCurriculum
-            } catch {
-                curriculum = loadedCurriculum
-                showsContentLoadError = true
-            }
-            progress = savedProgress
+            bundle = try CurriculumBundle.load(from: contentURL)
         } catch {
-            curriculum = nil
+            loadError = error.localizedDescription
         }
     }
 
-    func importContent(from url: URL) throws -> Int {
-        guard let curriculum, let contentStorage else { throw ContentError.storageUnavailable }
-
-        let hasAccess = url.startAccessingSecurityScopedResource()
-        defer {
-            if hasAccess { url.stopAccessingSecurityScopedResource() }
-        }
-
-        let result = try contentStorage.install(Data(contentsOf: url), updating: curriculum)
-        self.curriculum = result.curriculum
-        showsContentLoadError = false
-        return result.lessonCount
+    func markLessonCompleted(_ lessonID: String) {
+        progress.markLessonCompleted(lessonID)
+        persist()
     }
 
-    func installStarterContent() throws -> Int {
-        guard let bundledCurriculum, let curriculum, let contentStorage else { throw ContentError.storageUnavailable }
-        let result = try contentStorage.installStarter(bundledCurriculum, updating: curriculum)
-        self.curriculum = result.curriculum
-        showsContentLoadError = false
-        return result.lessonCount
+    func recordQuizScore(lessonID: String, score: Int) {
+        progress.recordQuizScore(lessonID: lessonID, score: score)
+        persist()
     }
 
-    func bookmark(_ section: Int, for lessonID: String) {
-        guard progress.sectionBookmarks?[lessonID] != section,
-              !progress.completedLessonIDs.contains(lessonID) else { return }
-        var updated = progress
-        updated.bookmark(section, for: lessonID)
-        save(updated)
+    func rateCard(_ cardID: String, as rating: CardRating) {
+        progress.rateCard(cardID, as: rating)
+        persist()
     }
 
-    func finishCase(_ lessonID: String) {
-        guard progress.completedCases?.contains(lessonID) != true else { return }
-        var updated = progress
-        updated.finishCase(lessonID)
-        save(updated)
+    func toggleFlag(for cardID: String) {
+        progress.toggleFlag(for: cardID)
+        persist()
     }
 
-    func complete(_ lessonID: String) {
-        guard let curriculum else { return }
-        var updated = progress
-        guard updated.complete(lessonID, in: curriculum) else { return }
-        save(updated)
+    func markCaseCompleted(_ caseID: String) {
+        progress.markCaseCompleted(caseID)
+        persist()
     }
 
-    @discardableResult
-    func rate(_ card: LessonCard, as rating: ReviewRating) -> Bool {
-        var updated = progress
-        guard updated.rate(card, as: rating, at: .now) else { return false }
-        return save(updated)
+    func setResidencyStartDate(_ date: Date) {
+        progress.residencyStartDate = date
+        persist()
     }
 
-    @discardableResult
-    private func save(_ updated: LearningProgress) -> Bool {
-        do {
-            try storage.save(updated)
-            progress = updated
-            return true
-        } catch {
-            showsSaveError = true
-            return false
-        }
+    func setDailyCardGoal(_ goal: Int) {
+        progress.dailyCardGoal = max(5, min(60, goal))
+        persist()
+    }
+
+    func completeOnboarding(startDate: Date, dailyGoal: Int) {
+        progress.residencyStartDate = startDate
+        progress.dailyCardGoal = dailyGoal
+        progress.hasSeenOnboarding = true
+        persist()
+    }
+
+    func resetProgress() {
+        progressStore.reset()
+        var fresh = StudyProgress()
+        fresh.hasSeenOnboarding = true
+        fresh.residencyStartDate = progress.residencyStartDate ?? Calendar.current.date(byAdding: .day, value: 180, to: Date())
+        progress = fresh
+        persist()
+    }
+
+    private func persist() {
+        progressStore.save(progress)
     }
 }
 
-struct StudyTabs: View {
-    @ObservedObject var model: StudyModel
-    let curriculum: Curriculum
-    @State private var tab: Tab = .today
-    @State private var studySession: CardSession?
+// MARK: - Sheet Models & Main Tabs
 
-    enum Tab: Hashable {
-        case today, path, cards, cases
+struct FlashcardSessionConfig: Identifiable {
+    let id = UUID()
+    let title: String
+    let cards: [DeckCard]
+}
+
+struct QuickQuizConfig: Identifiable {
+    let id = UUID()
+    let title: String
+    let questions: [(lessonID: String, lessonTitle: String, question: QuizQuestion)]
+}
+
+struct MainTabView: View {
+    @ObservedObject var store: StudyStore
+    let bundle: CurriculumBundle
+
+    @State private var selectedTab: AppTab = .today
+    @State private var activeFlashcards: FlashcardSessionConfig? = nil
+    @State private var activeQuickQuiz: QuickQuizConfig? = nil
+    @State private var showReferenceSheet = false
+    @State private var showOnboarding = false
+
+    enum AppTab: Hashable {
+        case today, curriculum, cards, cases
     }
 
     var body: some View {
-        TabView(selection: $tab) {
+        TabView(selection: $selectedTab) {
             NavigationStack {
-                TodayView(model: model, curriculum: curriculum) {
-                    tab = .path
-                } review: { cards in
-                    showCards(cards)
+                TodayView(
+                    store: store,
+                    bundle: bundle,
+                    onStartFlashcards: { title, cards in
+                        startFlashcards(title: title, cards: cards)
+                    },
+                    onStartQuickQuiz: startQuickQuiz,
+                    onOpenReference: { showReferenceSheet = true },
+                    onSwitchToCurriculum: { selectedTab = .curriculum },
+                    onSwitchToCases: { selectedTab = .cases }
+                )
+                .navigationDestination(for: String.self) { lessonID in
+                    lessonDestination(lessonID)
                 }
-                .navigationDestination(for: String.self, destination: lessonDestination)
             }
-            .tabItem { Label("Heute", systemImage: "sun.max") }
-            .tag(Tab.today)
+            .tabItem {
+                Label("Heute", systemImage: "sun.horizon.fill")
+            }
+            .tag(AppTab.today)
 
             NavigationStack {
-                PathView(model: model, curriculum: curriculum)
-                    .navigationDestination(for: String.self, destination: lessonDestination)
+                CurriculumView(store: store, bundle: bundle)
+                    .navigationDestination(for: String.self) { lessonID in
+                        lessonDestination(lessonID)
+                    }
             }
-            .tabItem { Label("Lernpfad", systemImage: "map") }
-            .tag(Tab.path)
+            .tabItem {
+                Label("Lehrplan", systemImage: "list.bullet.clipboard.fill")
+            }
+            .tag(AppTab.curriculum)
 
             NavigationStack {
-                CardsView(model: model, curriculum: curriculum, onReview: showCards)
+                FlashcardsView(store: store, bundle: bundle) { title, cards in
+                    startFlashcards(title: title, cards: cards)
+                }
             }
-            .tabItem { Label("Karten", systemImage: "rectangle.stack") }
-            .tag(Tab.cards)
+            .tabItem {
+                Label("Karten", systemImage: "rectangle.stack.fill")
+            }
+            .tag(AppTab.cards)
 
             NavigationStack {
-                CasesView(model: model, curriculum: curriculum)
+                CasesView(store: store, bundle: bundle)
             }
-            .tabItem { Label("Fälle", systemImage: "cross.case") }
-            .tag(Tab.cases)
+            .tabItem {
+                Label("Klinik", systemImage: "stethoscope")
+            }
+            .tag(AppTab.cases)
         }
-        .sheet(item: $studySession) { session in
+        .sheet(item: $activeFlashcards) { config in
             NavigationStack {
-                CardSessionView(model: model, session: session)
+                FlashcardSessionView(store: store, config: config)
             }
         }
-        .alert("Lernstand konnte nicht gespeichert werden", isPresented: $model.showsSaveError) {
-            Button("OK", role: .cancel) {}
+        .sheet(item: $activeQuickQuiz) { config in
+            NavigationStack {
+                QuickQuizSessionView(store: store, config: config)
+            }
+        }
+        .sheet(isPresented: $showReferenceSheet) {
+            NavigationStack {
+                ReferenceView(categories: bundle.referenceCategories)
+                    .toolbar {
+                        ToolbarItem(placement: .cancellationAction) {
+                            Button("Fertig") { showReferenceSheet = false }
+                        }
+                    }
+            }
+        }
+        .sheet(isPresented: $showOnboarding) {
+            WelcomeOnboardingSheet(store: store)
+                .interactiveDismissDisabled()
+        }
+        .onAppear {
+            if !store.progress.hasSeenOnboarding {
+                showOnboarding = true
+            }
         }
     }
 
-    private func showCards(_ cards: [LessonCard]) {
+    private func startFlashcards(title: String, cards: [DeckCard]) {
         guard !cards.isEmpty else { return }
-        studySession = CardSession(cards: cards)
+        Haptics.light()
+        activeFlashcards = FlashcardSessionConfig(title: title, cards: cards)
+    }
+
+    private func startQuickQuiz() {
+        let completedSet = store.progress.completedLessonIDs
+        let pool: [(lessonID: String, lessonTitle: String, question: QuizQuestion)]
+        if completedSet.count >= 2 {
+            let preferred = bundle.allQuestions.filter { completedSet.contains($0.lessonID) }
+            pool = preferred.count >= 5 ? preferred : bundle.allQuestions
+        } else {
+            pool = bundle.allQuestions
+        }
+        let picked = Array(pool.shuffled().prefix(5))
+        guard !picked.isEmpty else { return }
+        Haptics.light()
+        activeQuickQuiz = QuickQuizConfig(title: "Tages-Schnellcheck (5 Fragen)", questions: picked)
     }
 
     @ViewBuilder
     private func lessonDestination(_ lessonID: String) -> some View {
-        if let reference = curriculum.lessons.first(where: { $0.id == lessonID }),
-           let lesson = curriculum.content[lessonID] {
-            LessonView(model: model, reference: reference, lesson: lesson, onReview: showCards)
-                .id(lessonID)
+        if let summary = bundle.allLessonSummaries.first(where: { $0.id == lessonID }),
+           let lesson = bundle.lessonsByID[lessonID] {
+            LessonView(
+                store: store,
+                bundle: bundle,
+                summary: summary,
+                lesson: lesson,
+                onStartFlashcards: { title, cards in
+                    startFlashcards(title: title, cards: cards)
+                }
+            )
+            .id(lessonID)
         } else {
-            Text("Diese Lektion ist noch nicht verfügbar.")
+            EmptyStateBox(
+                icon: "doc.text.magnifyingglass",
+                title: "Lektion nicht gefunden",
+                message: "Diese Lektion konnte im Lernpaket nicht gefunden werden."
+            )
+            .padding(20)
         }
     }
 }
 
-enum StudyColor {
-    static let background = adaptive(0xF7F6EF, 0x111B19)
-    static let panel = adaptive(0xFFFFFF, 0x1D2926)
-    static let accent = adaptive(0x0F6655, 0x8BDDC3)
-    static let hero = Color(uiColor: UIColor(rgb: 0x12594E))
-    static let heroSecondary = Color(uiColor: UIColor(rgb: 0xBAE7D9))
+// MARK: - Compact First-Launch Setup Sheet
 
-    private static func adaptive(_ light: UInt32, _ dark: UInt32) -> Color {
-        Color(uiColor: UIColor { traits in
-            UIColor(rgb: traits.userInterfaceStyle == .dark ? dark : light)
-        })
+private struct WelcomeOnboardingSheet: View {
+    @ObservedObject var store: StudyStore
+    @Environment(\.dismiss) private var dismiss
+
+    @State private var targetDate: Date = Calendar.current.date(byAdding: .day, value: 180, to: Date()) ?? Date()
+    @State private var dailyGoal: Int = 15
+
+    var body: some View {
+        NavigationStack {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 22) {
+                    VStack(alignment: .leading, spacing: 10) {
+                        CategoryPill(text: "6-MONATS-KLINIKSTART", color: Theme.primary, tint: Theme.primaryTint, icon: "sparkles")
+                        Text("Sicher in die\nAssistenzarztzeit")
+                            .font(.system(size: 32, weight: .bold, design: .rounded))
+                            .foregroundStyle(Theme.textPrimary)
+                        Text("Wiederhole Schritt für Schritt die klinisch wichtigsten Grundlagen – von EKG, Blutbild & Labor bis zu Notaufnahme, Pharmakologie und Nachtdienst.")
+                            .font(.subheadline)
+                            .foregroundStyle(Theme.textSecondary)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+
+                    VStack(alignment: .leading, spacing: 14) {
+                        OnboardingHighlightRow(icon: "waveform.path.ecg", color: Theme.primary, title: "36 kompakte Klinik-Lektionen", subtitle: "Keine Grundbiologie, keine Nischen-OPs – nur klinisch relevantes Wissen mit Red Flags.")
+                        OnboardingHighlightRow(icon: "rectangle.stack.fill", color: Theme.cobalt, title: "Smarte Karteikarten (SM-2)", subtitle: "Täglich ein paar Minuten aktive Abfrage statt passivem Lesen.")
+                        OnboardingHighlightRow(icon: "stethoscope", color: Theme.crimson, title: "Interaktive Dienstfälle & KI-Trainer", subtitle: "12 Offline-Fälle mit EKG/Labor-Monitor plus optionalem Mistral-Fallsimulator.")
+                    }
+                    .clinicalCard()
+
+                    VStack(alignment: .leading, spacing: 14) {
+                        Text("Dein Ziel einstellen")
+                            .font(.headline)
+                            .foregroundStyle(Theme.textPrimary)
+
+                        DatePicker(
+                            "Geplanter Klinikstart",
+                            selection: $targetDate,
+                            in: Date()...,
+                            displayedComponents: .date
+                        )
+                        .font(.subheadline.weight(.medium))
+
+                        Divider()
+
+                        Stepper(value: $dailyGoal, in: 5...50, step: 5) {
+                            HStack {
+                                Text("Tagesziel Karteikarten")
+                                    .font(.subheadline.weight(.medium))
+                                Spacer()
+                                Text("\(dailyGoal) Karten")
+                                    .font(.subheadline.weight(.bold))
+                                    .foregroundStyle(Theme.primary)
+                            }
+                        }
+                    }
+                    .clinicalCard()
+
+                    Button {
+                        Haptics.success()
+                        store.completeOnboarding(startDate: targetDate, dailyGoal: dailyGoal)
+                        dismiss()
+                    } label: {
+                        Text("Lernplan starten")
+                            .font(.headline)
+                            .frame(maxWidth: .infinity)
+                            .padding(.vertical, 15)
+                    }
+                    .buttonStyle(.borderedProminent)
+                    .tint(Theme.primary)
+                }
+                .padding(22)
+            }
+            .background(Theme.canvas)
+            .navigationBarHidden(true)
+        }
     }
 }
 
-private extension UIColor {
-    convenience init(rgb: UInt32) {
-        self.init(
-            red: CGFloat((rgb >> 16) & 255) / 255,
-            green: CGFloat((rgb >> 8) & 255) / 255,
-            blue: CGFloat(rgb & 255) / 255,
-            alpha: 1
-        )
-    }
-}
+private struct OnboardingHighlightRow: View {
+    let icon: String
+    let color: Color
+    let title: String
+    let subtitle: String
 
-extension View {
-    func studyPanel() -> some View {
-        self
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .padding(18)
-            .background(StudyColor.panel, in: RoundedRectangle(cornerRadius: 18))
+    var body: some View {
+        HStack(alignment: .top, spacing: 12) {
+            Image(systemName: icon)
+                .font(.system(size: 16, weight: .semibold))
+                .foregroundStyle(color)
+                .frame(width: 34, height: 34)
+                .background(color.opacity(0.14), in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+            VStack(alignment: .leading, spacing: 2) {
+                Text(title)
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(Theme.textPrimary)
+                Text(subtitle)
+                    .font(.caption)
+                    .foregroundStyle(Theme.textSecondary)
+            }
+        }
     }
 }

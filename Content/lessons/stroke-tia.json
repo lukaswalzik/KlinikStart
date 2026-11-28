@@ -1,0 +1,238 @@
+{
+  "id": "stroke-tia",
+  "title": "Schlaganfall & TIA",
+  "category": "Neuro",
+  "minutes": 14,
+  "clinicalHook": "Um 14:20 Uhr meldet der Rettungsdienst eine 71-jährige Patientin vor: Seit 13:30 Uhr plötzlich hängender rechter Mundwinkel, Kraftverlust im rechten Arm und verwaschene Sprache – 'Time is Brain!'",
+  "objective": "Akute Schlaganfälle im Lyse- und Thrombektomie-Zeitfenster ohne jede Verzögerung durch den Stroke-Pfad führen, Stroke-Mimics (v. a. Hypoglykämie) ausschließen und TIA-Patienten sicher abklären.",
+  "keyTakeaways": [
+    "'Time is Brain': Ziel-Door-to-Needle-Zeit <30 Minuten! Der wichtigste Zeitstempel ist 'Last Seen Well' (zuletzt gesund gesehen) – NICHT wann der Patient aufgefunden wurde.",
+    "Vor jeder Lyse zwingend: Blutzucker messen (Hypoglykämie als Stroke-Mimic!), natives cCT zum Blutungsausschluss (plus CT-Angio bei V. a. Großgefäßverschluss) und Blutdruck <185/110 mmHg senken.",
+    "Systemische Thrombolyse (Alteplase 0,9 mg/kg oder Tenecteplase 0,25 mg/kg): Standardzeitfenster bis 4,5 Stunden (erweitert bis 9 h / Wake-up-Stroke nur mit Mismatch-Bildgebung). Mechanische Thrombektomie bei proximalem Großgefäßverschluss bis 24 h (mit Perfusions-Mismatch)!",
+    "Auch eine vollständig rückgebildete TIA ist ein neurologischer Notfall (höchstes Rezidivrisiko in den ersten 48 Stunden!) → sofortige Abklärung inkl. Bildgebung, EKG/Monitoring und Karotis-Duplex."
+  ],
+  "redFlags": [
+    "Akuter Schwindel + Doppelbilder + Dysarthrie/Ataxie oder rasche Bewusstseinstrübung → V. a. Basilaristhrombose (Hirnstamminfarkt, oft letal ohne sofortige Thrombektomie!).",
+    "Blutzucker <60 mg/dL bei akutem Halbseitensyndrom → Hypoglykämie kann einen Schlaganfall 1:1 imitieren (immer sofort BZ messen!).",
+    "Plötzlicher stärkster Kopfschmerz + neurologisches Defizit + RR >200 mmHg → intrazerebrale Blutung oder SAB (keine Plättchenhemmer/Lyse vor CT!)."
+  ],
+  "sections": [
+    {
+      "title": "Die ersten 15 Minuten: Stroke-Code & Basisdiagnostik",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Unverzichtbarer Ablauf bei jedem Schlaganfall-Verdacht",
+          "items": [
+            "1. Symptombeginn exakt klären: Wann zuletzt sicher beschwerdefrei gesehen ('Last Seen Well')? Bei Erwachen mit Symptomen ('Wake-up-Stroke') gilt der Einschlafzeitpunkt.",
+            "2. Schneller Neuro-Check: FAST (Face, Arms, Speech, Time) und fokussierter NIHSS (Bewusstsein, Blickwendung, Gesichtsfeld, Fazialis, Arm-/Beinmotorik, Ataxie, Sensibilität, Sprache, Dysarthrie, Neglect).",
+            "3. Blutzucker SOFORT am Bett messen (Stroke-Mimic Hypoglykämie!), Vitalwerte inkl. RR beidseits (Aortendissektion bedenken bei Thorax-/Rückenschmerz!), SpO₂ (O₂ erst ab <94 %), 2 i.v.-Zugänge.",
+            "4. Blutentnahme (BB, Gerinnung/INR/aPTT, Kreatinin, Elektrolyte, Troponin) – aber NICHT auf Labor warten, um das CT zu fahren! Ausnahme: klinischer Verdacht auf Antikoagulation (VKA/DOAK → INR bzw. Anti-Xa/Thrombinzeit entscheidend).",
+            "5. Direkt ins CT: Natives cCT (Blutungsausschluss!) + CT-Angiografie (CTA) vom Aortenbogen bis Vertex (Großgefäßverschluss wie M1, Carotis-T, Basilaris?) und ggf. CT-Perfusion bei unklarem/erweitertem Zeitfenster."
+          ]
+        },
+        {
+          "type": "lab",
+          "title": "Wichtige Vor-Lyse-Checkwerte im Notfalllabor",
+          "caption": "Merke: Thrombolyse darf bei normaler Anamnese ohne Warten auf Labor gestartet werden, sobald BZ gemessen und cCT blutungsfrei ist – außer bei V. a. Antikoagulation oder Blutungsneigung!",
+          "labItems": [
+            {
+              "name": "Blutzucker (POCT)",
+              "value": "124",
+              "unit": "mg/dL",
+              "reference": "70–140",
+              "status": "normal"
+            },
+            {
+              "name": "INR",
+              "value": "1,0",
+              "unit": "",
+              "reference": "0,9–1,2",
+              "status": "normal"
+            },
+            {
+              "name": "Thrombozyten",
+              "value": "234",
+              "unit": "/nL",
+              "reference": "150–400",
+              "status": "normal"
+            },
+            {
+              "name": "aPTT",
+              "value": "29",
+              "unit": "s",
+              "reference": "25–36",
+              "status": "normal"
+            },
+            {
+              "name": "Kreatinin",
+              "value": "0,95",
+              "unit": "mg/dL",
+              "reference": "0,7–1,2",
+              "status": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Akuttherapie: Lyse, Thrombektomie & Blutdruck",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Akuttherapie-Entscheidungen beim ischämischen Schlaganfall (DGN-Leitlinie)",
+          "columns": [
+            "Maßnahme",
+            "Zeitfenster / Indikation",
+            "Konkrete Eckdaten & Fallstricke"
+          ],
+          "rows": [
+            [
+              "Systemische Thrombolyse",
+              "≤ 4,5 h (erweitert 4,5–9 h oder Wake-up mit Mismatch im Perfusions-CT/MRT)",
+              "Alteplase 0,9 mg/kg (max. 90 mg; 10 % Bolus, 90 % über 60 min) ODER Tenecteplase 0,25 mg/kg (max. 25 mg als Einzelbolus)"
+            ],
+            [
+              "Mechanische Thrombektomie (MT)",
+              "Bis 6 h Standard; bis 24 h bei Nachweis von rettbarem Gewebe (Mismatch)",
+              "Bei proximalem Großgefäßverschluss (ACI, M1, prox. M2, Basilaris) – immer zusätzlich zur Lyse, wenn Lyse möglich!"
+            ],
+            [
+              "Blutdruck-Management",
+              "Vor/während Lyse vs. ohne Lyse",
+              "Mit Lyse: zwingend < 185/110 mmHg vor Start, danach < 180/105 mmHg (z. B. Urapidil 5–10 mg i.v. titriert). Ohne Lyse: permissiv bis 220/120 mmHg!"
+            ],
+            [
+              "Sekundärprophylaxe akut",
+              "Nach Blutungsausschluss (bei Lyse erst nach Kontroll-CT in 24 h!)",
+              "ASS 100–300 mg (bei Minor Stroke/Hochrisiko-TIA ggf. kurzzeitig dual ASS + Clopidogrel für 21 Tage nach DGN)"
+            ]
+          ]
+        },
+        {
+          "type": "redFlag",
+          "title": "Niemals den Blutdruck beim ischämischen Schlaganfall blind herunterknüppeln!",
+          "content": "In der ischämischen Penumbra ist die zerebrale Autoregulation aufgehoben – die Durchblutung hängt direkt vom systemischen Blutdruck ab. Ohne Lyse-Indikation wird der RR erst ab >220/120 mmHg sehr vorsichtig (max. 15 % in 24 h) gesenkt. Ausnahme: Intrazerebrale Blutung (ICB) → hier rasche, kontrollierte Senkung auf systolisch ca. 130–140 mmHg (Urapidil/Nicardipin)!"
+        },
+        {
+          "type": "pearl",
+          "title": "Wichtige Lyse-Kontraindikationen im Kopf haben",
+          "content": "Absolute/wichtige KI: Intrakranielle Blutung (aktuell oder anamnestisch), relevante OP/Trauma/Schlaganfall in den letzten Wochen bis 3 Monaten, aktive innere Blutung, Thrombozyten <100/nL, effektive Antikoagulation (INR >1,7, therapeutisches NMH <24 h, DOAK-Einnahme <48 h ohne spezifischen Ausschluss/Antidot wie Idarucizumab bei Dabigatran)."
+        }
+      ]
+    },
+    {
+      "title": "Ursachensuche, Stroke Unit & TIA",
+      "blocks": [
+        {
+          "type": "ecg",
+          "title": "Ursachensuche auf der Stroke Unit: Vorhofflimmern detektieren",
+          "ecgPreset": "afib",
+          "caption": "Kardioembolien durch (oft paroxysmales) Vorhofflimmern verursachen ca. 20–30 % aller ischämischen Schlaganfälle → kontinuierliches EKG-Monitoring über mind. 24–72 h ist Pflicht."
+        },
+        {
+          "type": "bullets",
+          "title": "Basis-Workup & Komplikationsprophylaxe (Stroke-Unit-Standard)",
+          "items": [
+            "Schluckscreening (Dysphagie-Test) BEVOR der Patient den ersten Schluck Wasser oder Tabletten erhält! (Verhindert Aspirationspneumonien).",
+            "Ätiologie-Abklärung: EKG-Monitoring (VHF?), Echokardiografie, Duplexsonografie der hirnversorgenden Arterien (Karotisstenose ≥50–70 % → zeitnahe TEA/Stent innerhalb 14 Tage!), Lipidprofil, HbA1c.",
+            "Normothermie (<37,5 °C aktiv senken mit Paracetamol), Normoglykämie (BZ 140–180 mg/dL, keine Hypoglykämien!), frühe Mobilisation & TVT-Prophylaxe (nach Blutungsausschluss).",
+            "TIA (vollständige Rückbildung der Symptome): Gleiche Dringlichkeit wie Schlaganfall! ABCD2-Score hilft zur Risikoeinschätzung, aber in Deutschland gilt: stationäre Stroke-Unit-Abklärung bei frischer TIA."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Praxis-Übergabe im Schockraum / CT",
+      "blocks": [
+        {
+          "type": "practice",
+          "title": "Die 20-Sekunden-Anmeldung für Neurologie & Radiologie",
+          "content": "'71-jährige Patientin, Last Seen Well heute 13:30 Uhr (vor 55 Minuten), akute brachiofaziale Hemiparese rechts mit Dysarthrie, NIHSS 9. BZ 124 mg/dL, RR 178/95 mmHg, keine Antikoagulation, keine Vor-OP. Kommt direkt auf den CT-Tisch für cCT + CTA – bitte Lyse-Bereitschaft!'"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "stroke-tia-q1",
+      "prompt": "Ein 68-jähriger Mann wird 90 Minuten nach plötzlichem Beginn einer linksseitigen Hemiparese und Dysarthrie gebracht (NIHSS 10). BZ 118 mg/dL, keine Antikoagulation, natives cCT zeigt keine Blutung, CTA zeigt einen M1-Verschluss rechts. RR 196/108 mmHg. Was ist der nächste korrekte Schritt?",
+      "options": [
+        "Vorsichtige i.v.-Blutdrucksenkung unter 185/110 mmHg (z. B. Urapidil), sofortiger Start der i.v.-Thrombolyse und unverzügliche Anmeldung zur mechanischen Thrombektomie",
+        "Auf die Lyse verzichten, weil der Blutdruck >185/110 mmHg liegt, und nur ASS 100 mg geben",
+        "Blutdruck erst einmal permissiv bei 196/108 mmHg belassen und trotzdem sofort lysieren",
+        "Auf das MRT am nächsten Tag warten, um die Infarktgröße zu bestimmen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vor Start einer systemischen Thrombolyse muss der Blutdruck auf <185/110 mmHg gesenkt werden (z. B. Urapidil titriert). Bei M1-Verschluss im 4,5-h-Fenster erfolgen sowohl sofortige i.v.-Lyse als auch mechanische Thrombektomie ohne Verzögerung."
+    },
+    {
+      "id": "stroke-tia-q2",
+      "prompt": "Eine 79-jährige Diabetikerin wird mit plötzlicher Aphasie und rechtsseitiger Armschwäche in die ZNA gebracht (Beginn vor 40 Minuten). Welche Messung muss unmittelbar nach dem ABCDE-Check am Patientenbett erfolgen?",
+      "options": [
+        "Kapillärer Blutzucker (POCT), um eine Hypoglykämie als reversibles Stroke-Mimic sofort auszuschließen",
+        "HbA1c-Bestimmung aus dem Zentrallabor",
+        "Lumbalpunktion zum Ausschluss einer Meningitis",
+        "Sofortige Gabe von 300 mg ASS oral noch vor dem CT"
+      ],
+      "correctIndex": 0,
+      "explanation": "Eine Hypoglykämie kann fokal-neurologische Defizite wie eine Hemiparese oder Aphasie vollständig imitieren und ist durch i.v.-Glukose sofort behebbar. Orales ASS darf vor Blutungsausschluss (cCT) und Schlucktest niemals gegeben werden."
+    },
+    {
+      "id": "stroke-tia-q3",
+      "prompt": "Ein 64-jähriger Patient berichtet über eine 15-minütige schmerzlose Erblindung des linken Auges (Amaurosis fugax) und kurzzeitige Sprachstörung vor 3 Stunden. Bei Ankunft in der ZNA ist er neurologisch komplett unauffällig. Wie gehst du vor?",
+      "options": [
+        "Stationäre Aufnahme (Stroke Unit) zur raschen zerebralen Bildgebung, Karotis-Duplex, EKG-Monitoring und Sekundärprophylaxe",
+        "Entlassung mit Empfehlung zur hausärztlichen Blutdruckkontrolle in 2 Wochen, da die Symptome weg sind",
+        "Sofortige systemische Thrombolyse mit Alteplase",
+        "Nur augenärztliche Brillenkontrolle ambulant"
+      ],
+      "correctIndex": 0,
+      "explanation": "Eine frische TIA (insbesondere mit Amaurosis fugax/Sprachstörung → V. a. symptomatische Karotisstenose oder Kardioembolie) hat das höchste Schlaganfallrisiko in den ersten 48 Stunden und erfordert sofortige strukturierte Abklärung."
+    }
+  ],
+  "cards": [
+    {
+      "id": "stroke-tia-c1",
+      "front": "Was bedeutet 'Last Seen Well' beim Schlaganfall und warum ist es entscheidend?",
+      "back": "Der letzte Zeitpunkt, zu dem der Patient sicher symptomfrei gesehen wurde. Dieser definiert das Zeitfenster für Lyse (Standard ≤4,5 h) – nicht der Zeitpunkt des Auffindens!",
+      "tag": "Schlaganfall"
+    },
+    {
+      "id": "stroke-tia-c2",
+      "front": "Welche Grenzwerte für den Blutdruck gelten beim akuten ischämischen Schlaganfall MIT vs. OHNE Thrombolyse?",
+      "back": "MIT Lyse: < 185/110 mmHg vor Start, < 180/105 mmHg während/24 h nach Lyse.\nOHNE Lyse: permissiv bis 220/120 mmHg (nicht aggressiv senken, Penumbra-Perfusion!).",
+      "tag": "Blutdruck"
+    },
+    {
+      "id": "stroke-tia-c3",
+      "front": "Was ist die Standarddosierung von Alteplase bzw. Tenecteplase bei systemischer Lyse?",
+      "back": "Alteplase: 0,9 mg/kg KG (max. 90 mg; 10 % als Bolus, 90 % über 60 min).\nTenecteplase: 0,25 mg/kg KG (max. 25 mg als einmaliger i.v.-Bolus).",
+      "tag": "Thrombolyse"
+    },
+    {
+      "id": "stroke-tia-c4",
+      "front": "Welches häufige Stoffwechsel-Notfallbild kann einen akuten Schlaganfall täuschend echt imitieren?",
+      "back": "Die Hypoglykämie! Deshalb ist die sofortige Blutzuckermessung bei jedem Schlaganfall-Verdacht absolut obligat.",
+      "tag": "Stroke Mimics"
+    },
+    {
+      "id": "stroke-tia-c5",
+      "front": "Was muss vor dem ersten Schluck Wasser oder oralen Tabletten bei jedem Schlaganfall-Patienten erfolgen?",
+      "back": "Ein standardisiertes Dysphagie-/Schluckscreening – sonst droht eine schwere Aspirationspneumonie.",
+      "tag": "Stroke Unit"
+    },
+    {
+      "id": "stroke-tia-c6",
+      "front": "Welche Symptome sind hochverdächtig auf eine lebensbedrohliche Basilaristhrombose?",
+      "back": "Akuter Schwindel, Doppelbilder/Blickparesen, Dysarthrie, Ataxie, Tetraparese oder rasche Bewusstseinstrübung → sofort CTA + mechanische Thrombektomie prüfen!",
+      "tag": "Red Flags"
+    },
+    {
+      "id": "stroke-tia-c7",
+      "front": "Warum wird eine vollständig rückgebildete TIA stationär/notfallmäßig abgeklärt?",
+      "back": "Das Risiko für einen manifesten Schlaganfall ist in den ersten 48 Stunden nach TIA am höchsten (insb. bei symptomatischer Karotisstenose oder unentdecktem Vorhofflimmern).",
+      "tag": "TIA"
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "id": "ecg-pathology",
+  "title": "EKG-Notfälle & Blockbilder",
+  "category": "EKG",
+  "minutes": 14,
+  "clinicalHook": "Notaufnahme, Schockraum-Ankündigung: Ein 64-jähriger Patient kommt kaltschweißig mit Druck auf der Brust. 10 Minuten später meldet Station 4 einen 79-jährigen Dialysepatienten mit breitem QRS – beide EKGs landen gleichzeitig bei Ihnen.",
+  "objective": "Lebensbedrohliche EKG-Muster (STEMI, VT, AV-Block III°, Hyperkaliämie, VHF, SVT, LSB) auf den ersten Blick erkennen und innerhalb von 2 Minuten die richtige Notfallmaßnahme auslösen.",
+  "keyTakeaways": [
+    "Jede regelmäßige Breitkomplextachykardie (QRS ≥ 120 ms, HF > 120/min) ist bis zum Beweis des Gegenteils eine Kammertachykardie (VT) – niemals blind Verapamil oder Adenosin geben!",
+    "Ein STEMI erfordert sofortige Katheter-Alarmierung (Reperfusion ≤ 90 min); bei neuem LSB mit Thoraxschmerz gelten die Sgarbossa-Kriterien.",
+    "AV-Block II° Typ Mobitz II und AV-Block III° sind klare Schrittmacherindikationen – bei Instabilität transkutanes Pacing vorbereiten.",
+    "Spitz-zeltförmige T-Wellen und ein sich verbreiternder QRS sind EKG-Alarmsignale einer schweren Hyperkaliämie → sofort 10 ml Calciumgluconat 10 % i.v. zum Membranschutz."
+  ],
+  "redFlags": [
+    "Hämodynamische Instabilität (RR < 90 mmHg, Bewusstseinstrübung, Thoraxschmerz, Lungenödem) bei jeder Tachyarrhythmie → sofortige synchronisierte Elektrokardioversion (nach Kurznarkose).",
+    "Zelt-T → P-Abflachung → QRS-Verbreiterung → Sinuswelle = drohender hyperkaliämischer Herzstillstand innerhalb von Minuten!",
+    "Reziproke ST-Senkungen (z. B. in II, III, aVF bei Vorderwand-STEMI) und isolierte ST-Senkungen in V1–V3 (V. a. Posterior-Infarkt → V7–V9 schreiben!) niemals verharmlosen."
+  ],
+  "sections": [
+    {
+      "title": "1. Ischämie & Schenkelblöcke: STEMI sicher erkennen",
+      "blocks": [
+        {
+          "type": "ecg",
+          "title": "Vorderwand-STEMI (V2–V4)",
+          "ecgPreset": "stemi",
+          "caption": "Deutliche monophasische ST-Streckenhebungen aus dem absteigenden R („Grabstein-Morphologie“). Sofortige Aktivierung des Herzkatheterlabors!"
+        },
+        {
+          "type": "table",
+          "title": "Infarktlokalisation & entscheidende Zusatzableitungen",
+          "columns": ["Lokalisation", "ST-Hebungen in", "Gefäß (typisch)", "Klinischer Merksatz"],
+          "rows": [
+            ["Vorderwand (anterior)", "V1–V4", "RIVA (LAD)", "Hohes Risiko für kardiogenen Schock & Kammerflimmern"],
+            ["Lateral", "I, aVL, V5–V6", "RCX / Diagonalast", "Oft diskret – aVL genau ansehen"],
+            ["Inferior (Hinterwand)", "II, III, aVF", "RCA (meist) / RCX", "Immer V3R/V4R (RV-Infarkt! Cave Nitro!) & V7–V9 schreiben"],
+            ["Posterior", "ST-Senkung V1–V3 + hohes R", "RCX / RCA", "V7–V9 zeigen ST-Hebung ≥ 0,05 mV → STEMI-Äquivalent!"]
+          ]
+        },
+        {
+          "type": "ecg",
+          "title": "Linksschenkelblock (LSB)",
+          "ecgPreset": "lbbb",
+          "caption": "QRS ≥ 120 ms, plumpes/gekerbtes R in I, aVL, V5–V6, tiefes breites S in V1–V3 mit diskordanter ST/T-Strecke. Bei typischer Angina nach modifizierten Sgarbossa-Kriterien fahnden."
+        },
+        {
+          "type": "pearl",
+          "title": "Sgarbossa-Kriterien beim LSB (vereinfacht für den Dienst)",
+          "content": "Beim unkomplizierten LSB verlaufen ST-Strecke und T-Welle immer gegensinnig (diskordant) zum QRS. Alarmsignale für einen akuten Infarkt trotz LSB sind: (1) Konkordante ST-Hebung ≥ 1 mm in einer Ableitung mit positivem QRS, (2) konkordante ST-Senkung ≥ 1 mm in V1–V3, oder (3) exzessive diskordante ST-Hebung (> 25 % der vorangehenden S-Amplitude)."
+        }
+      ]
+    },
+    {
+      "title": "2. Tachykardien: Schmal vs. Breit, Regelmäßig vs. Unregelmäßig",
+      "blocks": [
+        {
+          "type": "ecg",
+          "title": "Vorhofflimmern (Tachyarrhythmia absoluta)",
+          "ecgPreset": "afib",
+          "caption": "Absolut unregelmäßige R-R-Abstände, fehlende P-Wellen, feine Flimmerwellen, schmale QRS-Komplexe. Häufigster Grund für nächtliche Monitoralarme."
+        },
+        {
+          "type": "ecg",
+          "title": "Supraventrikuläre Tachykardie (SVT / AVNRT)",
+          "ecgPreset": "svt",
+          "caption": "Hochfrequente (~175/min), streng regelmäßige Schmalkomplextachykardie ohne sicher abgrenzbare P-Wellen. Erstmaßnahme beim Stabilen: modifiziertes Valsalva-Manöver, dann Adenosin 6 mg i.v. als rascher Bolus."
+        },
+        {
+          "type": "ecg",
+          "title": "Kammertachykardie (VT) – höchster Alarm!",
+          "ecgPreset": "vtach",
+          "caption": "Regelmäßige Breitkomplextachykardie (~165/min, QRS > 140 ms). Bis zum Beweis des Gegenteils immer wie eine VT behandeln!"
+        },
+        {
+          "type": "table",
+          "title": "Akuttherapie der Tachykardien (stabiler vs. instabiler Patient)",
+          "columns": ["Rhythmus", "Instabil (Schock, Synkope, Ischämie)", "Stabil (Erstlinientherapie)"],
+          "rows": [
+            ["VHF (unregelmäßig, schmal)", "Synchronisierte Kardioversion (z. B. 120–150 J biphasisch)", "Frequenzkontrolle: Metoprolol 2,5–5 mg i.v. (bei erhaltener EF) oder Amiodaron; Antikoagulation/CHA₂DS₂-VA prüfen"],
+            ["SVT (regelmäßig, schmal)", "Synchronisierte Kardioversion (50–100 J)", "Modifiziertes Valsalva-Manöver → Adenosin 6 mg → 12 mg → 12 mg i.v. (großlumig + NaCl-Flush, Defi bereit!)"],
+            ["VT (regelmäßig, breit)", "Sofortige synchronisierte Kardioversion (120–150 J); pulslos = Defibrillation!", "Amiodaron 300 mg i.v. über 20–30 min (oder Kardioversion in Kurznarkose); K⁺/Mg²⁺ ausgleichen"]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "3. Bradykardien & AV-Blöcke: Wer braucht den Schrittmacher?",
+      "blocks": [
+        {
+          "type": "ecg",
+          "title": "AV-Block III° (kompletter AV-Block)",
+          "ecgPreset": "avblock3",
+          "caption": "Völlige Dissoziation von Vorhöfen und Kammern: P-Wellen marschieren regelmäßig durch (z. B. 80/min), breite Ersatz-QRS schlagen unabhängig und langsam (~38/min)."
+        },
+        {
+          "type": "bullets",
+          "title": "AV-Blöcke klinisch sauber unterscheiden",
+          "items": [
+            "AV-Block I°: PQ konstant > 200 ms, jede P-Welle übergeleitet → meist harmlos, Medikation (Betablocker, Verapamil) prüfen.",
+            "AV-Block II° Typ Wenckebach (Mobitz I): PQ wird schrittweise länger, bis ein QRS ausfällt → meist AV-nodal, oft reversibel/benigne.",
+            "AV-Block II° Typ Mobitz II: PQ bleibt konstant, plötzlich fällt ein QRS aus → infranodal, hohes Risiko für kompletten Block → Schrittmacherindikation!",
+            "AV-Block III°: Vollständige AV-Dissoziation → Monitor, Defi-Pads für transkutanes Pacing aufkleben, Atropin 0,5 mg i.v. (wirkt bei breitem Ersatzrhythmus oft NICHT!), ggf. Adrenalin-Perfusor (2–10 µg/min) und sofort Kardiologie für passageren/permanenten Schrittmacher."
+          ]
+        },
+        {
+          "type": "redFlag",
+          "title": "Atropin-Falle beim AV-Block III°",
+          "content": "Bei einem AV-Block III° mit breitem Kammerersatzrhythmus liegt der Block tief (infranodal/His-Purkinje). Atropin wirkt dort oft gar nicht oder kann durch Beschleunigung der Vorhoffrequenz sogar schaden. Kleben Sie bei symptomatischem AV-Block III° frühzeitig Pacing-Pads auf und holen Sie den Hintergrund!"
+        }
+      ]
+    },
+    {
+      "title": "4. Der große Imitator: Hyperkaliämie im EKG",
+      "blocks": [
+        {
+          "type": "ecg",
+          "title": "Hyperkaliämie-EKG",
+          "ecgPreset": "hyperkalemia",
+          "caption": "Hohe, schmalbasige, spitz-zeltförmige T-Wellen („Zelt-T“), abgeflachte P-Welle, beginnende QRS-Verbreiterung. Ein sofortiger Notfall!"
+        },
+        {
+          "type": "practice",
+          "title": "Was mache ich in den ersten 5 Minuten bei EKG-Veränderungen + K⁺ > 6,0 mmol/l?",
+          "content": "1. Membranschutz SOFORT (wirkt in 1–3 min, senkt K⁺ aber nicht): Calciumgluconat 10 % 10 ml (1 g) langsam i.v. über 3–5 min unter Monitor (bei Bedarf wiederholen).\n2. Intrazellulärer Shift (wirkt in 15–30 min): 10 IE Normalinsulin + 25 g Glukose (z. B. 50 ml Glukose 50 % oder 250 ml G10 %) i.v. + Salbutamol 10–20 mg inhalativ.\n3. Elimination: Furosemid i.v. (bei erhaltener Diurese), Kaliumbinder (z. B. Natrium-Zirkonium-Cyclosilikat), bei Anurie/Refraktärität sofort Dialyse/Nephrologie alarmieren."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ecg-pathology-q1",
+      "prompt": "Ein 67-jähriger Patient mit bekannter KHK klagt auf Station plötzlich über Herzrasen und Schwindel. RR 78/50 mmHg, kaltschweißig. Sie sehen dieses Monitor-EKG. Was ist Ihre sofortige Maßnahme?",
+      "ecgPreset": "vtach",
+      "options": [
+        "Adenosin 6 mg i.v. als raschen Bolus spritzen",
+        "Metoprolol 5 mg i.v. langsam verabreichen",
+        "Sofortige synchronisierte Elektrokardioversion nach Kurznarkose (Notfallteam/Defi)",
+        "Abwarten und in 15 Minuten ein 12-Kanal-EKG wiederholen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Es liegt eine regelmäßige Breitkomplextachykardie (VT) bei hämodynamischer Instabilität (RR 78/50 mmHg, Schockzeichen) vor. Therapie der Wahl ist die sofortige synchronisierte Elektrokardioversion. Adenosin oder Betablocker verzögern die Rettung und können den Schock verschlechtern."
+    },
+    {
+      "id": "ecg-pathology-q2",
+      "prompt": "Ein 72-jähriger Patient mit Niereninsuffizienz zeigt dieses EKG. Die venöse BGA meldet Kalium 7,2 mmol/l. Welches Medikament geben Sie als ALLERERSTES i.v.?",
+      "ecgPreset": "hyperkalemia",
+      "options": [
+        "Furosemid 40 mg i.v.",
+        "Calciumgluconat 10 % 10 ml langsam i.v.",
+        "Amiodaron 300 mg i.v.",
+        "Natriumbikarbonat 8,4 % 100 ml i.v."
+      ],
+      "correctIndex": 1,
+      "explanation": "Bei Hyperkaliämie mit EKG-Veränderungen (Zelt-T, QRS-Verbreiterung) hat der sofortige Membranschutz höchste Priorität: Calciumgluconat 10 % 10 ml i.v. stabilisiert das Myokard innerhalb von 1–3 Minuten. Erst danach folgen Shift (Insulin/Glukose, Salbutamol) und Elimination."
+    },
+    {
+      "id": "ecg-pathology-q3",
+      "prompt": "Eine 81-jährige Patientin wird nach einer Synkope eingeliefert. RR 85/50 mmHg, schläfrig. Das EKG zeigt dieses Bild. Was liegt vor und was bereiten Sie parallel zum Oberarzt-Ruf sofort vor?",
+      "ecgPreset": "avblock3",
+      "options": [
+        "Sinusbradykardie – orale Gabe von Theophyllin",
+        "AV-Block II° Typ Wenckebach – lediglich Betablocker pausieren",
+        "AV-Block III° – Defibrillator mit Pacing-Pads aufkleben (transkutanes Pacing) und Kardiologie für Schrittmacher informieren",
+        "Vorhofflimmern mit bradykarder Überleitung – sofortige Lysetherapie"
+      ],
+      "correctIndex": 2,
+      "explanation": "P-Wellen und breite QRS-Komplexe laufen völlig unabhängig voneinander (AV-Block III°). Bei symptomatischer Hypotonie droht die Asystolie: Sofort Pacing-Pads aufkleben (transkutanes Pacing bereithalten), ggf. Adrenalin-Perfusor und dringliche Schrittmacherversorgung organisieren."
+    }
+  ],
+  "cards": [
+    {
+      "id": "ecg-pathology-c1",
+      "front": "Welche Grundregel gilt bei jeder regelmäßigen Breitkomplextachykardie (QRS ≥ 120 ms)?",
+      "back": "Bis zum Beweis des Gegenteils immer wie eine Kammertachykardie (VT) behandeln! Instabil → sofort synchronisierte Kardioversion. Stabil → Amiodaron 300 mg i.v. (oder Kardioversion). Niemals blind Verapamil geben.",
+      "tag": "Tachykardie"
+    },
+    {
+      "id": "ecg-pathology-c2",
+      "front": "Welche Zusatzableitungen schreiben Sie bei einem inferioren STEMI (II, III, aVF) und warum?",
+      "back": "V3R/V4R (Ausschluss Rechtsherzinfarkt → Nitro streng kontraindiziert wegen Vorlastabhängigkeit!) und V7–V9 (Ausschluss posteriorer Mitbeteiligung).",
+      "tag": "STEMI"
+    },
+    {
+      "id": "ecg-pathology-c3",
+      "front": "Wie unterscheiden sich AV-Block II° Typ Wenckebach (Mobitz I) und Typ Mobitz II im EKG und in der Konsequenz?",
+      "back": "Wenckebach: PQ verlängert sich schrittweise bis zum Ausfall (meist AV-nodal, oft harmlos).\nMobitz II: PQ konstant, plötzlicher QRS-Ausfall (infranodal → hohes Risiko für AV-Block III° → Schrittmacherindikation!).",
+      "tag": "AV-Block"
+    },
+    {
+      "id": "ecg-pathology-c4",
+      "front": "Wie lautet die typische Abfolge der EKG-Veränderungen bei steigender Hyperkaliämie?",
+      "back": "1. Spitz-zeltförmige T-Wellen („Zelt-T“)\n2. Abflachung/Verlust der P-Welle & PQ-Verlängerung\n3. QRS-Verbreiterung\n4. Sinuswellen-Muster → Kammerflimmern / Asystolie.",
+      "tag": "Hyperkaliämie"
+    },
+    {
+      "id": "ecg-pathology-c5",
+      "front": "Wie behandeln Sie eine stabile, regelmäßige Schmalkomplextachykardie (SVT) stufenweise?",
+      "back": "1. Modifiziertes Valsalva-Manöver (15 s pressen, dann flach legen + Beine 45° hoch).\n2. Adenosin 6 mg → 12 mg → 12 mg i.v. schnell in großlumigen Zugang + NaCl-Flush (Monitor + Defi bereit, Patient vorwarnen!).",
+      "tag": "SVT"
+    },
+    {
+      "id": "ecg-pathology-c6",
+      "front": "Woran denken Sie bei isolierten ST-Senkungen in V1–V3 mit hohem R bei Thoraxschmerz?",
+      "back": "Akuter Posterior-STEMI (Spiegelbild)! Sofort Ableitungen V7–V9 schreiben; ST-Hebung ≥ 0,05 mV in V7–V9 = sofortige Herzkatheter-Indikation.",
+      "tag": "STEMI"
+    },
+    {
+      "id": "ecg-pathology-c7",
+      "front": "Was ist die Erstmaßnahme bei Hyperkaliämie mit EKG-Veränderungen und warum?",
+      "back": "Calciumgluconat 10 % 10 ml (1 g) langsam i.v. über 3–5 min unter Monitor. Stabilisiert das Ruhemembranpotenzial in 1–3 min (senkt K⁺ aber nicht → direkt danach Insulin/Glukose + Salbutamol).",
+      "tag": "Notfalltherapie"
+    }
+  ]
+}

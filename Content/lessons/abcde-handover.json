@@ -1,0 +1,173 @@
+{
+  "id": "abcde-handover",
+  "title": "ABCDE-Schema, Vitalwerte & ISBAR",
+  "category": "Notfall",
+  "minutes": 10,
+  "clinicalHook": "Ihr erster Wochenenddienst, 03:45 Uhr: Eine Pflegekraft ruft hektisch an: „Herr Becker auf Zimmer 12 ist irgendwie komisch und atmet ganz schnell, kommen Sie bitte sofort!“ Im Zimmer liegen Kurve, Monitor und ein kaltschweißiger Patient – wo fangen Sie an?",
+  "objective": "Jeden akut verschlechterten Patienten nach dem ABCDE-Schema systematisch stabilisieren („Treat first what kills first“), kritische Vitalwert-Trends sofort erkennen und den Oberarzt mit ISBAR in 45 Sekunden präzise informieren.",
+  "keyTakeaways": [
+    "ABCDE gilt IMMER streng von A nach E: Ein lebensbedrohliches Problem bei A oder B wird sofort behoben, bevor Sie zu C oder D weitergehen – und nach jeder Intervention neu bewerten!",
+    "Die Atemfrequenz (AF) ist der empfindlichste Frühwarnparameter für eine klinische Verschlechterung (Sepsis, LAE, Azidose) – wird aber im Alltag am häufigsten vergessen!",
+    "Schockindex (HF / RRsys) > 1,0 und ein steigender NEWS2-Score (≥ 5 Punkte oder ein einzelner Parameter mit 3 Punkten) bedeuten: Sofort ans Bett, nicht erst in 20 Minuten.",
+    "Mit ISBAR (Identify, Situation, Background, Assessment, Recommendation) rufen Sie den Oberarzt ruhig, klar und mit einer konkreten Bitte an."
+  ],
+  "redFlags": [
+    "Atemweg gefährdet (Stridor, Gurgeln, fehlende Schutzreflexe, GCS ≤ 8) → sofort Absaugen, Esmarch-Handgriff/Güdel-Tubus, O₂-Gabe und Anästhesie/Rea-Team rufen!",
+    "Atemfrequenz > 25/min (oder < 8/min), SpO₂ < 90 % trotz O₂, RRsys < 90 mmHg oder plötzliche neue Verwirrtheit → kritisch kranker Patient, sofort Monitor, 2 Zugänge, Hilfe holen.",
+    "„Normaler“ Blutdruck bei jungem Patienten mit HF 130/min und kalten Extremitäten: Junge Patienten kompensieren lange und stürzen dann schlagartig in die Dekompensation ab!"
+  ],
+  "sections": [
+    {
+      "title": "1. Das ABCDE-Schema: Ihre Sicherheitsleine am Bett",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Treat first what kills first",
+          "content": "Wenn der Puls steigt und alle auf Sie schauen, schützt Sie das ABCDE-Schema vor Tunnelblick. Sie brauchen keine fertige Diagnose, um Leben zu retten: Sie sichern Atemweg, Atmung und Kreislauf, bevor Sie nach der exakten Ursache suchen. Wichtig: Nach jeder Maßnahme (z. B. O₂-Gabe oder Flüssigkeitsbolus) gehen Sie zurück und prüfen den Effekt (Re-Evaluation)."
+        },
+        {
+          "type": "table",
+          "title": "ABCDE am Patientenbett: Prüfen → Sofort handeln",
+          "columns": ["Buchstabe", "Was prüfe ich in 15 Sekunden?", "Typische Sofortmaßnahmen"],
+          "rows": [
+            ["A – Airway", "Spricht der Patient klar? Stridor, Gurgeln, Zungenrückfall, Schwellung?", "Ansprechen, Kopf überstrecken/Esmarch-Handgriff, Absaugen, Guedel/Wendl-Tubus, bei Stridor/Anaphylaxie Adrenalin!"],
+            ["B – Breathing", "AF zählen (!), SpO₂, Atemarbeit/Zyanose, Auskultation (beidseits belüftet? Rasselgeräusche? Giemen?), Perkussion", "Oberkörper hochlagern, O₂-Gabe (Maske/Reservoir bei Kritischen; COPD-Ziel 88–92 %), Inhalation, ggf. BGA & Rö-Thorax/Sono"],
+            ["C – Circulation", "Puls (Frequenz, regelmäßig, kräftig?), RR, Rekapillarisierungszeit (Rekap > 2 s!), Hautfarbe/Marmorierung, Halsvenen", "Monitor + 12-Kanal-EKG, 2 großlumige Zugänge (18G/16G), Labor + BGA + Kreuzblut, ggf. 500 ml Vollelektrolytlösung als Bolus"],
+            ["D – Disability", "AVPU / GCS, Pupillen (isokor, lichtreagibel?), Blutzucker (BZ!), fokal-neurologische Defizite (FAST), Medikamente/Opiate", "IMMER BZ messen (Don't ever forget glucose!), bei Hypoglykämie Glukose i.v., bei Opiatintoxikation Naloxon, bei Krampf Lorazepam"],
+            ["E – Exposure", "Temperatur, Ganzkörper-Check (Exanthem/Urtikaria, Blutungsquelle, Abdomen, Beinschwellung/TVT, Wunden/Katheter), Wärmeerhalt", "Temperatur senken/wärmen, Kurve & Medikationsplan prüfen, Patienten nicht auskühlen lassen"]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Die ersten 3 Dinge, die Sie beim Betreten des Zimmers anordnen",
+          "content": "Sagen Sie klar und ruhig zur Pflege (Closed-Loop-Kommunikation mit Namen!): „Frau Schulz, bitte legen Sie sofort Monitor mit SpO₂ und engmaschiger RR-Messung an, holen Sie das EKG-Gerät und richten Sie zwei 18G-Zugänge plus BGA-Röhrchen.“ So gewinnen Sie Zeit, während Sie A bis E untersuchen."
+        }
+      ]
+    },
+    {
+      "title": "2. Vitalwerte & Frühwarnsysteme (NEWS2 & Schockindex)",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Kritische Grenzwerte (NEWS2-Orientierung für den Dienst)",
+          "columns": ["Vitalparameter", "Normalbereich", "Alarmschwelle (sofort handeln!)"],
+          "rows": [
+            ["Atemfrequenz (AF)", "12–20/min", "≤ 8/min oder ≥ 25/min (bereits ≥ 22/min = qSOFA-Punkt!)"],
+            ["SpO₂", "95–99 % (COPD: 88–92 %)", "< 92 % (oder akuter O₂-Bedarf-Anstieg)"],
+            ["Blutdruck (RRsys)", "110–140 mmHg", "< 90 mmHg (oder MAP < 65 mmHg oder Abfall > 40 mmHg vom Ausgangs-RR!)"],
+            ["Herzfrequenz (HF)", "60–90/min", "< 40/min oder > 130/min"],
+            ["Bewusstsein", "Wach & orientiert (A in AVPU)", "Jede NEUE Verwirrtheit, Somnolenz oder GCS-Abfall ≥ 2 Punkte"],
+            ["Temperatur", "36,1–38,0 °C", "< 35,5 °C (Hypothermie bei Sepsis!) oder > 39,0 °C"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "3 klinische Vitalwert-Perlen",
+          "items": [
+            "Schockindex = HF / RRsys (Norm 0,5–0,7): Ab ≥ 1,0 (z. B. HF 115, RR 105) liegt klinisch ein manifester Schock vor, obwohl der Blutdruck noch dreistellig ist!",
+            "Relativer Blutdruckabfall zählt: Ein Patient mit chronischer Hypertonie (sonst 170/95 mmHg) ist bei 105/60 mmHg bereits schwer hypoton und oligurisch.",
+            "Fieber fehlt oft bei Älteren und Immunsupprimierten – eine Temperatur von 35,4 °C mit AF 26/min und neuer Verwirrtheit ist hochverdächtig auf eine schwere Sepsis!"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "3. Strukturiert an den Oberarzt übergeben: ISBAR",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Das ISBAR-Schema für Telefonate, Konsile & Schichtübergaben",
+          "columns": ["Schritt", "Inhalt", "Beispielsatz im Nachtdienst"],
+          "rows": [
+            ["I – Identify", "Wer ruft an, von wo, um welchen Patienten geht es?", "„Hallo Herr Dr. Berg, hier Lukas vom Nachtdienst Innere, Station 3B, ich rufe wegen Herrn Becker (72 J., Zi. 12) an.“"],
+            ["S – Situation", "Was ist JETZT das akute Problem? (1 Satz!)", "„Der Patient ist vor 15 Minuten akut tachypnoeisch und hypoton geworden, RR 82/48, HF 124, SpO₂ 89 % unter 4 l O₂.“"],
+            ["B – Background", "Relevante Aufnahmediagnose, Vorerkrankungen, aktuelle Befunde/Medikamente", "„Aufnahme gestern wegen Harnwegsinfekt unter Ceftriaxon; bekannte KHK, keine Antikoagulation. Temp 38,9 °C, Rekap 4 s, Laktat in der vBGA 4,4 mmol/l.“"],
+            ["A – Assessment", "Ihre Arbeitsdiagnose / Einschätzung", "„Ich gehe aktuell von einem beginnenden septischen Schock bei Urosepsis aus.“"],
+            ["R – Recommendation", "Was haben Sie schon getan und was brauchen Sie konkret?", "„2 Zugänge liegen, Blutkulturen sind abgenommen, 1000 ml Vollelektrolyt laufen, ich habe auf Piperacillin/Tazo eskaliert. Können Sie bitte direkt auf 3B kommen, damit wir über Noradrenalin und Verlegung auf die Intensivstation entscheiden?“"]
+          ]
+        },
+        {
+          "type": "practice",
+          "title": "Goldene Regel vor jedem Anruf beim Hintergrund",
+          "content": "Bevor Sie den Hörer abnehmen (außer bei unmittelbarem Herz-Kreislauf-Stillstand!), haben Sie 4 Dinge vor sich liegen:\n1. Aktuelle Vitalwerte (komplett inkl. AF, Temp, BZ!)\n2. Aktuelle Kurve / Medikationsliste / Allergien\n3. Letztes Labor / BGA / EKG\n4. Eine klare Frage oder Bitte am Ende („Kommen Sie bitte dazu?“ / „Soll ich X anordnen?“).\nUnd: Scheuen Sie sich niemals früh anzurufen – kein guter Oberarzt ist böse über einen frühen, strukturierten Hilferuf, wohl aber über eine zu spät gemeldete Reanimation!"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "abcde-handover-q1",
+      "prompt": "Sie werden nachts zu einem 66-jährigen Patienten nach Hüft-OP gerufen, der plötzlich unruhig und kaltschweißig ist. Vitalwerte: RR 104/65 mmHg, HF 122/min, AF 28/min, SpO₂ 87 % bei Raumluft, Temp 37,2 °C. Welcher Parameter bzw. Befund zeigt die akute Lebensgefahr am deutlichsten?",
+      "options": [
+        "Es besteht keine akute Gefahr, da der systolische Blutdruck noch über 100 mmHg liegt",
+        "Die Kombination aus Tachypnoe (AF 28/min), Hypoxämie (SpO₂ 87 %) und Schockindex > 1,1 (HF 122 / RR 104) zeigt einen hochkritischen Patienten (z. B. LAE oder Blutung)",
+        "Lediglich eine milde Angstattacke, da kein Fieber vorliegt",
+        "Erst den morgendlichen Laborlauf abwarten, bevor man Sauerstoff gibt"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ein Schockindex (HF/RRsys) von 122/104 = 1,17, eine Atemfrequenz von 28/min und SpO₂ 87 % sind massive Alarmzeichen (hoher NEWS2-Score). Ein noch dreistelliger Blutdruck darf niemals beruhigen! Sofort O₂ geben, ABCDE abarbeiten, EKG/BGA schreiben und Oberarzt informieren."
+    },
+    {
+      "id": "abcde-handover-q2",
+      "prompt": "Bei einem nicht ansprechbaren Patienten (GCS 7) auf Station hören Sie beim Betreten des Zimmers lautes Gurgeln und Schnarchen aus dem Mund-Rachen-Raum. Was ist nach dem ABCDE-Schema Ihr allererster Schritt?",
+      "options": [
+        "Zuerst den Blutzucker am Finger messen (D)",
+        "Zuerst einen venösen Zugang legen und Blut abnehmen (C)",
+        "Sofort Atemweg sichern (A): Esmarch-Handgriff/Kopf überstrecken, Mund-Rachen-Raum absaugen, O₂ anlegen und Notfallteam/Anästhesie alarmieren",
+        "Zuerst die Patientenakte nach Vorerkrankungen durchsuchen"
+      ],
+      "correctIndex": 2,
+      "explanation": "„Treat first what kills first“: Ein verlegter Atemweg (A) mit Gurgeln und GCS 7 tötet innerhalb von Minuten durch Hypoxie/Aspiration. Erst wenn A gesichert und Hilfe alarmiert ist, folgen B, C und D (inkl. BZ-Check)."
+    },
+    {
+      "id": "abcde-handover-q3",
+      "prompt": "Welcher Bestandteil des ISBAR-Schemas wird von Berufseinsteigern am häufigsten vergessen, macht das Telefonat mit dem Oberarzt aber am effektivsten?",
+      "options": [
+        "Alle normalen Laborwerte der letzten 5 Tage vorzulesen",
+        "A (Assessment) & R (Recommendation): Eine eigene kurze Einschätzung und eine konkrete Bitte bzw. Handlungsempfehlung auszusprechen",
+        "Das vollständige Geburtsdatum und die Krankenkasse des Patienten zu nennen",
+        "Die Vorgeschichte seit der Kindheit chronologisch zu erzählen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Oberärzte brauchen schnell eine klare Einordnung (Assessment: „Ich denke an eine Urosepsis mit Schock“) und eine konkrete Bitte (Recommendation: „Können Sie bitte sofort kommen / soll ich auf ICU anmelden?“). Das vermeidet Missverständnisse und spart wertvolle Minuten."
+    }
+  ],
+  "cards": [
+    {
+      "id": "abcde-handover-c1",
+      "front": "Wofür stehen die 5 Buchstaben des ABCDE-Schemas und welches Grundprinzip gilt?",
+      "back": "A – Airway (Atemweg)\nB – Breathing (Belüftung/Atmung)\nC – Circulation (Kreislauf)\nD – Disability (Neurologie + BZ!)\nE – Exposure (Entkleiden/Temp/Umgebung)\nPrinzip: „Treat first what kills first“ + nach jeder Maßnahme re-evaluieren.",
+      "tag": "ABCDE"
+    },
+    {
+      "id": "abcde-handover-c2",
+      "front": "Welcher Vitalparameter ist der empfindlichste Frühwarnmarker einer klinischen Verschlechterung?",
+      "back": "Die Atemfrequenz (AF)! Norm: 12–20/min. Eine AF ≥ 22/min (v. a. ≥ 25/min) ist oft das allererste Zeichen einer Sepsis, Lungenembolie, Azidose oder kardialen Dekompensation.",
+      "tag": "Vitalwerte"
+    },
+    {
+      "id": "abcde-handover-c3",
+      "front": "Wie berechnen Sie den Schockindex und ab welchem Wert besteht akute Schockgefahr?",
+      "back": "Schockindex = Herzfrequenz / systolischer Blutdruck (HF / RRsys).\nNorm: 0,5–0,7.\n≥ 1,0 = manifester Schock (auch wenn RRsys noch > 90–100 mmHg liegt!).",
+      "tag": "Kreislauf"
+    },
+    {
+      "id": "abcde-handover-c4",
+      "front": "Wofür steht ISBAR bei der strukturierten ärztlichen Übergabe?",
+      "back": "I – Identify (Wer, Wo, Patient)\nS – Situation (Akutes Problem in 1 Satz)\nB – Background (Relevante Vorgeschichte & Befunde)\nA – Assessment (Eigene Einschätzung/Arbeitsdiagnose)\nR – Recommendation (Konkrete Bitte / nächster Schritt)",
+      "tag": "Kommunikation"
+    },
+    {
+      "id": "abcde-handover-c5",
+      "front": "Was gehört bei „D – Disability“ im ABCDE-Schema zwingend dazu, obwohl es kein neurologischer Reflex ist?",
+      "back": "Die sofortige Blutzuckermessung (BZ)! „Don't ever forget glucose“ – eine Hypoglykämie imitiert Schlaganfall, Delir, Krampfanfall und Koma und ist in Sekunden reversibel.",
+      "tag": "ABCDE"
+    },
+    {
+      "id": "abcde-handover-c6",
+      "front": "Was bedeutet Closed-Loop-Kommunikation im Notfall?",
+      "back": "1. Person direkt mit Namen ansprechen + klarer Auftrag („Anna, bitte 1 mg Adrenalin i.v. aufziehen“).\n2. Empfänger wiederholt laut („Ich ziehe 1 mg Adrenalin i.v. auf“).\n3. Rückmeldung nach Ausführung („1 mg Adrenalin ist gegeben“). Verhindert fatale Missverständnisse.",
+      "tag": "Teamwork"
+    }
+  ]
+}

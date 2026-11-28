@@ -1,0 +1,264 @@
+{
+  "id": "wounds-postop",
+  "title": "Wundversorgung & Post-OP-Komplikationen",
+  "category": "Chirurgie",
+  "minutes": 12,
+  "clinicalHook": "Auf der chirurgischen Station meldet die Pflege am 2. postoperativen Tag nach Hemikolektomie: Der Patient ist blass, HF 118/min, RR 92/58 mmHg, und die Bauchdrainage hat in der letzten Stunde 250 ml frisches Blut gefördert.",
+  "objective": "Akute Wunden sicher erstversorgen (inkl. Tetanusprophylaxe und Bisswunden-Regeln) sowie postoperative Komplikationen (Nachblutung, Infekt, Insuffizienz, Thrombose/LE) strukturiert abklären.",
+  "keyTakeaways": [
+    "Vor jedem Wundverschluss gilt: pDMS prüfen (Durchblutung, Motorik, Sensibilität distal der Wunde!) und dokumentieren – niemals nach Lokalanästhesie!",
+    "Tier- und Menschenbisswunden werden wegen hoher Infektionsgefahr in der Regel NICHT primär verschlossen (Ausnahme: Gesicht durch Facharzt), sondern gespült, débridiert und antibiotisch mit Amoxicillin/Clavulansäure behandelt.",
+    "Postoperatives Fieber folgt oft der '5-W-Regel' (Wind/Pneumonie, Water/HWI, Wound/Wundinfekt, Walking/TVT-LE, Wonder drugs/Anastomoseninsuffizienz) – aber ab Tag 3–7 nach Bauch-OP immer an die Anastomoseninsuffizienz denken!",
+    "Tachykardie ist das früheste Warnzeichen einer postoperativen Nachblutung oder Anastomoseninsuffizienz – oft Stunden vor dem Blutdruckabfall."
+  ],
+  "redFlags": [
+    "Akute postoperative Tachykardie + Hypotonie + frisch-blutige Drainage oder zunehmende Bauchspannung/Schwellung → V. a. Nachblutung (sofort chirurgischer OA, BGA/Hb, Kreuzblut, 2 großlumige Zugänge).",
+    "Rasch progrediente Schmerzen, Spannungsblasen, Hautnekrose oder Krepitation bei Wundinfekt → V. a. nekrotisierende Fasziitis (sofortige radikale OP-Indikation, nicht abwarten!).",
+    "Postoperative Luftnot, Thoraxschmerz oder plötzlicher SpO₂-Abfall nach Mobilisation → Lungenembolie ausschließen!"
+  ],
+  "sections": [
+    {
+      "title": "Akute Wundversorgung in der Notaufnahme",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Die 6 Schritte der sicheren Wundversorgung",
+          "items": [
+            "1. pDMS vor Lokalanästhesie prüfen und dokumentieren (Re-Kapillarisierung/Pulse, Sehnenfunktion gegen Widerstand, Zweipunktdiskrimination/Sensibilität).",
+            "2. Anamnese: Unfallmechanismus (Glas/Metall → Fremdkörper-Röntgen!), Zeitpunkt (>6–8 h erhöhtes Infektrisiko, im Gesicht oft bis 24 h primär verschließbar), Tetanus-Impfstatus, Immunsuppression/Antikoagulation.",
+            "3. Wundreinigung & Antiseptik: Reichlich sterile NaCl 0,9%-Spülung + Octenidin (CAVE: niemals unter Druck in tiefe Wundhöhlen oder Stichkanäle injizieren – Nekrosegefahr!).",
+            "4. Lokalanästhesie: Lidocain 1 % (max. 4–5 mg/kg; mit Adrenalin nicht bei schlechter Akrenperfusion, heute bei gesunden Fingern im klinischen Alltag differenziert, im Zweifel ohne Adrenalin).",
+            "5. Exploration & Verschluss: Sehnen, Nerven, Gelenkkapsel intakt? Fremdkörper entfernt? Verschluss mittels Einzelknopfnaht (nicht-resorbierbar, z. B. 4-0/5-0 Gesicht, 3-0/4-0 Extremität), Klammer oder Kleber (spannungsfreie saubere Platzwunde).",
+            "6. Bisswunden & stark verschmutzte Wunden: Offen lassen / allenfalls lockere Adaptationsnaht, großzügig spülen, Amoxicillin/Clavulansäure (875/125 mg 2×/d p.o.), Ruhigstellung, Kontrolle nach 24 h."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Tetanusprophylaxe im Verletzungsfall (STIKO)",
+          "columns": [
+            "Impfstatus (dokumentiert)",
+            "Saubere, geringfügige Wunde",
+            "Verschmutzte / tiefe / Biss- / Nekrosewunde"
+          ],
+          "rows": [
+            [
+              "≥ 3 Impfungen, letzte < 5 Jahre",
+              "Keine Impfung, kein TIG",
+              "Keine Impfung, kein TIG"
+            ],
+            [
+              "≥ 3 Impfungen, letzte 5–10 Jahre",
+              "Keine Impfung, kein TIG",
+              "Tdap / Td-Auffrischung (kein TIG)"
+            ],
+            [
+              "≥ 3 Impfungen, letzte > 10 Jahre",
+              "Tdap / Td-Auffrischung",
+              "Tdap / Td-Auffrischung (kein TIG)"
+            ],
+            [
+              "Unbekannt oder < 3 Impfungen",
+              "Tdap / Td beginnen (kein TIG)",
+              "Tdap / Td + Tetanus-Immunglobulin (TIG 250 IE i.m. kontralateral)"
+            ]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Fadenzug-Faustregeln",
+          "content": "Gesicht: 5–7 Tage | Kopfhaut: 7–10 Tage | Rumpf & obere Extremität: 10–12 Tage | Untere Extremität, Gelenkbereich & Rücken: 12–14 Tage (bei Steroiden/Diabetes ggf. länger)."
+        }
+      ]
+    },
+    {
+      "title": "Postoperative Nachblutung & Wundinfekt erkennen",
+      "blocks": [
+        {
+          "type": "lab",
+          "title": "Alarm-Labor am 2. post-OP Tag bei Nachblutung (Ausgangs-Hb post-OP: 11,8 g/dL)",
+          "caption": "Bei akuter Blutung hinkt der Hb initial nach (Hämodilution braucht Stunden) – Klinik (HF↑, RR↓, Blässe, Drainage) und Laktat zählen sofort!",
+          "labItems": [
+            {
+              "name": "Hämoglobin (Hb)",
+              "value": "7,6",
+              "unit": "g/dL",
+              "reference": "13,5–17,5",
+              "status": "criticalLow"
+            },
+            {
+              "name": "Laktat (BGA)",
+              "value": "3,6",
+              "unit": "mmol/L",
+              "reference": "< 2,0",
+              "status": "high"
+            },
+            {
+              "name": "Thrombozyten",
+              "value": "148",
+              "unit": "/nL",
+              "reference": "150–400",
+              "status": "low"
+            },
+            {
+              "name": "INR",
+              "value": "1,1",
+              "unit": "",
+              "reference": "0,9–1,2",
+              "status": "normal"
+            },
+            {
+              "name": "CRP",
+              "value": "94",
+              "unit": "mg/L",
+              "reference": "< 5",
+              "status": "high"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Sofortmaßnahmen bei V. a. postoperative Nachblutung",
+          "content": "Ruhe bewahren, sofort zum Patienten: ABCDE, Vitalwerte, Verband abnehmen und Wunde/Drainage selbst inspizieren! 2 großlumige Zugänge prüfen/legen, BGA + Notfalllabor (BB, Gerinnung, Kreuzblut/EK bereitstellen), kristalloide Volumengabe (balanciert), Antikoagulation pausieren (ggf. Antidot nach Rücksprache), chirurgischen OA sofort informieren (Revisions-OP? CT-Angio?)."
+        },
+        {
+          "type": "redFlag",
+          "title": "Sonderfall Nachblutung am Hals (nach Schilddrüsen-/Karotis-OP)",
+          "content": "Ein rasch wachsendes Hämatom am Hals mit Stridor, Dyspnoe oder Schluckstörung ist ein akuter Atemwegsnotfall! Sofort Anästhesie + Chirurgie rufen – bei drohender Erstickung darf die Haut- und ggf. Fasziennaht am Bett steril wiedereröffnet werden, um die Trachea sofort zu dekomprimieren."
+        }
+      ]
+    },
+    {
+      "title": "Postoperatives Fieber systematisch abklären",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Zeitlicher Leitfaden für postoperatives Fieber",
+          "columns": [
+            "Zeitpunkt post-OP",
+            "Häufigste Ursachen",
+            "Gezielter Check am Bett"
+          ],
+          "rows": [
+            [
+              "Tag 0–2",
+              "Resorptionsfieber (OP-Trauma), Atelektasen, frühe Pneumonie, selten Streptokokken-/Clostridien-Wundinfekt",
+              "Lunge auskultieren, Mobilisation/Atemtherapie, Wunde trotzdem ansehen (frühe Nekrose?)"
+            ],
+            [
+              "Tag 3–5",
+              "Harnwegsinfekt (DK!), Pneumonie, Venenkatheterinfekt (pVK/ZVK!), Beginn Wundinfekt",
+              "Urin-Status, alle pVK/ZVK-Einstichstellen inspizieren, DK entfernen wenn nicht nötig, Lunge"
+            ],
+            [
+              "Tag 5–10",
+              "Wundinfekt (SSI), Anastomoseninsuffizienz / intraabdomineller Abszess, TVT/Lungenembolie",
+              "Wunde öffnen bei Eiter/Fluktuation (Fäden ziehen, Abstrich, spülen!), Abdomen-CT bei V. a. Insuffizienz, Beinuntersuchung"
+            ],
+            [
+              "Jederzeit",
+              "Arzneimittelfieber, Transfusionsreaktion, C.-difficile-Colitis nach Antibiose",
+              "Kurve & Medikamente prüfen, Stuhlanamnese"
+            ]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "CRP-Verlauf nach OP richtig lesen",
+          "content": "Ein einzelner CRP-Wert von 120 mg/L am 2. postoperativen Tag ist nach einer großen Bauch- oder Gelenk-OP oft normal (OP-Trauma, Peak an Tag 2–3). Entscheidend ist der Trend: Steigt das CRP ab Tag 3–4 wieder an oder fällt nicht ab (oft zusammen mit neuer Tachykardie, Subileus oder 'Patient gefällt mir nicht'), musst du aktiv nach einer Anastomoseninsuffizienz oder einem Abszess suchen!"
+        }
+      ]
+    },
+    {
+      "title": "Praxis-Check bei der morgendlichen Wundvisite",
+      "blocks": [
+        {
+          "type": "practice",
+          "title": "Wundbeurteilung in 30 Sekunden",
+          "content": "Verband immer mit Handschuhen öffnen und selbst hinschauen: 1) Wundränder adaptiert oder Dehiszenz? 2) Rötung (Grenzen mit Stift anzeichnen, um Progredienz zu objektivieren!), Überwärmung, Schwellung, Druckschmerz? 3) Sekretion (serös vs. blutig vs. eitrig/stuhlig)? 4) Bei Verdacht auf subkutane Eiteransammlung: 'Ubi pus, ibi evacua' – nach Rücksprache 1–2 Fäden/Klammern entfernen, Abstrich nehmen, spülen und offen drainieren statt nur blind Antibiotika zu geben."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "wounds-postop-q1",
+      "prompt": "Ein 34-jähriger Mann stellt sich 2 Stunden nach einem tiefen Hundebiss am rechten Unterarm vor. Die pDMS ist intakt, der letzte dokumentierte Tetanus-Impfschutz liegt 7 Jahre zurück (Grundimmunisierung vollständig). Was ist das korrekte Vorgehen?",
+      "options": [
+        "Wundspülung, Débridement, KEIN dichter Primärverschluss, Amoxicillin/Clavulansäure p.o. sowie Td/Tdap-Auffrischung (ohne TIG)",
+        "Dichte Einzelknopfnaht nach Desinfektion, keine Antibiose, keine Tetanus-Impfung erforderlich",
+        "Dichte Naht, Ciprofloxacin-Monotherapie und Tetanus-Immunglobulin (TIG) plus Aktivimpfung",
+        "Ausschließlich Betaisodona-Salbenverband und Wiedervorstellung in 1 Woche"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hundebisswunden haben ein hohes Infektionsrisiko (Pasteurella, Staphylokokken, Anaerobier) und werden an Extremitäten nicht dicht primär verschlossen. Standardantibiose ist Amoxicillin/Clavulansäure. Bei verschmutzter/Biss-Wunde und letzter Impfung vor 5–10 Jahren (vollständige Grundimmunisierung) ist eine alleinige Td/Tdap-Auffrischung ohne TIG indiziert."
+    },
+    {
+      "id": "wounds-postop-q2",
+      "prompt": "Am 6. postoperativen Tag nach Sigmaresektion entwickelt ein 67-jähriger Patient eine neue Sinustachykardie (112/min), Temperaturen von 38,4 °C, ein geblähtes Abdomen mit Druckschmerz und einen erneuten CRP-Anstieg von 75 auf 210 mg/L. Was ist die wahrscheinlichste gefährliche Komplikation?",
+      "options": [
+        "Anastomoseninsuffizienz mit sekundärer Peritonitis/Abszess",
+        "Harmloses postoperatives Resorptionsfieber",
+        "Postoperative Atelektase ohne weiteren Abklärungsbedarf",
+        "Lokale Pflasterallergie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zwischen Tag 5 und 7 nach kolorektaler OP ist ein sekundärer CRP-Anstieg mit Tachykardie, Fieber und Bauchsymptomatik hochverdächtig auf eine Anastomoseninsuffizienz. Sofortige chirurgische Evaluation und CT-Abdomen (ggf. mit rektaler Kontrastierung) sind erforderlich."
+    },
+    {
+      "id": "wounds-postop-q3",
+      "prompt": "Nach einer Thyreoidektomie vor 4 Stunden ruft dich die Pflege zu einer Patientin mit akut zunehmendem Druckgefühl am Hals, sichtbarer Schwellung unter dem Verband und inspiratorischem Stridor. Welche Maßnahme hat höchste Priorität?",
+      "options": [
+        "Sofortige Alarmierung von Anästhesie/Chirurgie und bei akuter Erstickungsgefahr sofortige Eröffnung der Halsnaht am Bett zur Dekompression",
+        "Gabe von 250 mg Prednisolon i.v. und Abwarten für 30 Minuten",
+        "Anforderung eines elektiven Hals-CT für den nächsten Morgen",
+        "Anlegen eines engen Druckverbandes um den Hals"
+      ],
+      "correctIndex": 0,
+      "explanation": "Eine Nachblutung nach Schilddrüsen-OP komprimiert rasch die Trachea (venöse Stauung + direkte Kompression). Ein enger Druckverband verschlimmert die Atemwegsverlegung! Sofort Notfallteam rufen und bei drohender Asphyxie Wundnaht/Fasziennaht am Bett eröffnen."
+    }
+  ],
+  "cards": [
+    {
+      "id": "wounds-postop-c1",
+      "front": "Was muss bei jeder Extremitätenwunde zwingend VOR der Lokalanästhesie untersucht und dokumentiert werden?",
+      "back": "Die periphere Durchblutung, Motorik und Sensibilität (pDMS) distal der Wunde – danach ist Sensibilität/Motorik durch das Lokalanästhetikum nicht mehr verlässlich beurteilbar.",
+      "tag": "Wundversorgung"
+    },
+    {
+      "id": "wounds-postop-c2",
+      "front": "Wie lautet die Grundregel für Tier- und Menschenbisswunden?",
+      "back": "Gründlich spülen & débridieren, in der Regel NICHT primär verschließen (Ausnahme: Gesicht durch Facharzt), antibiotische Therapie mit Amoxicillin/Clavulansäure, Tetanus prüfen, Wundkontrolle nach 24 h.",
+      "tag": "Wundversorgung"
+    },
+    {
+      "id": "wounds-postop-c3",
+      "front": "Wann wird bei einer Verletzung zusätzlich zur Tetanus-Impfung auch Tetanus-Immunglobulin (TIG) gegeben?",
+      "back": "Bei verschmutzten/tiefen/Biss-Wunden, wenn der Patient weniger als 3 dokumentierte Tetanus-Impfungen hat oder der Impfstatus unbekannt ist (Simultanimpfung kontralateral).",
+      "tag": "Tetanus"
+    },
+    {
+      "id": "wounds-postop-c4",
+      "front": "Warum darf Octenidin niemals unter Druck in tiefe Wundhöhlen oder Stichkanäle gespritzt werden?",
+      "back": "Gefahr schwerer, langwieriger Gewebsnekrosen und Ödeme bei fehlendem Abfluss ('Octenidin-Nekrose'). Nur oberflächlich anwenden oder mit steriler NaCl 0,9 % spülen.",
+      "tag": "Wundversorgung"
+    },
+    {
+      "id": "wounds-postop-c5",
+      "front": "Was ist oft das früheste klinische Zeichen einer postoperativen Nachblutung oder Anastomoseninsuffizienz?",
+      "back": "Eine neu aufgetretene, unerklärte Tachykardie – oft Stunden bevor der Blutdruck abfällt oder der Hb-Wert nachzieht.",
+      "tag": "Post-OP"
+    },
+    {
+      "id": "wounds-postop-c6",
+      "front": "Wie interpretiert man das CRP nach einer größeren Bauch-OP?",
+      "back": "Anstieg bis Tag 2–3 ist physiologisch (OP-Trauma). Ein ausbleibender Abfall oder ein sekundärer Wiederanstieg ab Tag 3–5 ist ein starkes Warnsignal für eine Anastomoseninsuffizienz oder einen Abszess.",
+      "tag": "Post-OP"
+    },
+    {
+      "id": "wounds-postop-c7",
+      "front": "Wie lautet der Grundsatz bei einem lokalen subkutanen Wundabszess nach OP?",
+      "back": "'Ubi pus, ibi evacua': Fäden/Klammern gezielt öffnen, Eiter entlasten, Abstrich entnehmen, spülen und offen weiterbehandeln – systemische Antibiotika allein reichen nicht (nur bei Umgebungsphlegmone/Sepsis zusätzlich).",
+      "tag": "Wundinfekt"
+    }
+  ]
+}

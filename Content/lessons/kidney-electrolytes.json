@@ -1,0 +1,196 @@
+{
+  "id": "kidney-electrolytes",
+  "title": "Nierenversagen & Elektrolyt-Notfälle",
+  "category": "Innere",
+  "minutes": 14,
+  "clinicalHook": "Das Labor ruft kritisch an: Bei deinem 76-jährigen Patienten mit akutem Nierenversagen liegt das Serum-Kalium bei 6,8 mmol/l. Im sofort geschriebenen 12-Kanal-EKG zeigen sich spitze, hohe T-Wellen und ein verbreiterter QRS-Komplex.",
+  "objective": "Akute Nierenschädigungen (AKI) zügig in prä-, intra- und postrenal differenzieren, die lebensbedrohliche Hyperkaliämie im Stufenschema sofort beherrschen und eine Hyponatriämie ohne Risiko einer osmotischen Demyelinisierung korrigieren.",
+  "keyTakeaways": [
+    "Jedes AKI beginnt mit drei Sofortchecks: (1) Blasensonographie/Nierensono (postrenal sofort behebbar!), (2) Volumenstatus prüfen, (3) Nephrotoxine & „Sick-Day-Medikamente“ (NSAR, ACE-I/ARB, Diuretika, Metformin) pausieren.",
+    "Hyperkaliämie mit EKG-Veränderungen oder K⁺ ≥ 6,5 mmol/l: ZUERST Membranstabilisierung mit Calciumgluconat 10 % 10 ml langsam i.v. (wirkt in 1–3 min!), danach Shift (Insulin-Glukose + Salbutamol) und Elimination.",
+    "Hyponatriämie-Korrekturlimit: Maximal +8 mmol/l in 24 Stunden (bei Hochrisiko für ODS wie Alkoholismus/Malnutrition max. +6–8 mmol/l)! Ausnahme: akute schwere Neurologie → initial 100–150 ml NaCl 3 % Bolus.",
+    "Akute Dialyse-Indikationen merken („AEIOU“): Azidose (refraktär), Elektrolyte (K⁺ refraktär), Intoxikation, Overload (Lungenödem), Urämie (Perikarditis/Enzephalopathie)."
+  ],
+  "redFlags": [
+    "Hyperkaliämie mit QRS-Verbreiterung oder Sinuswellen-EKG: Sekunden bis zum Kammerflimmern/Asystolie – sofort Calciumgluconat i.v. am Monitor, NICHT auf das Zweitlabor warten!",
+    "Zu rascher Natriumanstieg (> 10–12 mmol/l/24 h) bei chronischer Hyponatriämie: irreversible zentrale pontine Myelinolyse (ODS) – bei Überschießen sofort Gegensteuerung mit G5% ± Desmopressin!",
+    "AKI + Anurie + Flankenschmerz/Fieber (obstruktive Urosepsis): absoluter urologischer Notfall (sofort DJ-Schiene oder Nephrostomie!)."
+  ],
+  "sections": [
+    {
+      "title": "Akute Nierenschädigung (AKI) strukturiert abklären",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "KDIGO-Definition & die 3 Ursachen-Säulen",
+          "content": "Ein AKI liegt vor bei Kreatinin-Anstieg ≥ 0,3 mg/dl innerhalb von 48 h, ≥ 1,5-fach innerhalb von 7 Tagen oder Urinausscheidung < 0,5 ml/kg/h über ≥ 6 h. Im klinischen Alltag teilst du sofort in prärenal (Exsikkose, Sepsis, Herzinsuffizienz – häufigste Ursache!), intrarenal (akute Tubulusnekrose, interstitielle Nephritis, Glomerulonephritis) und postrenal (Harnverhalt, Stein, Tumor)."
+        },
+        {
+          "type": "bullets",
+          "title": "Sofort-Checkliste bei AKI auf Station",
+          "items": [
+            "Sonographie von Blase (Restharn?) und Nieren (Harnstau?) – ein Harnverhalt ist in 2 Minuten per DK behoben!",
+            "Medikationsliste radikal durchforsten: NSAR, ACE-Hemmer/Sartane, Diuretika, Metformin, Aminoglykoside, Vancomycin, Kontrastmittel pausieren.",
+            "Urinstatus + Urinsediment (Erythrozytenzylinder/Akanthozyten → RPGN-Verdacht → Nephrologie!).",
+            "BGA + Elektrolyte prüfen: Hyperkaliämie? Metabolische Azidose? Volumenstatus klinisch (Schleimhäute, V. cava, Ödeme) beurteilen und ggf. Vollelektrolytlösung geben."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hyperkaliämie-Notfall: Schritt für Schritt",
+      "blocks": [
+        {
+          "type": "ecg",
+          "title": "Hyperkaliämie-EKG (Zelt-T & beginnende Leitungsstörung)",
+          "ecgPreset": "hyperkalemia",
+          "caption": "Typische Progression: hohe spitze T-Wellen („Zelt-T“) → Abflachung/Verlust der P-Welle → QRS-Verbreiterung → Sinuswelle → Asystolie/Kammerflimmern."
+        },
+        {
+          "type": "table",
+          "title": "Notfall-Stufentherapie der schweren Hyperkaliämie",
+          "columns": ["Prinzip", "Medikament & Dosierung", "Wirkeintritt / Hinweis"],
+          "rows": [
+            ["1. Membranstabilisierung", "Calciumgluconat 10 %: 10 ml (1 Amp.) langsam i.v. über 3–5 min", "1–3 min! Senkt K⁺ NICHT, schützt aber das Herz für 30–60 min; bei persistierendem EKG-Befund wiederholbar."],
+            ["2. Intrazellulärer Shift", "10 IE Normalinsulin i.v. + 25–50 g Glukose (z. B. 250 ml G10% oder 125 ml G20%) über 15–30 min", "15–30 min (Senkung ~0,5–1,2 mmol/l). BZ nach 30, 60, 120 min kontrollieren (Hypoglykämie-Gefahr bei AKI!)"],
+            ["2b. Shift additiv", "Salbutamol 10–20 mg vernebelt (höhere Dosis als bei Asthma!)", "15–30 min (additiv ~0,5 mmol/l). Vorsicht bei Tachyarrhythmie/ACS."],
+            ["2c. Shift bei Azidose", "Natriumbikarbonat 8,4 % 50–100 ml i.v. NUR bei relevanter metabolischer Azidose", "Wirkt nur bei pH < 7,25 verlässlich; Volumenbelastung beachten."],
+            ["3. Echte Elimination", "Furosemid 40–80 mg i.v. (wenn Diurese vorhanden), Kaliumbinder (z. B. Natrium-Zirkonium-Cyclosilicat / Patiromer) oder Dialyse", "Senkt Gesamtkörper-Kalium; immer K⁺-haltige Infusionen & Spironolacton/ACE-I stoppen!"]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Pseudohyperkaliämie ausschließen – aber nie auf Kosten der Sicherheit!",
+          "content": "Langes Stauen bei der Blutentnahme, Hämolyse oder extreme Thrombozytose/Leukozytose täuschen eine Hyperkaliämie vor. Lösung: sofort eine venöse BGA (heparinisiertes Vollblut) abnehmen und ein 12-Kanal-EKG schreiben – innerhalb von 2 Minuten weißt du, ob die Gefahr echt ist."
+        }
+      ]
+    },
+    {
+      "title": "Hyponatriämie sicher diagnostizieren & ausgleichen",
+      "blocks": [
+        {
+          "type": "lab",
+          "title": "Typisches Labor bei SIADH (euvoläme Hyponatriämie)",
+          "caption": "Hypoosmolarität im Serum bei unangemessen konzentriertem Urin (Urin-Osmolalität > 100 mosmol/kg, Urin-Na⁺ > 30 mmol/l) – häufig durch SSRI, Thiazide, Tumoren oder Pneumonien.",
+          "labItems": [
+            {
+              "name": "Natrium (Serum)",
+              "value": "118",
+              "unit": "mmol/l",
+              "reference": "135–145",
+              "status": "criticalLow"
+            },
+            {
+              "name": "Serum-Osmolalität",
+              "value": "246",
+              "unit": "mosmol/kg",
+              "reference": "280–295",
+              "status": "low"
+            },
+            {
+              "name": "Urin-Natrium",
+              "value": "68",
+              "unit": "mmol/l",
+              "reference": "< 30 (bei Hypovolämie)",
+              "status": "high"
+            },
+            {
+              "name": "Urin-Osmolalität",
+              "value": "480",
+              "unit": "mosmol/kg",
+              "reference": "50–1200",
+              "status": "normal"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Therapie nach Symptomatik (europäische Leitlinie)",
+          "items": [
+            "Schwere Symptome (Krampfanfall, Koma, Erbrechen, schwere Somnolenz): Sofort 150 ml NaCl 3 % i.v. über 20 Minuten (Ziel: rascher Anstieg um 4–5 mmol/l zur Hirnödem-Entlastung), Na⁺-Kontrolle nach 20 min.",
+            "Chronische (> 48 h) / milde Symptome: Ursache beheben (Thiazide/SSRI stoppen!). Hypovolämie → balancierte VEL/NaCl 0,9 %; SIADH → Flüssigkeitsrestriktion (< 1 l/d); Hypervolämie (Herz/Leber) → Schleifendiuretikum.",
+            "Strenges Sicherheitslimit: Natrium-Anstieg maximal 8 mmol/l in 24 h (bei Alkoholismus, Mangelernährung, K⁺-Mangel max. 6–8 mmol/l)! Na⁺ alle 4–6 Stunden kontrollieren.",
+            "Vorsicht vor „Aquarese“: Nach Volumengabe bei Hypovolämie oder Thiazid-Stopp fällt ADH plötzlich ab → Urin wird wasserhell (> 200 ml/h) und Na⁺ schießt gefährlich hoch! Dann sofort mit G5% (und ggf. Desmopressin 1–2 µg i.v.) bremsen."
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "kidney-electrolytes-q1",
+      "prompt": "Ein Patient mit akutem Nierenversagen hat ein Kalium von 7,1 mmol/l in der BGA. Der Monitor zeigt dieses EKG. Welche Maßnahme erfolgt als ALLERERSTES?",
+      "ecgPreset": "hyperkalemia",
+      "options": [
+        "Calciumgluconat 10 % 10 ml langsam i.v. über 3–5 Minuten",
+        "Oralen Kaliumbinder (Patiromer) verabreichen und in 4 Stunden kontrollieren",
+        "NaCl 0,9 % 1000 ml im Schuss",
+        "Metoprolol 5 mg i.v. zum Schutz vor Herzrhythmusstörungen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bei EKG-Veränderungen durch Hyperkaliämie steht die sofortige myokardiale Membranstabilisierung mit Calciumgluconat 10 % 10 ml langsam i.v. (Wirkeintritt 1–3 min) an erster Stelle, direkt gefolgt von Insulin-Glukose/Salbutamol und Elimination."
+    },
+    {
+      "id": "kidney-electrolytes-q2",
+      "prompt": "Eine 78-jährige Patientin unter HCT und Citalopram wird wegen leichter Gangunsicherheit aufgenommen; das Serum-Natrium liegt seit mindestens 5 Tagen bei 117 mmol/l. Sie ist wach und orientiert. Was ist beim Ausgleich entscheidend?",
+      "options": [
+        "Rasche Korrektur auf 135 mmol/l innerhalb von 12 Stunden mittels NaCl 3 %",
+        "Auslösende Medikamente (HCT, ggf. SSRI) pausieren und Natrium-Anstieg streng auf max. 8 mmol/l pro 24 Stunden begrenzen",
+        "Sofort 4 Liter Ringer-Lösung in 6 Stunden infundieren",
+        "Furosemid 80 mg i.v. als Bolus geben"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bei chronischer, mild symptomatischer Hyponatriämie droht bei zu schneller Korrektur (> 8–10 mmol/l/24 h) eine irreversible osmotische Demyelinisierung (ODS). Daher Ursache abstellen, vorsichtig therapieren und engmaschig (alle 4–6 h) Na⁺ sowie Urinvolumen überwachen."
+    },
+    {
+      "id": "kidney-electrolytes-q3",
+      "prompt": "Welcher Befund ist KEINE klassische Notfall-Dialyseindikation nach dem „AEIOU“-Schema?",
+      "options": [
+        "Therapierefraktäre Hyperkaliämie > 6,5 mmol/l mit EKG-Veränderungen",
+        "Therapierefraktäres Lungenödem bei Anurie",
+        "Urämische Perikarditis oder Enzephalopathie",
+        "Isolierter Kreatininwert von 4,2 mg/dl bei erhaltener Diurese, normalem Kalium und stabiler BGA"
+      ],
+      "correctIndex": 3,
+      "explanation": "Der isolierte Kreatininwert allein ist keine Notfall-Dialyseindikation. Entscheidend sind lebensbedrohliche Komplikationen: Azidose, Elektrolyte (K⁺), Intoxikationen, Overload (Lungenödem) und Urämie-Symptome (Perikarditis, Enzephalopathie)."
+    }
+  ],
+  "cards": [
+    {
+      "id": "kidney-electrolytes-c1",
+      "front": "Erster Therapieschritt bei Hyperkaliämie mit EKG-Veränderungen (Medikament + Dosis)?",
+      "back": "Calciumgluconat 10 %: 10 ml langsam i.v. über 3–5 min (stabilisiert das Myokard in 1–3 min, senkt K⁺ aber nicht!).",
+      "tag": "Hyperkaliämie"
+    },
+    {
+      "id": "kidney-electrolytes-c2",
+      "front": "Insulin-Glukose-Schema bei Hyperkaliämie und wichtigste Kontrolle danach?",
+      "back": "10 IE Normalinsulin i.v. + 25–50 g Glukose (z. B. 250 ml G10% über 15–30 min). Zwingend engmaschige BZ-Kontrollen (nach 30, 60, 120 min) – hohe Hypoglykämiegefahr bei Niereninsuffizienz!",
+      "tag": "Hyperkaliämie"
+    },
+    {
+      "id": "kidney-electrolytes-c3",
+      "front": "Maximaler Natrium-Anstieg bei chronischer Hyponatriämie pro 24 Stunden?",
+      "back": "Maximal 8 mmol/l in 24 Stunden (bei Hochrisiko für ODS wie Alkoholismus/Malnutrition max. 6–8 mmol/l). Überschießen droht osmotische Demyelinisierung (ODS)!",
+      "tag": "Hyponatriämie"
+    },
+    {
+      "id": "kidney-electrolytes-c4",
+      "front": "Akuttherapie einer Hyponatriämie mit Krampfanfall oder Koma?",
+      "back": "Sofort 150 ml NaCl 3 % i.v. über 20 min (ggf. 1× wiederholen bis Na⁺ um 4–5 mmol/l steigt und Neurologie sich bessert), danach strenges 24-h-Limit einhalten.",
+      "tag": "Hyponatriämie"
+    },
+    {
+      "id": "kidney-electrolytes-c5",
+      "front": "Welche „Sick-Day“-Medikamente pausierst du sofort bei akutem Nierenversagen (AKI)?",
+      "back": "NSAR, ACE-Hemmer/Sartane, Diuretika (bei Hypovolämie), Metformin (Laktatazidose-Risiko), SGLT2-Hemmer sowie nephrotoxische Antibiotika (Aminoglykoside, Vancomycin).",
+      "tag": "AKI"
+    },
+    {
+      "id": "kidney-electrolytes-c6",
+      "front": "Wofür steht „AEIOU“ bei den Akut-Dialyseindikationen?",
+      "back": "A = Azidose (refraktär, pH < 7,1), E = Elektrolyte (refraktäre Hyperkaliämie), I = Intoxikation (z. B. Lithium, Methanol, Ethylenglykol), O = Overload (Lungenödem), U = Urämie (Perikarditis/Enzephalopathie).",
+      "tag": "AKI"
+    }
+  ]
+}

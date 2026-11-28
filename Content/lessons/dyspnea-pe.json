@@ -1,0 +1,199 @@
+{
+  "id": "dyspnea-pe",
+  "title": "Akute Dyspnoe & Lungenembolie",
+  "category": "Notaufnahme",
+  "minutes": 14,
+  "clinicalHook": "Notaufnahme, 16:05 Uhr: Eine 62-jährige Frau kommt 12 Tage nach Knie-TEP mit plötzlich einsetzender Luftnot und einem kurzen „Schwarzwerden vor den Augen“ beim Aufstehen. HF 116/min, AF 26/min, SpO₂ 90 % bei Raumluft, Auskultation der Lunge völlig sauber!",
+  "objective": "Akute Dyspnoe strukturiert in kardiale, pulmonale und vaskuläre Notfälle aufschlüsseln, den Lungenembolie-Algorithmus (Wells, altersadaptierte D-Dimere, CT-PA, Risikostratifizierung) beherrschen und akutes Lungenödem sowie Spannungspneumothorax sicher erstversorgen.",
+  "keyTakeaways": [
+    "Eine saubere Lungenauskultation bei akuter Dyspnoe und Hypoxämie ist KEINE Entwarnung – im Gegenteil: Sie ist der Klassiker der akuten Lungenembolie (LAE)!",
+    "D-Dimere niemals ungezielt anfordern: Nur bei niedriger/mittlerer klinischer Wahrscheinlichkeit (Wells ≤ 4) sinnvoll, und ab 50 Jahren altersadaptiert bewerten (Alter × 10 µg/l). Bei hohem Verdacht direkt CT-PA!",
+    "Bei hohem LAE-Verdacht ohne Blutungs-Kontraindikation therapeutische Antikoagulation (z. B. Heparin/NMH) bereits VOR dem CT starten!",
+    "Akutes kardiales Lungenödem = Oberkörper hoch, O₂/NIV-CPAP frühzeitig, Nitro i.v./s.l. (wenn RRsys > 100–110 mmHg) + Furosemid 40 mg i.v.!"
+  ],
+  "redFlags": [
+    "LAE mit hämodynamischer Instabilität (RRsys < 90 mmHg oder Schock) = High-Risk-LAE → sofortige systemische Thrombolyse (z. B. Alteplase/rt-PA 100 mg über 2 h oder Bolus bei drohender Reanimation) + Heparin + Intensivstation!",
+    "Einseitig aufgehobenes Atemgeräusch + hypersonorer Klopfschall + Halsvenenstauung + Schock = Spannungspneumothorax → NICHT auf das Röntgenbild warten! Sofortige Nadeldekompression (4./5. ICR vordere Axillarlinie oder 2. ICR MCL) gefolgt von Thoraxdrainage!",
+    "Stille Lunge („Silent Chest“), fehlendes Sprechen ganzer Sätze und Erschöpfung beim Asthma-/COPD-Patienten → drohender Atemstillstand, sofort Anästhesie/Intensiv hinzuziehen!"
+  ],
+  "sections": [
+    {
+      "title": "1. Akute Dyspnoe in 3 Minuten sortieren (Bedside-Trias)",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Die 5 häufigsten akuten Dyspnoe-Notfälle am Bett unterscheiden",
+          "columns": ["Diagnose", "Auskultation & Blickdiagnose", "Erstmaßnahmen in den ersten 10 min"],
+          "rows": [
+            ["Lungenembolie (LAE)", "Lunge meist frei! Tachykardie, Tachypnoe, evtl. einseitige Beinschwellung (TVT)", "O₂, Wells-Score, EKG, BGA, D-Dimere/CT-PA, bei hohem Verdacht sofort Antikoagulation"],
+            ["Akutes Lungenödem (kardial)", "Feuchte Rasselgeräusche bds., Orthopnoe, evtl. schaumiger Auswurf, oft RR hoch", "Oberkörper hoch/Beine tief, O₂ + frühzeitig NIV (CPAP), Nitro s.l./Perfusor (wenn RR > 110), Furosemid 40 mg i.v., ggf. Morphin 2–3 mg"],
+            ["COPD-Exazerbation / Asthma", "Giemen, Brummen, verlängertes Exspirium, Lippenbremse, Atemhilfsmuskulatur", "O₂ (COPD: Ziel 88–92 %!), Salbutamol + Ipratropium inhalativ, Prednisolon 40–50 mg i.v./p.o., bei Azidose (pH < 7,35) NIV!"],
+            ["Spannungspneumothorax", "Einseitig kein Atemgeräusch, hypersonor, Halsvenen gestaut, rascher Schock", "Sofortige Entlastungspunktion (kein Rö-Thorax abwarten!), dann Thoraxdrainage"],
+            ["Pneumonie / Pleuraerguss", "Fokale RGs / Bronchialatmen bzw. einseitig abgeschwächt + gedämpft, Fieber", "O₂, Sono-Pleura / Rö-Thorax, Blutkulturen + rasche Antibiose, ggf. Entlastungspunktion"]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Bedside-Sonografie (BLUE-Protokoll) rettet Zeit",
+          "content": "Wenn ein Ultraschallgerät in der ZNA steht: B-Linien bds. = Lungenödem; fehlendes Lungengleiten = Pneumothorax; Kompressionssono der V. femoralis/poplitea nicht komprimierbar = TVT gesichert (reicht bei instabilem Patienten oft schon zur LAE-Therapieentscheidung!)."
+        }
+      ]
+    },
+    {
+      "title": "2. Lungenembolie (LAE): Der ESC-Diagnose-Algorithmus",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Vereinfachter Wells-Score für Lungenembolie (klinische Wahrscheinlichkeit)",
+          "columns": ["Kriterium", "Punkte"],
+          "rows": [
+            ["Klinische Zeichen einer tiefen Beinvenenthrombose (TVT)", "+3,0"],
+            ["Andere Diagnose weniger wahrscheinlich als LAE", "+3,0"],
+            ["Herzfrequenz > 100/min", "+1,5"],
+            ["Immobilisation ≥ 3 Tage oder OP in den letzten 4 Wochen", "+1,5"],
+            ["Frühere TVT oder LAE", "+1,5"],
+            ["Hämoptysen", "+1,0"],
+            ["Aktive Tumorerkrankung (oder Therapie < 6 Monate)", "+1,0"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Entscheidungspfad (ESC-Leitlinie)",
+          "items": [
+            "LAE unwahrscheinlich (Wells ≤ 4 Punkte): Hochsensitive D-Dimere bestimmen! Altersadaptierter Grenzwert ab 50 Jahren: Alter × 10 µg/l (z. B. 72 J. → Cutoff 720 µg/l). Negativ → LAE sicher ausgeschlossen! Positiv → CT-Pulmonalisangiografie (CT-PA).",
+            "LAE wahrscheinlich (Wells > 4 Punkte): KEINE D-Dimere abwarten (schließen hier nicht aus!) → direkt CT-PA! Bei starkem Verdacht und fehlender Kontraindikation bereits vorher therapeutisch antikoagulieren (z. B. Enoxaparin 1 mg/kg s.c. oder UFH 5000 IE i.v.).",
+            "Hämodynamisch instabiler Patient (Schock / RR < 90): Sofort Bedside-Echokardiografie! Zeigt das Echo eine akute RV-Belastung und ist kein CT sofort verfügbar → sofortige Thrombolyse rechtfertigt sich bereits aus dem Echo!"
+          ]
+        },
+        {
+          "type": "lab",
+          "title": "Typisches Labor & BGA bei intermediär-hoher Lungenembolie",
+          "labItems": [
+            { "name": "D-Dimere", "value": "3420", "unit": "µg/l", "reference": "< 500 (altersadapt.)", "status": "criticalHigh" },
+            { "name": "hs-Troponin T", "value": "48", "unit": "ng/l", "reference": "< 14", "status": "high" },
+            { "name": "NT-proBNP", "value": "1850", "unit": "pg/ml", "reference": "< 300", "status": "high" },
+            { "name": "pO₂ (arteriell)", "value": "58", "unit": "mmHg", "reference": "75–100", "status": "low" },
+            { "name": "pCO₂ (arteriell)", "value": "29", "unit": "mmHg", "reference": "35–45", "status": "low" }
+          ],
+          "caption": "Klassische respiratorische Partialinsuffizienz mit Hypokapnie (Hyperventilation) + Troponin/NT-proBNP erhöht = myokardiale Rechtsherzbelastung! Diese Patienten (Intermediate-High Risk) gehören zwingend auf Monitor/IMC wegen plötzlicher Dekompensationsgefahr!"
+        }
+      ]
+    },
+    {
+      "title": "3. Risikostratifizierung & Akuttherapie der Lungenembolie",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "ESC-Risikogruppen der LAE & direktes Management",
+          "columns": ["Risikogruppe", "Kriterien", "Therapie & Überwachungsort"],
+          "rows": [
+            ["High Risk (massiv)", "Schock oder persistierende Hypotonie (RRsys < 90 mmHg)", "Intensivstation! Sofort UFH i.v. + systemische Thrombolyse (Alteplase 100 mg/2 h), ggf. PERT/Katheterthrombektomie"],
+            ["Intermediate-High Risk", "Normoton, aber sPESI ≥ 1 + RV-Dysfunktion (CT/Echo) UND Troponin↑", "Monitor/IMC! Therapeutische Antikoagulation (NMH/UFH), engmaschig auf Schock überwachen (Rescue-Lyse bereit)"],
+            ["Intermediate-Low Risk", "Normoton, sPESI ≥ 1, nur eines (oder keines) von RV-Dysfunktion / Troponin↑", "Normalstation! Therapeutische Antikoagulation (z. B. Apixaban 2×10 mg/7 d, Rivaroxaban 2×15 mg/21 d oder NMH)"],
+            ["Low Risk", "Normoton, sPESI = 0, keine RV-Belastung", "DOAK starten (Apixaban/Rivaroxaban); ggf. frühzeitige Entlassung / ambulante Führung möglich"]
+          ]
+        },
+        {
+          "type": "redFlag",
+          "title": "Keine exzessive Volumengabe bei Rechtsherzbelastung!",
+          "content": "Bei einer Lungenembolie mit hypotonem Blutdruck darf man den überdehnten rechten Ventrikel nicht mit Litern von Flüssigkeit „fluten“ – das verschiebt das Septum nach links und verschlechtert den Schock! Maximal vorsichtiger Bolus (250–500 ml), dann frühzeitig Noradrenalin."
+        }
+      ]
+    },
+    {
+      "title": "4. Praxis: EKG-Hinweise & Oberarzt-Gespräch",
+      "blocks": [
+        {
+          "type": "ecg",
+          "title": "Häufigster EKG-Befund bei LAE: Sinustachykardie oder neu aufgetretenes VHF",
+          "ecgPreset": "afib",
+          "caption": "Merke: Der lehrbuchhafte SIQIII-Typ ist selten! Am häufigsten zeigen LAE-Patienten eine Sinustachykardie, ein neu aufgetretenes Vorhofflimmern oder T-Negativierungen in V1–V4 (Zeichen schwerer RV-Belastung)."
+        },
+        {
+          "type": "practice",
+          "title": "Muster-Ansage an den Oberarzt bei Intermediate-High-Risk-LAE",
+          "content": "„Frau Hartmann, 62 Jahre, Tag 12 nach Knie-TEP, kam mit akuter Dyspnoe und Synkope (Wells 7,5). CT-PA bestätigt eine zentrale beidseitige Lungenembolie mit RV/LV-Ratio 1,3; hs-Troponin 48 ng/l, NT-proBNP 1850. Aktuell ist sie noch normoton mit RR 112/70, HF 112, SpO₂ 94 % unter 4 l O₂. Enoxaparin therapeutisch (oder UFH-Perfusor bei möglicher Lyse) läuft. Ich stufe sie als Intermediate-High Risk ein und melde sie jetzt auf IMC zur engmaschigen Überwachung an.“"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "dyspnea-pe-q1",
+      "prompt": "Eine 74-jährige Patientin ohne OP/Immobilisation und ohne TVT-Zeichen (Wells-Score 1,5) stellt sich mit leichter atemabhängiger Brustenge vor. Vitalwerte stabil (HF 82, SpO₂ 97 %). Das Labor meldet D-Dimere 640 µg/l. Wie gehen Sie nach ESC-Leitlinie vor?",
+      "labItems": [
+        { "name": "D-Dimere", "value": "640", "unit": "µg/l", "reference": "< 500 (Standard)", "status": "high" }
+      ],
+      "options": [
+        "Sofort CT-PA anmelden, da D-Dimere > 500 µg/l sind",
+        "LAE ist sicher ausgeschlossen: Der altersadaptierte D-Dimer-Grenzwert liegt bei 74 × 10 = 740 µg/l; bei niedrigem Wells-Score ist keine CT-PA nötig",
+        "Sofort systemische Thrombolyse einleiten",
+        "Trotz negativem Risiko 6 Monate Apixaban verordnen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ab einem Alter von 50 Jahren gilt der altersadaptierte D-Dimer-Cutoff (Alter × 10 µg/l). Bei 74 Jahren liegt der Grenzwert bei 740 µg/l – 640 µg/l schließt bei niedriger/mittlerer klinischer Wahrscheinlichkeit (Wells ≤ 4) eine LAE sicher aus und erspart unnötige Strahlen- und Kontrastmittelbelastung."
+    },
+    {
+      "id": "dyspnea-pe-q2",
+      "prompt": "Ein 76-jähriger Patient mit bekannter Herzinsuffizienz sitzt aufrecht im Bett, ist schwer dyspnoeisch (AF 32/min), kaltschweißig, RR 195/105 mmHg, SpO₂ 84 %, feuchte Rasselgeräusche bis in die Spitzen bds. Welche Kombination ist die wirksamste Ersttherapie?",
+      "options": [
+        "Flach lagern, 1000 ml Vollelektrolytlösung schnell infundieren und Betablocker i.v. geben",
+        "Oberkörper hoch, O₂ + frühzeitige nicht-invasive Beatmung (NIV/CPAP), Nitroglycerin (s.l., dann Perfusor zur Nachlast-/Vorlastsenkung) und Furosemid 40 mg i.v.",
+        "Nur Furosemid 20 mg oral geben und in 4 Stunden kontrollieren",
+        "Sofort Salbutamol inhalativ und 250 mg Prednisolon i.v."
+      ],
+      "correctIndex": 1,
+      "explanation": "Es liegt ein akutes hypertensives kardiogenes Lungenödem vor („Flash Pulmonary Edema“). Die rascheste Entlastung bringen NIV/CPAP (drückt Ödem zurück, senkt Atemarbeit) und Vasodilatation mit Nitro (bei hohem RR!) plus Furosemid i.v."
+    },
+    {
+      "id": "dyspnea-pe-q3",
+      "prompt": "Ein 59-jähriger Patient mit gesicherter zentraler Lungenembolie entwickelt in der ZNA einen Blutdruckabfall auf 76/45 mmHg bei HF 132/min und SpO₂ 86 % trotz 12 l O₂. Keine Blutungs-Kontraindikationen. Was ist die leitliniengerechte Therapie?",
+      "options": [
+        "Apixaban 10 mg oral schlucken lassen und auf Normalstation verlegen",
+        "2500 ml NaCl 0,9 % als raschen Bolus infundieren und abwarten",
+        "Sofortige systemische Thrombolyse (z. B. Alteplase i.v.) + UFH + vorsichtige Kreislaufstabilisierung (Noradrenalin) auf der Intensivstation",
+        "Nur Kompressionsstrümpfe anziehen und NMH in prophylaktischer Dosis geben"
+      ],
+      "correctIndex": 2,
+      "explanation": "LAE mit anhaltender Hypotonie/Schock (RRsys < 90 mmHg) ist eine High-Risk-Lungenembolie mit hoher Akutletalität. Indikation zur sofortigen systemischen Thrombolyse (sofern keine absoluten Kontraindikationen) plus UFH und Intensivtherapie."
+    }
+  ],
+  "cards": [
+    {
+      "id": "dyspnea-pe-c1",
+      "front": "Wie berechnen Sie den altersadaptierten D-Dimer-Grenzwert ab 50 Jahren?",
+      "back": "Alter (in Jahren) × 10 µg/l (FEU).\nBeispiel: 72 Jahre → Grenzwert 720 µg/l.\nGilt nur bei niedriger/mittlerer klinischer Wahrscheinlichkeit (Wells ≤ 4)!",
+      "tag": "Lungenembolie"
+    },
+    {
+      "id": "dyspnea-pe-c2",
+      "front": "Wann fordern Sie bei V. a. Lungenembolie KEINE D-Dimere an, sondern direkt eine CT-PA?",
+      "back": "Bei hoher klinischer Wahrscheinlichkeit (Wells > 4 Punkte) oder hämodynamischer Instabilität! Hier schließen selbst negative D-Dimere die LAE nicht sicher aus. Bei hohem Verdacht Antikoagulation schon vor dem CT starten.",
+      "tag": "Lungenembolie"
+    },
+    {
+      "id": "dyspnea-pe-c3",
+      "front": "Was unterscheidet eine Intermediate-High-Risk-LAE von einer High-Risk-LAE?",
+      "back": "High Risk: Schock / Hypotonie (RRsys < 90 mmHg) → sofortige Thrombolyse!\nIntermediate-High Risk: Normoton, aber BOTH RV-Dysfunktion (Echo/CT) AND erhöhtes Troponin → IMC/Monitor-Überwachung + Antikoagulation (Rescue-Lyse bei Verschlechterung).",
+      "tag": "Risikostratifizierung"
+    },
+    {
+      "id": "dyspnea-pe-c4",
+      "front": "Welche 4 Sofortmaßnahmen ergreifen Sie beim akuten hypertensiven kardiogenen Lungenödem?",
+      "back": "1. Oberkörper hoch / Beine tief\n2. O₂ + frühzeitig NIV (CPAP)\n3. Nitroglycerin (s.l., dann Perfusor; wenn RRsys > 100–110 mmHg)\n4. Furosemid 40 mg i.v. (bei vorbestehendem Schleifendiuretikum: 1–2× Tagesdosis i.v.).",
+      "tag": "Lungenödem"
+    },
+    {
+      "id": "dyspnea-pe-c5",
+      "front": "Welche klinische Trias beweist einen Spannungspneumothorax – und welches diagnostische Verbot gilt?",
+      "back": "Einseitig fehlendes Atemgeräusch + hypersonorer Klopfschall + Schock/gestaute Halsvenen.\nVerbot: NIEMALS auf ein Röntgenbild warten → sofortige Entlastungspunktion (4./5. ICR vordere Axillarlinie oder 2. ICR MCL), dann Thoraxdrainage!",
+      "tag": "Notfall"
+    },
+    {
+      "id": "dyspnea-pe-c6",
+      "front": "Warum dürfen Sie bei einer Lungenembolie mit Schock nicht literweise Flüssigkeit infundieren?",
+      "back": "Der rechte Ventrikel ist bereits massiv druck- und volumenüberlastet. Exzessive Volumengabe überdehnt den RV weiter, drückt das Septum in den LV und verschlechtert den Schock (max. 250–500 ml testen, früh Noradrenalin!).",
+      "tag": "Hämodynamik"
+    }
+  ]
+}

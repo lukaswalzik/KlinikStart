@@ -1,0 +1,252 @@
+{
+  "id": "urology-ent-eye",
+  "title": "Urologie, HNO & Auge: Notfälle",
+  "category": "Spezial",
+  "minutes": 12,
+  "clinicalHook": "Ein 17-jähriger Schüler kommt morgens um 06:15 Uhr mit plötzlich aus dem Schlaf heraus eingesetzten stärksten rechtsseitigen Hodenschmerzen und Übelkeit. Der rechte Hoden steht hoch und ist extrem berührungsempfindlich.",
+  "objective": "Die wichtigsten organ- und lebensbedrohlichen Notfälle aus Urologie (Hodentorsion, Harnverhalt, obstruktive Urosepsis), HNO (Epistaxis, Peritonsillarabszess) und Augenheilkunde (Glaukomanfall, Verätzung, Zentralarterienverschluss) sicher erstversorgen.",
+  "keyTakeaways": [
+    "Akutes Skrotum beim Jugendlichen/jungen Mann = Hodentorsion bis zum Beweis des Gegenteils! Ischämietoleranz nur ca. 4–6 Stunden → sofortige operative Freilegung (Urologie), keine Zeit mit langem Abwarten verlieren!",
+    "Nierenkolik + Fieber/Schüttelfrost = infizierte Harnstauungsniere (drohende obstruktive Urosepsis!) → absoluter urologischer Notfall: sofort Blutkulturen + i.v.-Antibiose UND unverzügliche Harnableitung (DJ-Schiene oder Nephrostomie)!",
+    "Epistaxis-Erstmaßnahme: Oberkörper hoch, Kopf nach VORNE beugen (Blut nicht schlucken!), Nasenflügel 10–15 min fest komprimieren, kalter Nackenwickel, Blutdruck messen/senken, Antikoagulation prüfen.",
+    "Augen-Red-Flags mit sofortiger Ophthalmologie-Indikation: Chemische Verätzung (sofort ≥15–30 min intensiv spülen BEVOR irgendetwas anderes passiert!), akuter Glaukomanfall (steinharter Bulbus, mittelweite lichtstarre Pupille, Übelkeit), schmerzloser akuter Visusverlust."
+  ],
+  "redFlags": [
+    "Nierenkolik / Harnstau + Fieber ≥38,5 °C oder Schüttelfrost → obstruktive Urosepsis → Antibiose allein reicht NICHT, die Niere muss notfallmäßig entlastet werden!",
+    "Akuter einseitiger Hodenschmerz + Hochstand + Übelkeit → Hodentorsion → Zeitfenster <6 h bis zur Nekrose → sofort Urologie/OP!",
+    "Kieferklemme (Trismus) + kloßige Sprache + einseitige Gaumenbogenvorwölbung + Uvuladeviation → Peritonsillarabszess (HNO-Notfall, Atemwegsgefahr!); akutes rotes Auge + steinharter Bulbus + Visusverlust/Halos → Glaukomanfall!"
+  ],
+  "sections": [
+    {
+      "title": "Urologische Notfälle: Harnverhalt, Nierenkolik & Hodentorsion",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Urologische Akutbilder in der ZNA – Erkennen & Handeln",
+          "columns": [
+            "Krankheitsbild",
+            "Klinik & Diagnostik",
+            "Sofortmaßnahmen"
+          ],
+          "rows": [
+            [
+              "Akuter Harnverhalt",
+              "Starker schmerzhafter Harndrang, pralle Blase suprapubisch tastbar/im Sono (>500 ml), oft älterer Mann (BPH) oder post-OP/Opioide",
+              "Transurethraler Dauerkatheter (DK, ggf. Tiemann-Spitze bei BPH); bei Widerstand/Beckenbruch/Blut am Meatus NIEMALS Gewalt → Urologie (suprapubischer Katheter!). Kreatinin/Kalium prüfen + auf postobstruktive Polyurie achten!"
+            ],
+            [
+              "Unkomplizierte Nierenkolik",
+              "Wellenförmiger Flankenschmerz mit Ausstrahlung in Leiste/Genitale, motorische Unruhe, Mikrohämaturie, Sono: Harnstau",
+              "Analgesie: Metamizol 1 g i.v. oder Diclofenac/NSAR (bei guter Nierenfunktion) ± Piritramid; KEINE 'Durchspültherapie' während der Kolik (erhöht Druck & Schmerz!). Fieber/CRP/Krea zwingend ausschließen!"
+            ],
+            [
+              "Obstruktive Urosepsis (infizierte Stauungsniere)",
+              "Flankenschmerz + Fieber/Schüttelfrost + Harnstau im Sono + CRP/PCT↑",
+              "Absoluter Notfall! Sofort Blutkulturen + Urinkultur, i.v.-Antibiose (z. B. Ceftriaxon 2 g oder Pip/Tazo 4,5 g), Volumen UND sofortige urologische Ableitung (DJ-Katheter / PCN)!"
+            ],
+            [
+              "Hodentorsion",
+              "Plötzlicher stärkster Hodenschmerz, Übelkeit/Erbrechen, Hodenhochstand, fehlender Kremasterreflex; Prehn-Zeichen oft negativ (aber unsicher!)",
+              "Nüchtern lassen, Analgesie, SOFORT Urologie zur operativen Detorsion (<6 h!). Farbduplex darf OP niemals verzögern!"
+            ]
+          ]
+        },
+        {
+          "type": "lab",
+          "title": "Alarm-Labor bei obstruktiver Urosepsis (64 J., Harnleiterstein + 39,4 °C Fieber)",
+          "caption": "Kreatininanstieg + Hyperkaliämie + massiver PCT/CRP-Anstieg bei gestauter Niere = sofortige Entlastung + Sepsistherapie!",
+          "labItems": [
+            {
+              "name": "Procalcitonin (PCT)",
+              "value": "16,8",
+              "unit": "ng/mL",
+              "reference": "< 0,5",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "CRP",
+              "value": "214",
+              "unit": "mg/L",
+              "reference": "< 5",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Kreatinin",
+              "value": "3,4",
+              "unit": "mg/dL",
+              "reference": "0,7–1,2",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Kalium",
+              "value": "5,8",
+              "unit": "mmol/L",
+              "reference": "3,6–5,0",
+              "status": "high"
+            },
+            {
+              "name": "Leukozyten",
+              "value": "20,4",
+              "unit": "/nL",
+              "reference": "4,0–10,0",
+              "status": "criticalHigh"
+            }
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Falle Harnverhalt: Postobstruktive Polyurie & Makrohämaturie",
+          "content": "Nach Ablassen eines großen Harnverhalts (>1.000 ml) kann die Niere über Stunden massiv Urin ausscheiden (>200 ml/h) → Bilanzierung, Elektrolyte (Kalium/Natrium) und Blutdruck überwachen! Fraktioniertes Abklemmen ist heute überholt (erhöht Infektrisiko), stattdessen engmaschig beobachten und Volumen bei Bedarf ersetzen."
+        }
+      ]
+    },
+    {
+      "title": "HNO-Notfälle: Epistaxis & Peritonsillarabszess",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Epistaxis strukturiert beherrschen",
+          "items": [
+            "1. Erste Hilfe sofort: Aufrecht sitzen, Kopf leicht nach VORNE (Blut ausspucken lassen, nicht schlucken → Erbrechen/Aspiration!), Nasenflügel vorne am Locus Kiesselbachi 10–15 min fest zusammendrücken, Coolpack in den Nacken.",
+            "2. Vitalwerte & Ursache: Blutdruck messen! Hypertensive Entgleisung vorsichtig senken (z. B. Urapidil/Nitrendipin), Antikoagulation erfragen (INR/BB/Gerinnung abnehmen).",
+            "3. Lokale Therapie: Nasenhöhle sanft von Koageln befreien (schnäuzen lassen), abschwellende Nasentropfen/Wattetupfer (Xylometazolin) einlegen. Bei anhaltender vorderer Blutung: vordere Nasentamponade (z. B. Rapid Rhino/Merocel) oder HNO-Ätzung/Koagulation.",
+            "4. Red Flag hintere Epistaxis: Blut läuft trotz vorderer Kompression/Tamponade weiter massiv den Rachen hinunter → sofort HNO-Notfall (Ballontamponade/Endoskopie, oft unter Antikoagulation, stationär überwachen!)."
+          ]
+        },
+        {
+          "type": "redFlag",
+          "title": "Peritonsillarabszess vs. einfache Tonsillitis",
+          "content": "Warnsignale für einen Peritonsillarabszess: Einseitig stärkste Halsschmerzen mit Ausstrahlung ins Ohr, Kieferklemme (Trismus!), kloßige Sprache, Speichelfluss und Asymmetrie des weichen Gaumens mit Uvuladeviation zur gesunden Seite. Sofort HNO-Vorstellung zur Abszessentlastung + i.v.-Antibiose (z. B. Ampicillin/Sulbactam 3 g i.v.) + Analgesie."
+        }
+      ]
+    },
+    {
+      "title": "Ophthalmologische Notfälle: Das rote Auge & akuter Visusverlust",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Augen-Notfälle, die du niemals übersehen darfst",
+          "columns": [
+            "Notfall",
+            "Leitsymptome",
+            "Sofortmaßnahme vor Augenarzt"
+          ],
+          "rows": [
+            [
+              "Chemische Verätzung (Lauge > Säure!)",
+              "Kontakt mit Reinigungsmittel, Zement/Kalk, Säure; Schmerz, Blepharospasmus",
+              "SOFORT noch vor Anamnese/Visus: Auge mind. 15–30 min ausgiebig spülen (sterile Ringer/NaCl oder Leitungswasser; ggf. Lokalanästhetikum-Tropfen zum Öffnen!), Lider ektropionieren (Kalkreste entfernen!), sofort Augenarzt!"
+            ],
+            [
+              "Akuter Glaukomanfall",
+              "Rotes Auge, heftigster Augen-/Kopfschmerz, Übelkeit/Erbrechen (!), Nebel-/Regenbogensehen, mittelweite lichtstarre Pupille, steinharter Bulbus",
+              "Sofort Augenarzt! Akut senken (nach Rücksprache): Acetazolamid 500 mg i.v., Pilocarpin-AT, Analgesie/Antiemese. KEINE Mydriatika!"
+            ],
+            [
+              "Zentralarterienverschluss (ZAV)",
+              "Plötzlicher, schmerzloser, massiver einseitiger Visusverlust ('Vorhang/schwarz')",
+              "Gilt als okulärer Schlaganfall! Sofort Augenarzt + Stroke-Unit (cCT/CTA, Riesenzellarteriitis ab >50 J. mit BSG/CRP ausschließen!)."
+            ],
+            [
+              "Hornhautulkus / Keratitis (v. a. Kontaktlinsen!)",
+              "Rotes Auge, Schmerz, Lichtscheu, Fremdkörpergefühl, weißlicher Hornhautfleck",
+              "Kontaktlinsen sofort raus (aufbewahren für Abstrich!), KEINE steroidhaltigen Augentropfen ohne Augenarzt! Zeitnahe Ophthalmologie."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Praxis-Pearl: Die 30-Sekunden-Augenuntersuchung in der ZNA",
+      "blocks": [
+        {
+          "type": "practice",
+          "title": "Was der Augenarzt am Telefon wissen will",
+          "content": "Bevor du die Augenheilkunde anrufst, prüfe vier einfache Dinge: 1) Visus getrennt für jedes Auge (mit Brille! Fingerzählen/Textlesen reicht orientierend), 2) Pupillen (rund, isokor, direkte + konsensuelle Lichtreaktion, RAPD?), 3) Schmerzen / Lichtscheu / Kontaktlinsenträger / Trauma? und 4) Vorsichtige vergleichende Bulbuspalpation durch das geschlossene Oberlid (weich-elastisch vs. steinhart bei Glaukomanfall!). NIEMALS auf den Bulbus drücken bei V. a. offene Bulbusverletzung!"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "urology-ent-eye-q1",
+      "prompt": "Eine 58-jährige Patientin stellt sich mit rechtsseitigen Flankenschmerzen, Schüttelfrost und 39,3 °C Fieber vor. In der Abdomensonografie zeigt sich eine ausgeprägte Harnstauungsniere II–III° rechts. Was ist das korrekte Vorgehen?",
+      "options": [
+        "Blut- und Urinkulturen abnehmen, sofortige i.v.-Breitspektrum-Antibiose starten UND notfallmäßige urologische Harnableitung (DJ-Schiene oder Nephrostomie) veranlassen",
+        "Orale Antibiose mit Fosfomycin und ambulante urologische Vorstellung in 3 Tagen",
+        "Ausschließlich Analgesie und 3 Liter Vollelektrolytlösung zur 'Ausschwemmung' des Steins",
+        "Zunächst 24 Stunden abwarten, ob die Antibiose allein das Fieber senkt"
+      ],
+      "correctIndex": 0,
+      "explanation": "Eine infizierte Harnstauungsniere (obstruktive Urosepsis) ist ein lebensbedrohlicher urologischer Notfall. Antibiotika gelangen kaum ins gestaute Nierenbecken – die sofortige mechanische Entlastung (DJ-Katheter oder perkutane Nephrostomie) zusätzlich zu Blutkulturen und i.v.-Antibiose ist zwingend!"
+    },
+    {
+      "id": "urology-ent-eye-q2",
+      "prompt": "Ein Bauarbeiter kommt nach einem Unfall mit Zementstaub/Kalkspritzern im linken Auge schmerzgeplagt in die ZNA. Er kann das Auge vor Schmerzen kaum öffnen. Was tust du als ALLERERSTES?",
+      "options": [
+        "Sofortige ausgiebige Augenspülung über mindestens 15–30 Minuten (ggf. nach 1–2 Tropfen topischem Lokalanästhetikum zum Lidöffnen) und Entfernung sichtbarer Kalkpartikel",
+        "Erst ausführliche Visusprüfung an der Sehtafel und vollständige Anamnese erheben",
+        "Salbenverband anlegen und den Patienten ungespült zum Augenarzt schicken",
+        "Cortison-Augentropfen einträufeln ohne vorherige Spülung"
+      ],
+      "correctIndex": 0,
+      "explanation": "Laugenverätzungen (wie Zement/Kalk) dringen durch Kolliquationsnekrose extrem rasch tief in die Hornhaut ein. Sofortiges, anhaltendes Spülen (mind. 15–30 min) noch vor jeder anderen Diagnostik rettet das Auge!"
+    },
+    {
+      "id": "urology-ent-eye-q3",
+      "prompt": "Eine 69-jährige Patientin kommt nachts wegen stärkster rechtsseitiger Stirnkopfschmerzen, Übelkeit mit Erbrechen und verschwommenem Sehen ('farbige Ringe um Lampen'). Das rechte Auge ist stark gerötet, die Pupille mittelweit und lichtstarr, der Bulbus fühlt sich im Seitenvergleich steinhart an. Was ist die Verdachtsdiagnose?",
+      "options": [
+        "Akuter Glaukomanfall → sofortige augenärztliche Notfallvorstellung und Drucksenkung (z. B. Acetazolamid i.v. nach Rücksprache)",
+        "Harmlose allergische Konjunktivitis → Augentropfen und Entlassung",
+        "Migräne mit Aura → Gabe von Sumatriptan und Abdunkeln",
+        "Akute Gastritis → Pantoprazol i.v. und Entlassung"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rotes Auge + stärkster Kopf-/Augenschmerz + Übelkeit/Erbrechen + Halos + mittelweite lichtstarre Pupille + steinharter Bulbus sind das Lehrbuchbild des akuten Glaukomanfalls (Winkelblockglaukom). Unbehandelt droht rasche Erblindung durch Sehnervenschädigung."
+    }
+  ],
+  "cards": [
+    {
+      "id": "urology-ent-eye-c1",
+      "front": "Wie groß ist das kritische Zeitfenster bei einer Hodentorsion – und was ist die Therapie?",
+      "back": "Ca. 4–6 Stunden bis zur irreversiblen Hodennekrose! Sofortige urologische Vorstellung zur notfallmäßigen operativen Detorsion + Orchidopexie (Bildgebung darf OP nicht verzögern).",
+      "tag": "Urologie"
+    },
+    {
+      "id": "urology-ent-eye-c2",
+      "front": "Warum ist die Kombination 'Harnstauungsniere + Fieber/Schüttelfrost' ein absoluter Notfall?",
+      "back": "Es droht eine fulminante obstruktive Urosepsis. Sofort Blutkulturen + i.v.-Antibiose UND unverzügliche urologische Harnableitung (DJ-Katheter oder Nephrostomie)!",
+      "tag": "Urologie"
+    },
+    {
+      "id": "urology-ent-eye-c3",
+      "front": "Wann darfst du bei akutem Harnverhalt KEINEN transurethralen Dauerkatheter mit Gewalt erzwingen?",
+      "back": "Bei deutlichem mechanischem Widerstand, Blut am Meatus urethrae, Beckenringfraktur/Urethratrauma oder akuter Prostatitis → Urologie rufen (ggf. suprapubischer Katheter!).",
+      "tag": "Urologie"
+    },
+    {
+      "id": "urology-ent-eye-c4",
+      "front": "Wie sehen die korrekten Erstmaßnahmen bei akuter Epistaxis aus?",
+      "back": "Aufrecht sitzen, Kopf nach VORNE (nicht in den Nacken!), Nasenflügel 10–15 min fest komprimieren, kalter Nackenwickel, Blutdruck messen/senken, Antikoagulation klären, ggf. abschwellende Tupfer/Tamponade.",
+      "tag": "HNO"
+    },
+    {
+      "id": "urology-ent-eye-c5",
+      "front": "Was sind die 4 klassischen Warnzeichen eines Peritonsillarabszesses?",
+      "back": "1. Einseitig stärkste Halsschmerzen (oft mit Ohrausstrahlung)\n2. Kieferklemme (Trismus)\n3. Kloßige Sprache / Speichelfluss\n4. Vorwölbung des weichen Gaumens + Uvuladeviation zur gesunden Seite → sofort HNO!",
+      "tag": "HNO"
+    },
+    {
+      "id": "urology-ent-eye-c6",
+      "front": "Was ist die allererste Maßnahme bei einer chemischen Augenverätzung (z. B. Kalk/Lauge/Säure)?",
+      "back": "SOFORT mind. 15–30 Minuten ausgiebig spülen (sterile Ringer/NaCl oder Leitungswasser, ggf. 1–2 Tropfen Lokalanästhetikum zum Lidöffnen, Partikel unter den Lidern entfernen) – noch vor Anamnese oder Visustest!",
+      "tag": "Auge"
+    },
+    {
+      "id": "urology-ent-eye-c7",
+      "front": "An welchen 4 Befunden erkennst du den akuten Glaukomanfall in der Notaufnahme?",
+      "back": "1. Akutes rotes Auge + stärkster Kopf-/Augenschmerz (+ oft Übelkeit/Erbrechen!)\n2. Verschwommensehen / Regenbogenringe (Halos)\n3. Mittelweite, lichtstarre Pupille\n4. Steinharter Bulbus im Seitenvergleich → sofort Augenarzt!",
+      "tag": "Auge"
+    }
+  ]
+}

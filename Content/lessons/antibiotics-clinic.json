@@ -1,0 +1,162 @@
+{
+  "id": "antibiotics-clinic",
+  "title": "Antibiotika-Einmaleins im Dienst",
+  "category": "Pharma",
+  "minutes": 14,
+  "clinicalHook": "Samstag 22:30 Uhr: Du nimmst eine 75-jährige Patientin aus dem Pflegeheim mit Fieber 39,2 °C, Flankenschmerz und Leukozytose auf. Sie war vor 3 Wochen stationär und gibt an, „gegen Penicillin allergisch“ zu sein. Welches Antibiotikum ordnest du nach Abnahme der Kulturen an?",
+  "objective": "Die wichtigsten klinischen Antibiotika-Klassen und ihre Wirklücken sicher beherrschen, kalkulierte Initialtherapien nach Fokus (Lunge, Harnwege, Abdomen, Haut) korrekt ansetzen sowie Penicillinallergien, ESBL/MRSA und Deeskalation souverän managen.",
+  "keyTakeaways": [
+    "„Erst Kulturen, dann Antibiose“: Vor jeder i.v.-Antibiotikagabe 2 Paar Blutkulturen (aerob + anaerob) plus Fokusmaterial (Urin, Sputum, Aszites) abnehmen – aber bei Sepsis nie > 45 min verzögern!",
+    "Die 4 großen Klinik-Arbeitspferde kennen: Ampicillin/Sulbactam (CAP/Haut/leichte Infekte), Ceftriaxon (Pyelonephritis/Meningitis/SBP – Achtung: Enterokokken-Lücke!), Piperacillin/Tazobactam (Pseudomonas/nosokomial/Abdomen), Meropenem (ESBL/schwerste Sepsis).",
+    "Echte Penicillin-Anaphylaxie (Typ I) aktiv hinterfragen: > 85 % der „Penicillinallergien“ sind keine! Selbst bei echter Allergie sind Ceftriaxon/Meropenem wegen anderer Seitenkette meist extrem risikoarm (im Zweifel lokal/ABS prüfen).",
+    "Tag-3-Check („Time-out“): Nach 48–72 h IMMER Mikrobiologie prüfen, gezielt deeskalieren (Schmalspektrum!), auf p.o. umstellen wenn stabil und klare Therapiedauer festlegen (meist 5–7 Tage)."
+  ],
+  "redFlags": [
+    "Ceftriaxon oder Cefuroxim bei Enterokokken-Infektion (z. B. Endokarditis, Harnwegs-/Gallenwegsinfekt): Alle Cephalosporine haben eine komplette Enterokokken-Lücke!",
+    "Fluorchinolone (Ciprofloxacin/Levofloxacin) unkritisch als 1. Wahl bei unkomplizierten Infekten: „Rote-Hand-Brief“-Warnungen (Sehnenruptur, Aortenaneurysma, Delir, QTc, Polyneuropathie) – nur bei klarer Indikation!",
+    "Vancomycin schnell i.v. über 15 min infundiert: Red-Man-Syndrom (Histamin-Flush/Hypotonie) → immer über mind. 60 min (bei > 1 g über 90–120 min) infundieren und Talspiegel vor der 4. Gabe messen!"
+  ],
+  "sections": [
+    {
+      "title": "Die Klinik-Arbeitspferde & ihre entscheidenden Lücken",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Kern-Antibiotika im deutschen Klinikalltag",
+          "columns": ["Wirkstoff & Standarddosis (i.v.)", "Stark gegen", "Wichtige Lücken / Merksatz"],
+          "rows": [
+            ["Cefazolin 2 g 1-1-1 oder Flucloxacillin 2 g 4–6×/d", "MSSA (Staph. aureus!), Streptokokken", "Keine Gram-negativen / keine Anaerobier; Mittel der Wahl bei MSSA-Bakteriämie & Erysipel/Phlegmone"],
+            ["Ampicillin/Sulbactam 3 g 1-1-1", "Streptokokken, MSSA, Enterokokken (E. faecalis), Anaerobier, viele E. coli", "KEIN Pseudomonas, KEIN ESBL, keine Atypiker (Legionellen/Mykoplasmen)"],
+            ["Ceftriaxon 2 g 1-0-0", "Pneumokokken, E. coli, Meningokokken, gute ZNS- & Gallengängigkeit", "Enterokokken-Lücke! KEIN Pseudomonas, KEIN ESBL, schwache Anaerobierwirkung"],
+            ["Piperacillin/Tazobactam 4,5 g 1-1-1 (oder 4×/d)", "Sehr breit: Pseudomonas, Anaerobier, Enterokokken (E. faecalis), MSSA", "KEIN MRSA, KEIN ESBL (bei schwerer Sepsis versagt Pip/Tazo gegen ESBL → Meropenem!)"],
+            ["Meropenem 1 g 1-1-1 (Meningitis: 2 g 1-1-1)", "Extrem breit inkl. ESBL, Pseudomonas, Anaerobier", "KEIN MRSA, KEIN Enterococcus faecium, keine Atypiker! Reserve-Antibiotikum (ABS!)"],
+            ["Vancomycin 15–20 mg/kg alle 12 h (Loading 25 mg/kg)", "MRSA, Enterococcus faecium, Gram-positive", "KEINE Gram-negativen! Schlechter als Cefazolin/Flucloxacillin bei MSSA! Nephrotoxisch (+ Pip/Tazo!)"]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Warum Vancomycin bei MSSA SCHLECHTER ist als Flucloxacillin/Cefazolin",
+          "content": "Sobald die Blutkultur einen Methicillin-sensiblen Staph. aureus (MSSA) meldet, sofort von Vancomycin auf Flucloxacillin oder Cefazolin deeskalieren! Beta-Laktame wirken bei MSSA deutlich schneller bakterizid und halbieren die Mortalität gegenüber Vancomycin."
+        }
+      ]
+    },
+    {
+      "title": "Kalkulierte Initialtherapie nach Fokus (Nachtdienst-Spickzettel)",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Häufige Aufnahmediagnosen & deutsche Leitlinien-Empfehlung",
+          "columns": ["Infektfokus", "Kalkulierte 1. Wahl (ambulant erworben)", "Nosokomial / Sepsis / Risikofaktoren"],
+          "rows": [
+            ["Pneumonie (stationär)", "Ampicillin/Sulbactam 3 g 3×/d (oder Ceftriaxon 2 g 1×/d) ± Makrolid", "Piperacillin/Tazobactam 4,5 g 3–4×/d (+ Makrolid bei schwerer CAP)"],
+            ["Pyelonephritis / Urosepsis", "Ceftriaxon 2 g 1×/d i.v. (nach Urinkultur + BK!)", "Piperacillin/Tazobactam 4,5 g 3×/d oder Meropenem 1 g 3×/d (bei ESBL/Dauerkatheter)"],
+            ["Intraabdominell / Cholangitis / Divertikulitis", "Ceftriaxon 2 g 1×/d + Metronidazol 500 mg 3×/d (oder Amp/Sulbactam)", "Piperacillin/Tazobactam 4,5 g 3–4×/d oder Meropenem (bei Peritonitis/Vortherapie)"],
+            ["Erysipel vs. Phlegmone", "Erysipel: Penicillin G oder Cefazolin (oder Clindamycin bei Allergie)", "Phlegmone/diab. Fuß: Ampicillin/Sulbactam oder Pip/Tazo (+ Vancomycin nur bei MRSA-Risiko)"],
+            ["Clostridioides difficile (CDI)", "Fidaxomicin 200 mg 1-0-1 p.o. (10 d) ODER Vancomycin 125 mg 4×/d p.o. (10 d)", "Achtung: Vancomycin wirkt gegen CDI NUR ORAL (nicht i.v.!); auslösendes Antibiotikum wenn möglich stoppen!"]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Penicillinallergie, MRSA/ESBL & Antibiotic Stewardship (ABS)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Penicillinallergie gezielt abfragen (PEN-FAST-Prinzip)",
+          "items": [
+            "Was genau ist passiert und wann? Durchfall, Übelkeit oder ein milder Ausschlag in der Kindheit vor 30 Jahren sind KEINE Typ-I-Allergie!",
+            "Echte Typ-I-Allergie (Anaphylaxie, Urtikaria, Bronchospasmus, Angioödem) oder schwere Hautreaktion (SJS/TEN/DRESS): Penicilline strikt meiden!",
+            "Kreuzallergie-Mythos korrigieren: Die Kreuzreaktivität zwischen Penicillinen und Ceftriaxon/Meropenem liegt bei < 1–2 % (unterschiedliche R1-Seitenketten). Bei lebensbedrohlicher Sepsis trotz anamnestischer Penicillinallergie kann Meropenem oder Ceftriaxon meist sicher (ggf. unter Überwachung) eingesetzt werden."
+          ]
+        },
+        {
+          "type": "practice",
+          "title": "Wann brauchst du wirklich MRSA- oder ESBL-Abdeckung?",
+          "content": "Füge Vancomycin (MRSA) NICHT reflexartig jeder Sepsis hinzu – sondern primär bei bekanntem MRSA-Status, Dialyse/Langzeitkatheter, schwerer nekrotisierender Pneumonie/Hautinfektion oder schwerem septischem Schock im Krankenhaus. Meropenem (ESBL) ist indiziert bei bekannter ESBL-Besiedlung (3MRGN), schwerer Sepsis nach breiter Antibiotikavortherapie oder schwerer nosokomialer Infektion – und nach 48 h anhand des Antibiogramms konsequent deeskalieren!"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "antibiotics-clinic-q1",
+      "prompt": "Ein Patient mit schwerer Urosepsis erhält empirisch Ceftriaxon 2 g i.v. Am nächsten Tag meldet die Mikrobiologie in der Blutkultur Enterococcus faecalis. Warum musst du sofort umstellen?",
+      "options": [
+        "Ceftriaxon wirkt nicht in den Harnwegen",
+        "Alle Cephalosporine haben eine komplette Wirklücke gegen Enterokokken – Umstellung z. B. auf Ampicillin (oder Ampicillin/Sulbactam) nach Antibiogramm",
+        "Enterokokken sind immer MRSA-positiv und erfordern zwingend Meropenem",
+        "Ceftriaxon darf nur einmalig gegeben werden"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cephalosporine (auch Ceftriaxon und Cefepim) weisen eine intrinsische Enterokokken-Lücke auf. Enterococcus faecalis ist meist sensibel auf Ampicillin!"
+    },
+    {
+      "id": "antibiotics-clinic-q2",
+      "prompt": "Eine 78-jährige Patientin entwickelt 5 Tage nach einer Antibiotikatherapie wässrige, übelriechende Diarrhöen; der Stuhltest ist positiv für Clostridioides-difficile-Toxin A/B. Welche Verordnung ist leitliniengerecht?",
+      "options": [
+        "Vancomycin 1 g i.v. alle 12 Stunden",
+        "Fidaxomicin 200 mg p.o. 1-0-1 oder Vancomycin 125 mg p.o. 4×/Tag für 10 Tage",
+        "Ciprofloxacin 500 mg p.o. 1-0-1",
+        "Loperamid hochdosiert ohne Antibiotikum"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vancomycin wird enteral kaum resorbiert und erreicht daher nur bei ORALER Gabe hohe Wirkspiegel im Darmlumen (i.v.-Vancomycin wirkt bei CDI gar nicht!). Fidaxomicin p.o. und Vancomycin p.o. sind die Mittel der Wahl; Motilitätshemmer wie Loperamid sind kontraindiziert (toxisches Megakolon!)."
+    },
+    {
+      "id": "antibiotics-clinic-q3",
+      "prompt": "Bei einem Patienten mit septischem Schock und bekannter ESBL-E.-coli-Besiedlung (3MRGN) aus dem Vormonat soll eine kalkulierte i.v.-Therapie gestartet werden. Welches Medikament deckt ESBL zuverlässig ab?",
+      "options": [
+        "Ampicillin/Sulbactam 3 g i.v.",
+        "Ceftriaxon 2 g i.v.",
+        "Meropenem 1 g i.v. (nach Blutkulturen)",
+        "Vancomycin 1 g i.v."
+      ],
+      "correctIndex": 2,
+      "explanation": "ESBL-Bildner inaktivieren Penicilline und Cephalosporine (inkl. Ceftriaxon); bei schwerer Sepsis ist ein Carbapenem (Meropenem) Mittel der Wahl (MERINO-Studie zeigte Überlegenheit gegenüber Piperacillin/Tazobactam bei ESBL-Bakteriämie)."
+    }
+  ],
+  "cards": [
+    {
+      "id": "antibiotics-clinic-c1",
+      "front": "Welche klassische Erregerlücke haben ALLE Cephalosporine (z. B. Cefazolin, Cefuroxim, Ceftriaxon)?",
+      "back": "Die Enterokokken-Lücke (und Listerien-Lücke)! Bei Enterokokken-Nachweis (E. faecalis) ist Ampicillin das Mittel der Wahl.",
+      "tag": "Antibiotika"
+    },
+    {
+      "id": "antibiotics-clinic-c2",
+      "front": "Welche zwei häufigen Klinik-Antibiotika decken Pseudomonas aeruginosa zuverlässig ab?",
+      "back": "Piperacillin/Tazobactam (4,5 g 3–4×/d) und Meropenem (1 g 3×/d) – außerdem Ceftazidim, Cefepim und Ciprofloxacin (NICHT Ampicillin/Sulbactam oder Ceftriaxon!).",
+      "tag": "Antibiotika"
+    },
+    {
+      "id": "antibiotics-clinic-c3",
+      "front": "Welches Antibiotikum ist bei nachgewiesener MSSA-Bakteriämie besser als Vancomycin?",
+      "back": "Flucloxacillin oder Cefazolin i.v. – deutlich schnellere Bakterizidie und signifikant niedrigere Mortalität als Vancomycin!",
+      "tag": "ABS"
+    },
+    {
+      "id": "antibiotics-clinic-c4",
+      "front": "Standardtherapie einer Clostridioides-difficile-Infektion (CDI) und typische Applikationsfalle?",
+      "back": "Fidaxomicin 200 mg 2×/d p.o. oder Vancomycin 125 mg 4×/d p.o. (10 Tage). Falle: Vancomycin wirkt bei CDI NUR oral (nicht i.v.)!",
+      "tag": "Infektiologie"
+    },
+    {
+      "id": "antibiotics-clinic-c5",
+      "front": "Wann wird der erste Vancomycin-Talspiegel abgenommen und wo liegt der Zielbereich?",
+      "back": "Unmittelbar VOR der 4. Gabe (im Steady State). Ziel-Talspiegel meist 10–15 mg/l (bei schweren Infektionen/Endokarditis/Pneumonie 15–20 mg/l bzw. AUC-gesteuert).",
+      "tag": "TDM"
+    },
+    {
+      "id": "antibiotics-clinic-c6",
+      "front": "Was ist die häufigste nephrotoxische Antibiotika-Kombination, die du auf Station vermeiden solltest?",
+      "back": "Vancomycin + Piperacillin/Tazobactam! Erhöht das Risiko für akutes Nierenversagen signifikant (besser Vancomycin + Cefepim oder Meropenem, falls beides nötig).",
+      "tag": "Sicherheit"
+    },
+    {
+      "id": "antibiotics-clinic-c7",
+      "front": "Was prüfst du beim obligatorischen „Antibiotika-Time-out“ nach 48–72 Stunden?",
+      "back": "1. Liegt überhaupt eine bakterielle Infektion vor? 2. Mikrobiologie/Antibiogramm → Deeskalation auf Schmalspektrum? 3. Umstellung i.v. → p.o. möglich? 4. Klare Therapiedauer dokumentiert?",
+      "tag": "ABS"
+    }
+  ]
+}

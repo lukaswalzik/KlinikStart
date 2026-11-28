@@ -1,0 +1,430 @@
+{
+  "categories": [
+    {
+      "id": "ref-cbc-lab",
+      "title": "Blutbild & Entzündung",
+      "icon": "drop.fill",
+      "accent": "red",
+      "items": [
+        {
+          "name": "Hämoglobin (Hb)",
+          "value": "♀ 12–16 · ♂ 13,5–17,5 g/dL",
+          "note": "Transfusion meist erst < 7 g/dL (bei KHK/akuter Ischämie < 8 g/dL); bei akuter Blutung hinkt der Hb-Abfall oft Stunden hinterher!"
+        },
+        {
+          "name": "Leukozyten",
+          "value": "4,0–10,0 /nL",
+          "note": "Linksverschiebung spricht für bakteriellen Infekt; Leukopenie < 4,0 /nL bei Fieber → an Neutropenie/Sepsis denken (Neutrophile < 0,5 /nL = Notfall!)."
+        },
+        {
+          "name": "Thrombozyten",
+          "value": "150–400 /nL",
+          "note": "Bei isolierter Thrombozytopenie immer Citrat-Blut abnehmen (Ausschluss EDTA-Pseudothrombozytopenie). Spontanblutungsrisiko steigt deutlich < 20 /nL."
+        },
+        {
+          "name": "MCV (Mittleres Zellvolumen)",
+          "value": "80–96 fL",
+          "note": "< 80 fL mikrozytär (Eisenmangel, Thalassämie); 80–96 normozytär (Blutung, Nieren-/chron. Erkrankung); > 96 makrozytär (Vit. B12/Folsäure, Alkohol, MDS)."
+        },
+        {
+          "name": "Retikulozyten",
+          "value": "5–15 ‰ (RPI > 2 = adäquat)",
+          "note": "Zeigt Knochenmarkantwort bei Anämie: hoch bei Blutung/Hämolyse (LDH ↑, Haptoglobin ↓, ind. Bilirubin ↑), niedrig bei Bildungsstörung."
+        },
+        {
+          "name": "CRP (C-reaktives Protein)",
+          "value": "< 5 mg/L (< 0,5 mg/dL)",
+          "note": "Steigt erst nach 6–12 h an, Peak nach ~48 h! Normales CRP schließt ganz frische Perforation, Meningitis oder Sepsis niemals aus."
+        },
+        {
+          "name": "Procalcitonin (PCT)",
+          "value": "< 0,5 ng/mL",
+          "note": "Steigt binnen 3–6 h bei systemischer bakterieller Infektion (> 2 ng/mL stark sepsisverdächtig; > 10 ng/mL septischer Schock); hilfreich zur Antibiotika-Deeskalation."
+        },
+        {
+          "name": "Ferritin & Transferrinsättigung",
+          "value": "Ferritin 30–300 µg/L · TSAT 20–45 %",
+          "note": "Ferritin ist ein Akute-Phase-Protein! Bei Entzündung kann ein Eisenmangel trotz ‚normalem‘ Ferritin (< 100 µg/L + TSAT < 20 %) vorliegen."
+        },
+        {
+          "name": "Laktat (venös / arteriell)",
+          "value": "0,5–2,0 mmol/L",
+          "note": "> 2 mmol/L Hinweis auf Gewebehypoperfusion/Schock; > 4 mmol/L kritisch (Sepsis, Mesenterialischämie, Schock, Metformin-Laktatazidose). Verlauf (Clearance) kontrollieren!"
+        },
+        {
+          "name": "Haptoglobin & LDH (Hämolyse-Check)",
+          "value": "Haptoglobin 30–200 mg/dL · LDH < 250 U/L",
+          "note": "Haptoglobin nicht messbar + LDH ↑ + Retikulozyten ↑ = Hämolyse! Bei Thrombozytopenie + Fragmentozyten sofort an TMA/TTP denken."
+        }
+      ]
+    },
+    {
+      "id": "ref-chem",
+      "title": "Elektrolyte, Niere & Leber",
+      "icon": "testtube.2",
+      "accent": "teal",
+      "items": [
+        {
+          "name": "Natrium (Na⁺)",
+          "value": "135–145 mmol/L",
+          "note": "Ausgleich chronischer Hyponatriämie (> 48 h) max. 6–8 mmol/L pro 24 h (Gefahr der osmotischen Demyelinisierung!). Bei akuter schwerer Symptomatik: 100–150 ml NaCl 3 %."
+        },
+        {
+          "name": "Kalium (K⁺)",
+          "value": "3,5–5,1 mmol/L",
+          "note": "> 6,5 mmol/L oder EKG-Zeichen (Zelt-T, breiter QRS) = sofort 10 ml Calciumgluconat 10 % i.v.! Hypokaliämie < 3,0 mmol/L fördert Torsades/Arrhythmien (immer Mg²⁺ mitprüfen!)."
+        },
+        {
+          "name": "Calcium (gesamt / ionisiert)",
+          "value": "2,15–2,55 mmol/L · Ca²⁺ 1,15–1,35 mmol/L",
+          "note": "Gesamt-Ca albuminabhängig (Korrektur: Ca + 0,02 × [40 − Albumin g/L]) — in der BGA immer direkt das ionisierte Ca²⁺ ablesen!"
+        },
+        {
+          "name": "Magnesium (Mg²⁺)",
+          "value": "0,7–1,05 mmol/L",
+          "note": "Refraktäre Hypokaliämie lässt sich ohne Mg-Ausgleich kaum beheben! Bei Torsades de Pointes: 2 g MgSO₄ langsam i.v. über 10–15 Min."
+        },
+        {
+          "name": "Phosphat",
+          "value": "0,8–1,45 mmol/L",
+          "note": "Schwere Hypophosphatämie (< 0,3 mmol/L) bei Alkoholabusus, DKA-Therapie und Refeeding-Syndrom → Muskelschwäche, Ateminsuffizienz, Arrhythmien."
+        },
+        {
+          "name": "Kreatinin & eGFR",
+          "value": "♀ 0,5–1,0 · ♂ 0,7–1,2 mg/dL",
+          "note": "AKI-Definition (KDIGO): Anstieg ≥ 0,3 mg/dL in 48 h oder ≥ 1,5-fach in 7 Tagen oder Urin < 0,5 ml/kg/h über 6 h. Medikamentendosen (z. B. DOAK, Antibiotika) prüfen!"
+        },
+        {
+          "name": "Harnstoff",
+          "value": "15–45 mg/dL (2,5–7,5 mmol/L)",
+          "note": "Isoliert stark erhöht bei normalem/mildem Kreatinin → prärenale Exsikkose oder obere GI-Blutung (Verdauung von Blutproteinen)."
+        },
+        {
+          "name": "GOT (AST) & GPT (ALT)",
+          "value": "♀ < 35 · ♂ < 50 U/L",
+          "note": "GPT leberspezifischer; > 1.000 U/L spricht für akute Schockleber (ischämisch), Paracetamol-/Toxin-Schaden oder akute Virushepatitis."
+        },
+        {
+          "name": "Gamma-GT (γ-GT) & AP",
+          "value": "γ-GT < 40/60 U/L · AP 35–130 U/L",
+          "note": "Beide erhöht = Cholestase-Muster (Gallengangsstein, Tumor, Medikamente) → zeitnahe Abdomensonographie (intra-/extrahepatische Cholestase?)."
+        },
+        {
+          "name": "Bilirubin (gesamt)",
+          "value": "< 1,2 mg/dL",
+          "note": "Sklerenikterus ab ~2–3 mg/dL. Indirekt erhöht = Hämolyse/M. Meulengracht; direkt erhöht = hepatozellulär oder posthepatisch (Charcot-Trias: Fieber + Ikterus + RUQ-Schmerz = Cholangitis!)."
+        },
+        {
+          "name": "Lipase",
+          "value": "< 60 U/L",
+          "note": "Akute Pankreatitis ab ≥ 3-facher Erhöhung + typischer Oberbauchschmerz (2 von 3 Kriterien inkl. Bildgebung). Höhe korreliert NICHT mit dem Schweregrad!"
+        },
+        {
+          "name": "hs-Troponin T & NT-proBNP",
+          "value": "hs-TnT < 14 ng/L · NT-proBNP < 125 pg/mL",
+          "note": "Troponin immer im Verlauf (0/1 h-Algorithmus) bewerten — steigt auch bei Sepsis, LE, Niereninsuffizienz, TAA! NT-proBNP < 300 pg/mL schließt akute Herzinsuffizienz sehr zuverlässig aus."
+        }
+      ]
+    },
+    {
+      "id": "ref-bga",
+      "title": "BGA & Säure-Basen",
+      "icon": "lungs.fill",
+      "accent": "blue",
+      "items": [
+        {
+          "name": "pH-Wert (arteriell)",
+          "value": "7,35–7,45",
+          "note": "< 7,35 Azidämie, > 7,45 Alkalämie. Venöse BGA liegt ca. 0,03–0,04 tiefer als arteriell und reicht für pH, HCO₃⁻, K⁺, Laktat und BZ im Alltag meist aus."
+        },
+        {
+          "name": "pCO₂ (arteriell)",
+          "value": "35–45 mmHg",
+          "note": "Respiratorischer Parameter (Ventilation): > 45 mmHg = Hypoventilation/Hyperkapnie (COPD-Exazerbation, Opioidüberdosierung, Erschöpfung); < 35 = Hyperventilation."
+        },
+        {
+          "name": "pO₂ (arteriell)",
+          "value": "75–100 mmHg (altersabhängig)",
+          "note": "Nur in arterieller BGA aussagekräftig! < 60 mmHg = respiratorische Partialinsuffizienz; kombiniert mit pCO₂ > 45 mmHg = Globalinsuffizienz."
+        },
+        {
+          "name": "Bikarbonat (HCO₃⁻)",
+          "value": "22–26 mmol/L",
+          "note": "Metabolischer Parameter: < 22 bei metabolischer Azidose (oder chron. resp. Alkalose); > 26 bei metabolischer Alkalose (Erbrechen, Diuretika) oder chron. Hyperkapnie."
+        },
+        {
+          "name": "Base Excess (BE)",
+          "value": "−2 bis +2 mmol/L",
+          "note": "Schneller Überblick über die metabolische Komponente (unabhängig vom pCO₂): stark negativ (z. B. −10) = relevante metabolische Azidose."
+        },
+        {
+          "name": "SpO₂-Zielwerte (O₂-Therapie)",
+          "value": "92–96 % (COPD/Hyperkapnie: 88–92 %)",
+          "note": "Bei bekannter hyperkapnischer COPD niemals blind auf 100 % aufdrehen (Risiko der CO₂-Narkose). Beim STEMI/Stroke O₂ erst bei SpO₂ < 90–94 %."
+        },
+        {
+          "name": "Anionenlücke (AG)",
+          "value": "8–12 mmol/L (Na − Cl − HCO₃)",
+          "note": "Erhöhte AG bei metabolischer Azidose → Merkhilfe GOLDMARK / KUSMAUL: Ketoazidose (DKA), Urämie, Salicylate, Methanol/Ethylen, Laktatazidose."
+        },
+        {
+          "name": "Winters-Formel (Kompensation)",
+          "value": "pCO₂ erw. = 1,5 × HCO₃⁻ + 8 (± 2)",
+          "note": "Prüft bei metabolischer Azidose, ob respiratorisch adäquat kompensiert wird. Ist das gemessene pCO₂ höher als erwartet, liegt zusätzlich eine respiratorische Azidose (Erschöpfung!) vor."
+        },
+        {
+          "name": "Horovitz-Quotient (PaO₂ / FiO₂)",
+          "value": "Normal > 400 mmHg",
+          "note": "ARDS-Einteilung (PEEP ≥ 5): mild 200–300, moderat 100–200, schwer ≤ 100 mmHg. Raumluft entspricht FiO₂ = 0,21."
+        },
+        {
+          "name": "CO-Hb & Met-Hb",
+          "value": "CO-Hb < 2 % (Raucher < 8 %) · Met-Hb < 1,5 %",
+          "note": "Achtung: Das Pulsoxymeter zeigt bei CO-Intoxikation falsch-normale SpO₂-Werte! Bei Rauchgas/Kopfschmerz-Clustern immer BGA-CO-Hb prüfen (Therapie: 100 % O₂)."
+        }
+      ]
+    },
+    {
+      "id": "ref-ecg",
+      "title": "EKG-Normwerte & Schnellchecks",
+      "icon": "waveform.path.ecg",
+      "accent": "orange",
+      "items": [
+        {
+          "name": "Herzfrequenz (25 mm/s)",
+          "value": "60–100 /min (300 / große Kästchen)",
+          "note": "Schnellregel bei regelmäßigem Rhythmus: 300 − 150 − 100 − 75 − 60 − 50. Bei unregelmäßigem Rhythmus (VHF): QRS-Komplexe in 6 Sekunden (30 große Kästchen) × 10."
+        },
+        {
+          "name": "PQ-Zeit (PR-Intervall)",
+          "value": "120–200 ms (3–5 kleine Kästchen)",
+          "note": "> 200 ms = AV-Block I°; < 120 ms + Delta-Welle = Präexzitation (WPW-Syndrom → bei VHF kein Verapamil/Adenosin/Digoxin!)."
+        },
+        {
+          "name": "QRS-Dauer",
+          "value": "< 120 ms (< 3 kleine Kästchen)",
+          "note": "≥ 120 ms = Schenkelblock (LSB/RSB), ventrikulärer Rhythmus, Hyperkaliämie oder Na-Kanalblocker-Intoxikation. Jede Breitkomplextachykardie gilt bis zum Beweis des Gegenteils als VT!"
+        },
+        {
+          "name": "QTc-Zeit",
+          "value": "♂ < 450 ms · ♀ < 460 ms (kritisch > 500 ms)",
+          "note": "Ab QTc > 500 ms hohes Torsades-de-Pointes-Risiko! Auslöser prüfen: Hypokaliämie, Hypomagnesiämie, Amiodaron, Haloperidol, Citalopram, Makrolide, Fluorchinolone."
+        },
+        {
+          "name": "Lagetyp (Schnellcheck I & aVF)",
+          "value": "I (+) & aVF (+) = Indifferenz-/Steiltyp",
+          "note": "I (+) & II (+) & aVF (−) = Linkstyp; I (+) & II (−) = überdrehter Linkstyp (LAH); I (−) & aVF (+) = Rechtstyp (an Rechtsherzbelastung/LE denken!)."
+        },
+        {
+          "name": "STEMI-Kriterien (ST-Hebung am J-Punkt)",
+          "value": "≥ 0,1 mV (≥ 2 benachbarte Ableitungen)",
+          "note": "Ausnahme V2–V3: ≥ 0,2 mV (♂ ≥ 40 J.), ≥ 0,25 mV (♂ < 40 J.), ≥ 0,15 mV (♀). Bei Hinterwand-STEMI (II, III, aVF) immer V3R/V4R (RV-Infarkt) und V7–V9 (posterior) schreiben!"
+        },
+        {
+          "name": "AV-Block I° bis III°",
+          "value": "I° > 200 ms · II° Ausfälle · III° Dissoziation",
+          "note": "Typ Wenckebach (II°a): PQ wird länger bis Ausfall (meist nodal). Typ Mobitz (II°b): fixe PQ mit plötzlichem Ausfall (infranodal, gefährlich!). III°: P und QRS völlig unabhängig."
+        },
+        {
+          "name": "Linksschenkelblock (LSB) & Sgarbossa",
+          "value": "QRS ≥ 120 ms · breites R in I/aVL/V5–V6",
+          "note": "Merkhilfe WiLLiaM (W in V1, M in V6). Akuter Myokardinfarkt trotz LSB erkennbar via modifizierte Sgarbossa-Kriterien (konkordante ST-Hebung ≥ 1 mm oder ST/S-Ratio ≤ −0,25)."
+        },
+        {
+          "name": "Rechtsschenkelblock (RSB)",
+          "value": "QRS ≥ 120 ms · rSR' (M) in V1–V2",
+          "note": "Merkhilfe MaRRoW (M in V1, W in V6) + breites S in I/V6. Neuer RSB bei Brustschmerz kann einen proximalen RIVA-Verschluss oder eine Lungenembolie anzeigen!"
+        },
+        {
+          "name": "Hyperkaliämie-EKG-Verlauf",
+          "value": "Zelt-T → flaches P → breiter QRS → Sinuswelle",
+          "note": "EKG-Veränderungen korrelieren nicht streng linear mit der K⁺-Höhe — sie können sprunghaft ins Kammerflimmern kippen! Jedes Zelt-T bei Hyperkaliämie braucht sofort Calciumgluconat."
+        }
+      ]
+    },
+    {
+      "id": "ref-coag",
+      "title": "Gerinnung & Antikoagulation",
+      "icon": "bandage.fill",
+      "accent": "purple",
+      "items": [
+        {
+          "name": "Quick & INR",
+          "value": "Quick 70–120 % · INR 0,9–1,1",
+          "note": "Therapeutische INR unter Marcumar meist 2,0–3,0 (mechanische Mitralklappe 2,5–3,5). Erhöhte INR ohne OAK → Lebersynthesestörung, Vitamin-K-Mangel oder Verbrauchskoagulopathie (DIC)."
+        },
+        {
+          "name": "aPTT",
+          "value": "26–36 Sekunden",
+          "note": "Steuert unfraktioniertes Heparin (UFH-Ziel meist 1,5–2,5-fache Verlängerung, ca. 60–80 s). Isoliert verlängerte aPTT ohne Blutung: Lupusantikoagulans oder Faktor-XII-Mangel bedenken."
+        },
+        {
+          "name": "Fibrinogen",
+          "value": "200–400 mg/dL (2,0–4,0 g/L)",
+          "note": "Fällt bei Massivblutung und DIC als Erster kritisch ab! Substitution (z. B. 2–4 g Fibrinogen-Konzentrat) bei schwerer Blutung unter < 150–200 mg/dL."
+        },
+        {
+          "name": "D-Dimere",
+          "value": "< 0,5 mg/L (< 500 µg/L) · Altersadjustiert",
+          "note": "Ab 50 Jahren: Cutoff = Alter × 10 µg/L (z. B. 70 J. → 0,7 mg/L). Hohe Sensitivität zum Ausschluss von TVT/LE bei niedriger/mittlerer Vortestwahrscheinlichkeit — niemals bei hoher Vortestwahrscheinlichkeit abwarten!"
+        },
+        {
+          "name": "Anti-Xa-Aktivität",
+          "value": "NMH Peak (4 h): 0,5–1,0 IE/mL",
+          "note": "Nützlich bei schwerer Niereninsuffizienz, extremem Körpergewicht oder Blutung unter NMH sowie als kalibrierter Spiegeltest für Apixaban/Rivaroxaban/Edoxaban."
+        },
+        {
+          "name": "Marcumar-Notfallreversal (VKA)",
+          "value": "PPSB 25–50 IE/kg + Vitamin K 10 mg i.v.",
+          "note": "Bei lebensbedrohlicher Blutung IMMER beides kombinieren: PPSB wirkt in Minuten, Vitamin K (langsam über 20 Min. infundieren) verhindert den Rebound nach 6 h."
+        },
+        {
+          "name": "Dabigatran-Notfallreversal (Pradaxa)",
+          "value": "Idarucizumab (Praxbind) 2 × 2,5 g i.v.",
+          "note": "Spezifischer Antikörper — neutralisiert Dabigatran binnen Minuten vollständig. Normale Thrombinzeit (TZ) schließt relevante Dabigatran-Spiegel sicher aus."
+        },
+        {
+          "name": "Faktor-Xa-DOAK-Reversal (Apixaban/Rivaroxaban)",
+          "value": "Andexanet alfa ODER 4-Faktor-PPSB 25–50 IE/kg",
+          "note": "Bei schwerer Blutung unter Apixaban/Rivaroxaban/Edoxaban: lokale SOP beachten (Andexanet alfa bei intrakranieller/lebensbedrohlicher Blutung bzw. PPSB + Tranexamsäure 1 g i.v.)."
+        },
+        {
+          "name": "UFH-Perfusor (Standardstart)",
+          "value": "Bolus 80 IE/kg · Start 18 IE/kg/h (aPTT-gesteuert)",
+          "note": "Erste aPTT-Kontrolle nach 4–6 h. Immer Thrombozyten kontrollieren (HIT II: Abfall > 50 % typischerweise Tag 5–14 → sofort absetzen & Argatroban/Danaparoid!)."
+        },
+        {
+          "name": "Transfusionsgrenzen (EK & TK)",
+          "value": "EK: Hb < 7 (KHK < 8) g/dL · TK: < 10 /nL",
+          "note": "1 EK hebt Hb um ca. 1 g/dL. Bedside-Test (ABO) immer unmittelbar vor Transfusion durch den Arzt! TK-Gabe vor invasiven Eingriffen meist Ziel > 50 /nL (Neurochirurgie > 100 /nL)."
+        }
+      ]
+    },
+    {
+      "id": "ref-emergency",
+      "title": "Notfall-Algorithmen & Zielwerte",
+      "icon": "bolt.heart.fill",
+      "accent": "red",
+      "items": [
+        {
+          "name": "ABCDE-Schema (Erstbeurteilung)",
+          "value": "Airway · Breathing · Circulation · Disability · Exposure",
+          "note": "Treat first what kills first! Jedes erkannte Problem sofort adressieren, bevor zum nächsten Buchstaben gewechselt wird; bei Zustandsverschlechterung immer wieder bei A beginnen."
+        },
+        {
+          "name": "Reanimation (ALS / ERC)",
+          "value": "30:2 · 100–120/min · 5–6 cm Tiefe",
+          "note": "VF/pVT: sofort Defi, nach 3. Schock Adrenalin 1 mg + Amiodaron 300 mg (nach 5. Schock 150 mg). PEA/Asystolie: sofort Adrenalin 1 mg alle 3–5 Min. 4 H & HITS abarbeiten!"
+        },
+        {
+          "name": "Sepsis Hour-1-Bundle",
+          "value": "BK → Antibiose < 1 h · Kristalloide · MAD ≥ 65",
+          "note": "2 Paar Blutkulturen + Fokusmaterial, sofort i.v.-Breitspektrum-Antibiose, balancierte Kristalloide, Laktat-Kontrolle, frühzeitig Noradrenalin (notfalls peripher bis ZVK liegt)."
+        },
+        {
+          "name": "Anaphylaxie Grad II–IV",
+          "value": "Adrenalin 0,5 mg i.m. (Oberschenkel außen)",
+          "note": "Allergen stoppen, Hilfe rufen, 100 % O₂, sofort Adrenalin 0,5 mg i.m. (alle 5 Min. wiederholbar), zügig Volumen; H1-Blocker/Kortison erst als Zweitlinie! 12–24 h überwachen."
+        },
+        {
+          "name": "Hyperkaliämie-Notfall (> 6,5 / EKG)",
+          "value": "Ca-Gluc 10 ml → Insulin 10 IE + G10% → Dialyse",
+          "note": "1) Membranschutz: 10 ml Calciumgluconat 10 % langsam i.v. 2) Shift: 10 IE Normalinsulin + 25–50 g Glukose + Salbutamol vernebelt. 3) Elimination: Furosemid (bei Diurese) oder Dialyse."
+        },
+        {
+          "name": "Status epilepticus (Stufenschema)",
+          "value": "1. Lorazepam 4 mg i.v. → 2. Levetiracetam 60 mg/kg",
+          "note": "Ab > 5 Min. Anfallsdauer! Stufe 1: Lorazepam 4 mg langsam i.v. (oder Midazolam 10 mg i.m./intranasal), 1× wiederholbar. Stufe 2 (bei Persistenz): Levetiracetam (max. 4,5 g) oder Valproat/Lacosamid. Immer BZ prüfen!"
+        },
+        {
+          "name": "Akuter Schlaganfall (Blutdruck & Lyse)",
+          "value": "Vor Lyse < 185/110 · Nach Lyse < 180/105 mmHg",
+          "note": "Sofort BZ-Test + natives cCT + CTA! Ohne Lyse RR bis 220/120 mmHg tolerieren. Bei Großgefäßverschluss Lyse (Zeitfenster 4,5 h) UND Thrombektomie parallel starten."
+        },
+        {
+          "name": "STEMI-Zeitziele (ESC)",
+          "value": "EKG ≤ 10 Min. · Door-to-Wire ≤ 60 Min.",
+          "note": "FMC-to-Wire ≤ 90 Min. (bei Verlegung ≤ 120 Min.). ASS + UFH i.v., O₂ erst bei SpO₂ < 90 %, Defi-Pads frühzeitig kleben. Niemals auf Troponin warten!"
+        },
+        {
+          "name": "Instabile Bradykardie (ERC)",
+          "value": "Atropin 0,5 mg i.v. → Pacing / Adrenalin",
+          "note": "Instabilität = Schock, Synkope, Myokardischämie, Herzinsuffizienz. Atropin bis max. 3 mg, aber bei AV-Block III° mit breitem QRS rasch transkutanes Pacing oder Adrenalin 2–10 µg/min einsetzen!"
+        },
+        {
+          "name": "Hypertensiver Notfall (Endorganschaden)",
+          "value": "Senkung max. 20–25 % in der 1. Stunde (i.v.)",
+          "note": "Nur bei akutem Endorganschaden (Lungenödem, ACS, Enzephalopathie, Dissektion) rasch i.v. senken (z. B. Urapidil). Ausnahme Aortendissektion: sofort RR sys < 120 mmHg + HF < 60/min (zuerst Betablocker!)."
+        }
+      ]
+    },
+    {
+      "id": "ref-drugs",
+      "title": "Standard-Medikamente im Dienst",
+      "icon": "pills.fill",
+      "accent": "emerald",
+      "items": [
+        {
+          "name": "Metamizol (Novaminsulfon)",
+          "value": "500–1.000 mg p.o. / langsam als Kurzinfusion",
+          "note": "Max. 4 g/Tag. Immer langsam über ≥ 15 Min. infundieren (Hypotonie-/Schockgefahr!). Bei Fieber/Halsschmerzen unter Therapie an Agranulozytose denken (Blutbild!)."
+        },
+        {
+          "name": "Piritramid (Dipidolor)",
+          "value": "3,75–7,5 mg langsam i.v. (titriert)",
+          "note": "Standard-Opioid im deutschen Krankenhaus (z. B. 15 mg auf 10 ml NaCl = 1,5 mg/ml, fraktioniert in 2–3 ml-Schritten). Kaum Histaminfreisetzung; Atemfrequenz/SpO₂ überwachen!"
+        },
+        {
+          "name": "Morphin",
+          "value": "2–5 mg langsam i.v. (titriert)",
+          "note": "Bewährt bei ACS, starker Dyspnoe/Lungenödem und Palliativmedizin (z. B. 10 mg auf 10 ml NaCl = 1 mg/ml). Vorsicht bei schwerer Niereninsuffizienz (Kumulation aktiver Metaboliten)."
+        },
+        {
+          "name": "Paracetamol",
+          "value": "1.000 mg p.o. oder i.v. über 15 Min.",
+          "note": "Max. 4 g/Tag (bei Untergewicht < 50 kg oder Leberschaden max. 2 g/Tag!). Nierenfreundliches Basisanalgetikum und Antipyretikum."
+        },
+        {
+          "name": "Ondansetron / Dimenhydrinat",
+          "value": "Ondansetron 4 mg i.v. · Vomex 62 mg KI",
+          "note": "Ondansetron sediert nicht (Achtung: QTc-Verlängerung!). Dimenhydrinat gut bei vestibulärem Schwindel/Übelkeit (macht müde, bei Älteren Delir-Risiko beachten)."
+        },
+        {
+          "name": "Pantoprazol (PPI)",
+          "value": "Standard 40 mg · GI-Blutung 80 mg i.v. Bolus",
+          "note": "Bei akuter oberer GI-Blutung 80 mg i.v., danach 8 mg/h Perfusor oder 2 × 40 mg i.v. Indikation auf Station regelmäßig hinterfragen (unnötige Dauer-PPI vermeiden)."
+        },
+        {
+          "name": "Furosemid (Lasix)",
+          "value": "20–40 mg i.v. (bei Vormedikation ≥ 1–2× Tagesdosis)",
+          "note": "Bei kardialer Dekompensation zügig i.v. geben; Diurese und Kalium kontrollieren! Bei Hypotonie/Schock oder Anurie ohne Restdiurese unwirksam bzw. schädlich."
+        },
+        {
+          "name": "Urapidil (Ebrantil)",
+          "value": "5–12,5 mg langsam i.v. (titriert)",
+          "note": "Steuerbares Standard-Antihypertensivum im Notfall (α1-Blocker), gute Wirkung binnen 2–5 Min. ohne Reflextachykardie; auch als Perfusor (z. B. 5–40 mg/h) einsetzbar."
+        },
+        {
+          "name": "Metoprolol (i.v. / p.o.)",
+          "value": "2,5–5 mg sehr langsam i.v. (Monitor!)",
+          "note": "Frequenzkontrolle bei stabiler TAA (VHF) oder Sinustachykardie/ACS. Kontraindiziert bei manifester Dekompensation, schwerem Asthma, AV-Block II°/III° und zusammen mit Verapamil i.v.!"
+        },
+        {
+          "name": "Amiodaron (Cordarex)",
+          "value": "300 mg i.v. über 20–60 Min. (CPR: Bolus)",
+          "note": "Antiarrhythmikum bei VT, refraktärem VF oder tachykardem VHF mit eingeschränkter LVEF. Immer über möglichst großen/zentralen Zugang (Venenreizung!), QTc und Schilddrüse/Lunge beachten."
+        },
+        {
+          "name": "Noradrenalin (Arterenol)",
+          "value": "Start 0,05–0,1 µg/kg/min (Perfusor)",
+          "note": "Vasopressor der 1. Wahl im septischen, kardiogenen und obstruktiven Schock (Ziel-MAD ≥ 65 mmHg). Niemals plötzlich stoppen; kurzfristige periphere Überbrückung in Verdünnung im Notfall zulässig."
+        },
+        {
+          "name": "Normalinsulin (Hyperkaliämie vs. DKA)",
+          "value": "K⁺-Shift: 10 IE + G10% · DKA: 0,1 IE/kg/h",
+          "note": "Bei Hyperkaliämie immer ausreichend Glukose (25–50 g) mitgeben und BZ 6 h kontrollieren. Bei DKA erst ab K⁺ ≥ 3,3 mmol/L starten und keinen i.v.-Bolus geben!"
+        }
+      ]
+    }
+  ]
+}

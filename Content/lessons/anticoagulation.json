@@ -1,0 +1,209 @@
+{
+  "id": "anticoagulation",
+  "title": "Antikoagulation & Blutungsmanagement",
+  "category": "Pharma",
+  "minutes": 14,
+  "clinicalHook": "Ein 77-jähriger Patient mit Vorhofflimmern unter Phenprocoumon (Marcumar) stürzt im Bad und schlägt sich den Kopf an. In der ZNA ist er zunehmend somnolent, das sofortige cCT zeigt eine akute intrazerebrale Blutung, der INR liegt bei 3,8.",
+  "objective": "Heparine, DOAKs und Vitamin-K-Antagonisten sicher dosieren, perioperatives Pausieren/Bridging richtig entscheiden und schwere Blutungen mit den passenden Antidoten ohne Zeitverlust antagonisieren.",
+  "keyTakeaways": [
+    "Die 3 großen Antikoagulanzien-Regeln für die Niere: UFH (unfraktioniertes Heparin) geht bei jeder eGFR; NMH ab eGFR < 30 ml/min kritisch (Anti-Xa-Spiegel/Dosisanpassung!); Dabigatran ab CrCl < 30 ml/min kontraindiziert (Apixaban/Rivaroxaban/Edoxaban bis CrCl 15 ml/min mit Vorsicht).",
+    "Lebensbedrohliche Blutung unter Marcumar (VKA): Sofort PPSB (4-Faktoren-Konzentrat, ca. 25–50 IE/kg i.v.) PLUS Vitamin K 10 mg langsam i.v. – Vitamin K allein wirkt erst nach 6–24 Stunden!",
+    "Bridging bei VKA-Pause ist heute die AUSNAHME (erhöht das Blutungsrisiko 3-fach ohne Nutzen bei niedrigem/mittlerem Risiko): nur bei mechanischer Herzklappe, frischer TVT/LE (< 3 Mon.) oder sehr hohem Schlaganfallrisiko!",
+    "DOAKs werden perioperativ NIE mit NMH „gebrückt“ – sie werden je nach Blutungsrisiko und Nierenfunktion einfach 24–48 h (Dabigatran bei CKD bis 96 h) vorher pausiert."
+  ],
+  "redFlags": [
+    "Blutungsnotfall unter Marcumar nur mit Vitamin K behandeln: Im ZNS zählt jede Minute – PPSB normalisiert den INR innerhalb von 10–15 Minuten!",
+    "Thrombozytenabfall > 50 % zwischen Tag 5 und 14 nach Heparinstart (besonders UFH): Verdacht auf HIT Typ II (4T-Score!) → sofort ALLE Heparine stoppen (auch Katheter-Spülungen!) und auf Argatroban oder Danaparoid umstellen!",
+    "Normale INR oder aPTT schließt eine wirksame DOAK-Antikoagulation (besonders Apixaban/Rivaroxaban/Edoxaban) NICHT aus – bei Notfällen gezielt Anti-Xa-Aktivität bzw. Thrombinzeit (Dabigatran) anfordern!"
+  ],
+  "sections": [
+    {
+      "title": "Antikoagulanzien im Klinikalltag: Übersicht & Dosisregeln",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Klinische Steuerung der wichtigsten Antikoagulanzien",
+          "columns": ["Substanz", "Therapeutische Standarddosis", "Monitoring & Nieren-Grenze"],
+          "rows": [
+            ["Enoxaparin (NMH)", "Prophylaxe: 40 mg s.c. 1×/d; Therapeutisch: 1 mg/kg s.c. alle 12 h", "Bei eGFR < 30 ml/min anpassen (Prophylaxe 20 mg, therapeutisch 1×/d + Anti-Xa) oder auf UFH wechseln"],
+            ["UFH (Heparin-Perfusor)", "Bolus 5.000 IE (bzw. 80 IE/kg), dann ca. 18 IE/kg/h (ca. 1000–1200 IE/h)", "Steuerung über aPTT (Ziel meist 1,5–2,5-fach, ~50–70 s) alle 6 h; eGFR-unabhängig!"],
+            ["Apixaban (Eliquis)", "VHF: 5 mg 1-0-1 (Reduktion 2,5 mg 1-0-1 bei ≥ 2 von: ≥ 80 J., ≤ 60 kg, Krea ≥ 1,5)", "Geringste renale Elimination (~27 %); nutzbar bis CrCl 15 ml/min"],
+            ["Rivaroxaban (Xarelto)", "VHF: 20 mg 1×/d (CrCl 15–49: 15 mg 1×/d) – IMMER zu einer Mahlzeit!", "Ohne Essen sinkt Resorption der 15/20-mg-Dosis um > 30 %!"],
+            ["Dabigatran (Pradaxa)", "VHF: 150 mg 1-0-1 (≥ 80 J. / Verapamil: 110 mg 1-0-1)", "80 % renal! Kontraindiziert ab CrCl < 30 ml/min; spezifisches Antidot Idarucizumab!"],
+            ["Phenprocoumon (Marcumar)", "Nach INR-Ziel (meist 2,0–3,0; mechan. Mitralklappe 2,5–3,5)", "Einzige zugelassene orale Antikoagulation bei mechanischen Herzklappen & mittel-/schwerer Mitralstenose!"]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Duale Plättchenhemmung + Antikoagulation (z. B. VHF + Stent)",
+          "content": "Triple-Therapie (DOAK + ASS + Clopidogrel) hat ein enormes Blutungsrisiko und wird nach Stentimplantation heute meist nur noch extrem kurz (1 Woche bis max. 1 Monat) gegeben, gefolgt von Dual-Therapie (DOAK + Clopidogrel) für 6–12 Monate und danach DOAK-Monotherapie! Immer PPI-Magenschutz (Pantoprazol 20–40 mg/d) mitverordnen!"
+        }
+      ]
+    },
+    {
+      "title": "Akute Blutung unter Antikoagulation: Antidote & Sofortmaßnahmen",
+      "blocks": [
+        {
+          "type": "lab",
+          "title": "Notfalllabor bei schwerer Blutung unter Phenprocoumon",
+          "caption": "INR 3,8 + Hb-Abfall bei ICB: Sofortige Antagonisierung mit PPSB (gewichts- & INR-adaptiert) + Vitamin K 10 mg i.v. ohne Wartezeit!",
+          "labItems": [
+            {
+              "name": "INR",
+              "value": "3,8",
+              "unit": "",
+              "reference": "0,9–1,15",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Quick",
+              "value": "16",
+              "unit": "%",
+              "reference": "70–130",
+              "status": "criticalLow"
+            },
+            {
+              "name": "aPTT",
+              "value": "46",
+              "unit": "s",
+              "reference": "25–36",
+              "status": "high"
+            },
+            {
+              "name": "Hämoglobin",
+              "value": "9,4",
+              "unit": "g/dl",
+              "reference": "13,5–17,5",
+              "status": "low"
+            },
+            {
+              "name": "Thrombozyten",
+              "value": "198",
+              "unit": "/nl",
+              "reference": "150–400",
+              "status": "normal"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Spezifische & unspezifische Antagonisierung bei schwerer Blutung",
+          "columns": ["Antikoagulans", "Lebensbedrohliche / ZNS-Blutung", "Wichtige Details"],
+          "rows": [
+            ["Phenprocoumon (Marcumar)", "PPSB 25–50 IE/kg langsam i.v. + Vitamin K 10 mg langsam i.v. (Kurzinfusion)", "INR-Kontrolle 15–30 min nach PPSB (Ziel < 1,3–1,5); wegen langer Marcumar-HWZ Vitamin K ggf. wiederholen"],
+            ["Dabigatran (Pradaxa)", "Idarucizumab (Praxbind) 2 × 2,5 g (= 5 g) i.v.", "Wirkt sofort innerhalb von Minuten, vollständig spezifisch!"],
+            ["Apixaban / Rivaroxaban / Edoxaban", "4-Faktoren-PPSB 25–50 IE/kg i.v. ODER Andexanet alfa (v. a. Apixaban/Rivaroxaban bei ICB/lebensbedrohlich)", "Einnahme < 2–4 h zurückliegend? Aktivkohle 50 g p.o. erwägen! Tranexamsäure 1 g i.v. als Adjuvans"],
+            ["UFH (Heparin)", "Protamin i.v.: 1 mg (100 IE) Protamin neutralisiert ca. 100 IE UFH der letzten 2–3 h", "Langsam i.v. (Anaphylaxie-/Hypotoniegefahr!); bei NMH neutralisiert Protamin nur ca. 60 %"]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Perioperatives Pausieren & HIT Typ II erkennen",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Kurzregeln vor Eingriffen / Punktionen",
+          "items": [
+            "DOAK bei niedrigem Blutungsrisiko (z. B. Endoskopie ohne große Polypektomie): 24 h vorher pausieren (1 Dosis/Tag auslassen).",
+            "DOAK bei hohem Blutungsrisiko (OP, rückenmarksnahe Punktion, Organbiopsie): 48 h vorher pausieren (bei Dabigatran + CrCl 30–50 ml/min sogar 72–96 h!). Niemals mit NMH bridgen!",
+            "VKA (Marcumar) ohne Blutung bei supratherapeutischem INR: INR 4,5–10 ohne Blutung → Marcumar pausieren (meist reicht das, ggf. 1–2,5 mg Vitamin K p.o. bei Blutungsrisiko). Kein PPSB ohne Blutung!",
+            "HIT Typ II (heparininduzierte Thrombozytopenie): Verdacht bei Thrombozytenabfall > 50 % ab Tag 5–10 nach Heparinstart oder neuer Thrombose unter Heparin → 4T-Score berechnen, PF4-Antikörper abnehmen, Heparin SOFORT stoppen und mit Argatroban oder Danaparoid weiter antikoagulieren (Thrombosegefahr, KEINE Thrombozyten transfundieren!)."
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "anticoagulation-q1",
+      "prompt": "Ein 76-jähriger Patient unter Phenprocoumon (INR 4,1) wird mit akuter intrazerebraler Blutung im cCT eingeliefert. Welche Sofortmaßnahme ist leitliniengerecht?",
+      "labItems": [
+        {
+          "name": "INR",
+          "value": "4,1",
+          "unit": "",
+          "reference": "0,9–1,15",
+          "status": "criticalHigh"
+        },
+        {
+          "name": "Thrombozyten",
+          "value": "210",
+          "unit": "/nl",
+          "reference": "150–400",
+          "status": "normal"
+        }
+      ],
+      "options": [
+        "Nur Vitamin K 10 mg p.o. geben und INR in 12 Stunden kontrollieren",
+        "Sofort 4-Faktoren-PPSB (25–50 IE/kg i.v.) PLUS Vitamin K 10 mg langsam i.v. verabreichen",
+        "Protamin 5.000 IE i.v. spritzen",
+        "Idarucizumab 5 g i.v. geben"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bei intrazerebraler Blutung unter Marcumar muss die Gerinnung binnen Minuten normalisiert werden – das schafft nur PPSB i.v., kombiniert mit Vitamin K i.v. für den nachhaltigen Effekt. Protamin wirkt nur bei Heparin, Idarucizumab nur bei Dabigatran."
+    },
+    {
+      "id": "anticoagulation-q2",
+      "prompt": "Bei welchem Patienten ist eine Reduktion von Apixaban (Eliquis) bei Vorhofflimmern von 5 mg 1-0-1 auf 2,5 mg 1-0-1 korrekt indiziert?",
+      "options": [
+        "Bei jedem Patienten über 70 Jahre",
+        "Wenn mindestens 2 von 3 Kriterien erfüllt sind: Alter ≥ 80 Jahre, Gewicht ≤ 60 kg, Kreatinin ≥ 1,5 mg/dl (oder CrCl 15–29 ml/min)",
+        "Immer bei gleichzeitiger Einnahme von Pantoprazol",
+        "Sobald der Blutdruck über 140/90 mmHg liegt"
+      ],
+      "correctIndex": 1,
+      "explanation": "Unberechtigte Unterdosierung von DOAKs ist einer der häufigsten Klinikfehler und erhöht das Schlaganfallrisiko! Apixaban wird erst bei ≥ 2 der 3 Kriterien (≥ 80 J., ≤ 60 kg, Krea ≥ 1,5 mg/dl) oder schwerer CKD (CrCl 15–29 ml/min) auf 2,5 mg 2×/d reduziert."
+    },
+    {
+      "id": "anticoagulation-q3",
+      "prompt": "Am 7. Tag nach Hüft-OP unter UFH-Prophylaxe fallen die Thrombozyten eines Patienten von 260/nl auf 95/nl ab, gleichzeitig schwillt der linke Unterschenkel an. Was tust du sofort?",
+      "options": [
+        "Sofort 2 Thrombozytenkonzentrate transfundieren und auf Enoxaparin wechseln",
+        "Dringender Verdacht auf HIT Typ II: alle Heparine sofort stoppen, PF4-AK abnehmen und therapeutisch auf Argatroban oder Danaparoid umstellen",
+        "UFH-Dosis verdoppeln wegen der Beinschwellung",
+        "Thrombozyten erst in 5 Tagen erneut kontrollieren"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ein Thrombozytensturz > 50 % um Tag 5–10 plus neue Thrombose ist hochgradig verdächtig auf eine HIT Typ II. Auch NMH (Enoxaparin) kreuzreagiert und ist kontraindiziert! Sofort auf ein Heparin-freies Antikoagulans (Argatroban/Danaparoid) umstellen und keine Thrombozyten geben (Öl ins Feuer!)."
+    }
+  ],
+  "cards": [
+    {
+      "id": "anticoagulation-c1",
+      "front": "Soforttherapie einer lebensbedrohlichen Blutung unter Phenprocoumon (Marcumar)?",
+      "back": "4-Faktoren-PPSB 25–50 IE/kg langsam i.v. (wirkt in 10–15 min!) PLUS Vitamin K 10 mg langsam i.v. (wirkt nach 6–24 h nachhaltig).",
+      "tag": "Antikoagulation"
+    },
+    {
+      "id": "anticoagulation-c2",
+      "front": "Spezifisches Antidot für Dabigatran (Pradaxa) und Dosierung?",
+      "back": "Idarucizumab (Praxbind) 2 × 2,5 g (= 5 g gesamt) i.v. – hebt die Wirkung binnen Minuten vollständig auf.",
+      "tag": "Antikoagulation"
+    },
+    {
+      "id": "anticoagulation-c3",
+      "front": "Dosisreduktions-Kriterien für Apixaban (2,5 mg statt 5 mg 1-0-1) bei Vorhofflimmern?",
+      "back": "Mindestens 2 von 3 Kriterien: Alter ≥ 80 Jahre, Gewicht ≤ 60 kg, Serum-Kreatinin ≥ 1,5 mg/dl (oder isoliert CrCl 15–29 ml/min).",
+      "tag": "DOAK"
+    },
+    {
+      "id": "anticoagulation-c4",
+      "front": "Welches DOAK muss in therapeutischer Dosis (15/20 mg) zwingend ZU EINER MAHLZEIT eingenommen werden?",
+      "back": "Rivaroxaban (Xarelto) – nüchtern eingenommen sinkt die Bioverfügbarkeit um über 30 %!",
+      "tag": "DOAK"
+    },
+    {
+      "id": "anticoagulation-c5",
+      "front": "Wird ein DOAK vor einer geplanten Operation mit NMH „gebrückt“ (Bridging)?",
+      "back": "NEIN! Wegen der kurzen Halbwertszeit werden DOAKs einfach 24–48 h präoperativ pausiert (Ausnahme: Dabigatran bei Niereninsuffizienz länger) – Bridging erhöht nur das Blutungsrisiko.",
+      "tag": "Perioperativ"
+    },
+    {
+      "id": "anticoagulation-c6",
+      "front": "Vorgehen bei dringendem Verdacht auf HIT Typ II (Thrombozytensturz > 50 % nach 5–10 Tagen Heparin)?",
+      "back": "Sofort ALLE Heparine (auch NMH und Spüllösungen!) stoppen, PF4-Antikörper abnehmen und direkt therapeutisch auf Argatroban oder Danaparoid umstellen. Keine Thrombozyten transfundieren!",
+      "tag": "Notfall"
+    }
+  ]
+}

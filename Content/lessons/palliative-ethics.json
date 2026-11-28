@@ -1,0 +1,219 @@
+{
+  "id": "palliative-ethics",
+  "title": "Palliativmedizin, Therapieziel & Gespräche",
+  "category": "Klinikalltag",
+  "minutes": 10,
+  "clinicalHook": "Um 01:40 Uhr bittet die Pflege um ein kurzes Gespräch: Ein 82-jähriger Patient mit fortgeschrittenem Bronchialkarzinom (DNR/DNI dokumentiert) hat starke Luftnot und Angst; seine Tochter weint verzweifelt am Bett.",
+  "objective": "Quälende Symptome am Lebensende (Dyspnoe, Schmerz, Angst, Rasselatmung) sicher und angstfrei lindern, Patientenverfügungen rechtssicher prüfen und schwierige Gespräche strukturiert nach SPIKES führen.",
+  "keyTakeaways": [
+    "Für jede ärztliche Maßnahme braucht es zwei Säulen: 1) medizinische Indikation UND 2) den (mutmaßlichen) Patientenwillen. Fehlt eine der beiden Säulen, darf die Maßnahme nicht durchgeführt werden!",
+    "Opioide sind Mittel der ERSTEN Wahl gegen palliative Dyspnoe (nicht nur gegen Schmerzen!) – bei korrekter Titration (z. B. Morphin 2,5–5 mg s.c./i.v.) lindern sie die Luftnot zuverlässig, ohne eine relevante Atemdepression auszulösen.",
+    "DNR ('keine Reanimation') bedeutet NIEMALS 'nichts mehr tun' – es heißt volle, aktive Symptomkontrolle, Zuwendung und Komforttherapie!",
+    "Schlechte Nachrichten strukturiert nach SPIKES überbringen: klar, ehrlich, empathisch, ohne medizinisches Fachchinesisch und mit Raum für Pausen und Emotionen."
+  ],
+  "redFlags": [
+    "Ungeklärter Therapiezielstatus bei schwerstkranken Patienten vor dem Wochenende/Nachtdienst → führt zu ungewollten Notfall-Reanimationen! Therapieziel immer tagsüber im Team und mit Patienten/Angehörigen klären und eindeutig in der Akte dokumentieren.",
+    "Verwechslung von Angst vor Atemdepression mit Unterversorgung: Ein sterbender Patient mit starker Luftnot leidet massiv – kleine titrierte Morphin- und ggf. Midazolam-Gaben sind medizinisch und ethisch geboten!",
+    "Sterbenden Patienten routinemäßig 2 Liter Infusionen pro Tag anzuhängen → führt häufig zu Lungenödem, Rasselatmung und Ödemen statt zu Wohlbefinden; am Lebensende steht gute Mundpflege im Vordergrund."
+  ],
+  "sections": [
+    {
+      "title": "Symptomkontrolle in der Palliativ- und Sterbephase",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Basismedikamente zur raschen Symptomlinderung (S3-Leitlinie Palliativmedizin)",
+          "columns": [
+            "Symptom",
+            "Mittel der Wahl (opioidnaiver Patient)",
+            "Praxis-Hinweis"
+          ],
+          "rows": [
+            [
+              "Dyspnoe & Schmerz",
+              "Morphin 2,5–5 mg s.c. oder 2 mg langsam i.v. (bei Niereninsuffizienz besser Hydromorphon 0,5–1 mg s.c.)",
+              "Bei Bedarf nach 20–30 min wiederholen; bei vorbestehendem Opioid 1/6 der Tagesdosis als Bedarfsdosis! Zusätzlich: Ventilator/kühler Luftzug, Oberkörper hoch."
+            ],
+            [
+              "Angst, Unruhe, Panik bei Dyspnoe",
+              "Lorazepam 0,5–1 mg sublingual/p.o. ODER Midazolam 1–2,5 mg s.c./i.v.",
+              "Kombination Morphin + kleines Benzodiazepin wirkt bei schwerer Luftnot mit Panik exzellent."
+            ],
+            [
+              "Übelkeit & Erbrechen",
+              "Metoclopramid 10 mg (nicht bei mechanischem Ileus!), Haloperidol 0,5–1 mg s.c./p.o. oder Ondansetron 4 mg",
+              "Ursachenorientiert behandeln (Opioid-induziert, Hirndruck → Dexamethason, Ileus)."
+            ],
+            [
+              "Terminale Rasselatmung (Sekret im Rachen)",
+              "Aufklärung der Angehörigen (!), Seitenlagerung, Flüssigkeitszufuhr reduzieren; ggf. Butylscopolamin 20 mg s.c. (max. 60–120 mg/d)",
+              "Meist stört das Geräusch die Angehörigen mehr als den komatösen Patienten! Absaugen vermeiden (löst Würgereiz und noch mehr Sekret aus!)."
+            ],
+            [
+              "Terminales Delir / Agitation",
+              "Haloperidol 0,5–2 mg s.c./i.v., bei starker Unruhe ggf. plus Midazolam",
+              "Vorher reversible Ursachen prüfen: voller Harnverhalt (kurzer Blick/Sono!), Obstipation, unbemerkter Schmerz!"
+            ]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Der subkutane Butterfly – dein bester Freund in der Palliativsituation",
+          "content": "Wenn Venen schlecht sind oder der Patient nicht mehr schlucken kann, musst du niemanden mit wiederholten pVK-Versuchen quälen: Eine einfache subkutane Verweilkanüle (z. B. unterhalb der Clavicula oder am Oberarm) ermöglicht schmerzfreie Gaben von Morphin, Hydromorphon, Midazolam, Haloperidol und Butylscopolamin (sowie eine s.c.-Pumpe)."
+        }
+      ]
+    },
+    {
+      "title": "Therapieziel, Patientenverfügung & rechtliche Klarheit",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Die 4 rechtlichen Grundprinzipien im deutschen Klinikalltag (§ 1827 BGB)",
+          "items": [
+            "1. Einwilligungsfähiger Patient entscheidet immer selbst: Sein aktueller, aufgeklärter Wille sticht jede alte schriftliche Verfügung und jede Angehörigenmeinung.",
+            "2. Nicht einwilligungsfähiger Patient + wirksame Patientenverfügung: Prüfen, ob die Verfügung konkret auf die aktuelle Lebens- und Behandlungssituation zutrifft. Ein gesetzlich wirksamer Verzicht (z. B. keine Beatmung/Reanimation) ist für Ärzte bindend!",
+            "3. Wer vertritt den Patienten? Nur ein Bevollmächtigter (Vorsorgevollmacht) oder gerichtlicher Betreuer (oder im akuten Notfall das Ehegattennotvertretungsrecht nach § 1358 BGB bis max. 6 Monate) – erwachsene Kinder haben ohne Vollmacht KEIN automatisches Entscheidungsrecht, sind aber wichtigste Quelle für den mutmaßlichen Willen!",
+            "4. Therapiezielpräzision statt Abkürzungs-Chaos: Dokumentiere immer klar mit Oberarzt-Rücksprache, WAS gewollt ist und WAS nicht (z. B. 'Keine CPR, keine Intubation/ITS, volle Komfort- und Symptomtherapie auf Normalstation; Antibiose/Blutentnahmen nur symptomorientiert')."
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Was wir in der Sterbephase bewusst absetzen dürfen",
+          "content": "Ist das Therapieziel eindeutig palliativ ('Best Supportive Care' / Sterbephase), überprüfe die Kurve radikal: Statine, ASS, Blutdrucksenker, Blutzucker-Tagesprofile, routinemäßige Blutentnahmen, nächtliches Wecken zum Blutdruckmessen und künstliche Flüssigkeits-/Ernährungstherapie belasten den Sterbenden ohne Nutzen und sollten nach Rücksprache mit dem Oberarzt beendet werden."
+        }
+      ]
+    },
+    {
+      "title": "Schwierige Gespräche souverän führen (SPIKES-Protokoll)",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Das SPIKES-Schema für Aufklärungs- und Angehörigengespräche",
+          "columns": [
+            "Schritt",
+            "Bedeutung",
+            "Konkrete Umsetzung im Klinikalltag"
+          ],
+          "rows": [
+            [
+              "S – Setting",
+              "Rahmen schaffen",
+              "Ruhiger Raum, alle sitzen (!), Telefon/Piepser stumm oder abgeben, Taschentücher bereit, relevante Angehörige/Pflege dabei."
+            ],
+            [
+              "P – Perception",
+              "Vorwissen erfragen",
+              "'Was wissen Sie bisher über die Erkrankung Ihres Vaters / was wurde Ihnen schon gesagt?'"
+            ],
+            [
+              "I – Invitation",
+              "Informationswunsch klären",
+              "'Möchten Sie, dass ich Ihnen genau erkläre, was wir im CT gesehen haben und was das bedeutet?'"
+            ],
+            [
+              "K – Knowledge",
+              "Information geben",
+              "Vorwarnung ('Ich habe leider keine guten Nachrichten'), dann in 1–2 klaren, einfachen Sätzen die Kernbotschaft – KEIN Fachjargon, danach Pause aushalten!"
+            ],
+            [
+              "E – Emotions",
+              "Gefühle auffangen (NURSE)",
+              "Emotionen benennen und validieren ('Ich sehe, wie sehr Sie das erschüttert – das ist absolut verständlich'). Stille aushalten!"
+            ],
+            [
+              "S – Strategy & Summary",
+              "Plan & Begleitung",
+              "Konkrete nächste Schritte benennen ('Wir lassen ihn nicht allein und sorgen dafür, dass er weder Schmerzen noch Luftnot hat')."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Praxis-Formulierung für den Nachtdienst",
+      "blocks": [
+        {
+          "type": "practice",
+          "title": "Wie du der Tochter aus dem Einstiegsfall begegnest",
+          "content": "1) Zuerst Symptom lindern: Morphin 2,5–5 mg s.c. (+ ggf. Lorazepam 0,5–1 mg s.l. oder Midazolam 1–2 mg s.c.), Oberkörper hochlagern, Fenster öffnen / Luftzug. 2) Dann zur Tochter setzen: 'Es tut mir sehr leid, Ihren Vater so leiden zu sehen. Er ist sehr schwer krank und wir konzentrieren uns jetzt ganz darauf, dass er keine Luftnot und keine Angst hat. Das Medikament, das ich ihm gerade gegeben habe, hilft gegen die Atemnot und entspannt ihn innerhalb von 15–20 Minuten. Ich schaue in 20 Minuten wieder vorbei – Sie können jederzeit klingeln.'"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "palliative-ethics-q1",
+      "prompt": "Ein 79-jähriger Patient mit weit fortgeschrittener Herzinsuffizienz und palliativer Therapiezielvereinbarung (DNR/DNI) leidet nachts unter starker quälender Ruhedyspnoe (AF 28/min, SpO₂ 91 %) und großer Angst. Er ist opioidnaiv und hat eine gute Nierenfunktion. Was ist die beste medikamentöse Erstmaßnahme?",
+      "options": [
+        "Morphin 2,5–5 mg s.c. (oder 2 mg langsam i.v.) gegen die Dyspnoe, ggf. ergänzt durch Lorazepam 0,5–1 mg sublingual bei starker Angst",
+        "Verzicht auf Opioide aus Sorge vor Atemdepression und ausschließliche Gabe von 15 L/min Sauerstoff",
+        "Sofortige Intubation trotz dokumentierter DNI-Verfügung",
+        "Anhängen von 1.000 ml Vollelektrolytlösung i.v. über 1 Stunde"
+      ],
+      "correctIndex": 0,
+      "explanation": "Opioide (hier Morphin in niedriger Einstiegsdosis, bei schwerer Niereninsuffizienz Hydromorphon) sind das wirksamste und sicherste Mittel der ersten Wahl gegen palliative Dyspnoe; ein niedrig dosiertes Benzodiazepin ergänzt bei ausgeprägter Angst/Panik. Volumen würde die Dyspnoe verschlechtern."
+    },
+    {
+      "id": "palliative-ethics-q2",
+      "prompt": "Ein sterbender Patient im tiefen Koma entwickelt ein lautes brodelndes Geräusch beim Atmen ('terminales Rasseln'). Die Angehörigen am Bett sind sehr beunruhigt und fragen, ob er erstickt. Was ist das korrekte Vorgehen?",
+      "options": [
+        "Einfühlsame Aufklärung der Angehörigen (Sekret im Rachen bei fehlendem Schluckreflex, meist nicht qualvoll), Seitenlagerung, Infusionen stoppen und ggf. Butylscopolamin s.c. statt tiefem Absaugen",
+        "Wiederholtes tiefes endotracheales Absaugen alle 30 Minuten",
+        "Gabe von 2 Litern Infusion pro Tag, um das Sekret zu verflüssigen",
+        "Sofortige Verlegung auf die Intensivstation zur Bronchoskopie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Terminales Rasseln entsteht durch Sekretansammlung im Rachen bei erloschenem Schluckreflex. Tiefes Absaugen ist schmerzhaft/quälend und stimuliert neue Sekretbildung; Infusionen verschlimmern es. Aufklärung der Angehörigen, Lagerung, Flüssigkeitsreduktion und ggf. ein Anticholinergikum (Butylscopolamin s.c.) sind Mittel der Wahl."
+    },
+    {
+      "id": "palliative-ethics-q3",
+      "prompt": "Eine 84-jährige, aktuell bewusstlose Patientin hat vor 2 Jahren eine eindeutige, handschriftlich unterschriebene Patientenverfügung verfasst, in der sie für den Fall einer weit fortgeschrittenen, unheilbaren Krebserkrankung jede maschinelle Beatmung und Reanimation ablehnt. Diese Situation ist nun eingetreten. Ihr Sohn (ohne Vorsorgevollmacht) fordert jedoch lautstark eine sofortige Intubation. Was gilt rechtlich?",
+      "options": [
+        "Die eindeutige, auf die aktuelle Situation zutreffende Patientenverfügung ist bindend – eine Intubation gegen ihren schriftlich festgelegten Willen darf nicht erfolgen; einfühlsames Gespräch mit dem Sohn führen",
+        "Der Sohn darf als naher Angehöriger die Patientenverfügung seiner Mutter jederzeit außer Kraft setzen",
+        "Eine Patientenverfügung gilt nur, wenn sie nicht älter als 6 Monate ist",
+        "Im Zweifel muss immer zuerst intubiert werden, egal was in der Patientenverfügung steht"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nach § 1827 BGB ist eine wirksame Patientenverfügung, die konkret auf die aktuelle Behandlungs- und Lebenssituation zutrifft, unmittelbar verbindlich – weder Ärzte noch Angehörige dürfen sie überstimmen. Zugleich braucht der Sohn eine empathische ärztliche Erklärung und Begleitung."
+    }
+  ],
+  "cards": [
+    {
+      "id": "palliative-ethics-c1",
+      "front": "Welche 2 Säulen müssen für JEDE ärztliche Maßnahme gleichzeitig erfüllt sein?",
+      "back": "1. Medizinische Indikation (ist die Maßnahme sinnvoll und zielgerichtet?)\n2. Patientenwille (aktuell, schriftlich per Patientenverfügung oder mutmaßlich).\nFehlt eine Säule, ist die Maßnahme nicht erlaubt!",
+      "tag": "Ethik & Recht"
+    },
+    {
+      "id": "palliative-ethics-c2",
+      "front": "Welches Medikament ist Mittel der ERSTEN Wahl gegen palliative Dyspnoe – und in welcher Startdosis beim opioidnaiven Patienten?",
+      "back": "Opioide! Z. B. Morphin 2,5–5 mg s.c. (oder 2 mg langsam i.v.); bei schwerer Niereninsuffizienz Hydromorphon 0,5–1 mg s.c. Bei korrekter Titration lindert es Luftnot zuverlässig ohne relevante Atemdepression.",
+      "tag": "Palliativmedizin"
+    },
+    {
+      "id": "palliative-ethics-c3",
+      "front": "Wie berechnest du die Bedarfsdosis ('Rescue-Dosis') bei einem Patienten mit bestehender Opioid-Dauertherapie?",
+      "back": "Ca. 1/6 (10–15 %) der gesamten Opioid-Tagesdosis als schnellwirksame Bedarfsmedikation (z. B. bei 60 mg Morphin/Tag p.o. → 10 mg Morphin schnellwirksam p.o. bei Bedarf).",
+      "tag": "Schmerztherapie"
+    },
+    {
+      "id": "palliative-ethics-c4",
+      "front": "Wie behandelst du die terminale Rasselatmung richtig – und warum solltest du tiefes Absaugen vermeiden?",
+      "back": "Aufklärung der Angehörigen, Seitenlagerung, Infusionen stoppen, ggf. Butylscopolamin 20 mg s.c.\nKein tiefes Absaugen: es quält den Patienten, löst Würgereiz aus und fördert noch mehr Sekretbildung!",
+      "tag": "Sterbephase"
+    },
+    {
+      "id": "palliative-ethics-c5",
+      "front": "Wofür steht das Akronym SPIKES bei schwierigen ärztlichen Gesprächen?",
+      "back": "S – Setting (ruhiger Rahmen, sitzen)\nP – Perception (Vorwissen erfragen)\nI – Invitation (Informationswunsch klären)\nK – Knowledge (klare Information, kein Jargon)\nE – Emotions (Gefühle empathisch auffangen)\nS – Strategy & Summary (konkreter Plan)",
+      "tag": "Kommunikation"
+    },
+    {
+      "id": "palliative-ethics-c6",
+      "front": "Woran musst du bei einem akut agitierten/deliranten Palliativpatienten IMMER denken, bevor du sedierst?",
+      "back": "An einfach behebbare körperliche Ursachen: akuter Harnverhalt (Blase tasten/schallen!), schwere Obstipation oder unbemerkte Schmerzen!",
+      "tag": "Palliativmedizin"
+    }
+  ]
+}

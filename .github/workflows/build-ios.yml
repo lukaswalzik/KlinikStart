@@ -1,5 +1,9 @@
 name: iPhone-App bauen
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
 
 permissions:
   contents: read
@@ -10,12 +14,15 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
-      - name: Swift-Core-Tests ausführen
-        run: bash Scripts/check-core.sh
+      - name: Inhalte & Swift-Core-Tests ausführen
+        run: |
+          python3 Scripts/validate-content.py
+          bash Scripts/check-core.sh
       - name: IPA erstellen
         run: bash Scripts/build-ipa.sh
       - uses: actions/upload-artifact@v7
         with:
+          name: AssistenzarztLernen-iOS
           path: build/AssistenzarztLernen.ipa
           archive: false
           if-no-files-found: error

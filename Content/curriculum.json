@@ -1,724 +1,365 @@
 {
-  "levels": [
+  "version": 2,
+  "phases": [
     {
-      "id": "w01",
-      "weeks": "1",
-      "title": "Blutbild lesen",
-      "goal": "Zellreihen, Einheiten und Referenzbereiche am Befund zuordnen.",
-      "practice": "Ein Blutbild in drei Sätzen beschreiben und aus Prozentwerten eine absolute Zellzahl berechnen.",
-      "lessons": [
-        {
-          "id": "ery-basics",
-          "title": "Erythrozyten",
-          "minutes": 5
-        },
-        {
-          "id": "cbc-basic",
-          "title": "Kleines Blutbild · Probe, Referenzwerte und Befundmuster",
-          "minutes": 15
-        },
-        {
-          "id": "cbc-differential",
-          "title": "Differentialblutbild · absolute und relative Zellzahlen",
-          "minutes": 12
-        },
-        {
-          "id": "cbc-platelets",
-          "title": "Thrombozyten · auffällige Zahlen und Messartefakte",
-          "minutes": 12
-        }
-      ]
-    },
-    {
-      "id": "w02",
-      "weeks": "2",
-      "title": "Erstkontakt und Übergabe",
-      "goal": "Anamnese und Vitalverlauf gewichten, eine Verschlechterung erkennen und Hilfe anfordern.",
-      "practice": "Eine Übergabe laut in 30 Sekunden formulieren. Die Rückfrage des Diensthabenden beantworten.",
-      "lessons": [
-        {
-          "id": "exam-history",
-          "title": "Anamnese strukturieren und den Befund zusammenfassen",
-          "minutes": 10
-        },
-        {
-          "id": "vitals",
-          "title": "Vitalparameter im Zusammenhang lesen",
-          "minutes": 10
-        },
-        {
-          "id": "abcde",
-          "title": "Erstbeurteilung mit ABCDE",
-          "minutes": 10
-        },
-        {
-          "id": "handover",
-          "title": "Eine Veränderung strukturiert übergeben",
-          "minutes": 8
-        }
-      ]
-    },
-    {
-      "id": "w03",
-      "weeks": "3",
-      "title": "Vom Messwert zum Befund",
-      "goal": "Probenmaterial auswählen, Fehlerquellen prüfen und ein Anämiemuster einordnen.",
-      "practice": "Zwei auffällige Befunde vergleichen. Bei welchem ist eine Kontrollprobe sinnvoll und warum?",
-      "lessons": [
-        {
-          "id": "sample-preanalytics",
-          "title": "Laborprobe auswählen · EDTA, Citrat, Serum und Plasma",
-          "minutes": 12
-        },
-        {
-          "id": "inflammation-markers",
-          "title": "CRP und Entzündungswerte im Verlauf einordnen",
-          "minutes": 12
-        },
-        {
-          "id": "anemia-indices",
-          "title": "Anämie · MCV, Retikulozyten und nächste Diagnostik",
-          "minutes": 15
-        },
-        {
-          "id": "cbc-patterns",
-          "title": "Übung · vollständige Blutbilder systematisch bewerten",
-          "minutes": 15
-        }
-      ]
-    },
-    {
-      "id": "w04",
-      "weeks": "4",
-      "title": "EKG systematisch lesen",
-      "goal": "Kalibrierung, Frequenz, Rhythmus, Intervalle und Erregungsrückbildung beschreiben.",
-      "practice": "Einen Rhythmusstreifen ausmessen und das EKG anschließend in fester Reihenfolge vorstellen.",
+      "id": "phase-1",
+      "number": 1,
+      "title": "Klinische Basics",
+      "subtitle": "EKG, Blutbild, Labor, BGA & ABCDE",
+      "months": "Monat 1",
+      "icon": "waveform.path.ecg",
+      "accent": "teal",
+      "goal": "Die wichtigsten Befunde und Erstbeurteilungen im Klinikalltag sicher, schnell und strukturiert lesen.",
       "lessons": [
         {
           "id": "ecg-basics",
-          "title": "EKG · Ableitungen, Kalibrierung und Leseschema",
-          "minutes": 12
+          "title": "EKG-Grundlagen & Leseschema",
+          "subtitle": "Papierlauf, Frequenz, Lagetyp, Zeiten & 6-Schritte-System",
+          "minutes": 12,
+          "category": "EKG",
+          "difficulty": "Basis"
         },
         {
-          "id": "ecg-rhythm",
-          "title": "EKG · Frequenz, Regelmäßigkeit und Sinusrhythmus",
-          "minutes": 12
+          "id": "ecg-pathology",
+          "title": "EKG-Notfälle & Blockbilder",
+          "subtitle": "STEMI, VHF, AV-Blöcke, Schenkelblöcke, Hyperkaliämie & VT",
+          "minutes": 14,
+          "category": "EKG",
+          "difficulty": "Klinik"
         },
         {
-          "id": "ecg-interval-block",
-          "title": "EKG · PQ, QTc und AV-Blockbilder",
-          "minutes": 15
+          "id": "blood-count",
+          "title": "Blutbild & Anämie-Diagnostik",
+          "subtitle": "Hb, MCV, Retikulozyten, Leukozyten, Thrombos & Artefakte",
+          "minutes": 12,
+          "category": "Labor",
+          "difficulty": "Basis"
         },
         {
-          "id": "ecg-qrs",
-          "title": "EKG · Lagetyp, QRS-Breite und Schenkelblöcke",
-          "minutes": 15
+          "id": "basic-labs",
+          "title": "Basislabor, Elektrolyte & Gerinnung",
+          "subtitle": "Na⁺, K⁺, Kreatinin, CRP/PCT, Leberwerte, Quick/INR & aPTT",
+          "minutes": 14,
+          "category": "Labor",
+          "difficulty": "Basis"
         },
         {
-          "id": "ecg-st",
-          "title": "EKG · ST-Strecke und T-Welle am Befund beurteilen",
-          "minutes": 15
+          "id": "bga-acid-base",
+          "title": "BGA & Säure-Basen-Haushalt",
+          "subtitle": "Systematisch in 4 Schritten: pH, pCO₂, HCO₃⁻, Anionenlücke & Laktat",
+          "minutes": 12,
+          "category": "Labor",
+          "difficulty": "Klinik"
+        },
+        {
+          "id": "abcde-handover",
+          "title": "ABCDE-Schema, Vitalwerte & ISBAR",
+          "subtitle": "Kritisch Kranke sofort erkennen & strukturiert an den OA übergeben",
+          "minutes": 10,
+          "category": "Notfall",
+          "difficulty": "Basis"
         }
       ]
     },
     {
-      "id": "w05",
-      "weeks": "5",
-      "title": "Atmung und Erste Hilfe",
-      "goal": "Atemarbeit, Oxygenierung und Ventilation unterscheiden. Basismaßnahmen anhand eines Szenarios wiederholen.",
-      "practice": "Bei Atemnot eine erste Beurteilung durchspielen. Praktische Reanimation separat am Modell üben.",
+      "id": "phase-2",
+      "number": 2,
+      "title": "Notaufnahme & Leitsymptome",
+      "subtitle": "Akutmedizinische Red Flags sicher beherrschen",
+      "months": "Monat 2",
+      "icon": "cross.case.fill",
+      "accent": "red",
+      "goal": "Zeitkritische Notfälle bei häufigen Leitsymptomen sofort erkennen und die ersten 15 Minuten souverän managen.",
       "lessons": [
         {
-          "id": "exam-heart-lung",
-          "title": "Herz und Lunge untersuchen",
-          "minutes": 10
+          "id": "chest-pain-acs",
+          "title": "Akuter Thoraxschmerz & ACS",
+          "subtitle": "Big Five, STEMI/NSTEMI, hs-Troponin-Algorithmus & Akuttherapie",
+          "minutes": 14,
+          "category": "Notaufnahme",
+          "difficulty": "Klinik"
         },
         {
-          "id": "oximetry",
-          "title": "Pulsoxymetrie · Messwert und Fehlerquellen beurteilen",
-          "minutes": 10
+          "id": "dyspnea-pe",
+          "title": "Akute Dyspnoe & Lungenembolie",
+          "subtitle": "Wells-Score, D-Dimere, CT-PA, Pneumothorax & Lungenödem",
+          "minutes": 14,
+          "category": "Notaufnahme",
+          "difficulty": "Klinik"
         },
         {
-          "id": "oxygen",
-          "title": "Sauerstoffgabe · Indikation, Zielbereich und Applikationsform",
-          "minutes": 10
+          "id": "sepsis-fever",
+          "title": "Fieber, Infektfokus & Sepsis",
+          "subtitle": "SOFA/qSOFA, 1-Stunden-Bundle, Blutkulturen & kalkulierte Antibiose",
+          "minutes": 14,
+          "category": "Notaufnahme",
+          "difficulty": "Klinik"
         },
         {
-          "id": "blood-gas",
-          "title": "Blutgasanalyse · Probe, Werte und Lesereihenfolge",
-          "minutes": 10
+          "id": "shock-anaphylaxis",
+          "title": "Schockformen & Anaphylaxie",
+          "subtitle": "Hypovolämisch, kardiogen, distributiv, obstruktiv & Adrenalin i.m.",
+          "minutes": 12,
+          "category": "Notfall",
+          "difficulty": "Klinik"
         },
         {
-          "id": "acid-base",
-          "title": "Säure-Basen-Störungen und Kompensation",
-          "minutes": 10
+          "id": "gi-bleeding",
+          "title": "Gastrointestinale Blutung",
+          "subtitle": "Obere vs. untere GIB, Stabilisierung, PPI, Endoskopie & Transfusion",
+          "minutes": 12,
+          "category": "Notaufnahme",
+          "difficulty": "Klinik"
         },
         {
-          "id": "first-aid",
-          "title": "Erste Hilfe bei Bewusstlosigkeit und Atemwegsverlegung",
-          "minutes": 10
-        },
-        {
-          "id": "bls-aed",
-          "title": "Basisreanimation und AED",
-          "minutes": 12
+          "id": "altered-mental-status",
+          "title": "Bewusstseinsstörung & Delir",
+          "subtitle": "GCS, AEIOU-TIPS, Hypoglykämie-Check, CAM & Delir-Management",
+          "minutes": 12,
+          "category": "Notaufnahme",
+          "difficulty": "Klinik"
         }
       ]
     },
     {
-      "id": "w06",
-      "weeks": "6",
-      "title": "Sicher verordnen und Schmerzen behandeln",
-      "goal": "Wirkstoff, Indikation, Dosis, Einnahmeabstand und Risiken am Medikationsplan prüfen.",
-      "practice": "Zwei Schmerzmittel an einer Patientengeschichte vergleichen und die Verordnung begründen.",
+      "id": "phase-3",
+      "number": 3,
+      "title": "Innere Medizin Kernwissen",
+      "subtitle": "Die großen Stations- & Aufnahmediagnosen",
+      "months": "Monat 3",
+      "icon": "heart.text.square.fill",
+      "accent": "blue",
+      "goal": "Die häufigsten internistischen Krankheitsbilder leitliniengerecht diagnostizieren, überwachen und behandeln.",
       "lessons": [
         {
-          "id": "prescribing",
-          "title": "Verordnen und Medikationsabgleich · Risiken vor der ersten Gabe",
-          "minutes": 10
+          "id": "heart-failure-htn",
+          "title": "Herzinsuffizienz & Hypertensive Krise",
+          "subtitle": "Akute Dekompensation, Rekompensation & hypertensiver Notfall",
+          "minutes": 14,
+          "category": "Innere",
+          "difficulty": "Klinik"
         },
         {
-          "id": "renal-dose",
-          "title": "Dosisanpassung bei eingeschränkter Organfunktion"
+          "id": "arrhythmias",
+          "title": "Herzrhythmusstörungen im Dienst",
+          "subtitle": "Vorhofflimmern, SVT, Bradykardie, VT & Kardioversion",
+          "minutes": 14,
+          "category": "EKG",
+          "difficulty": "Fortgeschritten"
         },
         {
-          "id": "paracetamol",
-          "title": "Paracetamol",
-          "minutes": 6
+          "id": "respiratory-diseases",
+          "title": "Pneumonie, COPD & Asthmaanfall",
+          "subtitle": "CRB-65, O₂-Zielbereiche, NIV-Indikation & Bronchodilatation",
+          "minutes": 12,
+          "category": "Innere",
+          "difficulty": "Klinik"
         },
         {
-          "id": "ibuprofen",
-          "title": "Ibuprofen · Wirkung, orale Dosis und Risiken",
-          "minutes": 8
+          "id": "kidney-electrolytes",
+          "title": "Nierenversagen & Elektrolyt-Notfälle",
+          "subtitle": "Prä-/intra-/postrenal, Hyperkaliämie-Notfall & Hyponatriämie",
+          "minutes": 14,
+          "category": "Innere",
+          "difficulty": "Fortgeschritten"
         },
         {
-          "id": "analgesics",
-          "title": "Analgetika und Opioide"
+          "id": "diabetes-endocrine",
+          "title": "Diabetes-Notfälle & Schilddrüse",
+          "subtitle": "Hypoglykämie, DKA, HHS, Insulin-Schema & thyreotoxische Krise",
+          "minutes": 14,
+          "category": "Innere",
+          "difficulty": "Klinik"
+        },
+        {
+          "id": "liver-pancreas",
+          "title": "Leberzirrhose, Aszites & Pankreatitis",
+          "subtitle": "SBP-Punktion, hepatische Enzephalopathie & akute Pankreatitis",
+          "minutes": 12,
+          "category": "Innere",
+          "difficulty": "Klinik"
         }
       ]
     },
     {
-      "id": "w07",
-      "weeks": "7",
-      "title": "Kreislauf und Rhythmus",
-      "goal": "Bei Palpitationen, Synkope und Ödemen Anamnese, EKG und Medikation verbinden.",
-      "practice": "Vorhofflimmern oder Sinusrhythmus? EKG beschreiben und die Dringlichkeit begründen.",
+      "id": "phase-4",
+      "number": 4,
+      "title": "Klinik-Pharmakologie & Verordnen",
+      "subtitle": "Sicher anordnen, dosieren & Risiken abfangen",
+      "months": "Monat 4",
+      "icon": "pills.fill",
+      "accent": "purple",
+      "goal": "Die wichtigsten Klinikmedikamente mit konkreten Dosierungen, Kontraindikationen und Interaktionen sicher anordnen.",
       "lessons": [
         {
-          "id": "hypertension",
-          "title": "Arterielle Hypertonie"
+          "id": "safe-prescribing",
+          "title": "Sicher verordnen & Dosisanpassung",
+          "subtitle": "Nieren-/Leberinsuffizienz, QTc-Fallen, Polypharmazie & Pausier-Regeln",
+          "minutes": 12,
+          "category": "Pharma",
+          "difficulty": "Basis"
         },
         {
-          "id": "heart-failure",
-          "title": "Herzinsuffizienz und Dekompensation"
+          "id": "pain-management",
+          "title": "Schmerztherapie im Klinikalltag",
+          "subtitle": "WHO-Schema, Paracetamol, Metamizol, NSAR & Opioide sicher dosieren",
+          "minutes": 12,
+          "category": "Pharma",
+          "difficulty": "Basis"
         },
         {
-          "id": "af",
-          "title": "Vorhofflimmern und Vorhofflattern"
+          "id": "antibiotics-clinic",
+          "title": "Antibiotika-Einmaleins im Dienst",
+          "subtitle": "Beta-Laktame, Makrolide, Piperacillin/Tazo, MRSA/ESBL & Deeskalation",
+          "minutes": 14,
+          "category": "Pharma",
+          "difficulty": "Klinik"
         },
         {
-          "id": "tachy-brady",
-          "title": "Häufige Tachykardien und Bradykardien"
+          "id": "anticoagulation",
+          "title": "Antikoagulation & Blutungsmanagement",
+          "subtitle": "Heparin, NMH, DOAK, Marcumar, Bridging & Antidote",
+          "minutes": 14,
+          "category": "Pharma",
+          "difficulty": "Klinik"
         },
         {
-          "id": "syncope",
-          "title": "Synkope und Präsynkope"
+          "id": "fluids-transfusion",
+          "title": "Infusionstherapie & Transfusion",
+          "subtitle": "Vollelektrolyt vs. NaCl, Volumenbolus, EK-Indikation & Bedside-Test",
+          "minutes": 12,
+          "category": "Pharma",
+          "difficulty": "Basis"
         },
         {
-          "id": "cardiac-drugs",
-          "title": "Diuretika und kardiovaskuläre Medikamente"
+          "id": "emergency-drugs",
+          "title": "Notfallmedikamente griffbereit",
+          "subtitle": "Adrenalin, Amiodaron, Nitro, Furosemid, Lorazepam & Glukose",
+          "minutes": 12,
+          "category": "Notfall",
+          "difficulty": "Klinik"
         }
       ]
     },
     {
-      "id": "w08",
-      "weeks": "8",
-      "title": "Brustschmerz und Dyspnoe",
-      "goal": "Häufige und zeitkritische Ursachen von Brustschmerz und Atemnot unterscheiden.",
-      "practice": "Bei neuem Thoraxschmerz Arbeitshypothese, gefährliche Alternative und ersten Schritt nennen.",
-      "lessons": [
-        {
-          "id": "acs",
-          "title": "Akuter Brustschmerz · Koronarsyndrom und wichtige Differenzialdiagnosen"
-        },
-        {
-          "id": "asthma",
-          "title": "Asthma und Asthmaanfall"
-        },
-        {
-          "id": "copd",
-          "title": "COPD und Exazerbation"
-        },
-        {
-          "id": "pulmonary-embolism",
-          "title": "Lungenembolie"
-        },
-        {
-          "id": "pleural",
-          "title": "Pneumothorax und Pleuraerguss"
-        },
-        {
-          "id": "pulmonary-drugs",
-          "title": "Inhalativa und Glukokortikoide"
-        }
-      ]
-    },
-    {
-      "id": "w09",
-      "weeks": "9",
-      "title": "Infektion und Schock",
-      "goal": "Infektfokus und Organdysfunktion erkennen, Proben und dringliche Versorgung priorisieren.",
-      "practice": "Fieber mit fallendem Blutdruck übergeben. Welche Information verändert die Dringlichkeit?",
-      "lessons": [
-        {
-          "id": "fever",
-          "title": "Fieber und Infektfokus"
-        },
-        {
-          "id": "pneumonia",
-          "title": "Pneumonie"
-        },
-        {
-          "id": "microbiology",
-          "title": "Blutkulturen, Proben und Befunde"
-        },
-        {
-          "id": "antibiotics",
-          "title": "Antibiotikaklassen und Resistenzgrundlagen"
-        },
-        {
-          "id": "sepsis",
-          "title": "Sepsis und septischer Schock"
-        },
-        {
-          "id": "shock-basics",
-          "title": "Schockformen und Warnzeichen"
-        },
-        {
-          "id": "anaphylaxis",
-          "title": "Anaphylaxie erkennen"
-        }
-      ]
-    },
-    {
-      "id": "w10",
-      "weeks": "10",
-      "title": "Niere, Flüssigkeit und Elektrolyte",
-      "goal": "Vorwerte, Flüssigkeitsbilanz, Urin und Elektrolyte zusammen beurteilen.",
-      "practice": "Bei steigendem Kreatinin und auffälligem Kalium die nächsten Schritte priorisieren.",
-      "lessons": [
-        {
-          "id": "renal-electrolytes",
-          "title": "Natrium, Kalium und Kreatinin im Basislabor",
-          "minutes": 15
-        },
-        {
-          "id": "aki-ckd",
-          "title": "Akute und chronische Nierenfunktionsstörung"
-        },
-        {
-          "id": "sodium",
-          "title": "Natriumstörungen"
-        },
-        {
-          "id": "potassium",
-          "title": "Kaliumstörungen"
-        },
-        {
-          "id": "calcium",
-          "title": "Kalzium und Magnesium"
-        },
-        {
-          "id": "fluids",
-          "title": "Infusionen · Indikation, Flüssigkeitsbilanz und Verlaufskontrolle"
-        },
-        {
-          "id": "diagnostics-basics",
-          "title": "Basisdiagnostik auswählen · Urinstatus und Bildgebung"
-        }
-      ]
-    },
-    {
-      "id": "w11",
-      "weeks": "11",
-      "title": "Stoffwechsel und Endokrinologie",
-      "goal": "Stoffwechselentgleisungen erkennen und Medikamente im Kontext der Organfunktion beurteilen.",
-      "practice": "Bei Bewusstseinsänderung Messwerte, Medikamente und zeitlichen Verlauf zusammenführen.",
-      "lessons": [
-        {
-          "id": "diabetes",
-          "title": "Diabetes im klinischen Alltag"
-        },
-        {
-          "id": "hypoglycemia",
-          "title": "Hypoglykämie"
-        },
-        {
-          "id": "diabetes-emergencies",
-          "title": "Ketoazidose und hyperosmolarer Zustand"
-        },
-        {
-          "id": "diabetes-drugs",
-          "title": "Insuline und andere Antidiabetika"
-        },
-        {
-          "id": "thyroid",
-          "title": "Schilddrüsenfunktionsstörungen"
-        }
-      ]
-    },
-    {
-      "id": "w12",
-      "weeks": "12",
-      "title": "Bauch, Leber und Verdauung",
-      "goal": "Bauchbefund, Entzündungs-, Cholestase- und Syntheseparameter einordnen.",
-      "practice": "Schmerzverlauf, Untersuchung und Labor bei Ikterus zu einer Arbeitshypothese verbinden.",
-      "lessons": [
-        {
-          "id": "exam-abdomen",
-          "title": "Abdomen und Leisten untersuchen"
-        },
-        {
-          "id": "liver-coagulation",
-          "title": "Leberwerte · Zellschaden, Cholestase und Synthese",
-          "minutes": 15
-        },
-        {
-          "id": "liver",
-          "title": "Leberzirrhose, Aszites und Ikterus"
-        },
-        {
-          "id": "pancreas-biliary",
-          "title": "Pankreatitis und Gallenwegserkrankungen"
-        },
-        {
-          "id": "diarrhea",
-          "title": "Diarrhö und gastrointestinale Infekte"
-        }
-      ]
-    },
-    {
-      "id": "w13",
-      "weeks": "13",
-      "title": "Anämie, Blutung und Gerinnung",
-      "goal": "Anämie und akute Blutung unterscheiden, Antikoagulation und Gerinnungswerte einbeziehen.",
-      "practice": "Eine Blutung unter Antikoagulation übergeben und die letzte Einnahme erheben.",
-      "lessons": [
-        {
-          "id": "anemia-workup",
-          "title": "Häufige Anämieursachen und Basisabklärung"
-        },
-        {
-          "id": "coagulation-lab",
-          "title": "Gerinnung · Quick, INR, aPTT und typische Störfaktoren",
-          "minutes": 15
-        },
-        {
-          "id": "platelets-coag",
-          "title": "Thrombozytopenie, Gerinnung und Blutungsneigung"
-        },
-        {
-          "id": "anticoagulants",
-          "title": "Antikoagulanzien und Thrombozytenhemmer"
-        },
-        {
-          "id": "gi-bleed",
-          "title": "Gastrointestinale Blutung"
-        },
-        {
-          "id": "transfusion",
-          "title": "Transfusionsgrundlagen"
-        }
-      ]
-    },
-    {
-      "id": "w14",
-      "weeks": "14",
-      "title": "Akutes Abdomen und perioperative Medizin",
-      "goal": "Chirurgische Warnzeichen sowie häufige Wund- und postoperative Probleme erkennen.",
-      "practice": "Bei Schmerzen nach einer Operation Verlauf, Untersuchung und Eskalationsbedarf formulieren.",
+      "id": "phase-5",
+      "number": 5,
+      "title": "Chirurgie-Basics, Trauma & Neuro",
+      "subtitle": "Bauch, Wunden, Gefäße & akute Neurologie",
+      "months": "Monat 5",
+      "icon": "bandage.fill",
+      "accent": "orange",
+      "goal": "Chirurgische und neurologische Notfälle ohne Zeitverlust erkennen, erstversorgen und gezielt vorstellen.",
       "lessons": [
         {
           "id": "acute-abdomen",
-          "title": "Akutes Abdomen und Ileus"
+          "title": "Akutes Abdomen, Appendizitis & Ileus",
+          "subtitle": "Peritonismus, freie Luft, Gallenkolik, Divertikulitis & Chirurgie-Konsil",
+          "minutes": 14,
+          "category": "Chirurgie",
+          "difficulty": "Klinik"
         },
         {
-          "id": "appendicitis-diverticulitis",
-          "title": "Appendizitis und Divertikulitis"
+          "id": "wounds-postop",
+          "title": "Wundversorgung & Post-OP-Komplikationen",
+          "subtitle": "Wundbeurteilung, Tetanus, Nachblutung, Wundinfekt & Fieber post-OP",
+          "minutes": 12,
+          "category": "Chirurgie",
+          "difficulty": "Basis"
         },
         {
-          "id": "hernia",
-          "title": "Hernien und Inkarzeration"
+          "id": "trauma-vascular",
+          "title": "Trauma-Basics, Fraktur, TVT & pAVK",
+          "subtitle": "pDMS, Kompartmentsyndrom, SHT, Wells-TVT & 6 P der akuten Ischämie",
+          "minutes": 14,
+          "category": "Chirurgie",
+          "difficulty": "Klinik"
         },
         {
-          "id": "wounds",
-          "title": "Wunden, Wundheilung und Wundinfekt"
+          "id": "stroke-tia",
+          "title": "Schlaganfall & TIA",
+          "subtitle": "FAST, NIHSS-Kern, Lyse- & Thrombektomie-Zeitfenster, CT-Ausschluss",
+          "minutes": 14,
+          "category": "Neuro",
+          "difficulty": "Klinik"
         },
         {
-          "id": "postoperative",
-          "title": "Postoperative Komplikationen"
+          "id": "seizure-status",
+          "title": "Krampfanfall & Status epilepticus",
+          "subtitle": "Erstanfall vs. Epilepsie, Benzodiazepin-Stufenplan & Postiktalphase",
+          "minutes": 12,
+          "category": "Neuro",
+          "difficulty": "Klinik"
+        },
+        {
+          "id": "headache-meningitis",
+          "title": "Kopfschmerz-Red-Flags & Meningitis",
+          "subtitle": "Donnerschlag-SAB, bakterielle Meningitis: Antibiose vor CT/LP!",
+          "minutes": 12,
+          "category": "Neuro",
+          "difficulty": "Klinik"
         }
       ]
     },
     {
-      "id": "w15",
-      "weeks": "15",
-      "title": "Trauma, Gefäße und Bewegungsapparat",
-      "goal": "Durchblutung, Motorik und Sensibilität prüfen. Verletzungen und schmerzhafte Gelenke einordnen.",
-      "practice": "Ein schmerzhaftes Bein nach Sturz untersuchen und den Befund strukturiert übergeben.",
+      "id": "phase-6",
+      "number": 6,
+      "title": "Dienst-Reife & Spezial-Basics",
+      "subtitle": "Pädiatrie, Gyn, Uro, Palliativ & Nachtdienst",
+      "months": "Monat 6",
+      "icon": "stethoscope",
+      "accent": "emerald",
+      "goal": "Die letzten blinden Flecken schließen und mit klarer Struktur, Ruhe und Triage-Kompetenz in den ersten Dienst starten.",
       "lessons": [
         {
-          "id": "trauma-basics",
-          "title": "Trauma-Erstbeurteilung und Blutung"
+          "id": "pediatrics-basics",
+          "title": "Pädiatrie-Notfälle & Red Flags",
+          "subtitle": "Altersabhängige Vitalwerte, Fieber beim Säugling, Pseudokrupp & Exsikkose",
+          "minutes": 12,
+          "category": "Spezial",
+          "difficulty": "Klinik"
         },
         {
-          "id": "fractures",
-          "title": "Frakturen, Luxationen und Kompartmentsyndrom"
+          "id": "obgyn-emergencies",
+          "title": "Gynäkologie & Geburtshilfe im Dienst",
+          "subtitle": "Extrauteringravidität, Präeklampsie/HELLP & Medikation in der Schwangerschaft",
+          "minutes": 12,
+          "category": "Spezial",
+          "difficulty": "Klinik"
         },
         {
-          "id": "head-trauma",
-          "title": "Schädel-Hirn-Trauma und Wirbelsäulenverletzung"
+          "id": "urology-ent-eye",
+          "title": "Urologie, HNO & Auge: Notfälle",
+          "subtitle": "Harnverhalt, Nierenkolik, Hodentorsion, Epistaxis & rotes Auge",
+          "minutes": 12,
+          "category": "Spezial",
+          "difficulty": "Klinik"
         },
         {
-          "id": "exam-limb",
-          "title": "Extremitäten, Pulse und Ödeme beurteilen"
+          "id": "palliative-ethics",
+          "title": "Palliativmedizin, Therapieziel & Gespräche",
+          "subtitle": "Symptomkontrolle Dyspnoe/Schmerz, Patientenverfügung & Angehörige",
+          "minutes": 10,
+          "category": "Klinikalltag",
+          "difficulty": "Basis"
         },
         {
-          "id": "dvt",
-          "title": "Tiefe Venenthrombose"
+          "id": "ward-routine",
+          "title": "Stationsalltag, Visite & Entlassmanagement",
+          "subtitle": "Kurvenvisite, Konsile, Arztbrief, Rezepte & sichere Übergabe",
+          "minutes": 10,
+          "category": "Klinikalltag",
+          "difficulty": "Basis"
         },
         {
-          "id": "ischemia",
-          "title": "PAVK, akute Ischämie und Aortennotfälle"
-        },
-        {
-          "id": "msk",
-          "title": "Gelenkschmerz · entzündliche und mechanische Muster",
-          "minutes": 12
+          "id": "nightshift-mastery",
+          "title": "Nachtdienst-Triage & Priorisierung",
+          "subtitle": "Parallele Anrufe priorisieren, Eskalation an den OA & kühlen Kopf bewahren",
+          "minutes": 12,
+          "category": "Klinikalltag",
+          "difficulty": "Fortgeschritten"
         }
       ]
-    },
-    {
-      "id": "w16",
-      "weeks": "16",
-      "title": "Häufige Kinderkrankheiten",
-      "goal": "Alter, Allgemeinzustand und typische Muster bei Fieber, Atemnot und Ausschlag einbeziehen.",
-      "practice": "Zwei gleich warme, unterschiedlich kranke Kinder vergleichen.",
-      "lessons": [
-        {
-          "id": "pediatric-vitals",
-          "title": "Altersabhängige Vitalwerte und klinischer Eindruck"
-        },
-        {
-          "id": "pediatric-fever",
-          "title": "Fieber bei Säuglingen und Kindern · Alter und Allgemeinzustand"
-        },
-        {
-          "id": "pediatric-respiratory",
-          "title": "Bronchiolitis, Pseudokrupp und kindliches Asthma"
-        },
-        {
-          "id": "pediatric-ent",
-          "title": "Otitis und weitere häufige Atemwegsinfekte"
-        },
-        {
-          "id": "pediatric-rash",
-          "title": "Häufige Exantheme und Warnzeichen"
-        }
-      ]
-    },
-    {
-      "id": "w17",
-      "weeks": "17",
-      "title": "Kinder im Akutfall und Schwangerschaft",
-      "goal": "Dehydratation, Krampf und Bauchschmerz beurteilen. Gewichtsbezogene Dosen und geburtshilfliche Warnzeichen wiederholen.",
-      "practice": "Eine Kinderdosis mit Einheiten prüfen. Im zweiten Kurzfall Unterbauchschmerz bei möglicher Schwangerschaft einordnen.",
-      "lessons": [
-        {
-          "id": "pediatric-dehydration",
-          "title": "Gastroenteritis und Dehydratation"
-        },
-        {
-          "id": "pediatric-neuro",
-          "title": "Fieberkrampf und andere Krampfanfälle"
-        },
-        {
-          "id": "pediatric-abdomen",
-          "title": "Bauchschmerz und chirurgische Ursachen"
-        },
-        {
-          "id": "pediatric-medication",
-          "title": "Gewichtsbezogene Verordnungen und Dosierfehler"
-        },
-        {
-          "id": "pediatric-resuscitation",
-          "title": "Pädiatrische Notfälle und Basisreanimation"
-        },
-        {
-          "id": "gynecology",
-          "title": "Gynäkologische und geburtshilfliche Warnzeichen"
-        }
-      ]
-    },
-    {
-      "id": "w18",
-      "weeks": "18",
-      "title": "Neurologie, Psyche und Alter",
-      "goal": "Akute neurologische Defizite, Delir und psychische Krisen erkennen und priorisieren.",
-      "practice": "Bei Verwirrtheit Ausgangszustand und Fremdanamnese erheben. Einen akuten fokalen Befund übergeben.",
-      "lessons": [
-        {
-          "id": "exam-neuro",
-          "title": "Neurologische Kurzuntersuchung"
-        },
-        {
-          "id": "stroke",
-          "title": "Schlaganfall und TIA"
-        },
-        {
-          "id": "adult-seizures",
-          "title": "Krampfanfall und Status epilepticus"
-        },
-        {
-          "id": "headache",
-          "title": "Kopfschmerz und neurologische Warnzeichen"
-        },
-        {
-          "id": "geriatrics",
-          "title": "Delir, Sturz und Polypharmazie"
-        },
-        {
-          "id": "psychiatry",
-          "title": "Psychiatrische Akutsituationen"
-        },
-        {
-          "id": "mental-health",
-          "title": "Depression, Angst und Sucht im Erstgespräch",
-          "minutes": 12
-        }
-      ]
-    },
-    {
-      "id": "w19",
-      "weeks": "19",
-      "title": "Häufige Beratungsanlässe",
-      "goal": "Haut, Harnwege, Auge und HNO nach Leitsymptom untersuchen. Prävention ansprechen.",
-      "practice": "Für rotes Auge, Ausschlag und Dysurie jeweils eine häufige Ursache und ein Warnzeichen benennen.",
-      "lessons": [
-        {
-          "id": "urology",
-          "title": "Harnverhalt, Nierenkolik und akutes Skrotum"
-        },
-        {
-          "id": "uti",
-          "title": "Harnwegsinfekt und Pyelonephritis"
-        },
-        {
-          "id": "dermatology",
-          "title": "Häufige Hautbefunde und dringliche Verläufe"
-        },
-        {
-          "id": "ent-eye",
-          "title": "Häufige HNO- und Augenbeschwerden"
-        },
-        {
-          "id": "prevention",
-          "title": "Prävention · Impfstatus, Risikofaktoren und Vorsorge",
-          "minutes": 12
-        }
-      ]
-    },
-    {
-      "id": "w20",
-      "weeks": "20",
-      "title": "Stationsalltag und Therapieziel",
-      "goal": "Therapieziel, Symptomkontrolle und Nachsorge im Gespräch klären. Komplexe Verordnungen überprüfen.",
-      "practice": "Bei Entlassung offene Befunde, Zuständigkeit und Kontrolltermin übergeben.",
-      "lessons": [
-        {
-          "id": "oncology-palliative",
-          "title": "Onkologische Warnzeichen und palliative Grundlagen"
-        },
-        {
-          "id": "discharge",
-          "title": "Entlassung · Medikation, Nachsorge und offene Befunde",
-          "minutes": 10
-        },
-        {
-          "id": "case-bleeding",
-          "title": "Fall · Blutung unter Antikoagulation"
-        },
-        {
-          "id": "case-child",
-          "title": "Fall · Fieber und Atemnot beim Kind"
-        }
-      ]
-    },
-    {
-      "id": "w21",
-      "weeks": "21",
-      "title": "Gemischter Aufnahmedienst",
-      "goal": "Unter Zeitdruck die relevante Frage stellen und neue Befunde in die Entscheidung einbeziehen.",
-      "practice": "Zwei unbekannte Aufnahmen durchspielen und die jeweils wichtigste Entscheidung begründen.",
-      "lessons": [
-        {
-          "id": "case-chest-pain",
-          "title": "Fall · Brustschmerz mit unklarem EKG"
-        },
-        {
-          "id": "case-dyspnea",
-          "title": "Fall · Akute Dyspnoe nach einer Operation"
-        },
-        {
-          "id": "case-shock",
-          "title": "Fall · Fieber, unklarer Fokus und fallender Blutdruck"
-        },
-        {
-          "id": "case-electrolytes",
-          "title": "Fall · Nierenfunktionsabfall, Elektrolytstörung und auffälliges EKG"
-        },
-        {
-          "id": "case-metabolic",
-          "title": "Fall · Bewusstseinsstörung und Stoffwechselentgleisung"
-        }
-      ]
-    },
-    {
-      "id": "w22",
-      "weeks": "22",
-      "title": "Dienstübergabe und Prioritäten",
-      "goal": "Mehrere Aufgaben nach Dringlichkeit ordnen und die Übergabe auf das Wesentliche begrenzen.",
-      "practice": "Drei parallele Anrufe priorisieren. Nach neuem Befund die Reihenfolge überprüfen.",
-      "lessons": [
-        {
-          "id": "case-abdomen",
-          "title": "Fall · Akuter Bauchschmerz"
-        },
-        {
-          "id": "case-neuro",
-          "title": "Fall · Neue neurologische Ausfälle"
-        },
-        {
-          "id": "case-duty",
-          "title": "Fall · Sturz und mehrere parallele Anrufe im Dienst"
-        }
-      ]
-    },
-    {
-      "id": "w23",
-      "weeks": "23",
-      "title": "Lücken schließen",
-      "goal": "Schwierige Karten und unsichere Themen gezielt erneut bearbeiten.",
-      "practice": "Zwei unsichere Wochen auswählen und die jeweilige Anwendungsaufgabe erneut lösen.",
-      "lessons": []
-    },
-    {
-      "id": "w24",
-      "weeks": "24",
-      "title": "Abschluss und Puffer",
-      "goal": "Versäumtes nachholen und klinische Entscheidungen erneut begründen.",
-      "practice": "Einen gemischten Fall lösen und drei persönliche Nachschlagethemen für den ersten Dienst notieren.",
-      "lessons": []
     }
   ]
 }

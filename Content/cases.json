@@ -1,0 +1,1264 @@
+{
+  "cases": [
+    {
+      "id": "case-stemi",
+      "title": "Vorderwand-STEMI in der ZNA",
+      "setting": "ZNA · 02:15 Uhr",
+      "category": "Kardiologie",
+      "difficulty": "Basis",
+      "minutes": 5,
+      "presentation": "58-jähriger Patient kommt mit dem RTW wegen seit 45 Minuten bestehendem, vernichtendem retrosternalem Druckschmerz mit Ausstrahlung in den linken Arm und Unterkiefer. Er ist kaltschweißig, blass und klagt über Übelkeit. Vorerkrankungen: arterielle Hypertonie, Nikotinabusus (35 Packungsjahre).",
+      "vitals": {
+        "hr": 94,
+        "bpSys": 148,
+        "bpDia": 88,
+        "spo2": 96,
+        "rr": 20,
+        "temp": 36.7,
+        "gcs": 15
+      },
+      "steps": [
+        {
+          "id": "case-stemi-step-1",
+          "title": "Erstbefund & 12-Kanal-EKG",
+          "narrative": "Binnen 5 Minuten nach Eintreffen liegt das 12-Kanal-EKG vor. Sie sehen ausgeprägte ST-Streckenhebungen über den Brustwandableitungen V2–V4 mit spiegelbildlichen Senkungen in II, III und aVF. Ihr Krankenhaus verfügt über ein 24/7-Herzkatheterlabor.",
+          "ecgPreset": "stemi",
+          "question": "Welche Diagnose stellen Sie und welches Vorgehen hat jetzt oberste Priorität?",
+          "options": [
+            "Erst das hochsensitive Troponin T abwarten, um einen NSTEMI sicher von einem STEMI abzugrenzen.",
+            "Sofortige Diagnose Vorderwand-STEMI: Katheterlabor umgehend aktivieren, Zielzeit Door-to-Wire ≤ 60 Minuten.",
+            "Sofortige systemische Lysetherapie in der ZNA einleiten, da dies schneller wirkt als der Transport ins HKL.",
+            "Bei normwertigem Blutdruck zunächst ein Thorax-Röntgen zum Ausschluss einer Aortendissektion anfordern."
+          ],
+          "correctIndex": 1,
+          "feedback": "Bei eindeutigem STEMI im 12-Kanal-EKG wird die Diagnose klinisch-elektrokardiographisch gestellt — auf Troponin darf niemals gewartet werden! Im PCI-Zentrum gilt das Ziel Door-to-Wire ≤ 60 Minuten (ab Erstkontakt ≤ 90 Min., bei Transfer ≤ 120 Min.). Eine Lysetherapie ist nur indiziert, wenn eine PCI nicht innerhalb von 120 Minuten erreichbar ist."
+        },
+        {
+          "id": "case-stemi-step-2",
+          "title": "Akutmedikation in der ZNA",
+          "narrative": "Das Katheterteam ist in 15 Minuten startklar. Der Patient gibt auf der NRS weiterhin Schmerzen 8/10 an. Die Sauerstoffsättigung liegt stabil bei 96 % unter Raumluft, die Lunge ist auskultatorisch frei.",
+          "question": "Welche Akutmedikation ist jetzt leitliniengerecht?",
+          "options": [
+            "Routinemäßig 6 L/min Sauerstoff über Maske, ASS 500 mg p.o. und Betablocker i.v. zur Herzfrequenzsenkung.",
+            "Lediglich Nitroglycerin-Spray sublingual und Abwarten der Antikoagulation bis zur Koronarangiographie.",
+            "ASS 250 mg i.v., unfraktioniertes Heparin (UFH 70–100 IE/kg i.v.), titriert Morphin i.v. (z. B. 2–5 mg) — kein Sauerstoff bei SpO₂ 96 %.",
+            "ASS 250 mg i.v., Fondaparinux 2,5 mg s.c. und sofortige hochdosierte Furosemid-Gabe."
+          ],
+          "correctIndex": 2,
+          "feedback": "Standard beim STEMI sind ASS (150–300 mg i.v. oder p.o.) und UFH i.v. (alternativ Enoxaparin; Fondaparinux ist bei primärer PCI kontraindiziert wegen Katheterthrombosen). Sauerstoff wird gemäß ESC-Leitlinie erst bei SpO₂ < 90 % gegeben, da Hyperoxie vasokonstriktiv wirkt. Titriertes Morphin lindert Schmerz und Sympathikusaktivierung; P2Y12-Inhibitor (Prasugrel/Ticagrelor) erfolgt nach Hausstandard bzw. im HKL."
+        },
+        {
+          "id": "case-stemi-step-3",
+          "title": "Akute Rhythmusstörung vor dem HKL",
+          "narrative": "Noch während der Umlagerung auf die Transportliege wird der Patient plötzlich stark benommen, blass und der Blutdruck fällt auf 78/46 mmHg ab. Der Carotispuls ist schwach tastbar. Defibrillator-Elektroden sind bereits geklebt. Der Monitor zeigt eine regelmäßige Breitkomplextachykardie mit 165/min.",
+          "ecgPreset": "vtach",
+          "question": "Welche Sofortmaßnahme ergreifen Sie jetzt?",
+          "options": [
+            "Sofortige synchronisierte elektrische Kardioversion (z. B. 120–150 J biphasisch) nach kurzer Analgosedierung.",
+            "Adenosin 6 mg rasch i.v. im Bolus zur Differenzierung zwischen SVT und VT applizieren.",
+            "Amiodaron 300 mg über 30 Minuten als Kurzinfusion laufen lassen und den Effekt abwarten.",
+            "Sofortige Thoraxkompressionen ohne Rhythmusanalyse beginnen und Adrenalin 1 mg i.v. spritzen."
+          ],
+          "correctIndex": 0,
+          "feedback": "Es liegt eine hämodynamisch instabile monomorphe Kammertachykardie (VT) mit tastbarem Puls vor (Schockzeichen, Bewusstseinstrübung). Therapie der ersten Wahl ist die sofortige synchronisierte elektrische Kardioversion! Adenosin ist bei regelmäßiger Breitkomplextachykardie im Rahmen eines STEMI gefährlich verzögernd, und bei fehlendem Puls wäre eine unsynchronisierte Defibrillation + CPR erforderlich."
+        }
+      ],
+      "debrief": {
+        "summary": "Beim Vorderwand-STEMI zählt jede Minute bis zur Wiedereröffnung des Gefäßes (RIVA). Diagnostik aus dem 12-Kanal-EKG binnen 10 Minuten, gezielte Antithrombotika ohne unnötige Sauerstoffgabe und konsequente Defi-Bereitschaft retten Leben.",
+        "keyActions": [
+          "12-Kanal-EKG innerhalb von 10 Minuten schreiben und sofort befunden.",
+          "Herzkatheterlabor direkt alarmieren (Door-to-Wire ≤ 60 Min.) — niemals auf Troponin warten.",
+          "ASS i.v. + UFH i.v. + titrierte Analgesie; O₂ erst ab SpO₂ < 90 %.",
+          "Defi-Pads frühzeitig kleben; instabile VT mit Puls sofort synchronisiert kardiovertieren."
+        ],
+        "pitfall": "Das Warten auf den Labor-Troponinwert bei eindeutigem STEMI im EKG kostet wertvolle Zeit und Myokard. Ebenso gefährlich ist der Versuch, eine instabile Kammertachykardie primär medikamentös statt elektrisch zu behandeln."
+      }
+    },
+    {
+      "id": "case-hyperkalemia",
+      "title": "Dialysepatient mit Schwäche & Zelt-T-EKG",
+      "setting": "ZNA · 19:40 Uhr",
+      "category": "Nephrologie & Notfall",
+      "difficulty": "Basis",
+      "minutes": 5,
+      "presentation": "67-jähriger Patient mit terminaler Niereninsuffizienz (Hämodialyse Mo/Mi/Fr) stellt sich am Sonntagabend vor. Er hat die Dialyse am Freitag wegen einer Familienfeier ausgelassen. Seit dem Nachmittag klagt er über ausgeprägte Muskelschwäche in den Beinen, Kribbeln um den Mund und allgemeines Unwohlsein.",
+      "vitals": {
+        "hr": 52,
+        "bpSys": 156,
+        "bpDia": 84,
+        "spo2": 97,
+        "rr": 22,
+        "temp": 36.5,
+        "gcs": 15
+      },
+      "steps": [
+        {
+          "id": "case-hyperkalemia-step-1",
+          "title": "EKG & Notfall-BGA",
+          "narrative": "Das unmittelbar geschriebene 12-Kanal-EKG zeigt spitze, hochgipflige, symmetrische T-Wellen („Zelt-T“) sowie einen beginnend verbreiterten QRS-Komplex. Gleichzeitig liefert die venöse BGA kritische Werte.",
+          "ecgPreset": "hyperkalemia",
+          "labItems": [
+            {
+              "name": "Kalium (K⁺)",
+              "value": "7,4",
+              "unit": "mmol/L",
+              "reference": "3,5–5,1",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "pH (venös)",
+              "value": "7,26",
+              "unit": "",
+              "reference": "7,32–7,42",
+              "status": "low"
+            },
+            {
+              "name": "HCO₃⁻",
+              "value": "16,2",
+              "unit": "mmol/L",
+              "reference": "22–26",
+              "status": "low"
+            },
+            {
+              "name": "Kreatinin",
+              "value": "9,8",
+              "unit": "mg/dL",
+              "reference": "0,7–1,2",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Natrium (Na⁺)",
+              "value": "136",
+              "unit": "mmol/L",
+              "reference": "135–145",
+              "status": "normal"
+            }
+          ],
+          "question": "Welche Maßnahme hat in den nächsten 60 Sekunden absolute Priorität?",
+          "options": [
+            "10 ml Calciumgluconat 10 % langsam i.v. über 2–5 Minuten unter kontinuierlichem EKG-Monitoring.",
+            "Sofortige Gabe von 80 mg Furosemid i.v. zur raschen renalen Kaliumausscheidung.",
+            "Orale Gabe eines Kaliumbinders (Natriumzirconiumcyclosilicat) und EKG-Kontrolle in 2 Stunden.",
+            "Erst venöse Blutabnahme fürs Zentrallabor abwarten, um eine Pseudohyperkaliämie durch Hämolyse auszuschließen."
+          ],
+          "correctIndex": 0,
+          "feedback": "Bei Hyperkaliämie mit EKG-Veränderungen (Zelt-T, QRS-Verbreiterung) drohen unmittelbar Kammerflimmern oder Asystolie! Calciumgluconat 10 % (10 ml langsam i.v.) stabilisiert innerhalb von 1–3 Minuten das myokardiale Ruhemembranpotential (Wirkdauer ca. 30–60 Min.). Es senkt den Kaliumspiegel NICHT, verschafft aber lebensrettende Zeit. Bei EKG-Veränderungen niemals auf das Zentrallabor warten!"
+        },
+        {
+          "id": "case-hyperkalemia-step-2",
+          "title": "Akute Kalium-Umverteilung (Shift)",
+          "narrative": "Nach Calciumgluconat verschmälert sich der QRS-Komplex am Monitor rasch. Nun müssen Sie den Serumkaliumspiegel innerhalb von 15–30 Minuten effektiv absenken.",
+          "question": "Welche Kombination bewirkt den schnellsten und zuverlässigsten Kalium-Shift nach intrazellulär?",
+          "options": [
+            "100 ml Natriumbikarbonat 8,4 % als alleinige Monotherapie im Schuss.",
+            "Calciumgluconat dreimal im Abstand von 5 Minuten wiederholen, bis Kalium < 5,5 mmol/L fällt.",
+            "20 mg Dexamethason i.v. und 1.000 ml Ringer-Laktat-Lösung über 30 Minuten.",
+            "10 IE Normalinsulin i.v. kombiniert mit 25–50 g Glukose (z. B. 250 ml G10 %) plus Salbutamol 10–20 mg vernebelt."
+          ],
+          "correctIndex": 3,
+          "feedback": "Insulin stimuliert die Na⁺/K⁺-ATPase und senkt K⁺ innerhalb von 15–30 Minuten um ca. 0,6–1,0 mmol/L (Wirkung 2–4 h). Glukose verhindert eine Hypoglykämie — bei Niereninsuffizienz engmaschige BZ-Kontrollen über mindestens 6 Stunden wegen verzögerten Insulinabbaus! Hochdosiertes inhalatives Salbutamol (10–20 mg) wirkt synergistisch. Ringer-Laktat enthält Kalium und ist hier ungünstig."
+        },
+        {
+          "id": "case-hyperkalemia-step-3",
+          "title": "Definitive Elimination",
+          "narrative": "35 Minuten nach Insulin-Glukose und Salbutamol liegt das Kalium in der Kontroll-BGA bei 6,4 mmol/L, der Patient ist wach und stabil. Auf Nachfrage berichtet er, seit über einem Jahr keine eigene Urinausscheidung mehr zu haben (Anurie).",
+          "question": "Wie stellen Sie die definitive Kalium-Elimination aus dem Körper sicher?",
+          "options": [
+            "Hochdosierte Schleifendiuretika-Therapie (Furosemid 250 mg Perfusor) auf der Normalstation beginnen.",
+            "Patienten nach Normalisierung des EKG mit einem Rezept für Kaliumbinder nach Hause entlassen.",
+            "Nephrologischen Hintergrunddienst alarmieren und eine umgehende Notfall-Hämodialyse über den Shunt organisieren.",
+            "Fortführung von Calciumgluconat als Dauerinfusion bis zur regulären Dialyse am Montagmittag."
+          ],
+          "correctIndex": 2,
+          "feedback": "Shift-Maßnahmen verlagern Kalium nur vorübergehend in die Zellen — nach einigen Stunden steigt es wieder an! Bei einem anurischen Dialysepatienten sind Diuretika wirkungslos. Die einzige rasche, sichere und definitive Elimination ist die Notfall-Hämodialyse. Bis zum Dialysebeginn bleibt der Patient streng am Monitor (IMC/ZNA)."
+        }
+      ],
+      "debrief": {
+        "summary": "Die lebensbedrohliche Hyperkaliämie folgt dem klaren 3-Säulen-Prinzip: (1) Membranstabilisierung mit Calciumgluconat, (2) intrazellulärer Shift mit Insulin/Glukose + Salbutamol und (3) definitive Elimination (bei Anurie: Notfall-Dialyse).",
+        "keyActions": [
+          "Bei EKG-Veränderungen sofort 10 ml Calciumgluconat 10 % i.v. unter Monitorüberwachung.",
+          "Insulin (10 IE Normalinsulin) + Glukose (z. B. 250 ml G10 %) + Salbutamol vernebelt zum Shift.",
+          "Engmaschige Blutzuckerkontrollen über 6 h (erhöhtes Hypoglykämierisiko bei Niereninsuffizienz).",
+          "Definitive Elimination sichern: Notfall-Hämodialyse bei Anurie/Dialysepflicht."
+        ],
+        "pitfall": "Zwei klassische Fehler im Nachtdienst: Erstens zu glauben, Calciumgluconat senke den Kaliumwert, und zweitens die verzögerte Hypoglykämie nach Insulin-Glukose bei terminaler Niereninsuffizienz zu übersehen."
+      }
+    },
+    {
+      "id": "case-sepsis",
+      "title": "Fieber, Verwirrtheit & Hypotonie (Urosepsis)",
+      "setting": "ZNA · 23:10 Uhr",
+      "category": "Infektiologie & Intensiv",
+      "difficulty": "Basis",
+      "minutes": 6,
+      "presentation": "74-jährige Pflegeheimbewohnerin wird mit neu aufgetretener Verwirrtheit, Schüttelfrost und allgemeiner Schwäche eingeliefert. Sie trägt einen suprapubischen Blasenkatheter; im Auffangbeutel zeigt sich stark trüber, flockiger Urin. Die Haut der Extremitäten ist marmoriert und kühl.",
+      "vitals": {
+        "hr": 118,
+        "bpSys": 82,
+        "bpDia": 46,
+        "spo2": 93,
+        "rr": 26,
+        "temp": 39.2,
+        "gcs": 13
+      },
+      "steps": [
+        {
+          "id": "case-sepsis-step-1",
+          "title": "Sepsis-Erkennung & Hour-1-Bundle",
+          "narrative": "Der berechnete mittlere arterielle Druck (MAD) liegt bei 58 mmHg, die Patientin ist tachypnoeisch und desorientiert. Erste BGA- und Laborwerte treffen ein.",
+          "labItems": [
+            {
+              "name": "Laktat",
+              "value": "4,6",
+              "unit": "mmol/L",
+              "reference": "0,5–2,0",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Procalcitonin (PCT)",
+              "value": "18,4",
+              "unit": "ng/mL",
+              "reference": "< 0,5",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "CRP",
+              "value": "245",
+              "unit": "mg/L",
+              "reference": "< 5",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Leukozyten",
+              "value": "19,8",
+              "unit": "/nL",
+              "reference": "4,0–10,0",
+              "status": "high"
+            },
+            {
+              "name": "Thrombozyten",
+              "value": "92",
+              "unit": "/nL",
+              "reference": "150–400",
+              "status": "low"
+            },
+            {
+              "name": "Kreatinin",
+              "value": "2,3",
+              "unit": "mg/dL",
+              "reference": "0,5–1,0",
+              "status": "high"
+            }
+          ],
+          "question": "Welche Maßnahmen müssen gemäß Surviving-Sepsis-Campaign (Hour-1-Bundle) innerhalb der ersten Stunde eingeleitet werden?",
+          "options": [
+            "Zunächst Antipyrese mit Paracetamol, Urinkultur anlegen und auf das Antibiogramm warten, bevor Antibiotika starten.",
+            "Nur orale Antibiotika über eine Magensonde geben und 500 ml NaCl über 6 Stunden laufen lassen.",
+            "Zuerst ein Schädel-CT wegen der Verwirrtheit durchführen und Antibiotika erst nach Rückkehr aus der Radiologie verabreichen.",
+            "2 Paar Blutkulturen + Urinkultur abnehmen, sofort kalkulierte i.v.-Breitspektrum-Antibiose starten, Kristalloide infundieren und Laktat-Kontrolle planen."
+          ],
+          "correctIndex": 3,
+          "feedback": "Es liegt eine schwere Urosepsis mit Multiorganbeteiligung (Vigilanz, Niere, Gerinnung, Hyperlaktatämie) und drohendem septischem Schock vor! Jede Stunde Verzögerung der Antibiotikagabe erhöht die Sterblichkeit signifikant. Immer zuerst 2 Paar Blutkulturen + Urinkultur (ohne die Antibiose zu verzögern!), dann sofort i.v.-Antibiose und kristalloider Volumenersatz."
+        },
+        {
+          "id": "case-sepsis-step-2",
+          "title": "Antibiotikawahl & Fokussuche",
+          "narrative": "Die Patientin war vor 4 Wochen stationär in einer Klinik; ein aktueller MRGN-Status ist nicht bekannt. Der suprapubische Katheter wurde zuletzt vor 6 Wochen gewechselt.",
+          "question": "Welche Kombination aus kalkulierter Antibiose und Fokusabklärung ist jetzt optimal?",
+          "options": [
+            "Cefuroxim 1,5 g i.v. als Monotherapie; weitere Bildgebung ist bei eindeutigem Urinbefund unnötig.",
+            "Piperacillin/Tazobactam i.v. (bzw. Meropenem bei schwerstem Schock/ESBL-Verdacht) plus zügige Nierensonographie zum Ausschluss eines Harnstaus und Katheterwechsel.",
+            "Fosfomycin 3 g einmalig p.o. und Spülung des liegenden Katheters mit NaCl.",
+            "Vancomycin i.v. als Monotherapie, da Harnwegsinfekte meist durch Staphylokokken verursacht sind."
+          ],
+          "correctIndex": 1,
+          "feedback": "Bei nosokomial/pflegeheimassoziierter schwerer Urosepsis muss das Erregerspektrum Enterobakterien und Pseudomonas (bei ESBL-Risiko/schwerem Schock ggf. Carbapenem) sicher abdecken — Cefuroxim oder Fosfomycin reichen keinesfalls! Entscheidend ist zudem die rasche Nierensonographie: Eine obstruktive Pyelonephritis (Harnstau) ist ein urologischer Notfall und erfordert eine umgehende Harnableitung!"
+        },
+        {
+          "id": "case-sepsis-step-3",
+          "title": "Vasopressor-Therapie im septischen Schock",
+          "narrative": "Nach 1.500 ml balancierter Vollelektrolytlösung bleibt der Blutdruck bei 84/48 mmHg (MAD 60 mmHg), die Patientin ist weiter oligurisch, das Kontroll-Laktat beträgt 4,3 mmol/L. Ein ZVK liegt noch nicht, aber zwei gut laufende großlumige periphere Zugänge sind etabliert.",
+          "question": "Wie stabilisieren Sie den Kreislauf jetzt leitliniengerecht?",
+          "options": [
+            "Noradrenalin als Vasopressor der 1. Wahl starten (Ziel-MAD ≥ 65 mmHg) — überbrückend auch über sicheren peripheren Zugang bis der ZVK liegt — und Intensivübernahme einleiten.",
+            "Weiter unbegrenzt Kristalloide nachgießen (insgesamt 6 Liter), bis der systolische Druck 120 mmHg erreicht.",
+            "Dopamin als Nierenschutz-Perfusor starten, um die Diurese wieder in Gang zu bringen.",
+            "Mit Katecholaminen streng warten, bis auf der Intensivstation ein ZVK gelegt und röntgenologisch kontrolliert wurde."
+          ],
+          "correctIndex": 0,
+          "feedback": "Bei persistierender Hypotonie trotz initialer Volumengabe liegt ein septischer Schock vor. Noradrenalin ist Vasopressor der ersten Wahl mit Ziel-MAD ≥ 65 mmHg. Laut aktueller Surviving-Sepsis-Leitlinie darf und soll Noradrenalin verdünnt kurzfristig über einen sicheren, proximalen peripheren Zugang gestartet werden, um gefährliche Hypotoniephasen bis zur ZVK-Anlage zu vermeiden!"
+        }
+      ],
+      "debrief": {
+        "summary": "Sepsis ist ein zeitkritischer Notfall auf Augenhöhe mit Herzinfarkt und Schlaganfall. Frühe Erkennung, das Hour-1-Bundle, rasche Fokuskontrolle (Harnstau ausschließen!) und rechtzeitiger Noradrenalin-Start bestimmen die Prognose.",
+        "keyActions": [
+          "Sofort 2 Paar Blutkulturen + Urinkultur, dann i.v.-Breitspektrum-Antibiose innerhalb < 1 Stunde.",
+          "Balancierte Kristalloide gesteuert nach Volumenreagibilität — keine blinde Volumenüberladung.",
+          "Noradrenalin frühzeitig starten (Ziel-MAD ≥ 65 mmHg), ggf. überbrückend peripher.",
+          "Fokussanierung prüfen: Nierensonographie (Harnstau?) und Katheterwechsel."
+        ],
+        "pitfall": "Eine gestaute infizierte Niere (obstruktive Urosepsis) lässt sich allein mit Antibiotika nicht beherrschen — ohne Nierensonographie und urologische Ableitung (DJ-Katheter/Nephrostomie) droht ein therapierefraktärer Schock."
+      }
+    },
+    {
+      "id": "case-afib",
+      "title": "Plötzliches Herzrasen & Schwindel (TAA)",
+      "setting": "ZNA · 14:20 Uhr",
+      "category": "Kardiologie",
+      "difficulty": "Basis",
+      "minutes": 5,
+      "presentation": "69-jährige Patientin stellt sich selbstständig in der ZNA vor. Seit heute Morgen um 08:00 Uhr verspürt sie plötzlich ein starkes, unregelmäßiges Herzklopfen, Luftnot beim Treppensteigen und leichten Schwindel. Keine Brustschmerzen, keine Synkope. Vorerkrankungen: arterielle Hypertonie und Diabetes mellitus Typ 2.",
+      "vitals": {
+        "hr": 138,
+        "bpSys": 126,
+        "bpDia": 78,
+        "spo2": 97,
+        "rr": 18,
+        "temp": 36.8,
+        "gcs": 15
+      },
+      "steps": [
+        {
+          "id": "case-afib-step-1",
+          "title": "EKG-Diagnose & Stabilitätsprüfung",
+          "narrative": "Das 12-Kanal-EKG zeigt schmale QRS-Komplexe mit absolut arrhythmischen RR-Abständen ohne erkennbare P-Wellen bei einer Kammerfrequenz um 138/min.",
+          "ecgPreset": "afib",
+          "question": "Wie lautet Ihre EKG-Diagnose und welches Kriterium bestimmt die unmittelbare Dringlichkeit?",
+          "options": [
+            "Vorhofflattern mit 2:1-Überleitung; immer sofortige elektrische Kardioversion erforderlich.",
+            "Sinustachykardie bei Angststörung; Beruhigung und ambulante Vorstellung beim Hausarzt.",
+            "Tachyarrhythmia absoluta bei Vorhofflimmern; entscheidend ist zuerst die Prüfung auf hämodynamische Instabilität (Schock, Synkope, akute Ischämie, Lungenödem).",
+            "AV-Knoten-Reentry-Tachykardie (AVNRT); sofortige Gabe von Adenosin 6 mg i.v."
+          ],
+          "correctIndex": 2,
+          "feedback": "Absolut unregelmäßige RR-Abstände und fehlende P-Wellen definieren das Vorhofflimmern (hier als Tachyarrhythmia absoluta). Vor jeder Medikamentengabe wird die hämodynamische Stabilität geprüft: Nur bei Instabilität (Hypotonie, Schock, akute Herzinsuffizienz, Angina pectoris) erfolgt die sofortige elektrische Kardioversion. Unsere Patientin ist stabil."
+        },
+        {
+          "id": "case-afib-step-2",
+          "title": "Akute Frequenzkontrolle & Ursachencheck",
+          "narrative": "Im orientierenden Bedside-Echo zeigt sich eine gute linksventrikuläre Pumpfunktion (LVEF ~60 %) ohne relevanten Klappenfehler. Die ersten Laborwerte sind eingetroffen.",
+          "labItems": [
+            {
+              "name": "Kalium (K⁺)",
+              "value": "4,1",
+              "unit": "mmol/L",
+              "reference": "3,5–5,1",
+              "status": "normal"
+            },
+            {
+              "name": "TSH",
+              "value": "1,8",
+              "unit": "mU/L",
+              "reference": "0,4–4,0",
+              "status": "normal"
+            },
+            {
+              "name": "Hämoglobin",
+              "value": "13,1",
+              "unit": "g/dL",
+              "reference": "12,0–16,0",
+              "status": "normal"
+            },
+            {
+              "name": "hs-Troponin T",
+              "value": "11",
+              "unit": "ng/L",
+              "reference": "< 14",
+              "status": "normal"
+            }
+          ],
+          "question": "Welches Medikament wählen Sie zur akuten Frequenzkontrolle bei erhaltener Pumpfunktion?",
+          "options": [
+            "Hochdosierte Digitoxin-Aufsättigung als Mittel der 1. Wahl bei akutem Beginn.",
+            "Adenosin 12 mg schnell i.v. zum dauerhaften Terminieren des Vorhofflimmerns.",
+            "Atropin 0,5 mg i.v. zur Stabilisierung der AV-Überleitung.",
+            "Metoprolol 2,5–5 mg langsam i.v. (titriert) oder p.o. mit Ziel-Ruhefrequenz initial < 110/min."
+          ],
+          "correctIndex": 3,
+          "feedback": "Bei hämodynamisch stabilem tachykardem Vorhofflimmern und erhaltener LVEF sind Betablocker (z. B. Metoprolol, Bisoprolol) oder Nicht-Dihydropyridin-Kalziumantagonisten (Verapamil/Diltiazem) Mittel der ersten Wahl zur Frequenzkontrolle. Ziel ist initial eine milde Frequenzkontrolle (< 110/min). Digitalis wirkt verzögert und bei hohem Sympathikotonus schwach."
+        },
+        {
+          "id": "case-afib-step-3",
+          "title": "Schlaganfallprophylaxe & Kardioversion",
+          "narrative": "Nach 5 mg Metoprolol i.v. sinkt die Herzfrequenz auf 92/min, der Schwindel bessert sich deutlich. Die Patientin ist 69 Jahre alt, hat Hypertonie und Diabetes mellitus Typ 2 (CHA₂DS₂-VA-Score = 3). Der Beginn war eindeutig vor 6 Stunden, sie nimmt bisher keine Antikoagulation.",
+          "question": "Wie entscheiden Sie leitliniengerecht (ESC 2024) bezüglich Antikoagulation und Kardioversion?",
+          "options": [
+            "Da das Vorhofflimmern erst seit 6 Stunden besteht, ist nach erfolgreicher Kardioversion keinerlei Antikoagulation nötig.",
+            "Eine dauerhafte orale Antikoagulation (DOAK) ist bei CHA₂DS₂-VA = 3 klar indiziert und wird sofort begonnen; eine frühzeitige Kardioversion (< 24 h ab sicherem Onset) ist unter sofortiger therapeutischer Antikoagulation möglich.",
+            "ASS 100 mg täglich reicht zur Schlaganfallprophylaxe vollkommen aus.",
+            "Eine Kardioversion ist bei erstmaligem Vorhofflimmern grundsätzlich kontraindiziert."
+          ],
+          "correctIndex": 1,
+          "feedback": "Bei einem CHA₂DS₂-VA-Score ≥ 2 (hier 3 Punkte: Alter 65–74, Hypertonie, Diabetes) besteht eine klare Klasse-I-Indikation zur dauerhaften oralen Antikoagulation (vorzugsweise DOAK) — unabhängig davon, ob kardiovertiert wird! ASS schützt beim VHF nicht ausreichend vor Schlaganfällen. Bei sicherem Beginn < 24 h (ESC 2024) darf unter sofort begonnener therapeutischer Antikoagulation auch ohne vorherige TEE kardiovertiert werden; bei unklarem Onset oder > 24 h sind TEE oder 3 Wochen effektive OAK vorab nötig."
+        }
+      ],
+      "debrief": {
+        "summary": "Das Management von Vorhofflimmern folgt dem strukturierten Vorgehen: Stabilität prüfen, sekundäre Auslöser (Elektrolyte, Schilddrüse, Infekt, Ischämie) ausschließen, Frequenz kontrollieren und Schlaganfallrisiko (CHA₂DS₂-VA) konsequent behandeln.",
+        "keyActions": [
+          "Immer zuerst hämodynamische Stabilität prüfen (Instabilität → sofortige elektrische Kardioversion).",
+          "Sekundäre Trigger abklären: Kalium, Magnesium, TSH, Infekt, Anämie, Lungenembolie.",
+          "Bei stabiler TAA und guter LVEF Betablocker zur Frequenzkontrolle (Ziel < 110/min).",
+          "Schlaganfallrisiko per CHA₂DS₂-VA berechnen; ab ≥ 2 Punkten dauerhafte OAK (DOAK) einleiten."
+        ],
+        "pitfall": "Eine Kardioversion bei unklarem Symptombeginn oder > 24–48 h ohne vorherige TEE oder 3-wöchige Antikoagulation kann linksatriale Thromben mobilisieren und einen schweren Schlaganfall auslösen."
+      }
+    },
+    {
+      "id": "case-pe",
+      "title": "Akute Dyspnoe 10 Tage nach Knie-TEP",
+      "setting": "Orthopädie-Station · 16:45 Uhr",
+      "category": "Pneumologie & Gefäße",
+      "difficulty": "Klinik",
+      "minutes": 6,
+      "presentation": "63-jähriger Patient, 10 Tage nach Knie-TEP links, hat die Thromboseprophylaxe mit NMH vor 3 Tagen eigenmächtig pausiert. Beim Aufstehen zur Toilette erleidet er plötzlich starke Luftnot, atemabhängige Schmerzen rechts-thorakal und eine Präsynkope. Das linke Bein ist geschwollen und druckschmerzhaft.",
+      "vitals": {
+        "hr": 114,
+        "bpSys": 104,
+        "bpDia": 68,
+        "spo2": 89,
+        "rr": 24,
+        "temp": 37.1,
+        "gcs": 15
+      },
+      "steps": [
+        {
+          "id": "case-pe-step-1",
+          "title": "Vortestwahrscheinlichkeit & Diagnostik",
+          "narrative": "Sie geben sofort 4 L/min Sauerstoff über Nasenbrille (SpO₂ steigt auf 94 %). Die Auskultation der Lunge ist unauffällig. Die arterielle BGA und erste Blutwerte liegen vor.",
+          "labItems": [
+            {
+              "name": "pO₂ (arteriell)",
+              "value": "58",
+              "unit": "mmHg",
+              "reference": "75–100",
+              "status": "low"
+            },
+            {
+              "name": "pCO₂ (arteriell)",
+              "value": "31",
+              "unit": "mmHg",
+              "reference": "35–45",
+              "status": "low"
+            },
+            {
+              "name": "pH",
+              "value": "7,46",
+              "unit": "",
+              "reference": "7,35–7,45",
+              "status": "high"
+            },
+            {
+              "name": "D-Dimere",
+              "value": "4,8",
+              "unit": "mg/L",
+              "reference": "< 0,5",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "hs-Troponin T",
+              "value": "68",
+              "unit": "ng/L",
+              "reference": "< 14",
+              "status": "high"
+            },
+            {
+              "name": "NT-proBNP",
+              "value": "1850",
+              "unit": "pg/mL",
+              "reference": "< 125",
+              "status": "high"
+            }
+          ],
+          "question": "Wie bewerten Sie die Vortestwahrscheinlichkeit und welche Bildgebung ist jetzt Methode der Wahl?",
+          "options": [
+            "Hohe klinische Wahrscheinlichkeit (Z. n. OP, TVT-Zeichen, Tachykardie, wahrscheinlichste Diagnose LE): unverzügliche CT-Pulmonalisangiographie (CTPA) — auf D-Dimere hätte man nicht warten dürfen.",
+            "Bei niedriger Vortestwahrscheinlichkeit reicht ein unauffälliges Röntgen-Thorax zum Ausschluss einer Lungenembolie.",
+            "Zunächst eine Spirometrie und ein Belastungs-EKG am nächsten Werktag vereinbaren.",
+            "Da die D-Dimere nach einer Operation ohnehin erhöht sind, ist eine Lungenembolie unwahrscheinlich."
+          ],
+          "correctIndex": 0,
+          "feedback": "Der Wells-Score ist eindeutig hoch (TVT-Zeichen, LE wahrscheinlichste Diagnose, HF > 100, kürzliche OP). Bei hoher Vortestwahrscheinlichkeit wird direkt die CT-Pulmonalisangiographie (CTPA) durchgeführt — ein D-Dimer-Test ist hier nicht indiziert und verzögert nur die Diagnostik. Typisch in der BGA ist die Hypoxämie mit respiratorischer Alkalose durch Hyperventilation."
+        },
+        {
+          "id": "case-pe-step-2",
+          "title": "Risikostratifizierung & Akuttherapie",
+          "narrative": "Die CTPA bestätigt eine ausgedehnte bilaterale zentrale Lungenembolie mit deutlicher Rechtsherzbelastung (RV/LV-Ratio 1,3). Der Blutdruck ist aktuell mit 102/66 mmHg stabil, HF 112/min, Troponin T und NT-proBNP sind beide erhöht.",
+          "question": "Welche Risikogruppe liegt nach ESC-Leitlinie vor und wie behandeln Sie unmittelbar?",
+          "options": [
+            "Niedrigrisiko-LE: sofortige Entlassung mit oralem Rivaroxaban möglich.",
+            "Intermediär-hohes Risiko (normoton, aber RV-Dysfunktion UND Troponin-Erhöhung): sofortige therapeutische Antikoagulation (NMH oder UFH i.v.) und engmaschige Überwachung auf IMC/ICU — keine primäre Systemlyse.",
+            "Hochrisiko-LE: sofortige systemische Thrombolyse mit Alteplase 100 mg trotz stabilem Blutdruck.",
+            "Antikoagulation wegen der 10 Tage zurückliegenden Knie-TEP für mindestens 72 Stunden aufschieben."
+          ],
+          "correctIndex": 1,
+          "feedback": "Normotone Patienten mit sowohl Rechtsherzbelastung (CT/Echo) als auch erhöhtem Troponin fallen in die Kategorie ‚intermediär-hohes Risiko‘. Sie benötigen sofortige therapeutische Antikoagulation (bei drohender Instabilität oft UFH i.v. wegen guter Steuerbarkeit, sonst NMH) und engmaschiges Monitoring auf IMC/Intensivstation, um eine sekundäre Dekompensation sofort zu erkennen. Eine routinemäßige Systemlyse verursacht hier zu viele Blutungen."
+        },
+        {
+          "id": "case-pe-step-3",
+          "title": "Sekundäre Dekompensation auf IMC",
+          "narrative": "90 Minuten später auf der IMC fällt der Blutdruck plötzlich auf 76/44 mmHg ab, HF 134/min, der Patient wird kaltschweißig und unruhig. Sie erkennen den Übergang in einen obstruktiven Schock (Hochrisiko-LE). Beachten Sie die Knie-TEP vor 10 Tagen (erhöhtes Blutungsrisiko).",
+          "question": "Welche Kreislauf- und Reperfusionsstrategie ist jetzt entscheidend?",
+          "options": [
+            "Sofort 2.000 ml Kristalloid im Schuss geben, um den rechten Ventrikel maximal vorzuladen.",
+            "Auf eine Reperfusion verzichten und die UFH-Dosis lediglich verdoppeln.",
+            "Volumengabe streng begrenzen (max. ≤ 500 ml!), Noradrenalin zur Stabilisierung des Koronarperfusionsdrucks starten und umgehend eine Reperfusion (kathetergestützte Thrombektomie bei frischer OP-Anamnese oder Rescue-Lyse im PERT-Team) einleiten.",
+            "Sofortige Gabe von Furosemid 80 mg i.v. und Betablocker zur Frequenzsenkung."
+          ],
+          "correctIndex": 2,
+          "feedback": "Beim akuten Rechtsherzversagen führt aggressive Volumengabe zur Überdehnung des RV, Septum-Shift nach links und weiterer Abnahme des linksventrikulären Schlagvolumens! Daher Volumen restriktiv (≤ 500 ml), frühzeitig Noradrenalin einsetzen und rasche Reperfusion über das Lungenembolie-Team (PERT) organisieren: Bei relativer Lyse-Kontraindikation (Knie-TEP vor 10 Tagen) ist die kathetergestützte Thrombektomie oft die ideale Option, sonst Rescue-Lyse."
+        }
+      ],
+      "debrief": {
+        "summary": "Die Lungenembolie erfordert zügige Diagnostik anhand der Vortestwahrscheinlichkeit, konsequente Risikostratifizierung (Schock? RV-Belastung? Troponin?) und ein wachsames Monitoring bei intermediär-hohem Risiko.",
+        "keyActions": [
+          "Bei hoher Vortestwahrscheinlichkeit sofort CTPA — kein Zeitverlust durch D-Dimere.",
+          "Risikostratifizierung nach Hämodynamik, RV-Belastung (CT/Echo) und Troponin/BNP.",
+          "Intermediär-hohes Risiko: sofortige therapeutische Antikoagulation + IMC/ICU-Monitoring.",
+          "Im obstruktiven Schock Volumen streng begrenzen, Noradrenalin starten und Reperfusion (Thrombektomie/Lyse) einleiten."
+        ],
+        "pitfall": "Massiver Volumenbolus bei akutem Rechtsherzversagen verschlechtert durch Ventrikel-Interdependenz die Kreislaufsituation rapide. Zudem sollte nach frischer größerer OP eine kathetergestützte Reperfusion frühzeitig mitgedacht werden."
+      }
+    },
+    {
+      "id": "case-dka",
+      "title": "Erbrechen, Bauchschmerz & Kussmaul-Atmung (DKA)",
+      "setting": "ZNA · 04:10 Uhr",
+      "category": "Endokrinologie & Stoffwechsel",
+      "difficulty": "Klinik",
+      "minutes": 6,
+      "presentation": "24-jähriger Student wird von seiner Mitbewohnerin gebracht. Seit 3 Tagen bestehen starker Durst, häufiges Wasserlassen, zunehmende Übelkeit, Erbrechen und diffuse Bauchschmerzen. Seit heute Nacht atmet er auffallend tief und schnell (Kussmaul-Atmung) mit fruchtigem Acetongeruch. Kein bekannter Diabetes.",
+      "vitals": {
+        "hr": 124,
+        "bpSys": 96,
+        "bpDia": 58,
+        "spo2": 99,
+        "rr": 30,
+        "temp": 37.4,
+        "gcs": 14
+      },
+      "steps": [
+        {
+          "id": "case-dka-step-1",
+          "title": "BGA, Elektrolyte & gefährliche Falle",
+          "narrative": "Der Patient wirkt exsikkiert (trockene Schleimhäute, stehende Hautfalten) und leicht somnolent. Die venöse BGA und Kapillarmessung ergeben das Vollbild einer schweren diabetischen Ketoazidose (Erstmanifestation eines Typ-1-Diabetes).",
+          "labItems": [
+            {
+              "name": "Glukose",
+              "value": "540",
+              "unit": "mg/dL",
+              "reference": "70–100",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "pH",
+              "value": "7,08",
+              "unit": "",
+              "reference": "7,35–7,45",
+              "status": "criticalLow"
+            },
+            {
+              "name": "HCO₃⁻",
+              "value": "7,2",
+              "unit": "mmol/L",
+              "reference": "22–26",
+              "status": "criticalLow"
+            },
+            {
+              "name": "pCO₂",
+              "value": "22",
+              "unit": "mmHg",
+              "reference": "35–45",
+              "status": "low"
+            },
+            {
+              "name": "Kalium (K⁺)",
+              "value": "3,2",
+              "unit": "mmol/L",
+              "reference": "3,5–5,1",
+              "status": "low"
+            },
+            {
+              "name": "Blutketone (β-HB)",
+              "value": "5,8",
+              "unit": "mmol/L",
+              "reference": "< 0,6",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Natrium (Na⁺)",
+              "value": "131",
+              "unit": "mmol/L",
+              "reference": "135–145",
+              "status": "low"
+            }
+          ],
+          "question": "Was ist beim vorliegenden Kaliumwert (3,2 mmol/L) vor dem Start von Insulin zwingend zu beachten?",
+          "options": [
+            "Sofort 20 IE Normalinsulin im Bolus spritzen, damit der Blutzucker rasch unter 200 mg/dL fällt.",
+            "Auf Kaliumgabe verzichten, da bei Azidose immer ein Gesamtkörper-Kaliumüberschuss besteht.",
+            "Sofort 200 ml Natriumbikarbonat 8,4 % infundieren, um den pH rasch auf 7,40 zu normalisieren.",
+            "Zuerst Volumen (z. B. 1.000 ml Kristalloid) UND sofortige i.v.-Kaliumsubstitution starten; Insulin erst beginnen, wenn Kalium ≥ 3,3–3,5 mmol/L liegt."
+          ],
+          "correctIndex": 3,
+          "feedback": "Achtung, klassische Lebensgefahr bei DKA! Durch osmotische Diurese besteht fast immer ein massives Gesamtkörper-Kaliumdefizit. Ist das Serumkalium trotz schwerer Azidose bereits < 3,3 mmol/L, stürzt es unter Insulin in den lebensbedrohlichen Arrhythmiebereich! Daher ZUERST Volumen + Kalium ersetzen und Insulin erst ab K⁺ ≥ 3,3–3,5 mmol/L starten. Natriumbikarbonat wird erst bei pH < 6,9–7,0 erwogen."
+        },
+        {
+          "id": "case-dka-step-2",
+          "title": "Insulinperfusor & Volumensteuerung",
+          "narrative": "Nach 1.000 ml Kristalloidlösung und 40 mval KCl über einen zweiten Zugang steigt das Kalium auf 3,8 mmol/L an. Der Patient wird auf die IMC aufgenommen.",
+          "question": "Wie dosieren und steuern Sie die Insulintherapie leitliniengerecht?",
+          "options": [
+            "Langwirksames Basalinsulin s.c. allein genügt, solange der Patient trinken kann.",
+            "Initial 0,5 IE/kg als i.v.-Bolus, dann 40 IE/h bis der Blutzucker innerhalb von 90 Minuten bei 100 mg/dL liegt.",
+            "Kontinuierlicher Normalinsulin-Perfusor mit 0,1 IE/kg/h (ohne i.v.-Bolus), Ziel-BZ-Abfall moderat ca. 50–75 mg/dL/h, stündliche BZ- und 1–2-stündliche BGA-/Kaliumkontrollen.",
+            "Insulinperfusor ohne weitere Kaliumsubstitution laufen lassen, da Kalium nun 3,8 mmol/L beträgt."
+          ],
+          "correctIndex": 2,
+          "feedback": "Standard bei DKA ist ein fixer Normalinsulin-Perfusor mit ca. 0,1 IE/kg/h (meist 5–8 IE/h) ohne Bolus. Ein zu schneller Abfall von Blutzucker und Osmolarität birgt das Risiko eines Hirnödems! Kalium muss unter laufender Insulintherapie engmaschig kontrolliert und meist kontinuierlich substituiert werden (Ziel-K⁺ 4,0–5,0 mmol/L)."
+        },
+        {
+          "id": "case-dka-step-3",
+          "title": "BZ < 200 mg/dL — aber Azidose noch da!",
+          "narrative": "Nach 7 Stunden Therapie liegt der Blutzucker bei 178 mg/dL. Die aktuelle BGA zeigt jedoch noch einen pH von 7,22, ein Bikarbonat von 12,5 mmol/L und Blutketone von 2,5 mmol/L.",
+          "question": "Wie passen Sie die laufende Therapie jetzt korrekt an?",
+          "options": [
+            "Insulinperfusor NICHT absetzen! Glukose 5–10 % parallel infundieren und Insulin reduziert weiterlaufen lassen, bis die Ketoazidose (pH > 7,3, HCO₃⁻ ≥ 15–18, Anionenlücke normal) behoben ist.",
+            "Insulinperfusor sofort abschalten, da sonst eine Hypoglykämie droht.",
+            "Ab sofort nur noch orale Apfelsaftschorle geben und den Patienten auf die Normalstation verlegen.",
+            "Sofort auf Metformin p.o. umstellen."
+          ],
+          "correctIndex": 0,
+          "feedback": "Der Blutzucker normalisiert sich bei DKA deutlich schneller als die Ketonämie und Azidose! Wird der Insulinperfusor zu früh gestoppt, schießt die Ketogenese sofort wieder an (Rebound-DKA). Ab BZ ≤ 200–250 mg/dL wird daher Glukose 5–10 % parallel zugeführt und Insulin weitergegeben, bis pH > 7,3, HCO₃⁻ ≥ 15–18 mmol/L und Ketone normalisiert sind — erst dann erfolgt die überlappende Umstellung auf s.c.-Insulin (1–2 h vor Perfusor-Stopp)."
+        }
+      ],
+      "debrief": {
+        "summary": "Die diabetische Ketoazidose wird kontrolliert über Volumen, Kalium und niedrigdosierten Insulinperfusor behandelt — Ziel ist nicht primär ein schneller BZ-Sturz, sondern die sichere Auflösung der Ketoazidose.",
+        "keyActions": [
+          "Kalium vor Insulin prüfen: Bei K⁺ < 3,3 mmol/L erst Volumen + Kalium, dann Insulin!",
+          "Flüssigkeitsausgleich mit Kristalloiden (initial ca. 1 L in der 1. Stunde, dann angepasst).",
+          "Normalinsulin-Perfusor mit 0,1 IE/kg/h ohne Bolus; engmaschige BZ- und BGA-Kontrollen.",
+          "Bei BZ < 200–250 mg/dL Glukose parallel zuführen und Insulin bis zur Azidose-Auflösung fortsetzen."
+        ],
+        "pitfall": "Insulin bei Hypokaliämie zu starten kann tödliche Arrhythmien auslösen; den Perfusor bei BZ < 200 mg/dL trotz fortbestehender Azidose zu stoppen führt zuverlässig zum DKA-Rebound."
+      }
+    },
+    {
+      "id": "case-avblock",
+      "title": "Synkope auf Station & Puls 38/min",
+      "setting": "Innere Normalstation · 07:35 Uhr",
+      "category": "Kardiologie",
+      "difficulty": "Klinik",
+      "minutes": 5,
+      "presentation": "78-jähriger Patient (stationär zur Schwindelabklärung) kollabiert morgens beim Aufstehen im Bad. Die Pflegekraft ruft Sie sofort: Nach 20 Sekunden ist er wieder ansprechbar, wirkt sehr blass, kaltschweißig und schwindelig. Im Medikationsplan fällt auf: Bisoprolol 10 mg und vor 5 Tagen neu angesetztes Verapamil 120 mg 2×/d.",
+      "vitals": {
+        "hr": 38,
+        "bpSys": 84,
+        "bpDia": 48,
+        "spo2": 95,
+        "rr": 18,
+        "temp": 36.4,
+        "gcs": 14
+      },
+      "steps": [
+        {
+          "id": "case-avblock-step-1",
+          "title": "Notfall-EKG am Bett",
+          "narrative": "Das Notfallteam bringt Monitor und 12-Kanal-EKG ans Bett. Sie sehen regelmäßige P-Wellen mit einer Vorhoffrequenz um 80/min und davon völlig unabhängige, verbreiterte QRS-Komplexe mit einer Kammerfrequenz von 38/min.",
+          "ecgPreset": "avblock3",
+          "question": "Welche Diagnose stellen Sie aus dem EKG und wie schätzen Sie das Risiko ein?",
+          "options": [
+            "Sinusbradykardie eines trainierten älteren Patienten; keine Akutmaßnahme nötig.",
+            "Kompletter AV-Block (AV-Block III°) mit ventrikulärem Ersatzrhythmus — instabile Bradykardie mit akutem Asystolie-Risiko!",
+            "AV-Block II° Typ Wenckebach; gutartig, Kontrolle im Langzeit-EKG ausreichend.",
+            "Vorhofflimmern mit langsamer Überleitung; sofortige elektrische Kardioversion."
+          ],
+          "correctIndex": 1,
+          "feedback": "Regelmäßige P-Wellen und völlig unabhängige QRS-Komplexe (AV-Dissoziation) beweisen einen AV-Block III°. Bei Hypotonie (84/48 mmHg), Schwindel, vorausgegangener Synkope (Adams-Stokes-Anfall) und breitem ventrikulärem Ersatzrhythmus besteht akute Lebensgefahr durch plötzliche Asystolie!"
+        },
+        {
+          "id": "case-avblock-step-2",
+          "title": "Akuttherapie nach ERC-Algorithmus",
+          "narrative": "Der Patient bleibt hypoton (82/46 mmHg) und klagt über zunehmendes Schwarzwerden vor den Augen. Ein Defibrillator mit Schrittmacherfunktion steht neben dem Bett.",
+          "question": "Welches Vorgehen entspricht dem ERC-Algorithmus für instabile Bradykardien?",
+          "options": [
+            "Atropin 0,5 mg i.v. als Erstversuch (max. 3 mg), gleichzeitig sofort Defi-Pads kleben und transkutanes Pacing bzw. Adrenalin-/Orciprenalin-Perfusor startklar machen.",
+            "Ausschließlich Atropin alle 10 Minuten bis zu einer Gesamtdosis von 10 mg spritzen.",
+            "Metoprolol 5 mg i.v. geben, um die Vorhoffrequenz zu verlangsamen.",
+            "Den Patienten sofort unbegleitet zum Röntgen-Thorax schicken."
+          ],
+          "correctIndex": 0,
+          "feedback": "Im ERC-Algorithmus wird initial Atropin 0,5 mg i.v. gegeben. Wichtig zu wissen: Bei infranodalem AV-Block III° mit breitem QRS-Komplex wirkt Atropin oft kaum oder gar nicht! Daher darf keine Zeit verloren werden — Defi-Pads sofort aufkleben, transkutanes Pacing (unter Analgosedierung!) oder Katecholamin-Bridging (Adrenalin 2–10 µg/min oder Orciprenalin/Isoprenalin) sofort einsetzen."
+        },
+        {
+          "id": "case-avblock-step-3",
+          "title": "Ursachenabklärung & Langzeitkonzept",
+          "narrative": "Unter niedrigdosiertem Adrenalin-Perfusor (und Pacer-Standby) stabilisiert sich der Patient auf der Überwachungsstation (HF 56/min, RR 118/66 mmHg). Sie prüfen das Labor und die Medikation.",
+          "labItems": [
+            {
+              "name": "Kalium (K⁺)",
+              "value": "4,6",
+              "unit": "mmol/L",
+              "reference": "3,5–5,1",
+              "status": "normal"
+            },
+            {
+              "name": "Kreatinin",
+              "value": "1,4",
+              "unit": "mg/dL",
+              "reference": "0,7–1,2",
+              "status": "high"
+            },
+            {
+              "name": "hs-Troponin T",
+              "value": "14",
+              "unit": "ng/L",
+              "reference": "< 14",
+              "status": "normal"
+            },
+            {
+              "name": "TSH",
+              "value": "2,1",
+              "unit": "mU/L",
+              "reference": "0,4–4,0",
+              "status": "normal"
+            }
+          ],
+          "question": "Was ist der offensichtliche iatrogene Auslöser und wie planen Sie das weitere Vorgehen?",
+          "options": [
+            "Verapamil war harmlos — nur Bisoprolol halbieren und den Patienten morgen entlassen.",
+            "Dauerhafte Therapie mit oralem Atropin einleiten.",
+            "Sofortige Notfall-Herzkatheteruntersuchung bei normalem Troponin und fehlender Ischämie.",
+            "Die kontraindizierte Kombination Betablocker (Bisoprolol) + Verapamil sofort absetzen, am Monitor auswaschen lassen (ggf. Ischämie/Lyme ausschließen) und bei persistierendem AV-Block III° einen permanenten Schrittmacher implantieren."
+          ],
+          "correctIndex": 3,
+          "feedback": "Die Kombination aus Betablocker und negativ dromotropem Kalziumantagonisten (Verapamil/Diltiazem) ist ein klassischer Medikamentenfehler, der hochgradige AV-Blockierungen auslöst! Beide sofort absetzen, Elektrolyte/Ischämie prüfen und den Patienten kontinuierlich überwachen. Bildet sich der AV-Block III° nach Auswaschung nicht vollständig zurück (was bei zugrundeliegender Leitungsdegeneration häufig ist), besteht eine klare Indikation zur Schrittmacherimplantation."
+        }
+      ],
+      "debrief": {
+        "summary": "Der symptomatische AV-Block III° ist ein hochgradiger Rhythmusnotfall. Neben rascher Stabilisierung (Pacing / Katecholamine) ist die systematische Suche nach reversiblen Auslösern (Medikamente, Hyperkaliämie, Hinterwandinfarkt) unverzichtbar.",
+        "keyActions": [
+          "AV-Dissoziation im EKG sofort erkennen und auf Instabilitätszeichen (Schock, Synkope) prüfen.",
+          "Defi-Pads früh kleben — bei breitem Ersatzrhythmus nicht blind auf Atropin verlassen.",
+          "Bei Instabilität rasch transkutanes Pacing (mit Analgosedierung) oder Adrenalin-/Isoprenalin-Perfusor starten.",
+          "Reversible Ursachen ausschließen: Betablocker + Verapamil/Diltiazem, Kalium, Ischämie, Digitalis."
+        ],
+        "pitfall": "Wiederholte Atropin-Gaben verzögern bei infranodalem AV-Block III° mit breitem QRS oft nur das lebensrettende Pacing. Und: Im Medikationsplan immer aktiv nach der ‚verbotenen Kombination‘ Betablocker + Verapamil/Diltiazem fahnden!"
+      }
+    },
+    {
+      "id": "case-gi-bleed",
+      "title": "Teerstuhl & Kreislaufabfall unter Marcumar",
+      "setting": "ZNA · 21:50 Uhr",
+      "category": "Gastroenterologie",
+      "difficulty": "Klinik",
+      "minutes": 6,
+      "presentation": "76-jähriger Patient mit Vorhofflimmern (Phenprocoumon/Marcumar) nimmt wegen Kniearthrose seit 10 Tagen Ibuprofen 600 mg 3× täglich ohne Magenschutz. Seit gestern beobachtet er schwarzen, glänzenden, übelriechenden Stuhl (Meläna). Heute Abend erbrach er kaffeesatzartiges Sekret und kollabierte im Flur.",
+      "vitals": {
+        "hr": 116,
+        "bpSys": 88,
+        "bpDia": 52,
+        "spo2": 96,
+        "rr": 22,
+        "temp": 36.6,
+        "gcs": 15
+      },
+      "steps": [
+        {
+          "id": "case-gi-bleed-step-1",
+          "title": "Schock-Erkennung & Sofortmaßnahmen",
+          "narrative": "Der Patient ist blass, tachykard und hypoton; die digital-rektale Untersuchung bestätigt frische Meläna. Zwei großlumige Zugänge liegen, Kreuzblut ist abgenommen. Das Notfalllabor trifft ein.",
+          "labItems": [
+            {
+              "name": "Hämoglobin (Hb)",
+              "value": "6,8",
+              "unit": "g/dL",
+              "reference": "13,5–17,5",
+              "status": "criticalLow"
+            },
+            {
+              "name": "INR",
+              "value": "4,6",
+              "unit": "",
+              "reference": "0,9–1,1",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Thrombozyten",
+              "value": "210",
+              "unit": "/nL",
+              "reference": "150–400",
+              "status": "normal"
+            },
+            {
+              "name": "Harnstoff",
+              "value": "98",
+              "unit": "mg/dL",
+              "reference": "15–45",
+              "status": "high"
+            },
+            {
+              "name": "Kreatinin",
+              "value": "1,3",
+              "unit": "mg/dL",
+              "reference": "0,7–1,2",
+              "status": "high"
+            },
+            {
+              "name": "Laktat",
+              "value": "3,1",
+              "unit": "mmol/L",
+              "reference": "0,5–2,0",
+              "status": "high"
+            }
+          ],
+          "question": "Welches Maßnahmenpaket starten Sie sofort in den ersten 10 Minuten?",
+          "options": [
+            "Zunächst nur Marcumar absetzen, 10 mg Vitamin K p.o. geben und am nächsten Morgen den Hb kontrollieren.",
+            "Sofortige Koloskopie als Erstmaßnahme anmelden.",
+            "Sofort 6 Erythrozytenkonzentrate ungekreuzt transfundieren, bis der Hb > 12 g/dL liegt.",
+            "Kristalloide Volumengabe, hochdosiert PPI i.v. (z. B. Pantoprazol 80 mg Bolus), sofortige Marcumar-Antagonisierung mit PPSB + Vitamin K i.v. sowie Erythrozytenkonzentrate bestellen (Ziel-Hb 7–9 g/dL)."
+          ],
+          "correctIndex": 3,
+          "feedback": "Es liegt eine hämodynamisch relevante obere GI-Blutung unter Marcumar-Überdosierung (INR 4,6) und NSAR vor — der disproportional hohe Harnstoff bei mildem Kreatinin ist ein klassischer Hinweis auf Blutabbau im oberen GI-Trakt! Sofort Volumen, PPI i.v., PPSB + Vitamin K i.v. und restriktive Transfusion (Ziel-Hb 7–9 g/dL, bei KHK ggf. ≥ 8 g/dL). Eine Übertransfusion (> 10 g/dL) erhöht das Rezidivblutungsrisiko!"
+        },
+        {
+          "id": "case-gi-bleed-step-2",
+          "title": "Antikoagulations-Reversal verstehen",
+          "narrative": "Die Pflegekraft fragt beim Aufziehen der Medikamente nach, warum Sie sowohl PPSB (Prothrombinkomplex-Konzentrat) als auch Vitamin K 10 mg i.v. verordnet haben.",
+          "question": "Was ist die pharmakologische Begründung für die Kombination aus PPSB und Vitamin K i.v.?",
+          "options": [
+            "Vitamin K wirkt schneller als PPSB, aber PPSB verhindert allergische Reaktionen.",
+            "PPSB ersetzt die Faktoren II, VII, IX und X innerhalb von Minuten; Vitamin K i.v. stellt nach 6–12 h die eigene Synthese wieder her, damit der INR nach Abklingen der kurzen Halbwertszeit von Faktor VII nicht wieder ansteigt.",
+            "Beide Medikamente sind nur bei DOAK-Blutungen notwendig, nicht bei Marcumar.",
+            "Vitamin K ersetzt die Thrombozytenfunktion, während PPSB nur den Blutdruck anhebt."
+          ],
+          "correctIndex": 1,
+          "feedback": "Exakt! PPSB (gewichts- und INR-adaptiert, typ. 25–50 IE/kg) senkt den INR binnen 10–15 Minuten sicher ab. Da Faktor VII jedoch nur eine Halbwertszeit von ca. 4–6 Stunden hat und Phenprocoumon sehr lange im Körper wirkt (HWZ ~6 Tage!), würde der INR ohne gleichzeitiges Vitamin K (10 mg langsam i.v.) nach einigen Stunden wieder ansteigen."
+        },
+        {
+          "id": "case-gi-bleed-step-3",
+          "title": "Endoskopie-Timing & Sekundärprophylaxe",
+          "narrative": "Nach 2 Erythrozytenkonzentraten, 1.000 ml Kristalloid und PPSB stabilisiert sich der Patient (RR 114/68 mmHg, HF 88/min, Hb 8,6 g/dL, INR 1,3). Die Gastroenterologie steht bereit.",
+          "question": "Wann sollte die ÖGD erfolgen und was gehört zwingend zur weiteren Behandlung?",
+          "options": [
+            "ÖGD erst in 5 Tagen nach vollständiger Abheilung des Ulkus durchführen.",
+            "Orale Antikoagulation bei Vorhofflimmern wegen der Blutung lebenslang ersatzlos absetzen.",
+            "Zeitnahe ÖGD innerhalb von 12–24 h (bei anhaltender Instabilität sofort nach Stabilisierung); danach Ibuprofen dauerhaft meiden, H.-pylori-Status klären und Wiederaufnahme der Antikoagulation (z. B. nach ~7 Tagen bei sicherer Hämostase) strukturiert planen.",
+            "Sofortige chirurgische Magenresektion ohne vorherige Endoskopie."
+          ],
+          "correctIndex": 2,
+          "feedback": "Bei akuter oberer GI-Blutung erfolgt die ÖGD nach hämodynamischer Stabilisierung zügig (binnen 12–24 h; bei anhaltender Schockblutung notfallmäßig sofort). Vor Endoskopie kann Erythromycin 250 mg i.v. zur Magenentleerung erwogen werden. Nach Blutstillung: NSAR absetzen, H.-pylori-Diagnostik/Eradikation, PPI-Therapie und individuelle Wiederaufnahme der OAK (häufig Umstellung auf geeignetes DOAK nach ca. 7 Tagen bei sicherer Blutstillung)."
+        }
+      ],
+      "debrief": {
+        "summary": "Die schwere obere GI-Blutung unter Vitamin-K-Antagonisten verlangt paralleles Handeln: Kreislauf stabilisieren, Gerinnung rasch normalisieren (PPSB + Vitamin K!), restriktiv transfundieren und gezielt endoskopieren.",
+        "keyActions": [
+          "2 großlumige Zugänge, Kreuzblut, Kristalloide und hochdosiert PPI i.v. sofort starten.",
+          "Marcumar-Notfallreversal immer als Duo: PPSB (sofort) + Vitamin K 10 mg langsam i.v. (nachhaltig).",
+          "Restriktive Transfusionsstrategie: Ziel-Hb 7–9 g/dL (keine Übertransfusion!).",
+          "ÖGD zeitnah nach Stabilisierung (< 24 h), NSAR absetzen, H. pylori testen, OAK-Neustart planen."
+        ],
+        "pitfall": "Bei akuter Marcumar-Blutung nur Vitamin K ohne PPSB zu geben dauert viele Stunden — der Patient kann in der Zwischenzeit verbluten. Umgekehrt führt PPSB ohne Vitamin K zum raschen INR-Rebound."
+      }
+    },
+    {
+      "id": "case-stroke",
+      "title": "Plötzliche Hemiparese & Aphasie vor 90 Minuten",
+      "setting": "Schockraum ZNA · 11:15 Uhr",
+      "category": "Neurologie",
+      "difficulty": "Klinik",
+      "minutes": 6,
+      "presentation": "71-jährige Patientin wird vom Rettungsdienst mit Voranmeldung ‚Akuter Schlaganfall‘ gebracht. Um 09:45 Uhr fiel ihr beim Frühstück plötzlich die Kaffeetasse aus der rechten Hand, der rechte Mundwinkel hing und sie konnte nur noch unverständliche Laute bilden. Keine Antikoagulation, keine kürzlichen Operationen oder Blutungen.",
+      "vitals": {
+        "hr": 84,
+        "bpSys": 176,
+        "bpDia": 94,
+        "spo2": 97,
+        "rr": 16,
+        "temp": 36.8,
+        "gcs": 13
+      },
+      "steps": [
+        {
+          "id": "case-stroke-step-1",
+          "title": "Sofortcheck vor dem CT („Time is Brain“)",
+          "narrative": "Klinisch zeigen sich eine hochgradige rechtsseitige Hemiparese, eine Fazialisparese rechts und eine globale Aphasie (NIHSS 14). Der CT-Tisch ist bereits für Sie freigehalten.",
+          "question": "Welcher Bedside-Test MUSS zwingend sofort vor der Bildgebung erfolgen und welche Bildgebung fordern Sie an?",
+          "options": [
+            "Erst ein komplettes Gerinnungs- und Leberlabor abwarten und danach ein natives Schädel-MRT anmelden.",
+            "Sofortige Lumbalpunktion vor dem CT zum Ausschluss einer Subarachnoidalblutung.",
+            "Sofortiger kapillärer Blutzucker-Schnelltest (Ausschluss Hypoglykämie als Stroke-Mimic!), dann unverzüglich natives cCT plus CT-Angiographie (Aortenbogen bis Vertex).",
+            "Erst den Blutdruck mit 25 mg Urapidil auf 120/80 mmHg senken, dann ein natives cCT fahren."
+          ],
+          "correctIndex": 2,
+          "feedback": "Eine schwere Hypoglykämie kann jedes fokale neurologische Defizit imitieren und ist in Sekunden behandelbar — der BZ-Schnelltest ist daher zwingend! Direkt anschließend erfolgt das native cCT (Blutungsausschluss) kombiniert mit der CT-Angiographie (Nachweis eines Großgefäßverschlusses für die Thrombektomie). Der Blutdruck von 176/94 mmHg darf vorher NICHT gesenkt werden!"
+        },
+        {
+          "id": "case-stroke-step-2",
+          "title": "CT-Befund & Reperfusionsentscheidung",
+          "narrative": "Symptombeginn vor 105 Minuten. Das native cCT schließt eine intrakranielle Blutung aus (ASPECTS 9). Die CT-Angiographie zeigt einen proximalen M1-Verschluss der A. cerebri media links. Blutdruck weiter 176/94 mmHg.",
+          "labItems": [
+            {
+              "name": "Blutzucker (POCT)",
+              "value": "118",
+              "unit": "mg/dL",
+              "reference": "70–100",
+              "status": "normal"
+            },
+            {
+              "name": "INR",
+              "value": "1,0",
+              "unit": "",
+              "reference": "0,9–1,1",
+              "status": "normal"
+            },
+            {
+              "name": "Thrombozyten",
+              "value": "235",
+              "unit": "/nL",
+              "reference": "150–400",
+              "status": "normal"
+            },
+            {
+              "name": "Kreatinin",
+              "value": "0,9",
+              "unit": "mg/dL",
+              "reference": "0,5–1,0",
+              "status": "normal"
+            }
+          ],
+          "question": "Welche Akuttherapie leiten Sie jetzt umgehend ein?",
+          "options": [
+            "Sofortige i.v.-Thrombolyse (Alteplase oder Tenecteplase) noch am CT-Tisch starten UND parallel die mechanische Thrombektomie (MT) einleiten.",
+            "Keine Thrombolyse, weil der Blutdruck > 140/90 mmHg liegt; lediglich ASS 300 mg geben.",
+            "Entweder Thrombolyse ODER Thrombektomie — beides zusammen ist streng kontraindiziert.",
+            "Zunächst 24 Stunden auf der Stroke Unit abwarten, ob sich die Symptome spontan zurückbilden."
+          ],
+          "correctIndex": 0,
+          "feedback": "Im 4,5-Stunden-Zeitfenster ohne Kontraindikationen und bei RR < 185/110 mmHg ist die sofortige i.v.-Thrombolyse klar indiziert (‚Bridging-Lyse‘). Gleichzeitig besteht bei proximalem M1-Verschluss eine Klasse-I-Indikation zur sofortigen mechanischen Thrombektomie (MT)! Beide Verfahren ergänzen sich und dürfen sich gegenseitig nicht verzögern."
+        },
+        {
+          "id": "case-stroke-step-3",
+          "title": "Blutdruckmanagement unter laufender Lyse",
+          "narrative": "Die Thrombolyse läuft, die Patientin wird für die Angiographie vorbereitet. 15 Minuten nach Lyse-Start steigt der Blutdruck plötzlich auf 198/112 mmHg an.",
+          "question": "Wie reagieren Sie auf diesen Blutdruckanstieg unter Thrombolyse?",
+          "options": [
+            "Nichts unternehmen — beim Schlaganfall toleriert man Blutdruckwerte bis 220/120 mmHg auch unter Lyse.",
+            "Vorsichtige, kontrollierte i.v.-Blutdrucksenkung (z. B. Urapidil 5–10 mg langsam i.v. titriert) auf Ziel < 180/105 mmHg unter Vermeidung jäher RR-Abfälle.",
+            "Sofortige Gabe von Nifedipin sublingual zur raschen Senkung auf 110/70 mmHg.",
+            "Die Patientin sofort intubieren und eine therapeutische Vollheparinisierung starten."
+          ],
+          "correctIndex": 1,
+          "feedback": "Wichtige Unterscheidung! Ohne Lyse werden RR-Werte bis 220/120 mmHg toleriert, um die Penumbra zu perfundieren. VOR Lyse muss der RR jedoch < 185/110 mmHg und WÄHREND/24 h NACH Lyse streng < 180/105 mmHg gehalten werden, um symptomatische Hirnblutungen zu verhindern — gesteuert und schonend mit Urapidil i.v., niemals abrupt!"
+        }
+      ],
+      "debrief": {
+        "summary": "Beim akuten ischämischen Schlaganfall entscheidet die Door-to-Needle- und Door-to-Groin-Zeit über das funktionelle Überleben. Blutzucker prüfen, natives cCT + CTA fahren, kombinierte Lyse + Thrombektomie nutzen und RR-Grenzen präzise einhalten.",
+        "keyActions": [
+          "Sofort Blutzucker-Schnelltest (Stroke-Mimic ausschließen) und Zeitfenster exakt klären.",
+          "Direkt natives cCT + CT-Angiographie (keine unnötige Wartezeit auf Labor ohne OAK-Verdacht).",
+          "Bei M1-Verschluss im Zeitfenster: i.v.-Thrombolyse UND mechanische Thrombektomie parallel.",
+          "RR-Grenzen kennen: vor Lyse < 185/110, nach Lyse < 180/105, ohne Lyse bis 220/120 mmHg tolerieren."
+        ],
+        "pitfall": "Eine reflexartige Blutdrucksenkung auf ‚normale‘ 120/80 mmHg beim akuten Schlaganfall zerstört die Kollateralperfusion der Penumbra und vergrößert den Infarkt massiv."
+      }
+    },
+    {
+      "id": "case-anaphylaxis",
+      "title": "Atemnot & Urtikaria nach i.v.-Antibiotikum",
+      "setting": "Chirurgische Station · 08:25 Uhr",
+      "category": "Notfallmedizin",
+      "difficulty": "Basis",
+      "minutes": 5,
+      "presentation": "42-jährige Patientin erhält präoperativ ihre erste Dosis Cefuroxim i.v. Fünf Minuten nach Infusionsbeginn ruft sie nach Hilfe: Sie klagt über massiven Juckreiz an Handflächen und Kopfhaut, zeigt rasch aufschießende Quaddeln am gesamten Rumpf, eine heisere Stimme, pfeifende Atmung und starken Schwindel.",
+      "vitals": {
+        "hr": 132,
+        "bpSys": 76,
+        "bpDia": 44,
+        "spo2": 88,
+        "rr": 28,
+        "temp": 36.7,
+        "gcs": 15
+      },
+      "steps": [
+        {
+          "id": "case-anaphylaxis-step-1",
+          "title": "Lebensrettende Sofortmaßnahme",
+          "narrative": "Sie stoppen sofort die Cefuroxim-Infusion (Zugang bleibt liegen!) und rufen das Notfallteam hinzu. Die Patientin zeigt eine Anaphylaxie Grad III mit Kreislaufschock, Bronchospastik und beginnendem inspiratorischem Stridor.",
+          "question": "Welches Medikament verabreichen Sie als allererstes in den nächsten Sekunden?",
+          "options": [
+            "Dimetinden (Fenistil) 4 mg i.v. und Prednisolon 250 mg i.v., dann 15 Minuten abwarten.",
+            "Adrenalin 1 mg unverdünnt rasch als intravenösen Bolus spritzen.",
+            "Adrenalin 0,5 mg intramuskulär (0,5 ml der 1 mg/ml-Lösung unverdünnt) in die Außenseite des Oberschenkels (M. vastus lateralis).",
+            "Salbutamol-Spray 2 Hübe und beruhigendes Zureden bei Verdacht auf Panikattacke."
+          ],
+          "correctIndex": 2,
+          "feedback": "Adrenalin intramuskulär (0,5 mg bei Erwachsenen in den anterolateralen Oberschenkel) ist das EINZIGE lebensrettende Erstlinienmedikament bei Anaphylaxie ab Grad II/III! Es wirkt rasch vasokonstriktiv, bronchodilatatorisch, abschwellend am Larynx und mastzellstabilisierend. Unverdünntes Adrenalin i.v. im Bolus ist lebensgefährlich (Kammerflimmern, hypertensive Krise, Myokardischämie)!"
+        },
+        {
+          "id": "case-anaphylaxis-step-2",
+          "title": "Begleittherapie & Re-Evaluation",
+          "narrative": "Adrenalin 0,5 mg i.m. wurde gespritzt, 12 L/min Sauerstoff laufen über Maske mit Reservoir, 1.000 ml Kristalloid laufen zügig ein. Nach 5 Minuten liegt der RR noch bei 86/52 mmHg und das Giemen hält an.",
+          "question": "Wie gehen Sie jetzt leitliniengerecht weiter vor?",
+          "options": [
+            "Sofortige Gabe von Betablockern gegen die Tachykardie von 132/min.",
+            "Kein weiteres Adrenalin geben, da eine einmalige Dosis die Tageshöchstmenge darstellt.",
+            "Patientin flach auf den Bauch lagern und die Infusion drosseln.",
+            "Adrenalin i.m. nach 5 Minuten wiederholen (erneut 0,5 mg i.m.), weiter zügig Volumen geben, ggf. Salbutamol/Adrenalin vernebeln — Antihistaminika und Kortison erst nachrangig als Zweitlinie."
+          ],
+          "correctIndex": 3,
+          "feedback": "Bei unzureichendem Ansprechen wird Adrenalin i.m. alle 5 Minuten wiederholt! Begleitend werden großzügig Kristalloide gegeben (massiver Volumenverlust durch Kapillarleck!), bei Stridor Adrenalin vernebelt (2–4 mg) und bei Bronchospastik Salbutamol inhaliert. H1-Blocker und Glukokortikoide sind reine Zweitlinienmedikamente (wirken erst nach 30–60 Min.) und ersetzen niemals Adrenalin. Betablocker sind streng kontraindiziert!"
+        },
+        {
+          "id": "case-anaphylaxis-step-3",
+          "title": "Stabilisierung & Nachsorge",
+          "narrative": "Nach der zweiten Adrenalin-i.m.-Dosis, insgesamt 1.500 ml Kristalloid und inhalativem Adrenalin/Salbutamol erholt sich die Patientin deutlich (RR 118/74 mmHg, HF 94/min, SpO₂ 98 %, Stimme klar). Die geplante OP wird verschoben.",
+          "question": "Welche Maßnahme ist nach dieser erfolgreichen Akutbehandlung zwingend erforderlich?",
+          "options": [
+            "Stationäre Monitorüberwachung für mindestens 12–24 Stunden (Risiko einer biphasischen Reaktion), Dokumentation der Allergie, Ausstellung eines Allergiepasses und Verordnung eines Notfallsets inkl. Adrenalin-Autoinjektor.",
+            "Die Patientin kann nach 60 Minuten beschwerdefrei nach Hause entlassen werden.",
+            "Am Nachmittag einen erneuten Provokationstest mit Cefuroxim auf Station durchführen.",
+            "Routine-Entlassung mit einem oralen Antihistaminikum für 3 Tage ohne weitere Überwachung."
+          ],
+          "correctIndex": 0,
+          "feedback": "Bei bis zu 5–20 % der schweren Anaphylaxien kommt es Stunden nach initialer Besserung zu einer biphasischen Reaktion ohne erneuten Allergenkontakt! Daher ist eine Überwachung für 12–24 h (nach schwerer Grad-III-Reaktion mit zweimaliger Adrenalingabe obligat) erforderlich. Bei Entlassung: Allergiepass, Notfallset (Adrenalin-Pen mit Einweisung!) und allergologische Abklärung."
+        }
+      ],
+      "debrief": {
+        "summary": "Bei der schweren Anaphylaxie entscheidet der beherzte Griff zu Adrenalin i.m. über Leben und Tod. Alles andere — Volumen, Sauerstoff, Inhalation, Zweitlinienmedikation — flankiert diese Maßnahme.",
+        "keyActions": [
+          "Allergenzufuhr sofort stoppen (i.v.-Zugang belassen!), Hilfe rufen, High-Flow-O₂.",
+          "Sofort Adrenalin 0,5 mg i.m. in den Oberschenkel — bei Bedarf alle 5 Min. wiederholen.",
+          "Zügige Kristalloid-Gabe gegen das Kapillarleck; inhalatives Adrenalin bei Stridor, Salbutamol bei Bronchospastik.",
+          "Mindestens 12–24 h Überwachung wegen biphasischer Reaktion; Allergiepass + Adrenalin-Pen verordnen."
+        ],
+        "pitfall": "Der häufigste vermeidbare Todesgrund bei Anaphylaxie ist das Zögern mit Adrenalin (‚erst mal Fenistil und Kortison‘). Ebenso fatal ist die Verwechslung von i.m.- und i.v.-Gabe: unverdünntes Adrenalin (1 mg/ml) niemals i.v. im Bolus spritzen!"
+      }
+    },
+    {
+      "id": "case-meningitis",
+      "title": "Fieber, Nackensteifigkeit & Bewusstseinstrübung",
+      "setting": "ZNA · 03:30 Uhr",
+      "category": "Infektiologie & Neurologie",
+      "difficulty": "Fortgeschritten",
+      "minutes": 6,
+      "presentation": "31-jähriger, bislang gesunder Mann wird von seiner Partnerin gebracht. Seit 18 Stunden bestehen heftigste Kopfschmerzen, hohes Fieber, Lichtscheu und Erbrechen. Seit 2 Stunden ist er zunehmend schläfrig und desorientiert. Bei der Untersuchung fallen ein ausgeprägter Meningismus und vereinzelte nicht wegdrückbare petechiale Hauteinblutungen an beiden Unterschenkeln auf.",
+      "vitals": {
+        "hr": 122,
+        "bpSys": 98,
+        "bpDia": 58,
+        "spo2": 96,
+        "rr": 24,
+        "temp": 39.8,
+        "gcs": 12
+      },
+      "steps": [
+        {
+          "id": "case-meningitis-step-1",
+          "title": "Die entscheidende Reihenfolge: Therapie vor CT!",
+          "narrative": "Wegen der Bewusstseinstrübung (GCS 12) ist vor einer Lumbalpunktion ein natives cCT zum Ausschluss erhöhten Hirndrucks bzw. einer Raumforderung erforderlich. Der Patient trägt sofort einen Mund-Nasen-Schutz (wie das gesamte Team).",
+          "question": "Wann verabreichen Sie bei hochgradigem Verdacht auf bakterielle Meningitis die Antibiotika und Dexamethason?",
+          "options": [
+            "Sofort nach Abnahme von 2 Paar Blutkulturen — noch VOR dem cCT und VOR der Lumbalpunktion (Dexamethason 10 mg i.v. direkt vor oder mit der ersten Antibiotikagabe).",
+            "Erst nach cCT UND Lumbalpunktion, damit der Liquor vor Antibiotikagabe garantiert keimpositiv bleibt.",
+            "Nach dem cCT, aber erst sobald der mikroskopische Liquorbefund vorliegt.",
+            "Dexamethason erst nach 48 Stunden geben, um die Immunabwehr anfangs nicht zu schwächen."
+          ],
+          "correctIndex": 0,
+          "feedback": "Einer der wichtigsten Merksätze der Notfallmedizin: Bei Verdacht auf bakterielle Meningitis mit Bewusstseinstrübung, fokalem Defizit oder Krampfanfall lautet die strikte Reihenfolge: Blutkulturen → sofort Dexamethason 10 mg i.v. + empirische Antibiose → cCT → Lumbalpunktion! Jede Stunde Verzögerung der Antibiose steigert Letalität und bleibende neurologische Schäden dramatisch. Liquorzellzahl, Laktat und PCR bleiben auch nach Erstgabe diagnostisch wegweisend."
+        },
+        {
+          "id": "case-meningitis-step-2",
+          "title": "Empirische Antibiotikatherapie",
+          "narrative": "2 Paar Blutkulturen sind abgenommen, der Patient hat keine Immunsuppression, ist 31 Jahre alt und ambulant erkrankt. Sie ordnen die sofortige Erstgabe an.",
+          "question": "Welches empirische Regime entspricht der DGN-Leitlinie für die ambulant erworbene bakterielle Meningitis?",
+          "options": [
+            "Ciprofloxacin 400 mg i.v. als alleinige Monotherapie.",
+            "Aciclovir i.v. als alleinige Monotherapie bis zum Ausschluss einer HSV-Enzephalitis.",
+            "Amoxicillin/Clavulansäure 875/125 mg oral über eine Magensonde.",
+            "Ceftriaxon 2 g i.v. (plus Dexamethason 10 mg i.v.; bei Alter > 50, Immunsuppression oder Schwangerschaft zusätzlich Ampicillin 2 g i.v. gegen Listerien)."
+          ],
+          "correctIndex": 3,
+          "feedback": "Leitliniengerechte Erstlinie bei ambulant erworbener bakterieller Meningitis ist ein liquorgängiges Cephalosporin der Gruppe 3a (Ceftriaxon 2 g i.v., 2×/d oder Cefotaxim) kombiniert mit Dexamethason 10 mg i.v. (senkt Mortalität und Hörverlust insbesondere bei Pneumokokken). Bei Alter > 50 Jahre, Immunsuppression, Alkoholkrankheit oder Schwangerschaft wird obligat Ampicillin (Listerien!) ergänzt; bei unklarem Bild/Enzephalitis-Verdacht zusätzlich Aciclovir erwägen."
+        },
+        {
+          "id": "case-meningitis-step-3",
+          "title": "Liquorbefund & Infektionsschutz",
+          "narrative": "Das cCT zeigt keinen Hirndruck. Die direkt im Anschluss durchgeführte Lumbalpunktion liefert trüben Liquor; das Labor meldet kritische Werte und in der Gram-Färbung gramnegative Diplokokken (hochgradiger V. a. Neisseria meningitidis).",
+          "labItems": [
+            {
+              "name": "Liquor-Zellzahl",
+              "value": "2840",
+              "unit": "/µL",
+              "reference": "< 5",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Liquor-Laktat",
+              "value": "8,4",
+              "unit": "mmol/L",
+              "reference": "1,2–2,1",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Liquor-Glukose",
+              "value": "18",
+              "unit": "mg/dL",
+              "reference": "45–80",
+              "status": "criticalLow"
+            },
+            {
+              "name": "Liquor-Eiweiß",
+              "value": "320",
+              "unit": "mg/dL",
+              "reference": "15–45",
+              "status": "criticalHigh"
+            },
+            {
+              "name": "Serum-Glukose",
+              "value": "112",
+              "unit": "mg/dL",
+              "reference": "70–100",
+              "status": "normal"
+            }
+          ],
+          "question": "Welche hygienische und infektionsrechtliche Sofortmaßnahme dürfen Sie bei Verdacht auf Meningokokken-Meningitis nicht vergessen?",
+          "options": [
+            "Keine besonderen Maßnahmen nötig, da bakterielle Meningitiden nicht von Mensch zu Mensch übertragbar sind.",
+            "Tröpfchenisolation (Einzelzimmer + Mund-Nasen-Schutz) für 24 h nach Beginn wirksamer Antibiose, unverzügliche namentliche Meldung ans Gesundheitsamt (IfSG) und Chemoprophylaxe (z. B. Ciprofloxacin 500 mg Einmaldosis) für enge Kontaktpersonen.",
+            "Nur eine routinemäßige Impfung der Partnerin in 4 Wochen empfehlen.",
+            "Sofortige Absetzung von Ceftriaxon, da es gegen gramnegative Diplokokken nicht wirkt."
+          ],
+          "correctIndex": 1,
+          "feedback": "Bei Verdacht auf Meningokokken-Meningitis (Petechien + gramnegative Diplokokken!) sind drei Dinge unverzichtbar: (1) strikte Tröpfchenisolation bis 24 h nach Beginn wirksamer Antibiose, (2) sofortige namentliche Meldung bereits bei Verdacht gemäß § 6 IfSG an das Gesundheitsamt und (3) rasche Chemoprophylaxe (z. B. Ciprofloxacin 500 mg p.o. einmalig oder Rifampicin/Ceftriaxon) für Haushaltskontakte und ungeschütztes Personal mit engem Atemwegskontakt."
+        }
+      ],
+      "debrief": {
+        "summary": "Die bakterielle Meningitis ist ein hochakuter neuro-infektiologischer Notfall. Bei Bewusstseinstrübung, fokalem Defizit oder Krampfanfall darf die Bildgebung niemals den Start von Dexamethason und Antibiotika verzögern.",
+        "keyActions": [
+          "Reihenfolge einhalten: Blutkulturen → Dexamethason 10 mg + Ceftriaxon 2 g i.v. (ggf. + Ampicillin) → cCT → LP.",
+          "Typischer bakterieller Liquor: hohe granulozytäre Zellzahl, Laktat > 3,5 mmol/L, Glukose stark erniedrigt, Eiweiß hoch.",
+          "Bei Meningokokken-Verdacht sofort Tröpfchenisolation (24 h), IfSG-Meldung und Chemoprophylaxe für enge Kontakte.",
+          "Auf Intensivstation überwachen (Risiko für Waterhouse-Friderichsen-Syndrom, Hirnödem, Krampfanfälle)."
+        ],
+        "pitfall": "Erst auf das cCT und die Lumbalpunktion zu warten, bevor Antibiotika gegeben werden, kostet oft Stunden — und Menschenleben. Auch die rasche Prophylaxe für Partnerin/Haushaltskontakte darf im Nachtdienst nicht untergehen!"
+      }
+    },
+    {
+      "id": "case-acute-abdomen",
+      "title": "Vernichtender Bauchschmerz & bretthartes Abdomen",
+      "setting": "ZNA · 18:15 Uhr",
+      "category": "Chirurgie & Notfall",
+      "difficulty": "Fortgeschritten",
+      "minutes": 6,
+      "presentation": "68-jährige Patientin stellt sich mit plötzlich vor 2 Stunden aufgetretenem, messerstichartigem Oberbauchschmerz vor, der sich rasch über den gesamten Bauch ausgebreitet hat. Wegen Rückenschmerzen nimmt sie seit 4 Wochen regelmäßig Diclofenac ohne Magenschutz. Sie liegt regungslos mit angezogenen Beinen auf der Trage.",
+      "vitals": {
+        "hr": 118,
+        "bpSys": 92,
+        "bpDia": 56,
+        "spo2": 96,
+        "rr": 24,
+        "temp": 38.1,
+        "gcs": 15
+      },
+      "steps": [
+        {
+          "id": "case-acute-abdomen-step-1",
+          "title": "Klinischer Befund & Erstversorgung",
+          "narrative": "Bei der behutsamen Palpation ist die Bauchdecke diffus bretthart (ausgeprägte Abwehrspannung) mit heftigem Loslassschmerz. Auskultatorisch herrscht ‚Totenstille‘ (fehlende Darmgeräusche). Die Patientin stöhnt vor stärksten Schmerzen (NRS 9/10).",
+          "question": "Was ist Ihre Verdachtsdiagnose und wie verhalten Sie sich bezüglich Analgesie und Erstmaßnahmen?",
+          "options": [
+            "Keine Schmerzmittel geben, bis die Chirurgie untersucht hat, da Analgetika das akute Abdomen verschleiern.",
+            "Hochgradiger V. a. Hohlorganperforation (am ehesten NSAR-Ulkus): Nahrungskarenz, 2 großlumige Zugänge, Kristalloide, sofortige titrierte i.v.-Analgesie (z. B. Piritramid/Metamizol) und umgehende chirurgische Vorstellung.",
+            "Zunächst Buscopan und ein Klistier zur Stuhlförderung verabreichen.",
+            "Ambulante Vorstellung am nächsten Tag zur Gastroskopie vereinbaren."
+          ],
+          "correctIndex": 1,
+          "feedback": "Das klinische Bild (plötzlicher Schmerzbeginn, NSAR-Anamnese, Schonhaltung, bretthartes Abdomen, Totenstille, beginnender Schock) ist klassisch für eine Hohlorganperforation mit Peritonitis! Wichtig: Der alte Mythos, man dürfe keine Analgetika geben, ist längst widerlegt — eine adäquate i.v.-Analgesie (z. B. titriertes Piritramid) ist human, verschleiert den Peritonismus NICHT und verbessert sogar die klinische Untersuchbarkeit."
+        },
+        {
+          "id": "case-acute-abdomen-step-2",
+          "title": "Labor & zielführende Bildgebung",
+          "narrative": "Nach 1.000 ml Kristalloid und 7,5 mg Piritramid i.v. liegt der Blutdruck bei 106/64 mmHg. Die ersten Laborwerte sind eingetroffen; die Viszeralchirurgie steht bereits mit Ihnen am Bett.",
+          "labItems": [
+            {
+              "name": "Leukozyten",
+              "value": "17,4",
+              "unit": "/nL",
+              "reference": "4,0–10,0",
+              "status": "high"
+            },
+            {
+              "name": "CRP",
+              "value": "86",
+              "unit": "mg/L",
+              "reference": "< 5",
+              "status": "high"
+            },
+            {
+              "name": "Laktat",
+              "value": "3,4",
+              "unit": "mmol/L",
+              "reference": "0,5–2,0",
+              "status": "high"
+            },
+            {
+              "name": "Hämoglobin",
+              "value": "11,8",
+              "unit": "g/dL",
+              "reference": "12,0–16,0",
+              "status": "low"
+            },
+            {
+              "name": "Lipase",
+              "value": "42",
+              "unit": "U/L",
+              "reference": "< 60",
+              "status": "normal"
+            },
+            {
+              "name": "Kreatinin",
+              "value": "1,4",
+              "unit": "mg/dL",
+              "reference": "0,5–1,0",
+              "status": "high"
+            }
+          ],
+          "question": "Welche Bildgebung bestätigt bei stabilisierbarer Patientin am zuverlässigsten die Diagnose und hilft dem Chirurgen bei der OP-Planung?",
+          "options": [
+            "Notfall-ÖGD zur direkten Darstellung des perforierten Ulkus.",
+            "Ausschließlich ein Ruhe-EKG und Abwarten des CRP-Verlaufs nach 6 Stunden.",
+            "CT-Abdomen mit i.v.-Kontrastmittel (Goldstandard mit höchster Sensitivität für freie Luft, Flüssigkeit und Perforationslokalisation).",
+            "Magnetresonanztomographie (MRT) des Abdomens am nächsten Morgen."
+          ],
+          "correctIndex": 2,
+          "feedback": "Das CT-Abdomen mit i.v.-Kontrastmittel ist der diagnostische Goldstandard bei Verdacht auf Hohlorganperforation: Es weist selbst kleinste Mengen freier intraabdomineller Luft sicher nach, zeigt die wahrscheinliche Lokalisation (Magen/Duodenum vs. Kolon) und schließt Differenzialdiagnosen (Mesenterialischämie, rupturiertes BAA, Pankreatitis) aus. Eine ÖGD ist bei Perforationsverdacht streng kontraindiziert (Luftinsufflation verschlimmert die Peritonitis!)."
+        },
+        {
+          "id": "case-acute-abdomen-step-3",
+          "title": "Präoperative Therapie vor Notfall-OP",
+          "narrative": "Das CT-Abdomen zeigt ausgeprägte freie Luft subdiaphragmal sowie freie Flüssigkeit periduodenal — dringender Verdacht auf perforiertes Ulcus duodeni. Die Chirurgie meldet den sofortigen Notfall-OP-Saal an.",
+          "question": "Welche medikamentöse Therapie starten Sie noch in der ZNA vor der Fahrt in den OP?",
+          "options": [
+            "Keine Antibiotika vor OP, damit die intraoperative Abstrichentnahme nicht beeinflusst wird.",
+            "Sofortige therapeutische Vollheparinisierung mit UFH.",
+            "Konservativer Therapieversuch mit oralem Pantoprazol auf der Normalstation über 48 Stunden.",
+            "Sofortige kalkulierte intraabdominelle i.v.-Breitspektrum-Antibiose (z. B. Piperacillin/Tazobactam oder Ceftriaxon + Metronidazol), hochdosiert PPI i.v. (Pantoprazol) und Anlage einer Magensonde zur Entlastung."
+          ],
+          "correctIndex": 3,
+          "feedback": "Bei Hohlorganperforation mit diffuser Peritonitis und beginnender Sepsis (Laktat 3,4 mmol/L, Tachykardie) muss die kalkulierte Breitspektrum-Antibiose (gramnegativ + Anaerobier, z. B. Piperacillin/Tazobactam oder Ceftriaxon + Metronidazol) SOFORT i.v. gestartet werden! Ergänzend hochdosiert PPI i.v., Volumenstabilisierung, Entlastungs-Magensonde und rasche chirurgische Fokussanierung (Übernähung + Lavage)."
+        }
+      ],
+      "debrief": {
+        "summary": "Das akute Abdomen mit diffuser Abwehrspannung ist ein chirurgischer Notfall. Strukturiertes Vorgehen vereint rasche Stabilisierung, menschliche Analgesie, zielgerichtete CT-Diagnostik, frühe Antibiose und umgehende OP-Fokussanierung.",
+        "keyActions": [
+          "Sofort Nahrungskarenz, 2 Zugänge, Kristalloide und adäquate titrierte i.v.-Analgesie (verschleiert Diagnose nicht!).",
+          "Viszeralchirurgie frühzeitig hinzuziehen; ÖGD ist bei Perforationsverdacht kontraindiziert.",
+          "CT-Abdomen mit i.v.-KM als Goldstandard bei stabilisierbarer Patientin (freie Luft + Lokalisation).",
+          "Präoperativ sofort i.v.-Breitspektrum-Antibiose (gramnegativ + Anaerobier) und PPI i.v. starten."
+        ],
+        "pitfall": "Zwei klassische Fallstricke: Aus falscher Sorge vor ‚Verschleierung‘ Schmerzmittel vorzuenthalten und bei sehr frischer Perforation ein noch niedriges CRP als Entwarnung fehlzudeuten."
+      }
+    }
+  ]
+}

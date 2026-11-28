@@ -1,436 +1,759 @@
 import SwiftUI
-import UIKit
-import UniformTypeIdentifiers
 
 struct LessonView: View {
-    @ObservedObject var model: StudyModel
-    let reference: LessonReference
+    @ObservedObject var store: StudyStore
+    let bundle: CurriculumBundle
+    let summary: LessonSummary
     let lesson: Lesson
-    let onReview: ([LessonCard]) -> Void
-    @AppStorage("project-chat-url") private var storedChatURL = ""
-    @Environment(\.openURL) private var openURL
-    @State private var responses: [String: Int] = [:]
-    @State private var showsCopied = false
+    let onStartFlashcards: (String, [DeckCard]) -> Void
 
-    private var isComplete: Bool {
-        model.progress.completedLessonIDs.contains(reference.id)
+    enum LessonTab: String, CaseIterable {
+        case briefing = "Briefing"
+        case quiz = "Aktiv-Check"
+        case cards = "Karten"
     }
 
-    private var nextLesson: LessonReference? {
-        model.curriculum?.lessons.drop(while: { $0.id != reference.id }).dropFirst().first(where: { model.curriculum?.content[$0.id] != nil })
+    @State private var selectedTab: LessonTab = .briefing
+    @State private var selectedAnswers: [String: Int] = [:]
+
+    private var isCompleted: Bool {
+        store.progress.completedLessonIDs.contains(lesson.id)
     }
 
-    @State private var step = 0
-    @State private var recalled = Set<String>()
-    @State private var workAnswers: [String: String] = [:]
+    private var lessonDeckCards: [DeckCard] {
+        let phaseID = bundle.phase(for: lesson.id)?.id ?? ""
+        return lesson.cards.map { card in
+            DeckCard(lessonID: lesson.id, lessonTitle: lesson.title, phaseID: phaseID, card: card)
+        }
+    }
 
-    private var currentQuestions: [Question] {
-        lesson.questions.filter { ($0.afterSection ?? lesson.sections.count - 1) == step }
+    private var answeredCount: Int {
+        lesson.questions.filter { selectedAnswers[$0.id] != nil }.count
+    }
+
+    private var correctCount: Int {
+        lesson.questions.filter { selectedAnswers[$0.id] == $0.correctIndex }.count
     }
 
     var body: some View {
-        ScrollViewReader { reader in
+        VStack(spacing: 0) {
+            Picker("Ansicht", selection: $selectedTab) {
+                Text("Briefing").tag(LessonTab.briefing)
+                Text("Quiz (\(lesson.questions.count))").tag(LessonTab.quiz)
+                Text("Karten (\(lesson.cards.count))").tag(LessonTab.cards)
+            }
+            .pickerStyle(.segmented)
+            .padding(.horizontal, 18)
+            .padding(.vertical, 10)
+            .background(Theme.canvas)
+
             ScrollView {
-                VStack(alignment: .leading, spacing: 16) {
-                    if lesson.sections.indices.contains(step) {
-                        HStack {
-                            Text("Abschnitt \(step + 1) von \(lesson.sections.count)")
-                            Spacer()
-                            if let minutes = reference.minutes { Text("Lektion · \(minutes) Min.") }
-                        }
-                        .font(.caption.weight(.semibold)).foregroundStyle(.secondary)
-                        ProgressView(value: Double(step + 1), total: Double(lesson.sections.count))
-                        let section = lesson.sections[step]
-                        LessonSectionView(section: section,
-                                          bundledSections: model.bundledContent[lesson.id]?.sections ?? [],
-                                          compact: true)
-                            .id("section-\(step)")
-                        if let card = lesson.cards.first(where: { $0.id == section.recallCardID }) {
-                            VStack(alignment: .leading, spacing: 10) {
-                                Label("Aus dem Kopf", systemImage: "text.bubble").foregroundStyle(StudyColor.accent)
-                                Text(card.prompt).font(.headline)
-                                if recalled.contains(card.id) {
-                                    Text(card.answer)
-                                } else {
-                                    Button("Mit der Antwort abgleichen") { recalled.insert(card.id) }
-                                        .buttonStyle(.bordered)
-                                }
-                            }.studyPanel()
-                        }
-                        ForEach(currentQuestions) { q in
-                            if let work = q.worksheet {
-                                WorksheetView(work: work, answered: workAnswers[q.id]) { workAnswers[q.id] = $0 }
-                                    .id(q.id)
-                            } else {
-                                questionPanel(q)
-                            }
-                        }
-                        HStack {
-                            if step > 0 {
-                                Button("Zurück") { move(to: step - 1) }.buttonStyle(.bordered)
-                            }
-                            Spacer()
-                            Button(step + 1 == lesson.sections.count ? "Zum Abschluss" : "Weiter") {
-                                move(to: step + 1)
-                            }
-                            .buttonStyle(.borderedProminent)
-                            .disabled(!currentQuestions.allSatisfy { responses[$0.id] != nil || workAnswers[$0.id] != nil })
-                        }
-                    } else {
-                        completion
-                        if let item = lesson.clinicalCase {
-                            NavigationLink {
-                                ClinicalCaseView(model: model, lessonID: lesson.id, item: item)
-                            } label: {
-                                Label(item.title, systemImage: "stethoscope")
-                            }.buttonStyle(.bordered)
-                        }
-                        Button("Im Chat vertiefen", action: discussInChat).buttonStyle(.bordered)
-                        Button("Lektion erneut üben") {
-                            responses.removeAll()
-                            workAnswers.removeAll()
-                            recalled.removeAll()
-                            move(to: 0)
-                        }
+                VStack(alignment: .leading, spacing: 18) {
+                    switch selectedTab {
+                    case .briefing:
+                        briefingContent
+                    case .quiz:
+                        quizContent
+                    case .cards:
+                        cardsPreviewContent
                     }
                 }
-                .padding(20)
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .id("lessonTop")
+                .padding(.horizontal, 18)
+                .padding(.top, 8)
+                .padding(.bottom, 36)
             }
-            .onChange(of: step) { _ in reader.scrollTo("lessonTop", anchor: .top) }
+            .background(Theme.canvas)
         }
-        .onAppear {
-            if let saved = model.progress.sectionBookmarks?[reference.id], (0...lesson.sections.count).contains(saved) {
-                step = saved
-            }
-        }
-        .background(StudyColor.background)
-        .navigationTitle(reference.title)
+        .navigationTitle(lesson.category)
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
-            NavigationLink {
-                ScrollView {
-                    VStack(alignment: .leading, spacing: 16) {
-                        Text(lesson.objective).font(.headline)
-                        ForEach(lesson.sections.indices, id: \.self) { i in
-                            LessonSectionView(section: lesson.sections[i], bundledSections: model.bundledContent[lesson.id]?.sections ?? [])
-                        }
-                        ForEach(lesson.sources.indices, id: \.self) { i in
-                            Link(lesson.sources[i].title, destination: lesson.sources[i].url)
-                        }
-                    }.padding(20)
-                }.navigationTitle("Nachschlagen")
-            } label: {
-                Image(systemName: "book").accessibilityLabel("Lektion und Quellen nachschlagen")
+            ToolbarItem(placement: .navigationBarTrailing) {
+                if isCompleted {
+                    Image(systemName: "checkmark.circle.fill")
+                        .foregroundStyle(Theme.emerald)
+                }
             }
         }
-        .alert("Text kopiert", isPresented: $showsCopied) {
-            Button("OK", role: .cancel) {}
-        } message: {
-            Text("Füge den Text in deinen Projektchat ein. Den direkten Link kannst du unter „Heute“ in den Einstellungen hinterlegen.")
-        }
     }
 
-    private func move(to index: Int) {
-        step = index
-        model.bookmark(index, for: reference.id)
-    }
+    // MARK: - Tab 1: High-Yield Clinical Briefing
 
-    private var completion: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            if isComplete {
-                Label("Lektion abgeschlossen", systemImage: "checkmark.circle.fill")
-                    .foregroundStyle(StudyColor.accent)
-                    .font(.headline)
-                if !lesson.cards.isEmpty {
-                    Button("Karteikarten üben") {
-                        onReview(lesson.cards.map { LessonCard(lessonID: reference.id, card: $0) })
-                    }
-                    .buttonStyle(.borderedProminent)
+    private var briefingContent: some View {
+        VStack(alignment: .leading, spacing: 18) {
+            // Hero Header Card
+            VStack(alignment: .leading, spacing: 10) {
+                HStack(spacing: 8) {
+                    CategoryPill(text: summary.category, color: Theme.primary, tint: Theme.primaryTint)
+                    CategoryPill(text: summary.difficulty, color: Theme.textSecondary, tint: Theme.surfaceElevated)
+                    Spacer()
+                    Label("\(lesson.minutes) Min.", systemImage: "clock")
+                        .font(.caption.weight(.semibold))
+                        .foregroundStyle(Theme.textSecondary)
                 }
-                if let nextLesson {
-                    if model.curriculum?.content[nextLesson.id] != nil {
-                        NavigationLink(value: nextLesson.id) {
-                            Label("Nächste Lektion", systemImage: "arrow.right")
+
+                Text(lesson.title)
+                    .font(.title2.weight(.bold))
+                    .foregroundStyle(Theme.textPrimary)
+
+                Text(lesson.clinicalHook)
+                    .font(.subheadline)
+                    .foregroundStyle(Theme.textSecondary)
+                    .fixedSize(horizontal: false, vertical: true)
+
+                Divider()
+                    .padding(.vertical, 2)
+
+                HStack(alignment: .top, spacing: 8) {
+                    Image(systemName: "target")
+                        .font(.caption.weight(.bold))
+                        .foregroundStyle(Theme.primary)
+                        .padding(.top, 2)
+                    Text(lesson.objective)
+                        .font(.footnote.weight(.medium))
+                        .foregroundStyle(Theme.textPrimary)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+            }
+            .clinicalCard()
+
+            // Red Flags Highlight Box
+            if !lesson.redFlags.isEmpty {
+                VStack(alignment: .leading, spacing: 10) {
+                    HStack(spacing: 7) {
+                        Image(systemName: "exclamationmark.triangle.fill")
+                            .foregroundStyle(Theme.crimson)
+                        Text("Red Flags – Nicht übersehen!")
+                            .font(.subheadline.weight(.bold))
+                            .foregroundStyle(Theme.crimson)
+                    }
+                    ForEach(lesson.redFlags, id: \.self) { flag in
+                        HStack(alignment: .top, spacing: 8) {
+                            Circle()
+                                .fill(Theme.crimson)
+                                .frame(width: 6, height: 6)
+                                .padding(.top, 6)
+                            Text(flag)
+                                .font(.subheadline)
+                                .foregroundStyle(Theme.textPrimary)
+                                .fixedSize(horizontal: false, vertical: true)
                         }
-                        .buttonStyle(.bordered)
-                    } else {
-                        Text("Nächste geplante Lektion · \(nextLesson.title)")
+                    }
+                }
+                .padding(16)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .background(
+                    RoundedRectangle(cornerRadius: 18, style: .continuous)
+                        .fill(Theme.crimsonTint)
+                        .overlay(
+                            RoundedRectangle(cornerRadius: 18, style: .continuous)
+                                .strokeBorder(Theme.crimson.opacity(0.32), lineWidth: 1)
+                        )
+                )
+            }
+
+            // Structured Clinical Sections
+            ForEach(Array(lesson.sections.enumerated()), id: \.offset) { index, section in
+                VStack(alignment: .leading, spacing: 14) {
+                    HStack(spacing: 8) {
+                        Text("\(index + 1)")
+                            .font(.caption.weight(.bold).monospacedDigit())
+                            .foregroundStyle(.white)
+                            .frame(width: 24, height: 24)
+                            .background(Theme.primary, in: Circle())
+                        Text(section.title)
+                            .font(.headline.weight(.bold))
+                            .foregroundStyle(Theme.textPrimary)
+                    }
+
+                    ForEach(Array(section.blocks.enumerated()), id: \.offset) { _, block in
+                        ContentBlockView(block: block)
+                    }
+                }
+                .clinicalCard()
+            }
+
+            // Key Takeaways Box
+            VStack(alignment: .leading, spacing: 10) {
+                HStack(spacing: 7) {
+                    Image(systemName: "star.fill")
+                        .foregroundStyle(Theme.primary)
+                    Text("Auf einen Blick (Take-Home)")
+                        .font(.subheadline.weight(.bold))
+                        .foregroundStyle(Theme.textPrimary)
+                }
+                ForEach(lesson.keyTakeaways, id: \.self) { item in
+                    HStack(alignment: .top, spacing: 9) {
+                        Image(systemName: "checkmark.circle.fill")
+                            .font(.caption)
+                            .foregroundStyle(Theme.emerald)
+                            .padding(.top, 3)
+                        Text(item)
                             .font(.subheadline)
-                            .foregroundStyle(.secondary)
+                            .foregroundStyle(Theme.textPrimary)
+                            .fixedSize(horizontal: false, vertical: true)
                     }
                 }
-            } else {
-                if !lesson.cards.isEmpty {
-                    Text("Schließe die Lektion ab, um ihre Karten freizuschalten.")
-                        .foregroundStyle(.secondary)
-                }
-                Button("Lektion abschließen") { model.complete(reference.id) }
-                    .buttonStyle(.borderedProminent)
             }
-        }
-        .studyPanel()
-    }
+            .padding(16)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(
+                RoundedRectangle(cornerRadius: 18, style: .continuous)
+                    .fill(Theme.primaryTint)
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 18, style: .continuous)
+                            .strokeBorder(Theme.primary.opacity(0.28), lineWidth: 1)
+                    )
+            )
 
-    private func questionPanel(_ question: Question) -> some View {
-        let selected = responses[question.id]
-        return VStack(alignment: .leading, spacing: 10) {
-            Text(question.prompt).font(.headline)
-            ForEach(question.options.indices, id: \.self) { index in
+            // Bottom Action Bar
+            VStack(spacing: 10) {
                 Button {
-                    responses[question.id] = index
+                    Haptics.medium()
+                    withAnimation { selectedTab = .quiz }
                 } label: {
-                    HStack(alignment: .top, spacing: 10) {
-                        Image(systemName: answerIcon(index, selected: selected, correct: question.correctIndex))
-                            .foregroundStyle(index == question.correctIndex && selected != nil ? StudyColor.accent : Color.secondary)
-                            .accessibilityHidden(true)
-                        Text(question.options[index])
-                            .foregroundStyle(.primary)
-                            .frame(maxWidth: .infinity, alignment: .leading)
-                    }
-                    .padding(10)
-                    .background(StudyColor.background, in: RoundedRectangle(cornerRadius: 10))
-                }
-                .buttonStyle(.plain)
-                .disabled(selected != nil)
-            }
-            if let selected {
-                Label(selected == question.correctIndex ? "Richtig" : "Eine andere Antwort passt besser",
-                      systemImage: selected == question.correctIndex ? "checkmark.circle" : "info.circle")
-                    .font(.subheadline.weight(.semibold))
-                    .foregroundStyle(StudyColor.accent)
-                Text(question.explanation).font(.subheadline)
-            }
-        }
-        .studyPanel()
-    }
-
-    private func answerIcon(_ index: Int, selected: Int?, correct: Int) -> String {
-        guard let selected else { return "circle" }
-        if index == correct { return "checkmark.circle.fill" }
-        if index == selected { return "xmark.circle.fill" }
-        return "circle"
-    }
-
-    private func discussInChat() {
-        let answered = lesson.questions.compactMap { question -> String? in
-            if let answer = workAnswers[question.id], let work = question.worksheet {
-                return "Aufgabe: \(work.prompt)\nErgebnis: \(answer)"
-            }
-            guard let index = responses[question.id], question.options.indices.contains(index) else { return nil }
-            return "Frage: \(question.prompt)\nMeine Antwort: \(question.options[index])"
-        }
-        let header = "Ich lerne für den Einstieg als Assistenzarzt. Meine Lektion heißt „\(reference.title)“. Lernziel: \(lesson.objective)"
-        let request = "Vertiefe mit mir die Lektion und zeige mir bei Bedarf einen kurzen Übungsbefund. Stelle die Fragen einzeln und warte auf meine Antwort."
-        UIPasteboard.general.string = ([header] + answered + [request]).joined(separator: "\n\n")
-
-        if let url = SettingsView.projectChatURL(storedChatURL) {
-            openURL(url) { accepted in
-                if !accepted { showsCopied = true }
-            }
-        } else {
-            showsCopied = true
-        }
-    }
-}
-
-struct WorksheetView: View {
-    let work: Question.Worksheet
-    let answered: String?
-    let finish: (String) -> Void
-    @State private var input = ""
-    @State private var row: Int?
-    @State private var missed = false
-    @State private var ordered: [Int] = []
-    @FocusState private var editing: Bool
-
-    private var ready: Bool {
-        if work.order != nil { return ordered.count == work.rows.count }
-        if work.correctRow != nil { return row != nil }
-        return !input.isEmpty
-    }
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 12) {
-            Text(work.prompt).font(.headline)
-            ForEach(work.rows.indices, id: \.self) { i in
-                if work.order != nil {
-                    let position = ordered.firstIndex(of: i)
-                    Button {
-                        ordered.append(i)
-                        missed = false
-                    } label: {
-                        HStack {
-                            Image(systemName: position.map { "\($0 + 1).circle.fill" } ?? "circle")
-                            Text(work.rows[i]).frame(maxWidth: .infinity, alignment: .leading)
-                        }.padding(.vertical, 5)
-                    }
-                    .buttonStyle(.bordered)
-                    .disabled(position != nil || answered != nil)
-                    .accessibilityValue(position.map { "Position \($0 + 1)" } ?? "offen")
-                } else if work.correctRow != nil {
-                    Button {
-                        row = i
-                        missed = false
-                    } label: {
-                        HStack {
-                            Image(systemName: row == i ? "largecircle.fill.circle" : "circle")
-                            Text(work.rows[i]).monospacedDigit()
-                        }.frame(maxWidth: .infinity, alignment: .leading).padding(10)
-                    }
-                    .buttonStyle(.bordered)
-                    .disabled(answered != nil)
-                    .accessibilityAddTraits(row == i ? .isSelected : [])
-                } else {
-                    Text(work.rows[i]).monospacedDigit()
-                }
-            }
-            if let answered {
-                Text(answered).font(.subheadline.weight(.semibold))
-                Text(work.explanation)
-            } else {
-                if work.order != nil && !ordered.isEmpty {
-                    Button("Letzten Schritt zurücknehmen") { ordered.removeLast(); missed = false }
-                }
-                if let unit = work.unit {
                     HStack {
-                        TextField("Dein Wert", text: $input)
-                            .keyboardType(.decimalPad).textFieldStyle(.roundedBorder).focused($editing)
-                            .accessibilityLabel("Dein Wert in \(unit)")
-                        Text(unit)
+                        Image(systemName: "checklist")
+                        Text("Weiter zum Aktiv-Check (\(lesson.questions.count) Fragen)")
+                            .font(.headline)
                     }
-                }
-                Button("Prüfen") {
-                    editing = false
-                    if let order = work.order, order == ordered {
-                        finish("Reihenfolge richtig")
-                    } else if let target = work.correctRow, row == target {
-                        finish("Richtig · " + work.rows[target])
-                    } else if work.accepts(input) {
-                        finish("Richtig · " + input + " " + (work.unit ?? ""))
-                    } else {
-                        missed = true
-                    }
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 14)
                 }
                 .buttonStyle(.borderedProminent)
-                .disabled(!ready)
-                if missed {
-                    Label(work.hint, systemImage: "lightbulb")
-                    Button("Lösungsweg ansehen") { finish("Lösung angesehen") }.buttonStyle(.bordered)
+                .tint(Theme.primary)
+
+                if !isCompleted {
+                    Button {
+                        Haptics.success()
+                        store.markLessonCompleted(lesson.id)
+                    } label: {
+                        Text("Als abgeschlossen markieren & Karten aktivieren")
+                            .font(.subheadline.weight(.semibold))
+                            .frame(maxWidth: .infinity)
+                            .padding(.vertical, 11)
+                    }
+                    .buttonStyle(.bordered)
+                    .tint(Theme.emerald)
                 }
             }
-        }.studyPanel()
+        }
+    }
+
+    // MARK: - Tab 2: Interactive Clinical Quiz
+
+    private var quizContent: some View {
+        VStack(alignment: .leading, spacing: 16) {
+            HStack {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Klinischer Aktiv-Check")
+                        .font(.headline)
+                        .foregroundStyle(Theme.textPrimary)
+                    Text("Beantworte die Fragen wie im echten Dienst.")
+                        .font(.caption)
+                        .foregroundStyle(Theme.textSecondary)
+                }
+                Spacer()
+                Text("\(answeredCount)/\(lesson.questions.count)")
+                    .font(.subheadline.weight(.bold).monospacedDigit())
+                    .foregroundStyle(Theme.primary)
+                    .padding(.horizontal, 10)
+                    .padding(.vertical, 5)
+                    .background(Theme.primaryTint, in: Capsule())
+            }
+            .clinicalCard(padding: 15)
+
+            ForEach(Array(lesson.questions.enumerated()), id: \.element.id) { index, question in
+                QuizQuestionCard(
+                    number: index + 1,
+                    question: question,
+                    selectedOption: selectedAnswers[question.id]
+                ) { chosen in
+                    selectedAnswers[question.id] = chosen
+                    if chosen == question.correctIndex {
+                        Haptics.success()
+                    } else {
+                        Haptics.error()
+                    }
+                    if answeredCount == lesson.questions.count {
+                        store.recordQuizScore(lessonID: lesson.id, score: correctCount)
+                        store.markLessonCompleted(lesson.id)
+                    }
+                }
+            }
+
+            if answeredCount == lesson.questions.count {
+                VStack(alignment: .leading, spacing: 12) {
+                    HStack(spacing: 10) {
+                        Image(systemName: correctCount == lesson.questions.count ? "trophy.fill" : "checkmark.seal.fill")
+                            .font(.title2)
+                            .foregroundStyle(correctCount == lesson.questions.count ? Theme.amber : Theme.emerald)
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text("Aktiv-Check beendet: \(correctCount) von \(lesson.questions.count) richtig")
+                                .font(.headline)
+                                .foregroundStyle(Theme.textPrimary)
+                            Text("Lektion abgeschlossen! Alle \(lesson.cards.count) Karteikarten sind jetzt in deiner täglichen Wiederholung.")
+                                .font(.caption)
+                                .foregroundStyle(Theme.textSecondary)
+                        }
+                    }
+
+                    HStack(spacing: 10) {
+                        Button {
+                            onStartFlashcards(lesson.title, lessonDeckCards)
+                        } label: {
+                            Label("Karten jetzt üben", systemImage: "rectangle.stack.fill")
+                                .font(.subheadline.weight(.bold))
+                                .frame(maxWidth: .infinity)
+                                .padding(.vertical, 11)
+                        }
+                        .buttonStyle(.borderedProminent)
+                        .tint(Theme.primary)
+
+                        if let next = bundle.nextLesson(after: lesson.id) {
+                            NavigationLink(value: next.id) {
+                                Label("Nächste", systemImage: "arrow.right")
+                                    .font(.subheadline.weight(.bold))
+                                    .padding(.horizontal, 14)
+                                    .padding(.vertical, 11)
+                            }
+                            .buttonStyle(.bordered)
+                        }
+                    }
+                }
+                .clinicalCard()
+            }
+        }
+    }
+
+    // MARK: - Tab 3: Flashcards Preview & Launch
+
+    private var cardsPreviewContent: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            VStack(alignment: .leading, spacing: 10) {
+                Text("\(lesson.cards.count) High-Yield-Karteikarten")
+                    .font(.headline)
+                    .foregroundStyle(Theme.textPrimary)
+                Text("Trainiere die wichtigsten Fakten, Normwerte und Red Flags dieser Lektion mit dem SM-2-Wiederholungsalgorithmus.")
+                    .font(.subheadline)
+                    .foregroundStyle(Theme.textSecondary)
+
+                Button {
+                    onStartFlashcards(lesson.title, lessonDeckCards)
+                } label: {
+                    HStack {
+                        Image(systemName: "play.fill")
+                        Text("Karten-Session starten")
+                            .font(.headline)
+                    }
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 13)
+                }
+                .buttonStyle(.borderedProminent)
+                .tint(Theme.cobalt)
+            }
+            .clinicalCard()
+
+            ForEach(Array(lesson.cards.enumerated()), id: \.element.id) { index, card in
+                VStack(alignment: .leading, spacing: 8) {
+                    HStack {
+                        Text("KARTE \(index + 1)")
+                            .font(.caption2.weight(.bold))
+                            .foregroundStyle(Theme.textMuted)
+                        Spacer()
+                        CategoryPill(text: card.tag, color: Theme.primary, tint: Theme.primaryTint)
+                    }
+                    Text(card.front)
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(Theme.textPrimary)
+                    Divider()
+                    Text(card.back)
+                        .font(.footnote)
+                        .foregroundStyle(Theme.textSecondary)
+                }
+                .clinicalCard(padding: 15, cornerRadius: 16)
+            }
+        }
     }
 }
 
-struct SettingsView: View {
-    @ObservedObject var model: StudyModel
-    @AppStorage("project-chat-url") private var storedChatURL = ""
-    @State private var draft = ""
-    @State private var confirmsStarterContent = false
-    @State private var showsContentImporter = false
-    @State private var importResult: ImportResult?
+// MARK: - Content Block Renderer
 
-    private struct ImportResult: Identifiable {
-        let id = UUID()
-        let title: String
-        let message: String
-    }
+struct ContentBlockView: View {
+    let block: ContentBlock
 
     var body: some View {
-        Form {
-            Section {
-                Button {
-                    showsContentImporter = true
-                } label: {
-                    Label("Inhalte importieren", systemImage: "square.and.arrow.down")
+        switch block.type {
+        case .text:
+            VStack(alignment: .leading, spacing: 5) {
+                if let title = block.title, !title.isEmpty {
+                    Text(title)
+                        .font(.subheadline.weight(.bold))
+                        .foregroundStyle(Theme.textPrimary)
                 }
-                Button("Wochenplan und Kurspaket laden") { confirmsStarterContent = true }
-            } header: {
-                Text("Lerninhalte")
-            } footer: {
-                if model.showsContentLoadError {
-                    Text("Die App zeigt den mitgelieferten Lernplan. Importiere die JSON-Datei erneut, um deine zusätzlichen Inhalte wiederherzustellen.")
-                } else {
-                    Text("Wähle eine JSON-Datei aus „Dateien“. Die importierten Inhalte sind anschließend offline verfügbar.")
+                if let content = block.content {
+                    Text(content)
+                        .font(.subheadline)
+                        .foregroundStyle(Theme.textPrimary.opacity(0.92))
+                        .lineSpacing(3)
+                        .fixedSize(horizontal: false, vertical: true)
                 }
             }
-            Section {
-                TextField("Adresse des Projektchats", text: $draft)
-                    .keyboardType(.URL)
-                    .textContentType(.URL)
-                    .textInputAutocapitalization(.never)
-                    .autocorrectionDisabled()
-                Button("Chat-Link speichern") {
-                    if let url = Self.projectChatURL(draft) {
-                        storedChatURL = url.absoluteString
-                        draft = storedChatURL
+
+        case .bullets:
+            VStack(alignment: .leading, spacing: 8) {
+                if let title = block.title, !title.isEmpty {
+                    Text(title)
+                        .font(.subheadline.weight(.bold))
+                        .foregroundStyle(Theme.textPrimary)
+                }
+                ForEach(block.items ?? [], id: \.self) { item in
+                    HStack(alignment: .top, spacing: 9) {
+                        Circle()
+                            .fill(Theme.primary)
+                            .frame(width: 6, height: 6)
+                            .padding(.top, 7)
+                        Text(item)
+                            .font(.subheadline)
+                            .foregroundStyle(Theme.textPrimary.opacity(0.92))
+                            .lineSpacing(2)
+                            .fixedSize(horizontal: false, vertical: true)
                     }
                 }
-                .disabled(Self.projectChatURL(draft) == nil || draft == storedChatURL)
-                if !storedChatURL.isEmpty {
-                    Button("Chat-Link entfernen", role: .destructive) {
-                        storedChatURL = ""
-                        draft = ""
+            }
+
+        case .table:
+            if let columns = block.columns, let rows = block.rows {
+                ClinicalTableView(title: block.title, columns: columns, rows: rows)
+            }
+
+        case .pearl:
+            calloutBox(
+                icon: "lightbulb.fill",
+                title: block.title ?? "Klinik-Merksatz",
+                content: block.content ?? "",
+                color: Theme.amber,
+                tint: Theme.amberTint
+            )
+
+        case .redFlag:
+            calloutBox(
+                icon: "exclamationmark.octagon.fill",
+                title: block.title ?? "Red Flag",
+                content: block.content ?? "",
+                color: Theme.crimson,
+                tint: Theme.crimsonTint
+            )
+
+        case .practice:
+            calloutBox(
+                icon: "stethoscope",
+                title: block.title ?? "Im Dienst / Anordnung",
+                content: block.content ?? "",
+                color: Theme.cobalt,
+                tint: Theme.cobaltTint
+            )
+
+        case .ecg:
+            if let presetKey = block.ecgPreset, let preset = ECGPreset(rawValue: presetKey) {
+                ECGStripView(preset: preset, title: block.title, caption: block.caption)
+            }
+
+        case .lab:
+            if let items = block.labItems {
+                LabPanelView(title: block.title, items: items, caption: block.caption)
+            }
+        }
+    }
+
+    private func calloutBox(icon: String, title: String, content: String, color: Color, tint: Color) -> some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack(spacing: 6) {
+                Image(systemName: icon)
+                    .font(.caption.weight(.bold))
+                    .foregroundStyle(color)
+                Text(title)
+                    .font(.footnote.weight(.bold))
+                    .foregroundStyle(color)
+            }
+            Text(content)
+                .font(.subheadline)
+                .foregroundStyle(Theme.textPrimary)
+                .lineSpacing(2)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .padding(13)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(
+            RoundedRectangle(cornerRadius: 14, style: .continuous)
+                .fill(tint)
+                .overlay(
+                    RoundedRectangle(cornerRadius: 14, style: .continuous)
+                        .strokeBorder(color.opacity(0.28), lineWidth: 1)
+                )
+        )
+    }
+}
+
+private struct ClinicalTableView: View {
+    let title: String?
+    let columns: [String]
+    let rows: [[String]]
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            if let title, !title.isEmpty {
+                Text(title)
+                    .font(.subheadline.weight(.bold))
+                    .foregroundStyle(Theme.textPrimary)
+            }
+            VStack(spacing: 0) {
+                HStack(alignment: .top, spacing: 8) {
+                    ForEach(columns.indices, id: \.self) { idx in
+                        Text(columns[idx])
+                            .font(.caption.weight(.bold))
+                            .foregroundStyle(Theme.primary)
+                            .frame(maxWidth: .infinity, alignment: .leading)
                     }
                 }
-            } header: {
-                Text("Projektchat")
-            } footer: {
-                Text("Kopiere die Adresszeile deines ChatGPT-Projektchats. „Im Chat vertiefen“ kopiert die Übungsdetails und öffnet diese Adresse.")
-            }
-        }
-        .navigationTitle("Einstellungen")
-        .navigationBarTitleDisplayMode(.inline)
-        .onAppear { draft = storedChatURL }
-        .confirmationDialog("Wochenplan und Kurspaket laden?", isPresented: $confirmsStarterContent, titleVisibility: .visible) {
-            Button("Startpaket laden") {
-                do {
-                    let count = try model.installStarterContent()
-                    importResult = ImportResult(title: "Startpaket geladen", message: "\(count) Lektionen sind verfügbar.")
-                } catch {
-                    importResult = ImportResult(title: "Import fehlgeschlagen", message: error.localizedDescription)
+                .padding(.horizontal, 12)
+                .padding(.vertical, 9)
+                .background(Theme.primaryTint)
+
+                ForEach(rows.indices, id: \.self) { rIdx in
+                    Divider()
+                    HStack(alignment: .top, spacing: 8) {
+                        ForEach(rows[rIdx].indices, id: \.self) { cIdx in
+                            Text(rows[rIdx][cIdx])
+                                .font(.caption)
+                                .foregroundStyle(cIdx == 0 ? Theme.textPrimary : Theme.textSecondary)
+                                .fontWeight(cIdx == 0 ? .semibold : .regular)
+                                .frame(maxWidth: .infinity, alignment: .leading)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                    }
+                    .padding(.horizontal, 12)
+                    .padding(.vertical, 9)
+                    .background(rIdx % 2 == 0 ? Theme.surface : Theme.surfaceElevated)
                 }
             }
-        } message: {
-            Text("Der Kurs übernimmt die mitgelieferte Reihenfolge und ersetzt die enthaltenen Lektionen. Eigene zusätzliche Themen und dein Lernstand bleiben erhalten.")
-        }
-        .fileImporter(isPresented: $showsContentImporter, allowedContentTypes: [.json], onCompletion: importFile)
-        .alert(item: $importResult) { result in
-            Alert(
-                title: Text(result.title),
-                message: Text(result.message),
-                dismissButton: .default(Text("OK"))
+            .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
+            .overlay(
+                RoundedRectangle(cornerRadius: 12, style: .continuous)
+                    .strokeBorder(Theme.border, lineWidth: 1)
             )
         }
     }
+}
 
-    private func importFile(_ file: Result<URL, Error>) {
-        do {
-            let count = try model.importContent(from: file.get())
-            let message: String
-            switch count {
-            case 0: message = "Der Lernplan wurde aktualisiert."
-            case 1: message = "Eine Lektion wurde importiert."
-            default: message = "\(count) Lektionen wurden importiert."
+// MARK: - Reusable Clinical Quiz Question Card
+
+struct QuizQuestionCard: View {
+    let number: Int
+    let question: QuizQuestion
+    let selectedOption: Int?
+    let onSelect: (Int) -> Void
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Text("FRAGE \(number)")
+                .font(.caption2.weight(.bold))
+                .foregroundStyle(Theme.primary)
+
+            Text(question.prompt)
+                .font(.subheadline.weight(.semibold))
+                .foregroundStyle(Theme.textPrimary)
+                .fixedSize(horizontal: false, vertical: true)
+
+            if let presetKey = question.ecgPreset, let preset = ECGPreset(rawValue: presetKey) {
+                ECGStripView(preset: preset, title: "EKG zur Frage", showLabelBadge: selectedOption != nil)
             }
-            importResult = ImportResult(title: "Import abgeschlossen", message: message)
-        } catch {
-            importResult = ImportResult(title: "Import fehlgeschlagen", message: error.localizedDescription)
+
+            if let items = question.labItems, !items.isEmpty {
+                LabPanelView(title: "Laborbefund zur Frage", items: items)
+            }
+
+            VStack(spacing: 8) {
+                ForEach(question.options.indices, id: \.self) { index in
+                    optionRow(index: index)
+                }
+            }
+
+            if let selectedOption {
+                let isRight = selectedOption == question.correctIndex
+                VStack(alignment: .leading, spacing: 6) {
+                    HStack(spacing: 6) {
+                        Image(systemName: isRight ? "checkmark.circle.fill" : "info.circle.fill")
+                            .foregroundStyle(isRight ? Theme.emerald : Theme.amber)
+                        Text(isRight ? "Richtig entschieden!" : "Klinische Auflösung")
+                            .font(.footnote.weight(.bold))
+                            .foregroundStyle(isRight ? Theme.emerald : Theme.amber)
+                    }
+                    Text(question.explanation)
+                        .font(.footnote)
+                        .foregroundStyle(Theme.textPrimary)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .padding(12)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .background(
+                    RoundedRectangle(cornerRadius: 12, style: .continuous)
+                        .fill(isRight ? Theme.emeraldTint : Theme.amberTint)
+                )
+            }
         }
+        .clinicalCard()
     }
 
-    static func projectChatURL(_ text: String) -> URL? {
-        let cleaned = text.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard let components = URLComponents(string: cleaned),
-              components.scheme == "https",
-              components.host == "chatgpt.com",
-              components.user == nil, components.password == nil,
-              components.port == nil,
-              components.path.split(separator: "/").dropLast().last == "c" else {
-            return nil
+    private func optionRow(index: Int) -> some View {
+        let isAnswered = selectedOption != nil
+        let isCorrect = index == question.correctIndex
+        let isChosen = index == selectedOption
+
+        let borderColor: Color
+        let bgColor: Color
+        let iconName: String
+        let iconColor: Color
+
+        if !isAnswered {
+            borderColor = Theme.border
+            bgColor = Theme.surfaceElevated
+            iconName = "circle"
+            iconColor = Theme.textMuted
+        } else if isCorrect {
+            borderColor = Theme.emerald
+            bgColor = Theme.emeraldTint
+            iconName = "checkmark.circle.fill"
+            iconColor = Theme.emerald
+        } else if isChosen {
+            borderColor = Theme.crimson
+            bgColor = Theme.crimsonTint
+            iconName = "xmark.circle.fill"
+            iconColor = Theme.crimson
+        } else {
+            borderColor = Theme.border.opacity(0.6)
+            bgColor = Theme.surfaceElevated.opacity(0.55)
+            iconName = "circle"
+            iconColor = Theme.textMuted.opacity(0.5)
         }
-        return components.url
+
+        return Button {
+            onSelect(index)
+        } label: {
+            HStack(alignment: .top, spacing: 10) {
+                Image(systemName: iconName)
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(iconColor)
+                    .padding(.top, 1)
+                Text(question.options[index])
+                    .font(.subheadline)
+                    .foregroundStyle(Theme.textPrimary)
+                    .multilineTextAlignment(.leading)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+            }
+            .padding(12)
+            .background(
+                RoundedRectangle(cornerRadius: 12, style: .continuous)
+                    .fill(bgColor)
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 12, style: .continuous)
+                            .strokeBorder(borderColor, lineWidth: isCorrect && isAnswered || isChosen ? 1.5 : 1)
+                    )
+            )
+        }
+        .buttonStyle(.plain)
+        .disabled(isAnswered)
+    }
+}
+
+// MARK: - 5-Minute Quick Quiz Sheet
+
+struct QuickQuizSessionView: View {
+    @ObservedObject var store: StudyStore
+    let config: QuickQuizConfig
+    @Environment(\.dismiss) private var dismiss
+
+    @State private var currentIndex = 0
+    @State private var answers: [String: Int] = [:]
+
+    private var correctCount: Int {
+        config.questions.filter { answers[$0.question.id] == $0.question.correctIndex }.count
+    }
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 16) {
+                if currentIndex < config.questions.count {
+                    let entry = config.questions[currentIndex]
+
+                    HStack {
+                        CategoryPill(text: entry.lessonTitle, color: Theme.primary, tint: Theme.primaryTint)
+                        Spacer()
+                        Text("\(currentIndex + 1) / \(config.questions.count)")
+                            .font(.subheadline.weight(.bold).monospacedDigit())
+                            .foregroundStyle(Theme.textSecondary)
+                    }
+
+                    ProgressView(value: Double(currentIndex + 1), total: Double(config.questions.count))
+                        .tint(Theme.primary)
+
+                    QuizQuestionCard(
+                        number: currentIndex + 1,
+                        question: entry.question,
+                        selectedOption: answers[entry.question.id]
+                    ) { chosen in
+                        answers[entry.question.id] = chosen
+                        if chosen == entry.question.correctIndex {
+                            Haptics.success()
+                        } else {
+                            Haptics.error()
+                        }
+                    }
+
+                    if answers[entry.question.id] != nil {
+                        Button {
+                            Haptics.light()
+                            withAnimation { currentIndex += 1 }
+                        } label: {
+                            Text(currentIndex + 1 == config.questions.count ? "Auswertung anzeigen" : "Nächste Frage")
+                                .font(.headline)
+                                .frame(maxWidth: .infinity)
+                                .padding(.vertical, 14)
+                        }
+                        .buttonStyle(.borderedProminent)
+                        .tint(Theme.primary)
+                    }
+                } else {
+                    VStack(spacing: 16) {
+                        Image(systemName: correctCount >= 4 ? "trophy.fill" : "stethoscope")
+                            .font(.system(size: 46))
+                            .foregroundStyle(correctCount >= 4 ? Theme.amber : Theme.primary)
+                        Text("\(correctCount) von \(config.questions.count) richtig")
+                            .font(.title2.weight(.bold))
+                            .foregroundStyle(Theme.textPrimary)
+                        Text(correctCount == config.questions.count
+                             ? "Stark! Klinisch absolut souverän beantwortet."
+                             : "Jede Frage schärft deinen Blick für den Dienstalltag.")
+                            .font(.subheadline)
+                            .foregroundStyle(Theme.textSecondary)
+                            .multilineTextAlignment(.center)
+
+                        Button("Fertig") { dismiss() }
+                            .buttonStyle(.borderedProminent)
+                            .tint(Theme.primary)
+                    }
+                    .frame(maxWidth: .infinity)
+                    .clinicalCard(padding: 28)
+                }
+            }
+            .padding(18)
+        }
+        .background(Theme.canvas)
+        .navigationTitle(config.title)
+        .navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+            ToolbarItem(placement: .cancellationAction) {
+                Button("Schließen") { dismiss() }
+            }
+        }
     }
 }

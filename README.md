@@ -27,6 +27,10 @@ Der Import aktualisiert die enthaltenen Lektionen anhand ihrer IDs. Er speichert
 
 `Content/curriculum.json` enthält die Reihenfolge und die dauerhaften IDs. Eine Lektion wird verfügbar, sobald ihre geprüfte JSON-Datei unter `Content/lessons/` liegt. Die Datei trägt den Namen der Lektion-ID. Karten-IDs bleiben bei Textkorrekturen stabil, damit vorhandene Wiederholungstermine erhalten bleiben.
 
+In 0.6.0 führt eine Lektion abschnittsweise durch Erklärung, Übung und Rückmeldung. Über das Buchsymbol bleibt der vollständige Text mit Quellen zugänglich. Beim Verlassen einer laufenden Lektion bleibt der erreichte Abschnitt gespeichert.
+
+Eine Frage kann mit `afterSection` einem Abschnitt zugewiesen werden (Index ab 0). Ohne Zuordnung erscheint sie im letzten Abschnitt. Das optionale `worksheet` definiert entweder eine Befundauswahl (`correctRow`), eine Zahleneingabe (`number` und `unit`) oder eine Reihenfolge (`order`). Alle drei enthalten `prompt`, `rows`, `hint` und `explanation`. Ein Abschnitt kann mit `recallCardID` eine eigene Karte als kurze mündliche Übung verwenden. Die reguläre Kartenwiederholung beginnt nach dem Lektionsabschluss. Ein Fallbefund kann mit `checkpoint` eine Zwischenentscheidung als Multiple-Choice-Frage enthalten.
+
 Ein optionales Feld `clinicalCase` enthält Titel, Einstieg, einzeln abrufbare Befunde und eine begründete Entscheidung (siehe `cbc-basic.json`). `topic: "pharmacology"` macht eine Lektion im Pharmakologiebereich auffindbar.
 
 Für die Wiederholung unterstützen `cards` kurze Frage-Antwort-Paare. Bei `questions` beginnt `correctIndex` bei null. Die Quellen stehen als Titel und URL in `sources`. Der Core-Check prüft beim Build unter anderem doppelte IDs, die Zuordnung der Dateien zum Lernplan und gültige Antwortindizes.

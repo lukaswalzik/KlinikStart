@@ -4,11 +4,13 @@
   "sections": [
     {
       "title": "Wo beginnt und endet PQ?",
-      "body": "Vom Beginn der P-Welle bis zum Beginn des QRS-Komplexes. Bei Erwachsenen gilt etwa 120–200 ms als Orientierung. Bei konstantem PQ über 200 ms und 1:1-Überleitung spricht man von AV-Block I. Grades."
+      "body": "Vom Beginn der P-Welle bis zum Beginn des QRS-Komplexes. Bei Erwachsenen gilt etwa 120–200 ms als Orientierung. Bei konstantem PQ über 200 ms und 1:1-Überleitung spricht man von AV-Block I. Grades.",
+      "recallCardID": "ecg-interval-block-pq"
     },
     {
       "title": "Wenn ein QRS ausfällt",
-      "body": "Bei Wenckebach verlängert sich das PQ typischerweise bis zu einer nicht übergeleiteten P-Welle. Bei Mobitz II kann eine P-Welle bei sonst gleichbleibendem PQ ausfallen. Einen 2:1-Block kann man aus diesem Muster allein oft nicht typisieren."
+      "body": "Bei Wenckebach verlängert sich das PQ typischerweise bis zu einer nicht übergeleiteten P-Welle. Bei Mobitz II kann eine P-Welle bei sonst gleichbleibendem PQ ausfallen. Einen 2:1-Block kann man aus diesem Muster allein oft nicht typisieren.",
+      "recallCardID": "ecg-interval-block-wenckebach"
     },
     {
       "title": "QT separat prüfen",

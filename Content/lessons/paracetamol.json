@@ -4,11 +4,13 @@
   "sections": [
     {
       "title": "Wofür wird es eingesetzt?",
-      "body": "Paracetamol lindert leichte bis mäßig starke Schmerzen und senkt Fieber."
+      "body": "Paracetamol lindert leichte bis mäßig starke Schmerzen und senkt Fieber.",
+      "recallCardID": "para-ind"
     },
     {
       "title": "Dosierung am Beispiel der 500-mg-Tablette",
-      "body": "Bei einem 70 kg schweren Erwachsenen ohne Risikofaktoren: 500–1.000 mg oral als Einzeldosis. Zwischen den Einnahmen mindestens sechs Stunden Abstand. Für dieses Präparat höchstens 4.000 mg insgesamt in 24 Stunden."
+      "body": "Bei einem 70 kg schweren Erwachsenen ohne Risikofaktoren: 500–1.000 mg oral als Einzeldosis. Zwischen den Einnahmen mindestens sechs Stunden Abstand. Für dieses Präparat höchstens 4.000 mg insgesamt in 24 Stunden.",
+      "recallCardID": "para-dose"
     },
     {
       "title": "Was ändert die Dosis?",

@@ -4,11 +4,13 @@
   "sections": [
     {
       "title": "QRS ausmessen",
-      "body": "Der QRS steht für die Depolarisation der Kammern. Bei Erwachsenen ist eine Dauer ab 120 ms verbreitert. Ursachen umfassen Schenkelblock, ventrikulären Ursprung und Stimulation. Für die Unterscheidung sind Morphologie und Kontext nötig."
+      "body": "Der QRS steht für die Depolarisation der Kammern. Bei Erwachsenen ist eine Dauer ab 120 ms verbreitert. Ursachen umfassen Schenkelblock, ventrikulären Ursprung und Stimulation. Für die Unterscheidung sind Morphologie und Kontext nötig.",
+      "recallCardID": "ecg-qrs-breite"
     },
     {
       "title": "Die Achse grob bestimmen",
-      "body": "Ein überwiegend positiver QRS in I und aVF weist auf eine Achse zwischen 0 und +90 Grad. Bei positivem I und negativem aVF hilft Ableitung II bei der Abgrenzung einer Linksabweichung über −30 Grad hinaus."
+      "body": "Ein überwiegend positiver QRS in I und aVF weist auf eine Achse zwischen 0 und +90 Grad. Bei positivem I und negativem aVF hilft Ableitung II bei der Abgrenzung einer Linksabweichung über −30 Grad hinaus.",
+      "recallCardID": "ecg-qrs-achse"
     },
     {
       "title": "Schenkelblöcke erkennen",

@@ -4,11 +4,13 @@
   "sections": [
     {
       "title": "Die Größe der Zellen",
-      "body": "Das MCV ist das mittlere Volumen eines Erythrozyten im EDTA-Blutbild. Beispiel Ulm: 80–96 fl. Ein erniedrigtes Hb mit niedrigem MCV beschreibt eine mikrozytäre Anämie. Das Muster allein beweist die Ursache noch nicht."
+      "body": "Das MCV ist das mittlere Volumen eines Erythrozyten im EDTA-Blutbild. Beispiel Ulm: 80–96 fl. Ein erniedrigtes Hb mit niedrigem MCV beschreibt eine mikrozytäre Anämie. Das Muster allein beweist die Ursache noch nicht.",
+      "recallCardID": "anemia-indices-mcv"
     },
     {
       "title": "Wie reagiert das Knochenmark?",
-      "body": "Retikulozyten sind junge rote Zellen. Eine passend erhöhte Produktion ist etwa nach Blutverlust oder bei Hämolyse möglich. Beurteile absolute Zahl und Anämiegrad. Ein scheinbar normaler Prozentsatz kann bei wenigen Erythrozyten eine unzureichende Antwort verbergen."
+      "body": "Retikulozyten sind junge rote Zellen. Eine passend erhöhte Produktion ist etwa nach Blutverlust oder bei Hämolyse möglich. Beurteile absolute Zahl und Anämiegrad. Ein scheinbar normaler Prozentsatz kann bei wenigen Erythrozyten eine unzureichende Antwort verbergen.",
+      "recallCardID": "anemia-indices-ret"
     },
     {
       "title": "Ein Muster weiterverfolgen",

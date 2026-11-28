@@ -8,7 +8,8 @@
     },
     {
       "title": "Zielbereich am Beispiel Asthmaanfall",
-      "body": "Die deutsche NVL Asthma nennt für die Sauerstoffgabe beim akuten Anfall einen Zielbereich von 92–96 %, bei Hyperkapnierisiko 88–92 %. Andere Situationen erfordern eigene Zielvorgaben, etwa Reanimation oder Kohlenmonoxidvergiftung."
+      "body": "Die deutsche NVL Asthma nennt für die Sauerstoffgabe beim akuten Anfall einen Zielbereich von 92–96 %, bei Hyperkapnierisiko 88–92 %. Andere Situationen erfordern eigene Zielvorgaben, etwa Reanimation oder Kohlenmonoxidvergiftung.",
+      "recallCardID": "oxygen-ziel"
     },
     {
       "title": "Nachsteuern",

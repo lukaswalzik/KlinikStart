@@ -4,7 +4,8 @@
   "sections": [
     {
       "title": "Frequenz aus dem Abstand",
-      "body": "Bei regelmäßigem Rhythmus entspricht die Frequenz 60 geteilt durch den RR-Abstand in Sekunden. Vier große Kästchen bei 25 mm/s ergeben 0,8 Sekunden und damit 75/min. Bei unregelmäßigem Rhythmus mehrere Schläge über eine bekannte Zeit zählen."
+      "body": "Bei regelmäßigem Rhythmus entspricht die Frequenz 60 geteilt durch den RR-Abstand in Sekunden. Vier große Kästchen bei 25 mm/s ergeben 0,8 Sekunden und damit 75/min. Bei unregelmäßigem Rhythmus mehrere Schläge über eine bekannte Zeit zählen.",
+      "recallCardID": "ecg-rhythm-frequenz"
     },
     {
       "title": "Sinusursprung prüfen",
@@ -51,7 +52,30 @@
         "Form der P-Wellen und deren feste Beziehung zu den QRS-Komplexen"
       ],
       "correctIndex": 2,
-      "explanation": "Die Aktivierung der Vorhöfe und ihre Beziehung zu den Kammern gehören zur Rhythmusdiagnose."
+      "explanation": "Die Aktivierung der Vorhöfe und ihre Beziehung zu den Kammern gehören zur Rhythmusdiagnose.",
+      "afterSection": 1
+    },
+    {
+      "id": "ecg-strip-rate",
+      "prompt": "Welche Frequenz zeigt der Lehrstreifen?",
+      "options": [
+        "60/min",
+        "75/min",
+        "100/min"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vier große Kästchen bei 25 mm/s entsprechen 0,8 Sekunden.",
+      "afterSection": 2,
+      "worksheet": {
+        "prompt": "Miss den Abstand zweier benachbarter R-Zacken im Streifen oben. Welche Frequenz ergibt sich?",
+        "rows": [
+          "Papierlauf   25 mm/s · regelmäßiger Rhythmus"
+        ],
+        "hint": "Zähle die großen Kästchen zwischen den Spitzen. Bei 25 mm/s gilt: 300 geteilt durch ihre Anzahl.",
+        "explanation": "Die R-Zacken liegen vier große Kästchen auseinander. 300 / 4 ergibt 75/min.",
+        "number": 75,
+        "unit": "/min"
+      }
     }
   ],
   "sources": [
@@ -70,7 +94,18 @@
     "findings": [
       {
         "title": "Abstand messen",
-        "text": "Zwischen zwei R-Zacken liegen 40 kleine Kästchen."
+        "text": "Zwischen zwei R-Zacken liegen 40 kleine Kästchen.",
+        "checkpoint": {
+          "id": "ecg-rhythm-case-step1",
+          "prompt": "Welcher Zeitspanne entsprechen hier 40 kleine Kästchen?",
+          "options": [
+            "0,4 s",
+            "0,8 s",
+            "1,6 s"
+          ],
+          "correctIndex": 1,
+          "explanation": "Bei 50 mm/s beträgt der RR-Abstand 40 mm / (50 mm/s) = 0,8 s."
+        }
       },
       {
         "title": "Vorhofaktivität",

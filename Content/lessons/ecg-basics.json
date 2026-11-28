@@ -8,7 +8,8 @@
     },
     {
       "title": "Die beiden Achsen",
-      "body": "Horizontal läuft die Zeit. Bei 25 mm/s dauert 1 mm 40 ms, bei 50 mm/s 20 ms. Vertikal wird Spannung gemessen. Bei 10 mm/mV entspricht 1 mm genau 0,1 mV."
+      "body": "Horizontal läuft die Zeit. Bei 25 mm/s dauert 1 mm 40 ms, bei 50 mm/s 20 ms. Vertikal wird Spannung gemessen. Bei 10 mm/mV entspricht 1 mm genau 0,1 mV.",
+      "recallCardID": "ecg-basics-spannung"
     },
     {
       "title": "Immer dieselbe Reihenfolge",
@@ -42,7 +43,19 @@
         "200 ms"
       ],
       "correctIndex": 0,
-      "explanation": "4 × 20 ms = 80 ms. Der Papierlauf gehört zur Messung."
+      "explanation": "4 × 20 ms = 80 ms. Der Papierlauf gehört zur Messung.",
+      "afterSection": 1,
+      "worksheet": {
+        "prompt": "Wie lange dauert dieser QRS-Komplex?",
+        "rows": [
+          "Papierlauf   50 mm/s",
+          "QRS-Breite   4 kleine Kästchen (4 mm)"
+        ],
+        "hint": "Bei diesem Papierlauf entspricht ein Kästchen 20 ms.",
+        "explanation": "4 × 20 ms ergibt 80 ms.",
+        "number": 80,
+        "unit": "ms"
+      }
     }
   ],
   "sources": [

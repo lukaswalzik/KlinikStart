@@ -148,7 +148,8 @@
     },
     {
       "title": "Leukozyten · Gesamtzahl und Zelltypen",
-      "body": "Beispielintervall im selben Labor · 3,5–9,8 × 10⁹/l. Das kleine Blutbild enthält die Gesamtzahl. Das große Blutbild ergänzt, welche Leukozytengruppen in welcher Menge vorliegen.\n\nEine Leukozytose kann zu Infektion oder Entzündung passen. Auch Operation, akuter Stress und Glukokortikoide kommen als Erklärung infrage. Bei Leukopenie hilft das Differentialblutbild zu klären, welche Zellgruppe vermindert ist. Bei entsprechender Vorgeschichte ist zum Beispiel eine medikamentenbedingte Neutropenie möglich."
+      "body": "Beispielintervall im selben Labor · 3,5–9,8 × 10⁹/l. Das kleine Blutbild enthält die Gesamtzahl. Das große Blutbild ergänzt, welche Leukozytengruppen in welcher Menge vorliegen.\n\nEine Leukozytose kann zu Infektion oder Entzündung passen. Auch Operation, akuter Stress und Glukokortikoide kommen als Erklärung infrage. Bei Leukopenie hilft das Differentialblutbild zu klären, welche Zellgruppe vermindert ist. Bei entsprechender Vorgeschichte ist zum Beispiel eine medikamentenbedingte Neutropenie möglich.",
+      "recallCardID": "cbc-basic-differential"
     },
     {
       "title": "Thrombozyten · Verlauf und Messartefakt",
@@ -300,7 +301,8 @@
         "Lithium-Heparin-Plasma"
       ],
       "correctIndex": 1,
-      "explanation": "Das reguläre kleine Blutbild wird aus EDTA-Vollblut bestimmt. So stehen die Zellen für die Zählung und das erythrozytäre Hämoglobin für die Messung zur Verfügung."
+      "explanation": "Das reguläre kleine Blutbild wird aus EDTA-Vollblut bestimmt. So stehen die Zellen für die Zählung und das erythrozytäre Hämoglobin für die Messung zur Verfügung.",
+      "afterSection": 0
     },
     {
       "id": "cbc-basic-q2",
@@ -312,7 +314,8 @@
         "Mikrozytäre Anämie · Vitamin B12"
       ],
       "correctIndex": 2,
-      "explanation": "Das erniedrigte MCV zeigt ein mikrozytäres Muster. Zusammen mit der Blutungsanamnese ist Eisenmangel plausibel. Ferritin hilft, den Verdacht zu prüfen. Bei Entzündung kann die Transferrinsättigung zusätzliche Information geben."
+      "explanation": "Das erniedrigte MCV zeigt ein mikrozytäres Muster. Zusammen mit der Blutungsanamnese ist Eisenmangel plausibel. Ferritin hilft, den Verdacht zu prüfen. Bei Entzündung kann die Transferrinsättigung zusätzliche Information geben.",
+      "afterSection": 2
     },
     {
       "id": "cbc-basic-q3",
@@ -324,7 +327,8 @@
         "Erythrozytose · die Niereninsuffizienz erklärt das erhöhte Hb"
       ],
       "correctIndex": 0,
-      "explanation": "Das Hb ist erniedrigt, das MCV liegt im Beispielintervall. Die Konstellation ist normozytär. Eine renale Anämie kommt infrage. Verlauf, Retikulozyten und weitere Befunde helfen, die Ursache zu klären."
+      "explanation": "Das Hb ist erniedrigt, das MCV liegt im Beispielintervall. Die Konstellation ist normozytär. Eine renale Anämie kommt infrage. Verlauf, Retikulozyten und weitere Befunde helfen, die Ursache zu klären.",
+      "afterSection": 6
     },
     {
       "id": "cbc-basic-q4",
@@ -336,7 +340,8 @@
         "Hämokonzentration durch vermindertes Plasmavolumen"
       ],
       "correctIndex": 3,
-      "explanation": "Der Flüssigkeitsverlust passt zeitlich zu vermindertem Plasmavolumen. Dadurch steigen die gemessene Hb-Konzentration und der Hämatokrit relativ an. Bei anhaltender Erhöhung sind andere Ursachen zu prüfen."
+      "explanation": "Der Flüssigkeitsverlust passt zeitlich zu vermindertem Plasmavolumen. Dadurch steigen die gemessene Hb-Konzentration und der Hämatokrit relativ an. Bei anhaltender Erhöhung sind andere Ursachen zu prüfen.",
+      "afterSection": 3
     },
     {
       "id": "cbc-basic-q5",
@@ -348,7 +353,31 @@
         "Reicht ein Vergleich mit dem letzten Blutbild zur Bestätigung?"
       ],
       "correctIndex": 1,
-      "explanation": "Bei Aggregaten kann der Automat die Thrombozytenzahl zu niedrig messen. Der Ausstrich und eine mit dem Labor abgestimmte Kontrollprobe helfen, ein Messartefakt zu erkennen."
+      "explanation": "Bei Aggregaten kann der Automat die Thrombozytenzahl zu niedrig messen. Der Ausstrich und eine mit dem Labor abgestimmte Kontrollprobe helfen, ein Messartefakt zu erkennen.",
+      "afterSection": 5
+    },
+    {
+      "id": "cbc-read-hb",
+      "prompt": "Welcher Wert ist erniedrigt?",
+      "options": [
+        "Hb",
+        "Hämatokrit",
+        "Erythrozytenzahl"
+      ],
+      "correctIndex": 0,
+      "explanation": "Das Hb liegt unter der angegebenen Laborreferenz.",
+      "afterSection": 1,
+      "worksheet": {
+        "prompt": "Befund einer erwachsenen Patientin. Markiere die Zeile unterhalb der angegebenen Laborreferenz.",
+        "rows": [
+          "Erythrozyten     4,1 Mio./µl   (3,7–4,9)",
+          "Hb     10,8 g/dl   (12,0–16,0)",
+          "Hämatokrit     36 %   (36–48)"
+        ],
+        "hint": "Vergleiche jeden Messwert mit seiner eigenen Untergrenze.",
+        "explanation": "Nur das Hb liegt unter der angegebenen Untergrenze. Der Hämatokrit liegt genau an der unteren Grenze.",
+        "correctRow": 1
+      }
     }
   ],
   "sources": [
@@ -399,7 +428,18 @@
     "findings": [
       {
         "title": "Anamnese erheben",
-        "text": "Seit einigen Monaten sind die Regelblutungen stärker als früher."
+        "text": "Seit einigen Monaten sind die Regelblutungen stärker als früher.",
+        "checkpoint": {
+          "id": "cbc-basic-case-step1",
+          "prompt": "Welche Information suchst du im nächsten Befund zuerst?",
+          "options": [
+            "Hb und Erythrozytenindizes",
+            "INR und aPTT",
+            "Serumnatrium und Kalium"
+          ],
+          "correctIndex": 0,
+          "explanation": "Nach dem Hinweis auf stärkere Blutungen helfen Hb und Zellgröße, eine mögliche Anämie zu beschreiben."
+        }
       },
       {
         "title": "Blutbild ansehen",

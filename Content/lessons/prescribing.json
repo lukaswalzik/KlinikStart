@@ -8,7 +8,8 @@
     },
     {
       "title": "Eine eindeutige Verordnung",
-      "body": "Dokumentiere Wirkstoff, Stärke, Darreichungsform, Einzeldosis, Applikationsweg und Zeitpunkt. Bei Bedarf zusätzlich den Anlass, Mindestabstand und Tageshöchstmenge festlegen. Indikation, Organfunktion und relevante Interaktionen vor der Freigabe prüfen."
+      "body": "Dokumentiere Wirkstoff, Stärke, Darreichungsform, Einzeldosis, Applikationsweg und Zeitpunkt. Bei Bedarf zusätzlich den Anlass, Mindestabstand und Tageshöchstmenge festlegen. Indikation, Organfunktion und relevante Interaktionen vor der Freigabe prüfen.",
+      "recallCardID": "prescribing-staerke"
     },
     {
       "title": "Beim Übergang zwischen Stationen",

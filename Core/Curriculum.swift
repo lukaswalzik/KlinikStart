@@ -35,11 +35,12 @@ struct Lesson: Codable {
         struct Finding: Codable {
             let title: String
             let text: String
+            var checkpoint: Question? = nil
         }
 
         var isValid: Bool {
             !title.isEmpty && !opening.isEmpty && !findings.isEmpty
-                && findings.allSatisfy { !$0.title.isEmpty && !$0.text.isEmpty }
+                && findings.allSatisfy { !$0.title.isEmpty && !$0.text.isEmpty && $0.checkpoint?.isUsable != false }
                 && decision.options.count >= 2 && decision.options.indices.contains(decision.correctIndex)
                 && !decision.prompt.isEmpty && !decision.explanation.isEmpty
         }
@@ -48,6 +49,7 @@ struct Lesson: Codable {
     struct Section: Codable {
         let title: String
         let body: String
+        var recallCardID: String? = nil
         let blocks: [Block]?
 
         init(title: String, body: String, blocks: [Block]? = nil) {
@@ -126,6 +128,47 @@ struct Question: Codable, Identifiable {
     let options: [String]
     let correctIndex: Int
     let explanation: String
+    var afterSection: Int? = nil
+    var worksheet: Worksheet? = nil
+}
+
+extension Question {
+    struct Worksheet: Codable {
+        let prompt: String
+        let rows: [String]
+        let order: [Int]?
+        let correctRow: Int?
+        let number: Double?
+        let unit: String?
+        let hint: String
+        let explanation: String
+
+        var isValid: Bool {
+            guard !prompt.isEmpty, !hint.isEmpty, !explanation.isEmpty,
+                  rows.allSatisfy({ !$0.isEmpty }) else { return false }
+            if let order {
+                return number == nil && correctRow == nil && unit == nil && rows.count >= 2
+                    && order.sorted() == Array(rows.indices)
+            }
+            if let correctRow {
+                return rows.count >= 2 && rows.indices.contains(correctRow) && number == nil && unit == nil
+            }
+            return number?.isFinite == true && !(unit ?? "").isEmpty
+        }
+
+        func accepts(_ input: String) -> Bool {
+            let normalized = input.trimmingCharacters(in: .whitespacesAndNewlines)
+                .replacingOccurrences(of: ",", with: ".")
+            guard let number, let value = Double(normalized), value.isFinite else { return false }
+            return abs(number - value) < 0.000001
+        }
+    }
+
+    var isUsable: Bool {
+        !prompt.isEmpty && !explanation.isEmpty && options.count >= 2
+            && options.indices.contains(correctIndex) && options.allSatisfy { !$0.isEmpty }
+            && worksheet?.isValid != false
+    }
 }
 
 struct Curriculum {
@@ -171,11 +214,12 @@ struct Curriculum {
                   !lesson.sections.isEmpty,
                   lesson.clinicalCase?.isValid != false,
                   lesson.sections.allSatisfy({ section in
+                      if let id = section.recallCardID, !lesson.cards.contains(where: { $0.id == id }) { return false }
                       guard let blocks = section.blocks else { return true }
                       return !blocks.isEmpty && blocks.allSatisfy { $0.isValid }
                   }),
                   Set(lesson.questions.map(\.id)).count == lesson.questions.count,
-                  lesson.questions.allSatisfy({ $0.options.count >= 2 && $0.options.indices.contains($0.correctIndex) }) else {
+                  lesson.questions.allSatisfy({ $0.options.count >= 2 && $0.options.indices.contains($0.correctIndex) && $0.worksheet?.isValid != false && lesson.sections.indices.contains($0.afterSection ?? lesson.sections.count - 1) }) else {
                 throw ContentError.invalidLesson(lesson.id)
             }
             for card in lesson.cards {

@@ -82,6 +82,21 @@ final class StudyModel: ObservableObject {
         return result.lessonCount
     }
 
+    func bookmark(_ section: Int, for lessonID: String) {
+        guard progress.sectionBookmarks?[lessonID] != section,
+              !progress.completedLessonIDs.contains(lessonID) else { return }
+        var updated = progress
+        updated.bookmark(section, for: lessonID)
+        save(updated)
+    }
+
+    func finishCase(_ lessonID: String) {
+        guard progress.completedCases?.contains(lessonID) != true else { return }
+        var updated = progress
+        updated.finishCase(lessonID)
+        save(updated)
+    }
+
     func complete(_ lessonID: String) {
         guard let curriculum else { return }
         var updated = progress
@@ -146,7 +161,7 @@ struct StudyTabs: View {
             .tag(Tab.cards)
 
             NavigationStack {
-                CasesView(curriculum: curriculum)
+                CasesView(model: model, curriculum: curriculum)
             }
             .tabItem { Label("Fälle", systemImage: "cross.case") }
             .tag(Tab.cases)
@@ -171,6 +186,7 @@ struct StudyTabs: View {
         if let reference = curriculum.lessons.first(where: { $0.id == lessonID }),
            let lesson = curriculum.content[lessonID] {
             LessonView(model: model, reference: reference, lesson: lesson, onReview: showCards)
+                .id(lessonID)
         } else {
             Text("Diese Lektion ist noch nicht verfügbar.")
         }

@@ -4,7 +4,8 @@
   "sections": [
     {
       "title": "Die Abschnitte finden",
-      "body": "Die ST-Strecke beginnt am Ende des QRS, dem J-Punkt. Die T-Welle zeigt die ventrikuläre Repolarisation. Hebungen oder Senkungen gegenüber der isoelektrischen Linie in benachbarten Ableitungen einordnen."
+      "body": "Die ST-Strecke beginnt am Ende des QRS, dem J-Punkt. Die T-Welle zeigt die ventrikuläre Repolarisation. Hebungen oder Senkungen gegenüber der isoelektrischen Linie in benachbarten Ableitungen einordnen.",
+      "recallCardID": "ecg-st-j"
     },
     {
       "title": "Beobachtung vor Deutung",

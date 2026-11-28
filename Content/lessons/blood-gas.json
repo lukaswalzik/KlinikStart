@@ -4,7 +4,8 @@
   "sections": [
     {
       "title": "Welche Probe?",
-      "body": "Arterielles heparinisiertes Vollblut erlaubt die Beurteilung des arteriellen Sauerstoffpartialdrucks. Im venösen Blut ist pO₂ nach der Sauerstoffentnahme im Gewebe niedriger. Dokumentiere Probenart, Sauerstoffgabe und Zeitpunkt."
+      "body": "Arterielles heparinisiertes Vollblut erlaubt die Beurteilung des arteriellen Sauerstoffpartialdrucks. Im venösen Blut ist pO₂ nach der Sauerstoffentnahme im Gewebe niedriger. Dokumentiere Probenart, Sauerstoffgabe und Zeitpunkt.",
+      "recallCardID": "blood-gas-probe"
     },
     {
       "title": "Die Werte sortieren",

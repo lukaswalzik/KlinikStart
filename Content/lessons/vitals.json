@@ -4,7 +4,8 @@
   "sections": [
     {
       "title": "Was erhebe ich?",
-      "body": "Atemfrequenz, Sauerstoffsättigung, Sauerstoffgabe, Puls, Blutdruck, Temperatur und Bewusstseinslage gehören zusammen. Dokumentiere Zeitpunkt und Messbedingungen. Ein neuer Sauerstoffbedarf kann sich hinter einer scheinbar guten Sättigung verbergen."
+      "body": "Atemfrequenz, Sauerstoffsättigung, Sauerstoffgabe, Puls, Blutdruck, Temperatur und Bewusstseinslage gehören zusammen. Dokumentiere Zeitpunkt und Messbedingungen. Ein neuer Sauerstoffbedarf kann sich hinter einer scheinbar guten Sättigung verbergen.",
+      "recallCardID": "vitals-o2"
     },
     {
       "title": "Den Trend lesen",
@@ -37,7 +38,19 @@
         "Gleiche SpO₂, neu deutlich erhöhte Atemfrequenz und steigender Sauerstoffbedarf"
       ],
       "correctIndex": 2,
-      "explanation": "Atemfrequenz und benötigte Unterstützung zeigen eine Verschlechterung an."
+      "explanation": "Atemfrequenz und benötigte Unterstützung zeigen eine Verschlechterung an.",
+      "afterSection": 1,
+      "worksheet": {
+        "prompt": "Die Sättigung ist gleich geblieben. In welcher Zeile siehst du, dass inzwischen mehr Unterstützung nötig ist?",
+        "rows": [
+          "SpO₂     96 % → 96 %",
+          "Sauerstoff     Raumluft → 4 l/min",
+          "Atemfrequenz     16 → 27/min"
+        ],
+        "hint": "Gesucht ist die verabreichte Unterstützung. Die Atemfrequenz beschreibt die Reaktion der Patientin.",
+        "explanation": "Die gleiche Sättigung wird jetzt unter 4 l/min Sauerstoff gemessen. Die gestiegene Atemfrequenz ist ein zweites Warnsignal.",
+        "correctRow": 1
+      }
     }
   ],
   "sources": [
@@ -56,7 +69,18 @@
     "findings": [
       {
         "title": "Vorwerte",
-        "text": "Heute früh: Raumluft, Atemfrequenz 16/min."
+        "text": "Heute früh: Raumluft, Atemfrequenz 16/min.",
+        "checkpoint": {
+          "id": "vitals-case-step1",
+          "prompt": "Welche Angaben brauchst du zum Vergleich mit heute früh?",
+          "options": [
+            "Aktuelle Sauerstoffgabe und Atemfrequenz",
+            "Letzter Hb-Wert und Körpergröße",
+            "Nur die aktuelle Sättigung"
+          ],
+          "correctIndex": 0,
+          "explanation": "Um den Verlauf zu beurteilen, brauchst du die Bedingungen der Messung und den klinischen Atembefund."
+        }
       },
       {
         "title": "Aktueller Befund",

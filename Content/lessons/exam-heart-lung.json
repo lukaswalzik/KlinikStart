@@ -4,7 +4,8 @@
   "sections": [
     {
       "title": "Schon an der Tür",
-      "body": "Achte auf Sprechfähigkeit, Atemfrequenz, Einsatz der Atemhilfsmuskulatur und Bewusstsein. Frage nach Beginn und Verlauf. Bei schwerer Atemnot rasch Unterstützung anfordern und strukturiert erstbeurteilen."
+      "body": "Achte auf Sprechfähigkeit, Atemfrequenz, Einsatz der Atemhilfsmuskulatur und Bewusstsein. Frage nach Beginn und Verlauf. Bei schwerer Atemnot rasch Unterstützung anfordern und strukturiert erstbeurteilen.",
+      "recallCardID": "exam-heart-lung-blick"
     },
     {
       "title": "Vergleich beider Seiten",

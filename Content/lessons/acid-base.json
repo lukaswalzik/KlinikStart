@@ -8,7 +8,8 @@
     },
     {
       "title": "Wie reagiert der Körper?",
-      "body": "Bei metabolischer Azidose kann gesteigerte Ventilation das pCO₂ senken. Die Winter-Formel schätzt das erwartete pCO₂ in mmHg: 1,5 × HCO₃⁻ (mmol/l) + 8 ± 2. Ein höherer Messwert spricht für eine zusätzliche respiratorische Azidose."
+      "body": "Bei metabolischer Azidose kann gesteigerte Ventilation das pCO₂ senken. Die Winter-Formel schätzt das erwartete pCO₂ in mmHg: 1,5 × HCO₃⁻ (mmol/l) + 8 ± 2. Ein höherer Messwert spricht für eine zusätzliche respiratorische Azidose.",
+      "recallCardID": "acid-base-komp"
     },
     {
       "title": "Einmal rechnen",
@@ -56,7 +57,18 @@
     "findings": [
       {
         "title": "BGA",
-        "text": "HCO₃⁻ 12 mmol/l, arterielles pCO₂ 40 mmHg."
+        "text": "HCO₃⁻ 12 mmol/l, arterielles pCO₂ 40 mmHg.",
+        "checkpoint": {
+          "id": "acid-base-case-step1",
+          "prompt": "Welches pCO₂ erwartest du ungefähr bei dieser metabolischen Azidose?",
+          "options": [
+            "18 mmHg",
+            "26 mmHg",
+            "40 mmHg"
+          ],
+          "correctIndex": 1,
+          "explanation": "Die Winter-Formel ergibt 1,5 × 12 + 8 = 26 mmHg, mit einem Spielraum von etwa 2 mmHg."
+        }
       },
       {
         "title": "Verlauf",

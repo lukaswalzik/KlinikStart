@@ -1,30 +1,137 @@
-# Assistenzarzt Lernen 2.0
+# Assistenzarzt Lernen
 
-Native SwiftUI-App für das iPhone (ab iOS 16.0, optimiert für iOS 16.5) – dein strukturierter 6-Monats-Refresher für einen sicheren, souveränen Start in die Assistenzarztzeit.
+> Native iPhone-App (SwiftUI, ab iOS 16.0 / optimiert für iOS 16.5) für einen strukturierten, praxisnahen 6-Monats-Refresher vor dem Start in die Assistenzarztzeit.
 
-## Highlights
+[![iPhone-App bauen](https://github.com/lukaswalzik/assistenzarzt-lernen/actions/workflows/build-ios.yml/badge.svg)](https://github.com/lukaswalzik/assistenzarzt-lernen/actions/workflows/build-ios.yml)
 
-- **Kompletter 6-Monats-Lehrplan (6 Phasen · 36 Lektionen – alles sofort lernbar):**
-  1. **Monat 1 · Klinische Basics:** EKG-Grundlagen & Notfälle, Blutbild & Anämie, Basislabor & Gerinnung, BGA & Säure-Basen, ABCDE & ISBAR.
-  2. **Monat 2 · Notaufnahme & Leitsymptome:** Thoraxschmerz/ACS, Dyspnoe/LE, Fieber & Sepsis, Schock & Anaphylaxie, GI-Blutung, Bewusstseinsstörung & Delir.
-  3. **Monat 3 · Innere Medizin Kernwissen:** Herzinsuffizienz & Hypertensive Krise, Rhythmusstörungen, Pneumonie/COPD/Asthma, ANV & Elektrolyt-Notfälle, Diabetes & Schilddrüse, Leber & Pankreas.
-  4. **Monat 4 · Klinik-Pharmakologie & Verordnen:** Sicher verordnen & Dosisanpassung, Schmerztherapie, Antibiotika-Einmaleins, Antikoagulation, Infusion & Transfusion, Notfallmedikamente.
-  5. **Monat 5 · Chirurgie-Basics, Trauma & Neuro:** Akutes Abdomen, Wunden & Post-OP, Trauma/TVT/pAVK, Schlaganfall/TIA, Krampfanfall/Status, Kopfschmerz-Red-Flags & Meningitis.
-  6. **Monat 6 · Dienst-Reife & Spezial-Basics:** Pädiatrie-Red-Flags, Gyn/Geburtshilfe, Uro/HNO/Auge, Palliativ & Gespräche, Stationsalltag & Nachtdienst-Triage.
-- **Native medizinische Visualisierungen:** Echte Millimeterpapier-EKG-Streifen (9 klinische Muster direkt in SwiftUI gerendert), farbcodierte Labor-Befundblätter und ein Bedside-Vitalmonitor mit automatischer Grenzwertwarnung.
-- **Smarte Karteikarten (SM-2 Spaced Repetition):** Über 230 klinische High-Yield-Karten mit 3D-Flip, Haptik, exakter Intervallvorschau (`Nochmal`, `Schwer`, `Gut`, `Leicht`), Merkliste und Tagesziel-Ring.
-- **12 interaktive Offline-Dienstfälle + optionaler Mistral KI-Falltrainer:** Realistische mehrstufige ZNA- und Nachtdienst-Fälle mit Oberarzt-Debriefing. Optional kannst du in den Einstellungen deinen eigenen Mistral API-Key (lokal in der iOS-Keychain gespeichert) hinterlegen, um unbegrenzt freie KI-Fallsimulationen zu trainieren.
-- **Kitteltasche:** Durchsuchbares klinisches Nachschlagewerk für Laborwerte, BGA, EKG-Normwerte, Notfall-Algorithmen und Standard-Dienstmedikation – komplett offline.
+---
 
-## iPhone-App bauen (IPA)
+## Worum geht es?
 
-In GitHub Actions den Workflow **iPhone-App bauen** starten – er prüft alle Inhalte und Core-Tests (`Scripts/check-core.sh`) und erzeugt die unsignierte `AssistenzarztLernen.ipa` als Build-Artefakt.
+Vor dem Start in die Assistenzarztzeit fehlt oft ein kompaktes Werkzeug, das **weder** bei Grundbiologie anfängt **noch** sich in hochspezialisierten OP-Techniken verliert – sondern genau das klinische Kernwissen täglich in kleinen, aktiven Einheiten wiederholt, das in **Notaufnahme, Station und Nachtdienst** Sicherheit gibt.
 
-Auf einem Mac mit Xcode:
+**Assistenzarzt Lernen** führt Schritt für Schritt von den wichtigsten klinischen Basics (EKG, Blutbild, Basislabor, BGA, ABCDE) bis zur souveränen Nachtdienst-Triage – komplett offline nutzbar und optional mit KI-Fallsimulationen über die Mistral API erweiterbar.
 
+---
+
+## Kernfunktionen
+
+- **Tages-Cockpit (`Heute`)**
+  - Countdown bis zum eigenen Klinikstart (in den Einstellungen anpassbar)
+  - Tagesziel-Ring für Karteikarten und tägliche Lernserie (Streak)
+  - Direkte Empfehlung der nächsten Lektion im 6-Monats-Plan
+  - Schnellstart für das **5-Minuten-Quiz**, die **Kitteltasche** und offene **Dienstfälle**
+- **Kompletter 6-Monats-Lehrplan (`Lehrplan`)**
+  - **6 Phasen · 36 vollständig ausgearbeitete Lektionen** – ohne gesperrte Platzhalter
+  - Jede Lektion enthält: Klinik-Szenario, Lernziel, **Red Flags**, strukturierte High-Yield-Abschnitte, Take-Home-Merksätze, 3 klinische Quizfragen und 6–7 Karteikarten
+  - Volltextsuche über alle Phasen und Themen
+- **Native medizinische Visualisierungen**
+  - **EKG-Streifen auf Millimeterpapier (`ECGStripView`)**: 9 klinische Muster direkt in SwiftUI gerendert (Sinusrhythmus, Sinusbradykardie, Vorhofflimmern, SVT/AVNRT, STEMI, Linksschenkelblock, AV-Block III°, Kammertachykardie, Hyperkaliämie-Zelt-T)
+  - **Klinisches Labor-Befundblatt (`LabPanelView`)** mit Referenzbereichen und farbcodierter Abweichungsmarkierung (`↓`, `↓↓`, `OK`, `↑`, `↑↑`)
+  - **Bedside-Vitalmonitor (`VitalsMonitorView`)** mit HF, RR, SpO₂, AF, Temperatur, GCS, berechnetem MAP und Grenzwert-Warnungen
+- **Smarte Karteikarten mit SM-2 Spaced Repetition (`Karten`)**
+  - **233 klinische High-Yield-Karteikarten** mit 3D-Flip, Haptik, Merkliste (Stern) und exakter Intervallvorschau (`Nochmal`, `Schwer`, `Gut`, `Leicht`)
+  - Falsch beantwortete Karten werden noch in derselben Runde erneut eingestreut
+  - Sowohl fällige Tagesrunden als auch freies Üben einzelner Phasen-Stapel
+- **Interaktive Dienstfälle & Mistral KI-Falltrainer (`Klinik`)**
+  - **12 mehrstufige Offline-Fälle** (ZNA & Nachtdienst) mit Vitalmonitor, EKG/Labor-Befunden, Entscheidungs-Checkpoints und Oberarzt-Debriefing
+  - **Optionaler Mistral KI-Falltrainer:** Freie, realistische Fallsimulationen per eigenem Mistral API-Key (lokal & sicher in der iOS-Keychain gespeichert, direkte Kommunikation mit `api.mistral.ai`, Modellwahl zwischen Small/Medium/Large)
+- **Durchsuchbare Kitteltasche**
+  - **7 Kategorien · 74 Einträge** zu Blutbild, Elektrolyten/Niere/Leber, BGA, EKG-Normwerten, Gerinnung, Notfall-Algorithmen und Standard-Dienstmedikation
+
+---
+
+## 6-Monats-Lehrplan im Überblick
+
+| Phase | Zeitraum | Schwerpunkt | Lektionen |
+| :--- | :--- | :--- | :---: |
+| **Phase 1** | Monat 1 | **Klinische Basics:** EKG-Grundlagen & Notfälle, Blutbild & Anämie, Basislabor & Gerinnung, BGA & Säure-Basen, ABCDE & ISBAR | 6 |
+| **Phase 2** | Monat 2 | **Notaufnahme & Leitsymptome:** Thoraxschmerz/ACS, Dyspnoe/LAE, Fieber & Sepsis, Schock & Anaphylaxie, GI-Blutung, Bewusstseinsstörung & Delir | 6 |
+| **Phase 3** | Monat 3 | **Innere Medizin Kernwissen:** Herzinsuffizienz & Hypertensive Krise, Rhythmusstörungen, Pneumonie/COPD/Asthma, ANV & Elektrolyte, Diabetes & Schilddrüse, Leber & Pankreas | 6 |
+| **Phase 4** | Monat 4 | **Klinik-Pharmakologie & Verordnen:** Sicher verordnen & Dosisanpassung, Schmerztherapie, Antibiotika-Einmaleins, Antikoagulation, Infusion & Transfusion, Notfallmedikamente | 6 |
+| **Phase 5** | Monat 5 | **Chirurgie-Basics, Trauma & Neuro:** Akutes Abdomen/Appendizitis/Ileus, Wunden & Post-OP, Trauma/TVT/pAVK, Schlaganfall/TIA, Krampfanfall/Status, Kopfschmerz-Red-Flags & Meningitis | 6 |
+| **Phase 6** | Monat 6 | **Dienst-Reife & Spezial-Basics:** Pädiatrie-Red-Flags, Gyn/Geburtshilfe, Uro/HNO/Auge, Palliativ & Gespräche, Stationsalltag, Nachtdienst-Triage | 6 |
+
+Detailübersicht: [Lernplan-Assistenzarzt.md](Lernplan-Assistenzarzt.md)
+
+---
+
+## Projektstruktur
+
+```text
+.
+├── App/                        # Native SwiftUI-Oberfläche (iOS 16.0+)
+│   ├── AssistenzarztLernenApp.swift  # App-Einstieg, StudyStore, Tab-Navigation & Onboarding
+│   ├── DesignSystem.swift            # Adaptives Klinik-Theme (Light/Dark), Karten & Haptik
+│   ├── MedicalVisuals.swift          # Native EKG-, Labor- und Vitalmonitor-Komponenten
+│   ├── TodayView.swift               # Tages-Cockpit (Countdown, Streak, Tagesziel, Schnellstart)
+│   ├── CurriculumView.swift          # Durchsuchbarer 6-Phasen-Lehrplan
+│   ├── LessonView.swift              # High-Yield-Briefing, Quiz & Schnellcheck
+│   ├── FlashcardsView.swift          # Karten-Stapel & 3D-Flip SM-2-Abfrage
+│   ├── CasesView.swift               # Offline-Dienstfälle & Mistral KI-Falltrainer
+│   ├── ReferenceView.swift           # Durchsuchbare Kitteltasche
+│   ├── SettingsView.swift            # Zieltermin, Tagesziel, Mistral-Keychain & Reset
+│   ├── MistralService.swift          # Keychain-Speicherung & Mistral Chat Completions API
+│   └── Assets.xcassets/              # App-Icon (1024×1024)
+├── Core/                       # Plattformunabhängige Swift-Kernlogik (reines Foundation)
+│   ├── Models.swift                  # Datenmodelle für Lehrplan, Lektionen, Fälle & Kitteltasche
+│   ├── CurriculumLoader.swift        # Laden & strenge Validierung aller JSON-Inhalte
+│   └── SpacedRepetition.swift        # SM-2-Algorithmus, Streaks & Lernstands-Speicherung
+├── Content/                    # Gebündelte Offline-Lerninhalte (JSON)
+│   ├── curriculum.json               # 6 Phasen & 36 Lektionen
+│   ├── lessons/*.json                # 36 Lektionen (233 Karten, 108 Quizfragen)
+│   ├── cases.json                    # 12 mehrstufige klinische Fälle
+│   └── reference.json                # 74 Kitteltaschen-Einträge in 7 Kategorien
+├── Tests/
+│   └── main.swift                    # Automatisierte Swift-Core- & Integritätstests
+├── Scripts/
+│   ├── validate-content.py           # JSON- & Inhalts-Validierung (Schema, Enums, IDs)
+│   ├── check-core.sh                 # Kompiliert Core + Tests und prüft das Content-Paket
+│   └── build-ipa.sh                  # Erstellt die unsignierte arm64-IPA (iOS 16.0+)
+└── .github/workflows/
+    └── build-ios.yml                 # Automatischer macOS-Xcode-Build & IPA-Artifact
+```
+
+---
+
+## Installation & Build (iPhone / iOS 16.0+)
+
+### Über GitHub Actions (ohne Mac)
+1. Im Tab **Actions** den Workflow **iPhone-App bauen** öffnen (läuft automatisch bei jedem Push auf `main` oder manuell per *Run workflow*).
+2. Im abgeschlossenen Lauf das Artefakt **`AssistenzarztLernen-iOS`** herunterladen – darin befindet sich die unsignierte `AssistenzarztLernen.ipa` (`arm64`, Minimum iOS `16.0`, getestet für iOS `16.5`).
+3. Die `.ipa` per TrollStore, AltStore, SideStore oder Xcode auf dem iPhone installieren.
+
+### Lokal auf einem Mac mit Xcode
 ```bash
+python3 Scripts/validate-content.py
 bash Scripts/check-core.sh
 bash Scripts/build-ipa.sh
 ```
+Die erzeugte IPA liegt anschließend unter `build/AssistenzarztLernen.ipa`.
 
-> Hinweis: Diese App dient der medizinischen Auffrischung und Prüfungsvorbereitung und ersetzt im klinischen Akutfall keine ärztliche Entscheidung, lokale SOP oder Rücksprache mit dem Oberarzt.
+---
+
+## Mistral API (optional)
+
+Die App ist **vollständig offline nutzbar**. Für unbegrenzte freie KI-Fallsimulationen im Tab **Klinik → KI-Falltrainer**:
+1. In der App **Heute → Zahnrad (Einstellungen) → Mistral KI-Falltrainer** öffnen.
+2. Eigenen Mistral API-Key einfügen, gewünschtes Modell wählen (`mistral-small-latest`, `mistral-medium-latest` oder `mistral-large-latest`) und auf **Verbindung testen** tippen.
+3. Der Key verlässt das Gerät ausschließlich direkt in Richtung `https://api.mistral.ai/v1/chat/completions` und wird lokal in der iOS-Keychain gespeichert.
+
+---
+
+## Änderungsprotokoll (Changelog)
+
+### Version 2.0.0 · Kompletter Neuaufbau
+- **Komplett neues UI/UX-Design für iOS 16.0+ / 16.5** mit Light/Dark-Theme, Haptik, Tages-Cockpit, Countdown zum Klinikstart, Tagesziel-Ring und neuem App-Icon.
+- **Neuer 6-Monats-Lehrplan** mit 6 Phasen und 36 vollständig ausgearbeiteten Lektionen (alle sofort lernbar, keine „Geplant“-Platzhalter).
+- **Native medizinische Visualisierungen** ergänzt: 9 Millimeterpapier-EKG-Muster, Labor-Befundblätter und Bedside-Vitalmonitor.
+- **SM-2 Spaced Repetition** mit 233 High-Yield-Karteikarten, 3D-Flip, Merkliste und exakter Intervallvorschau eingeführt.
+- **108 balancierte klinische Quizfragen** + 5-Minuten-Schnellquiz auf dem Heute-Tab ergänzt.
+- **12 interaktive Offline-Dienstfälle** mit Oberarzt-Debriefing sowie **optionalen Mistral KI-Falltrainer** (Keychain-gestützt) integriert.
+- **Durchsuchbare Kitteltasche** mit 74 klinischen Einträgen in 7 Kategorien hinzugefügt.
+- **CI/CD-Pipeline** um automatische Inhaltsvalidierung (`validate-content.py`), Swift-Core-Tests und automatische IPA-Builds bei Pushes auf `main` erweitert.
+
+---
+
+> **Medizinischer Hinweis:** Diese App dient ausschließlich der medizinischen Auffrischung und Lernunterstützung. Sie ersetzt im klinischen Alltag keine ärztliche Untersuchung, lokale Klinik-SOP, Fachinformation oder Rücksprache mit erfahrenen Kolleginnen und Kollegen.

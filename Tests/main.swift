@@ -104,6 +104,39 @@ do {
     expect(migrated.solvedDrillIDs.isEmpty && migrated.drillAttempts == 0, "Legacy v2.0.0 drill defaults mismatch")
     expect(migrated.lessonNotes.isEmpty, "Legacy v2.0.0 lessonNotes default mismatch")
 
+    let backupData = try JSONEncoder().encode(StudyProgressBackup(progress: progress))
+    let importedBackup = try JSONDecoder().decode(StudyProgressBackup.self, from: backupData)
+    let legacyBackup = try JSONDecoder().decode(StudyProgressBackup.self, from: encoded)
+    for backup in [importedBackup, legacyBackup] {
+        expect(backup.progress.schedules == progress.schedules, "Backup must preserve card schedules")
+        expect(backup.progress.lessonNotes == progress.lessonNotes, "Backup must preserve notes")
+        expect(backup.progress.completedLessonIDs == progress.completedLessonIDs, "Backup must preserve completed lessons")
+    }
+    let invalidBackups = [
+        "{}",
+        #"{"completedLessonIDs":[],"schedules":{}}"#,
+        #"{"format":"de.klinikstart.study-progress","version":1,"progress":{}}"#,
+        #"{"format":"de.klinikstart.study-progress","version":99,"progress":{}}"#
+    ]
+    for invalid in invalidBackups {
+        let backup = try? JSONDecoder().decode(StudyProgressBackup.self, from: Data(invalid.utf8))
+        expect(backup == nil, "Reject empty, incomplete, and unsupported backup files")
+    }
+
+    for width in [280.0, 300.0, 390.0, 450.0] {
+        let scale = ECGPaperScale(displayWidth: width)
+        let startMM = ECGPaperScale.calibrationWidth
+        let startFraction = startMM * scale.pointsPerMillimetre / width
+        let nextGridLine = (startMM + 1) * scale.pointsPerMillimetre / width
+        let nextMajorLine = (startMM + 5) * scale.pointsPerMillimetre / width
+        let gridTime = scale.traceTime(at: startMM + 1) - scale.traceTime(at: startMM)
+        expect(abs(gridTime - 0.04) < 1e-9, "One ECG paper millimetre must represent 40 ms")
+        expect(abs(ECGPaperScale.intervalSeconds(between: startFraction, and: nextGridLine) - gridTime) < 1e-9,
+               "Caliper and small grid boxes must agree across display widths")
+        expect(abs(ECGPaperScale.intervalSeconds(between: startFraction, and: nextMajorLine) - 0.2) < 1e-9,
+               "One large ECG grid box must represent 200 ms")
+    }
+
     // 6. Verify all ClinicalCalculators formulas & cutoffs
     let cha = ClinicalCalculators.cha2ds2va(heartFailure: true, hypertension: true, age75Plus: true, diabetes: false, strokeOrTIA: false, vascularDisease: false, age65To74: true)
     expect(cha.score == 4 && cha.severity == .high, "CHA2DS2-VA mutual-exclusion age scoring failed (got \(cha.score))")
@@ -128,7 +161,13 @@ do {
     expect(abs(corrCa - 2.3) < 0.001, "Corrected calcium failed")
 
     let corrNa = ClinicalCalculators.correctedSodium(measuredSodiumMmolL: 130, glucoseMgPerDL: 500)
-    expect(abs(corrNa - 139.6) < 0.01, "Corrected sodium failed")
+    expect(abs(corrNa - 136.4) < 0.01, "Corrected sodium failed")
+    let naAt400 = ClinicalCalculators.correctedSodium(measuredSodiumMmolL: 130, glucoseMgPerDL: 400)
+    let naAt401 = ClinicalCalculators.correctedSodium(measuredSodiumMmolL: 130, glucoseMgPerDL: 401)
+    expect(abs(naAt400 - 134.8) < 0.001 && abs(naAt401 - naAt400 - 0.016) < 0.001,
+           "Corrected sodium must not jump at 400 mg/dL")
+    expect(ClinicalCalculators.correctedSodium(measuredSodiumMmolL: 130, glucoseMgPerDL: 100) == 130,
+           "Baseline glucose requires no sodium correction")
 
     let qtc = ClinicalCalculators.qtc(qtMs: 480, heartRateBPM: 60)
     expect(abs(qtc.bazettMs - 480.0) < 0.1 && abs(qtc.fridericiaMs - 480.0) < 0.1 && qtc.severity == .high, "QTc calculation failed")

@@ -24,8 +24,6 @@ struct SettingsView: View {
 
     @ObservedObject private var reminder = StudyReminderManager.shared
 
-    @State private var targetDate: Date = Date()
-    @State private var dailyGoal: Int = 15
     @State private var reminderToggle: Bool = false
     @State private var reminderTimeDraft: Date = Date()
 
@@ -35,6 +33,8 @@ struct SettingsView: View {
 
     @State private var showExporter = false
     @State private var showImporter = false
+    @State private var showRestoreConfirm = false
+    @State private var pendingBackup: StudyProgressBackup?
     @State private var backupDocument = ProgressBackupDocument()
     @State private var backupStatusMessage: String? = nil
     @State private var backupIsError = false
@@ -52,24 +52,24 @@ struct SettingsView: View {
             Section {
                 DatePicker(
                     "Geplanter Klinikstart",
-                    selection: $targetDate,
+                    selection: Binding(
+                        get: { store.progress.residencyStartDate ?? Calendar.current.date(byAdding: .day, value: 180, to: Date()) ?? Date() },
+                        set: { store.setResidencyStartDate($0) }
+                    ),
                     displayedComponents: .date
                 )
-                .onChange(of: targetDate) { newDate in
-                    store.setResidencyStartDate(newDate)
-                }
 
-                Stepper(value: $dailyGoal, in: 5...60, step: 5) {
+                Stepper(value: Binding(
+                    get: { store.progress.dailyCardGoal },
+                    set: { store.setDailyCardGoal($0) }
+                ), in: 5...60, step: 5) {
                     HStack {
                         Text("Tagesziel Karten")
                         Spacer()
-                        Text("\(dailyGoal) / Tag")
+                        Text("\(store.progress.dailyCardGoal) / Tag")
                             .foregroundStyle(Theme.primary)
                             .fontWeight(.semibold)
                     }
-                }
-                .onChange(of: dailyGoal) { newGoal in
-                    store.setDailyCardGoal(newGoal)
                 }
             } header: {
                 Text("Lernplan")
@@ -203,8 +203,6 @@ struct SettingsView: View {
         .navigationTitle("Einstellungen")
         .navigationBarTitleDisplayMode(.inline)
         .onAppear {
-            targetDate = store.progress.residencyStartDate ?? Calendar.current.date(byAdding: .day, value: 180, to: Date()) ?? Date()
-            dailyGoal = store.progress.dailyCardGoal
             reminderToggle = reminder.isEnabled
             reminderTimeDraft = reminder.reminderTime
             apiKeyInput = KeychainStore.loadAPIKey()
@@ -230,6 +228,19 @@ struct SettingsView: View {
             allowedContentTypes: [.json]
         ) { result in
             handleImport(result)
+        }
+        .alert("Lernstand ersetzen?", isPresented: $showRestoreConfirm, presenting: pendingBackup) { backup in
+            Button("Ersetzen", role: .destructive) {
+                store.restoreProgress(backup)
+                pendingBackup = nil
+                backupIsError = false
+                backupStatusMessage = "Backup wiederhergestellt."
+                Haptics.success()
+            }
+            Button("Abbrechen", role: .cancel) { pendingBackup = nil }
+        } message: { backup in
+            let progress = backup.progress
+            Text("Das Backup enthält \(progress.completedLessonIDs.count) abgeschlossene Lektionen, \(progress.schedules.count) Kartenintervalle und \(progress.lessonNotes.count) Notizen. Es ersetzt deinen aktuellen Lernstand vollständig.")
         }
         .confirmationDialog("Gesamten Lernfortschritt wirklich löschen?", isPresented: $showResetConfirm, titleVisibility: .visible) {
             Button("Alles zurücksetzen", role: .destructive) {
@@ -260,12 +271,9 @@ struct SettingsView: View {
             }
             do {
                 let data = try Data(contentsOf: url)
-                let loaded = try store.importProgressData(data)
-                targetDate = loaded.residencyStartDate ?? targetDate
-                dailyGoal = loaded.dailyCardGoal
-                backupIsError = false
-                backupStatusMessage = "Backup geladen: \(loaded.completedLessonIDs.count) Lektionen, \(loaded.schedules.count) Karten-Intervalle, \(loaded.lessonNotes.count) Notizen."
-                Haptics.success()
+                pendingBackup = try JSONDecoder().decode(StudyProgressBackup.self, from: data)
+                backupStatusMessage = nil
+                showRestoreConfirm = true
             } catch {
                 backupIsError = true
                 backupStatusMessage = "Ungültige Backup-Datei: \(error.localizedDescription)"

@@ -650,7 +650,8 @@ private struct CorrectedElectrolytesView: View {
     }
 
     private var corrNa: Double? {
-        guard let na = parseDecimal(naText), let glu = parseDecimal(gluText) else { return nil }
+        guard let na = parseDecimal(naText), na.isFinite, na > 0,
+              let glu = parseDecimal(gluText), glu.isFinite, glu > 0 else { return nil }
         return ClinicalCalculators.correctedSodium(measuredSodiumMmolL: na, glucoseMgPerDL: glu)
     }
 
@@ -675,7 +676,7 @@ private struct CorrectedElectrolytesView: View {
                 )
             }
 
-            SectionHeaderLabel(title: "Glukose-korrigiertes Natrium (Katz)", subtitle: "Unverzichtbar bei DKA & HHS (Pseudohyponatriämie)", icon: "flame.fill")
+            SectionHeaderLabel(title: "Glukose-korrigiertes Natrium (Katz)", subtitle: "Geschätztes Natrium bei Glukose 100 mg/dl", icon: "flame.fill")
 
             VStack(spacing: 12) {
                 DecimalInputRow(label: "Gemessenes Natrium", unit: "mmol/l", text: $naText, placeholder: "128")
@@ -688,8 +689,8 @@ private struct CorrectedElectrolytesView: View {
                 let sev: ClinicalCalculators.Severity = val < 125 || val > 150 ? .critical : (val < 135 || val > 145 ? .moderate : .low)
                 ScoreResultBanner(
                     scoreText: "Na⁺ korr.: \(formatDE(val)) mmol/l",
-                    headline: val < 135 ? "Echte Hyponatriämie" : (val > 145 ? "Echte Hypernatriämie (freies Wasserdefizit!)" : "Normwertiges korrigiertes Natrium"),
-                    recommendation: "Faktor +1,6 mmol/l pro 100 mg/dl Glukose über 100 (ab > 400 mg/dl Faktor 2,4). Sinkt der Blutzucker unter Insulin, steigt das gemessene Na⁺ wieder an.",
+                    headline: val < 135 ? "Schätzwert erniedrigt" : (val > 145 ? "Schätzwert erhöht" : "Schätzwert im Referenzbereich"),
+                    recommendation: "Katz-Schätzung: +1,6 mmol/l pro 100 mg/dl Glukose über 100 mg/dl. Bei ausgeprägter Hyperglykämie auch Osmolalität und Verlauf beurteilen.",
                     severity: sev
                 )
             }

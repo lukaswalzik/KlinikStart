@@ -294,6 +294,73 @@ struct StudyProgress: Codable {
     }
 }
 
+struct StudyProgressBackup: Codable {
+    private static let identifier = "de.klinikstart.study-progress"
+    private static let currentVersion = 1
+
+    private let format: String
+    private let version: Int
+    let progress: StudyProgress
+
+    private enum CodingKeys: String, CodingKey {
+        case format, version, progress
+    }
+
+    init(progress: StudyProgress) {
+        format = Self.identifier
+        version = Self.currentVersion
+        self.progress = progress
+    }
+
+    init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        let progressDecoder: Decoder
+        if container.contains(.format) || container.contains(.version) || container.contains(.progress) {
+            guard try container.decodeIfPresent(String.self, forKey: .format) == Self.identifier else {
+                throw BackupError.unrecognizedFormat
+            }
+            guard try container.decodeIfPresent(Int.self, forKey: .version) == Self.currentVersion else {
+                throw BackupError.unsupportedVersion
+            }
+            progressDecoder = try container.superDecoder(forKey: .progress)
+        } else {
+            // KlinikStart 2.2.0 exported the progress fields directly.
+            progressDecoder = decoder
+        }
+
+        let fields = try progressDecoder.container(keyedBy: StudyProgress.CodingKeys.self)
+        let required: [StudyProgress.CodingKeys] = [
+            .completedLessonIDs, .schedules, .activeDays, .dailyReviewCounts, .dailyCardGoal
+        ]
+        for field in required {
+            guard fields.contains(field), try !fields.decodeNil(forKey: field) else {
+                throw BackupError.unrecognizedFormat
+            }
+        }
+
+        let progress = try StudyProgress(from: progressDecoder)
+        guard (5...60).contains(progress.dailyCardGoal),
+              progress.drillAttempts >= 0,
+              (0...progress.drillAttempts).contains(progress.drillCorrect),
+              progress.dailyReviewCounts.values.allSatisfy({ $0 >= 0 }) else {
+            throw BackupError.invalidProgress
+        }
+        self.init(progress: progress)
+    }
+
+    private enum BackupError: LocalizedError {
+        case unrecognizedFormat, unsupportedVersion, invalidProgress
+
+        var errorDescription: String? {
+            switch self {
+            case .unrecognizedFormat: return "Die Datei ist kein Lernstand-Backup von KlinikStart."
+            case .unsupportedVersion: return "Diese Version des Backup-Formats wird nicht unterstützt."
+            case .invalidProgress: return "Das Backup enthält ungültige Lernstandswerte."
+            }
+        }
+    }
+}
+
 struct StudyProgressStore {
     private static let key = "klinikstart-progress-v2"
     let defaults: UserDefaults

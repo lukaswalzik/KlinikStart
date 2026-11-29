@@ -99,14 +99,12 @@ final class StudyStore: ObservableObject {
     func exportProgressData() throws -> Data {
         let encoder = JSONEncoder()
         encoder.outputFormatting = [.prettyPrinted, .sortedKeys]
-        return try encoder.encode(progress)
+        return try encoder.encode(StudyProgressBackup(progress: progress))
     }
 
-    func importProgressData(_ data: Data) throws -> StudyProgress {
-        let decoded = try JSONDecoder().decode(StudyProgress.self, from: data)
-        progress = decoded
+    func restoreProgress(_ backup: StudyProgressBackup) {
+        progress = backup.progress
         persist()
-        return decoded
     }
 
     func setResidencyStartDate(_ date: Date) {

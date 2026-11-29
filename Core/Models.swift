@@ -192,6 +192,27 @@ enum ECGPreset: String, Codable, CaseIterable, Identifiable {
     }
 }
 
+/// Converts logical ECG paper millimetres to the display at 25 mm/s and 10 mm/mV.
+struct ECGPaperScale {
+    static let speed = 25.0
+    static let millimetresPerMillivolt = 10.0
+    static let calibrationWidth = 7.0
+    static let traceWidth = 95.0
+    static let totalWidth = calibrationWidth + traceWidth
+
+    let displayWidth: Double
+
+    var pointsPerMillimetre: Double { displayWidth / Self.totalWidth }
+
+    func traceTime(at millimetres: Double) -> Double {
+        (millimetres - Self.calibrationWidth) / Self.speed
+    }
+
+    static func intervalSeconds(between first: Double, and second: Double) -> Double {
+        abs(second - first) * totalWidth / speed
+    }
+}
+
 struct LabItem: Codable, Identifiable, Hashable {
     enum Status: String, Codable, Hashable {
         case low

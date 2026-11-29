@@ -1,8 +1,8 @@
-# Assistenzarzt Lernen
+# KlinikStart
 
 > Native iPhone-App (SwiftUI, ab iOS 16.0) für einen strukturierten, praxisnahen 6-Monats-Refresher vor dem Start in die Assistenzarztzeit.
 
-[![iPhone-App bauen](https://github.com/lukaswalzik/assistenzarzt-lernen/actions/workflows/build-ios.yml/badge.svg)](https://github.com/lukaswalzik/assistenzarzt-lernen/actions/workflows/build-ios.yml)
+[![iPhone-App bauen](https://github.com/lukaswalzik/KlinikStart/actions/workflows/build-ios.yml/badge.svg)](https://github.com/lukaswalzik/KlinikStart/actions/workflows/build-ios.yml)
 
 <table>
   <tr>
@@ -27,7 +27,7 @@
 
 Vor dem Start in die Assistenzarztzeit fehlt oft ein kompaktes Werkzeug, das **weder** bei Grundbiologie anfängt **noch** sich in hochspezialisierten OP-Techniken verliert – sondern genau das klinische Kernwissen täglich in kleinen, aktiven Einheiten wiederholt, das in **Notaufnahme, Station und Nachtdienst** Sicherheit gibt.
 
-**Assistenzarzt Lernen** führt Schritt für Schritt von den wichtigsten klinischen Basics (EKG, Blutbild, Basislabor, BGA, ABCDE) bis zur souveränen Nachtdienst-Triage – komplett offline nutzbar und optional mit KI-Fallsimulationen über die Mistral API erweiterbar.
+**KlinikStart** führt Schritt für Schritt von den wichtigsten klinischen Basics (EKG, Blutbild, Basislabor, BGA, ABCDE) bis zur souveränen Nachtdienst-Triage – komplett offline nutzbar und optional mit KI-Fallsimulationen über die Mistral API erweiterbar.
 
 ## Projektkontext & Rolle
 

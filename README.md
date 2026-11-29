@@ -1,8 +1,25 @@
 # Assistenzarzt Lernen
 
-> Native iPhone-App (SwiftUI, ab iOS 16.0 / optimiert für iOS 16.5) für einen strukturierten, praxisnahen 6-Monats-Refresher vor dem Start in die Assistenzarztzeit.
+> Native iPhone-App (SwiftUI, ab iOS 16.0) für einen strukturierten, praxisnahen 6-Monats-Refresher vor dem Start in die Assistenzarztzeit.
 
 [![iPhone-App bauen](https://github.com/lukaswalzik/assistenzarzt-lernen/actions/workflows/build-ios.yml/badge.svg)](https://github.com/lukaswalzik/assistenzarzt-lernen/actions/workflows/build-ios.yml)
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="docs/screenshots/today.jpg" alt="Tages-Cockpit" width="240" /><br />
+      <sub><b>Tages-Cockpit</b><br />Countdown, Tagesziel &amp; Schnellstart</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/screenshots/ecg-caliper.jpg" alt="EKG-Lineal &amp; Befund-Drill" width="240" /><br />
+      <sub><b>EKG-Lineal &amp; Befund-Drill</b><br />16 EKG-Muster, BGA &amp; Labor blind üben</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/screenshots/clinical-case.jpg" alt="Dienstfall &amp; Kitteltasche" width="240" /><br />
+      <sub><b>Dienstfall &amp; Kitteltasche</b><br />Vitalmonitor, Fälle &amp; 9 Klinik-Rechner</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -11,6 +28,10 @@
 Vor dem Start in die Assistenzarztzeit fehlt oft ein kompaktes Werkzeug, das **weder** bei Grundbiologie anfängt **noch** sich in hochspezialisierten OP-Techniken verliert – sondern genau das klinische Kernwissen täglich in kleinen, aktiven Einheiten wiederholt, das in **Notaufnahme, Station und Nachtdienst** Sicherheit gibt.
 
 **Assistenzarzt Lernen** führt Schritt für Schritt von den wichtigsten klinischen Basics (EKG, Blutbild, Basislabor, BGA, ABCDE) bis zur souveränen Nachtdienst-Triage – komplett offline nutzbar und optional mit KI-Fallsimulationen über die Mistral API erweiterbar.
+
+## Projektkontext & Rolle
+
+Das Projekt entstand aus dem eigenen Bedarf einer strukturierten klinischen Vorbereitung auf den Berufseinstieg als Assistenzarzt. Medizinisch-didaktische Konzeption, 6-Monats-Lehrplanstruktur, Produktlogik sowie die inhaltliche Qualitätsprüfung (einschließlich automatisierter Schema-Validierung und Swift-Core-Tests) stammen von mir. Die technische Umsetzung der SwiftUI-App wurde KI-gestützt realisiert.
 
 ---
 
@@ -109,20 +130,20 @@ Detailübersicht: [Lernplan-Assistenzarzt.md](Lernplan-Assistenzarzt.md)
 
 ---
 
-## Installation & Build (iPhone / iOS 16.0+)
+## Build & Installation (iOS 16.0+)
 
-### Über GitHub Actions (ohne Mac)
-1. Im Tab **Actions** den Workflow **iPhone-App bauen** öffnen (läuft automatisch bei jedem Push auf `main` oder manuell per *Run workflow*).
-2. Im abgeschlossenen Lauf das Artefakt **`AssistenzarztLernen-iOS`** herunterladen – darin befindet sich die unsignierte `AssistenzarztLernen.ipa` (`arm64`, Minimum iOS `16.0`, getestet für iOS `16.5`).
-3. Die `.ipa` per TrollStore, AltStore, SideStore oder Xcode auf dem iPhone installieren.
-
-### Lokal auf einem Mac mit Xcode
+### Lokal auf macOS mit Xcode
+1. `AssistenzarztLernen.xcodeproj` in Xcode öffnen, das Scheme `AssistenzarztLernen` wählen und die App im iPhone-Simulator oder mit eigenem Entwicklerprofil auf einem Testgerät ausführen.
+2. Für die vollständige lokale Validierung und ein unsigniertes Test-Build über das Terminal:
 ```bash
 python3 Scripts/validate-content.py
 bash Scripts/check-core.sh
 bash Scripts/build-ipa.sh
 ```
-Die erzeugte IPA liegt anschließend unter `build/AssistenzarztLernen.ipa`.
+Das erzeugte Test-Build liegt anschließend unter `build/AssistenzarztLernen.ipa`.
+
+### Unsigniertes Test-Build via GitHub Actions
+Der Workflow **iPhone-App bauen** läuft automatisch bei jedem Push auf `main` (oder manuell per *Run workflow*). Er führt die Inhaltsvalidierung sowie die Swift-Core-Tests aus und stellt ein unsigniertes `arm64`-Test-Build (`AssistenzarztLernen.ipa`, ab iOS 16.0) als Workflow-Artefakt (`AssistenzarztLernen-iOS`) bereit.
 
 ---
 
@@ -149,10 +170,10 @@ Die App ist **vollständig offline nutzbar**. Für unbegrenzte freie KI-Fallsimu
 - **EKG-Engine auf 16 klinische Muster ausgebaut:** Neu hinzugekommen sind **Vorhofflattern (3:1 Sägezahn)**, **Rechtsschenkelblock (rSR' in V1)**, **Akute Perikarditis (konkave ST-Hebung & PQ-Senkung)**, **Torsade de Pointes**, **WPW-Syndrom (Delta-Welle)**, **AV-Block II° Typ Wenckebach (4:3-Progression)** und **VVI-Schrittmacher mit Spikes** – plus authentisches 10-mm-Eichrechteck.
 - **Interaktives digitales EKG-Lineal (Caliper):** Auf jedem EKG-Streifen in Befund-Trainer, EKG-Atlas, Lektionen und Dienstfällen lassen sich zwei verschiebbare Messlinien aktivieren, um Intervalle (`Δt` in ms) und R-R-Frequenz (`/min`) live auszumessen.
 - **Visueller EKG-Atlas:** Alle 16 Muster kategorisiert zum schnellen Direktvergleich.
-- **Nahtlose Lernstands-Migration:** Abwärtskompatibles `StudyProgress`-Decoding sorgt dafür, dass bestehende Lernstände aus Version 2.0.0 beim Update auf dem iPhone vollständig erhalten bleiben.
+- **Nahtlose Lernstands-Migration:** Abwärtskompatibles `StudyProgress`-Decoding sorgt dafür, dass bestehende Lernstände aus Version 2.0.0 beim Update vollständig erhalten bleiben.
 
 ### Version 2.0.0 · Kompletter Neuaufbau
-- **Komplett neues UI/UX-Design für iOS 16.0+ / 16.5** mit Light/Dark-Theme, Haptik, Tages-Cockpit, Countdown zum Klinikstart, Tagesziel-Ring und neuem App-Icon.
+- **Komplett neues UI/UX-Design ab iOS 16.0** mit Light/Dark-Theme, Haptik, Tages-Cockpit, Countdown zum Klinikstart, Tagesziel-Ring und neuem App-Icon.
 - **Neuer 6-Monats-Lehrplan** mit 6 Phasen und 36 vollständig ausgearbeiteten Lektionen (alle sofort lernbar, keine „Geplant“-Platzhalter).
 - **Native medizinische Visualisierungen** ergänzt: 9 Millimeterpapier-EKG-Muster, Labor-Befundblätter und Bedside-Vitalmonitor.
 - **SM-2 Spaced Repetition** mit 233 High-Yield-Karteikarten, 3D-Flip, Merkliste und exakter Intervallvorschau eingeführt.

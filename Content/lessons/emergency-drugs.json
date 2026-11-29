@@ -90,7 +90,7 @@
           "type": "ecg",
           "title": "Kammertachykardie (pVT) – schockbarer Rhythmus bei Pulslosigkeit",
           "ecgPreset": "vtach",
-          "caption": "Ohne Puls: sofort Defibrillation + CPR! Adrenalin 1 mg i.v. und Amiodaron 300 mg i.v. folgen nach dem 3. erfolglosen Schock (ERC-Leitlinie)."
+          "caption": "Bei Kammerflimmern oder pulsloser VT defibrillieren und sofort die CPR fortsetzen. Bei PEA oder Asystolie CPR ohne Schock fortsetzen. Quelle: ERC/GRC, ALS-Algorithmus 2025."
         },
         {
           "type": "bullets",

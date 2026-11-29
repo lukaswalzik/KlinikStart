@@ -14,19 +14,17 @@ struct ECGStripView: View {
     @State private var rightHandle: CGFloat = 0.50
     @State private var draggingLeft: Bool? = nil
 
-    private let calFraction: Double = 0.07 // Left 7% reserved for 10 mm calibration pulse
-    private let traceSeconds: Double = 3.8 // 3.8s rhythm strip after calibration pulse
+    private var intervalSeconds: Double {
+        ECGPaperScale.intervalSeconds(between: Double(leftHandle), and: Double(rightHandle))
+    }
 
     private var measuredMs: Int {
-        let deltaFraction = abs(Double(rightHandle - leftHandle))
-        let traceSpan = max(0.001, 1.0 - calFraction)
-        let ms = (deltaFraction / traceSpan) * traceSeconds * 1000.0
-        return max(10, Int(round(ms / 10.0) * 10))
+        Int((intervalSeconds * 1_000).rounded())
     }
 
     private var measuredBPM: Int {
-        guard measuredMs > 0 else { return 0 }
-        return Int(round(60_000.0 / Double(measuredMs)))
+        guard intervalSeconds > 0 else { return 0 }
+        return Int((60.0 / intervalSeconds).rounded())
     }
 
     var body: some View {
@@ -74,8 +72,10 @@ struct ECGStripView: View {
                 GeometryReader { geo in
                     ZStack {
                         Canvas { context, size in
-                            drawECGGrid(context: &context, size: size)
-                            drawECGTrace(context: &context, size: size, preset: preset)
+                            guard size.width > 0 else { return }
+                            let scale = ECGPaperScale(displayWidth: Double(size.width))
+                            drawECGGrid(context: &context, size: size, scale: scale)
+                            drawECGTrace(context: &context, size: size, scale: scale)
                         }
 
                         if caliperActive {
@@ -83,7 +83,8 @@ struct ECGStripView: View {
                         }
                     }
                 }
-                .frame(height: caliperActive ? 156 : 134)
+                .frame(maxWidth: 450)
+                .frame(height: 134)
                 .background(Color(hex: 0xFFF7F7))
                 .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
                 .overlay(
@@ -143,7 +144,7 @@ struct ECGStripView: View {
     // MARK: - Interactive Digital ECG Caliper Overlay
 
     private func caliperOverlay(in size: CGSize) -> some View {
-        let minFrac = CGFloat(calFraction + 0.01)
+        let minFrac = CGFloat(ECGPaperScale.calibrationWidth / ECGPaperScale.totalWidth)
         let x1 = leftHandle * size.width
         let x2 = rightHandle * size.width
         let lowX = min(x1, x2)
@@ -204,8 +205,8 @@ struct ECGStripView: View {
 
     // MARK: - Grid & Trace Rendering
 
-    private func drawECGGrid(context: inout GraphicsContext, size: CGSize) {
-        let smallStep: CGFloat = 5.5
+    private func drawECGGrid(context: inout GraphicsContext, size: CGSize, scale: ECGPaperScale) {
+        let smallStep = CGFloat(scale.pointsPerMillimetre)
         let majorEvery = 5
 
         var minorPath = Path()
@@ -243,35 +244,27 @@ struct ECGStripView: View {
         context.stroke(majorPath, with: .color(Color(hex: 0xE28E96, alpha: 0.72)), lineWidth: 0.9)
     }
 
-    private func drawECGTrace(context: inout GraphicsContext, size: CGSize, preset: ECGPreset) {
+    private func drawECGTrace(context: inout GraphicsContext, size: CGSize, scale: ECGPaperScale) {
+        let grid = CGFloat(scale.pointsPerMillimetre)
         let baseline = size.height * 0.58
-        let amp = size.height * 0.34
-        let steps = Int(max(320, size.width * 1.8))
+        let pointsPerMillivolt = CGFloat(ECGPaperScale.millimetresPerMillivolt) * grid
 
+        // The 1 mV calibration pulse is ten boxes high and five boxes wide.
         var path = Path()
+        path.move(to: CGPoint(x: 0, y: baseline))
+        path.addLine(to: CGPoint(x: grid, y: baseline))
+        path.addLine(to: CGPoint(x: grid, y: baseline - pointsPerMillivolt))
+        path.addLine(to: CGPoint(x: 6 * grid, y: baseline - pointsPerMillivolt))
+        path.addLine(to: CGPoint(x: 6 * grid, y: baseline))
+
+        let steps = Int(max(320, size.width * 1.8))
         for i in 0...steps {
-            let frac = Double(i) / Double(steps)
-            let x = CGFloat(frac) * size.width
-            let signal: Double
-
-            if frac < calFraction {
-                // Authentic 10 mm (1 mV) Eichrechteck calibration pulse at left edge
-                if frac >= 0.015 && frac <= 0.055 {
-                    signal = 0.62
-                } else {
-                    signal = 0.0
-                }
-            } else {
-                let traceT = (frac - calFraction) / (1.0 - calFraction)
-                signal = sampleECG(preset: preset, seconds: traceT * traceSeconds)
-            }
-
-            let y = baseline - CGFloat(signal) * amp
-            if i == 0 {
-                path.move(to: CGPoint(x: x, y: y))
-            } else {
-                path.addLine(to: CGPoint(x: x, y: y))
-            }
+            let fraction = Double(i) / Double(steps)
+            let mm = ECGPaperScale.calibrationWidth + fraction * ECGPaperScale.traceWidth
+            let signal = sampleECG(preset: preset, seconds: scale.traceTime(at: mm))
+            let x = CGFloat(mm) * grid
+            let y = baseline - CGFloat(signal) * pointsPerMillivolt
+            path.addLine(to: CGPoint(x: x, y: y))
         }
 
         context.stroke(

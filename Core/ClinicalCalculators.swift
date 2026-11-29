@@ -270,8 +270,8 @@ enum ClinicalCalculators {
 
     static func correctedSodium(measuredSodiumMmolL: Double, glucoseMgPerDL: Double) -> Double {
         guard glucoseMgPerDL > 100.0 else { return measuredSodiumMmolL }
-        let factor = glucoseMgPerDL > 400.0 ? 2.4 : 1.6
-        return measuredSodiumMmolL + factor * ((glucoseMgPerDL - 100.0) / 100.0)
+        // Katz estimate: use a single coefficient across the input range.
+        return measuredSodiumMmolL + 1.6 * ((glucoseMgPerDL - 100.0) / 100.0)
     }
 
     // MARK: 8. QTc-Rechner (Bazett & Fridericia)

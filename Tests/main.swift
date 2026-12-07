@@ -22,6 +22,7 @@ do {
     expect(bundle.allLessonSummaries.count == 36, "Expected 36 lessons, found \(bundle.allLessonSummaries.count)")
     expect(bundle.lessonsByID.count == 36, "Expected 36 loaded lesson JSON files, found \(bundle.lessonsByID.count)")
     expect(bundle.cases.count == 12, "Expected 12 clinical cases, found \(bundle.cases.count)")
+    expect(bundle.pagerScenarios.count >= 10, "Expected >= 10 pager scenarios, found \(bundle.pagerScenarios.count)")
     expect(bundle.drills.count >= 42, "Expected >= 42 diagnostic drills, found \(bundle.drills.count)")
     expect(bundle.referenceCategories.count >= 6, "Expected >= 6 Kitteltasche categories, found \(bundle.referenceCategories.count)")
     expect(bundle.allDeckCards.count >= 200, "Expected >= 200 flashcards, found \(bundle.allDeckCards.count)")
@@ -175,7 +176,23 @@ do {
     let dose = ClinicalCalculators.weightBasedDose(weightKg: 80, mgPerKg: 1.0, dosesPerDay: 2)
     expect(abs(dose.singleDoseMg - 80.0) < 0.01 && abs(dose.dailyDoseMg - 160.0) < 0.01, "Weight dose calculation failed")
 
-    print("OK · Verified \(bundle.phases.count) phases, \(bundle.lessonsByID.count) lessons, \(bundle.allDeckCards.count) flashcards, \(bundle.allQuestions.count) quiz questions, \(bundle.cases.count) clinical cases, \(bundle.drills.count) blind drills (\(ECGPreset.allCases.count) ECG presets), \(bundle.referenceCategories.count) Kitteltasche categories, and 9 clinical calculators.")
+    // 7. Verify Pager, Daily Challenge, 4-Week Heatmap & Weak-Spot Radar
+    progress.recordPagerResult(scenarioID: bundle.pagerScenarios[0].id, priorityExact: true, phoneOrderCorrect: true, at: now)
+    expect(progress.completedPagerIDs.count == 1 && progress.pagerPerfectCount == 1, "Pager tracking failed")
+
+    let dailyA = StudyProgress.dailyChallenge(in: bundle, for: now)
+    let dailyB = StudyProgress.dailyChallenge(in: bundle, for: now)
+    expect(dailyA != nil && dailyA?.ecgDrill.id == dailyB?.ecgDrill.id && dailyA?.quizQuestion.id == dailyB?.quizQuestion.id, "Daily challenge should be deterministic per day")
+    progress.markDailyChallengeCompleted(at: now)
+    expect(progress.isDailyChallengeDone(at: now), "Daily challenge completion flag failed")
+
+    let heatmap = progress.heatmapDays(endingAt: now, count: 28)
+    expect(heatmap.count == 28 && heatmap.last?.isToday == true && (heatmap.last?.intensity ?? 0) > 0, "28-day heatmap failed")
+
+    let spots = progress.weakSpots(in: bundle)
+    expect(!spots.isEmpty, "Weak-spot radar should surface the missed drill from test step 4")
+
+    print("OK · Verified \(bundle.phases.count) phases, \(bundle.lessonsByID.count) lessons, \(bundle.allDeckCards.count) flashcards, \(bundle.allQuestions.count) quiz questions, \(bundle.cases.count) clinical cases, \(bundle.pagerScenarios.count) pager scenarios, \(bundle.drills.count) blind drills (\(ECGPreset.allCases.count) ECG presets), \(bundle.referenceCategories.count) Kitteltasche categories, and 9 clinical calculators.")
 } catch {
     fputs("TEST ERROR: \(error)\n", stderr)
     exit(1)

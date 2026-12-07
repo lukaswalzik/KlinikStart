@@ -4,13 +4,14 @@ struct CasesView: View {
     @ObservedObject var store: StudyStore
     let bundle: CurriculumBundle
 
-    @State private var selectedSegment: CaseSegment = .drills
+    @State private var selectedSegment: CaseSegment = .pager
     @State private var selectedCategory: String = "Alle"
 
     enum CaseSegment: String, CaseIterable {
-        case drills = "Befund-Drill"
-        case offline = "Dienstfälle"
-        case mistral = "KI-Trainer"
+        case pager = "Pager"
+        case drills = "Drills"
+        case offline = "Fälle"
+        case mistral = "KI"
     }
 
     private var categories: [String] {
@@ -36,6 +37,8 @@ struct CasesView: View {
             .background(Theme.canvas)
 
             switch selectedSegment {
+            case .pager:
+                PagerHubView(store: store, bundle: bundle)
             case .drills:
                 DrillTrainerHubView(store: store, bundle: bundle)
             case .offline:

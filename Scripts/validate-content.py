@@ -147,6 +147,23 @@ for d in drills:
             check(li.get("status") in VALID_LAB_STATUS, f"{did}: invalid lab status {li.get('status')}")
 check(ecg_drill_presets == VALID_ECG, f"ECG drills missing presets: {VALID_ECG - ecg_drill_presets}")
 
+with open(os.path.join(content_dir, "pager.json"), encoding="utf-8") as pf:
+    pager_scenarios = json.load(pf)["scenarios"]
+check(len(pager_scenarios) >= 10, f"Expected >= 10 pager scenarios, got {len(pager_scenarios)}")
+seen_pager_ids = set()
+for ps in pager_scenarios:
+    pid = ps.get("id")
+    check(pid and pid not in seen_pager_ids, f"Bad/duplicate pager id: {pid}")
+    seen_pager_ids.add(pid)
+    calls = ps.get("calls", [])
+    check(len(calls) == 3, f"{pid}: expected 3 calls")
+    check({c.get("priorityRank") for c in calls} == {1, 2, 3}, f"{pid}: ranks must be 1,2,3")
+    check(len({c.get("id") for c in calls}) == 3, f"{pid}: duplicate call ids")
+    opts = ps.get("phoneOrderOptions", [])
+    ci = ps.get("phoneOrderCorrectIndex", -1)
+    check(len(opts) == 4 and 0 <= ci < 4, f"{pid}: invalid phoneOrderOptions/correctIndex")
+    check(bool(ps.get("phoneOrderFeedback")) and bool(ps.get("oberarztPearl")), f"{pid}: missing feedback/pearl")
+
 with open(os.path.join(content_dir, "reference.json"), encoding="utf-8") as rf:
     ref_cats = json.load(rf)["categories"]
 check(len(ref_cats) >= 6, f"Expected >=6 ref categories, got {len(ref_cats)}")
@@ -164,9 +181,10 @@ print(
     f"  Lessons:       {len(seen_lesson_ids)}\n"
     f"  Flashcards:    {total_cards}\n"
     f"  Quiz Qs:       {total_questions}\n"
-    f"  ECG Visuals:   {total_ecg_blocks} (+ 16 presets in Atlas/Drills)\n"
+    f"  ECG Visuals:   {total_ecg_blocks} (+ 16 presets in Atlas/Drills/Live Monitor)\n"
     f"  Lab Panels:    {total_lab_blocks}\n"
     f"  Cases:         {len(cases)}\n"
+    f"  Pager Shifts:  {len(pager_scenarios)}\n"
     f"  Blind Drills:  {len(drills)} (ECG={len(ecg_drill_presets)}, BGA={sum(1 for d in drills if d['modality']=='bga')}, Lab={sum(1 for d in drills if d['modality']=='lab')})\n"
     f"  Kitteltasche:  {len(ref_cats)} categories ({total_ref_items} items)"
 )

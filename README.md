@@ -39,22 +39,23 @@ Das Projekt entstand aus dem eigenen Bedarf einer strukturierten klinischen Vorb
 
 - **Tages-Cockpit (`Heute`)**
   - Countdown bis zum eigenen Klinikstart (in den Einstellungen anpassbar)
-  - Tagesziel-Ring für Karteikarten und tägliche Lernserie (Streak)
-  - Direkte Empfehlung der nächsten Lektion im 6-Monats-Plan
-  - Schnellstart für den **Befund-Trainer**, das **5-Minuten-Quiz**, die **Kitteltasche** und offene **Dienstfälle**
+  - Tagesziel-Ring für Karteikarten, tägliche Lernserie (Streak) und **4-Wochen-Lern-Heatmap**
+  - **90-Sek.-Tages-Challenge:** Jeden Tag 3 wechselnde Kurzaufgaben (1 blindes EKG, 1 BGA/Labor-Befund, 1 Klinik-Frage)
+  - **Schwachstellen-Radar:** Erkennt automatisch verfehlte Befunde, wackelige Karteikarten und offene Quiz-Lücken mit direktem 1-Tap-Training
+  - Direkte Empfehlung der nächsten Lektion sowie Schnellstart für **Nachtdienst-Pager**, **Befund-Trainer**, **Kitteltasche** und **5-Minuten-Quiz**
 - **Kompletter 6-Monats-Lehrplan (`Lehrplan`)**
   - **6 Phasen · 36 vollständig ausgearbeitete Lektionen** – ohne gesperrte Platzhalter
   - Jede Lektion enthält: Klinik-Szenario, Lernziel, **Red Flags**, strukturierte High-Yield-Abschnitte, Take-Home-Merksätze, 3 klinische Quizfragen und 6–7 Karteikarten
   - Volltextsuche über alle Phasen und Themen
-- **Native medizinische Visualisierungen & EKG-Lineal**
-  - **EKG-Streifen auf Millimeterpapier (`ECGStripView`)**: **16 klinische Muster** direkt in SwiftUI gerendert (Sinusrhythmus, Sinusbradykardie, Vorhofflimmern, Vorhofflattern, SVT/AVNRT, STEMI, akute Perikarditis, Links- & Rechtsschenkelblock, AV-Block II° Typ Wenckebach, AV-Block III°, Kammertachykardie, Torsade de Pointes, Hyperkaliämie-Zelt-T, WPW-Syndrom mit Delta-Welle, VVI-Schrittmacher) inkl. 10-mm-Eichrechteck
+- **Native medizinische Visualisierungen, Live-EKG-Monitor & EKG-Lineal**
+  - **EKG-Streifen auf Millimeterpapier & Live-Monitor (`ECGStripView`)**: **16 klinische Muster** direkt in SwiftUI gerendert (Sinusrhythmus, Sinusbradykardie, Vorhofflimmern, Vorhofflattern, SVT/AVNRT, STEMI, akute Perikarditis, Links- & Rechtsschenkelblock, AV-Block II° Typ Wenckebach, AV-Block III°, Kammertachykardie, Torsade de Pointes, Hyperkaliämie-Zelt-T, WPW-Syndrom mit Delta-Welle, VVI-Schrittmacher) inkl. 10-mm-Eichrechteck und umschaltbarem **animiertem Bedside-Monitor-Modus**
   - **Interaktives digitales EKG-Lineal (Caliper):** Zwei frei verschiebbare Messlinien direkt auf dem EKG-Streifen mit Live-Anzeige von `Δt` in ms und R-R-Frequenz in `/min`
   - **EKG-Atlas:** Alle 16 Muster kategorisiert im Direktvergleich
   - **Klinisches Labor-Befundblatt (`LabPanelView`)** mit Referenzbereichen und farbcodierter Abweichungsmarkierung (`↓`, `↓↓`, `OK`, `↑`, `↑↑`)
   - **Bedside-Vitalmonitor (`VitalsMonitorView`)** mit HF, RR, SpO₂, AF, Temperatur, GCS, berechnetem MAP und Grenzwert-Warnungen
-- **Befund-Schnelltrainer (EKG, BGA & Labor blind üben)**
-  - **42 realistische Blind-Befunde** (16 EKG · 13 BGA · 13 Labor) ohne Diagnose-Spoiler – wahlweise als gemischter Dienst-Mix oder gezielt nach Modalität und ungelösten Befunden
-  - Sofortige Auflösung mit **5-Sekunden-Erkennungsmerkmalen**, konkreter Sofortmaßnahme und Trefferquoten-Tracking
+- **Nachtdienst-Pager & Befund-Schnelltrainer (`Klinik`)**
+  - **10 Nachtdienst-Pager-Szenarien:** 3 parallele Stations-Anrufe unter optionalem 90-Sekunden-Timer priorisieren (`1 → 2 → 3`) und sofort die richtige telefonische Erstmaßnahme an die Pflege anordnen – inkl. Oberarzt-Merksatz
+  - **42 realistische Blind-Befunde** (16 EKG · 13 BGA · 13 Labor) ohne Diagnose-Spoiler mit **5-Sekunden-Erkennungsmerkmalen**, Sofortmaßnahme und Trefferquoten-Tracking
 - **Smarte Karteikarten mit SM-2 Spaced Repetition (`Karten`)**
   - **233 klinische High-Yield-Karteikarten** mit 3D-Flip, Haptik, Merkliste (Stern) und exakter Intervallvorschau (`Nochmal`, `Schwer`, `Gut`, `Leicht`)
   - Falsch beantwortete Karten werden noch in derselben Runde erneut eingestreut
@@ -94,13 +95,15 @@ Detailübersicht: [Lernplan-Assistenzarzt.md](Lernplan-Assistenzarzt.md)
 ├── App/                        # Native SwiftUI-Oberfläche (iOS 16.0+)
 │   ├── AssistenzarztLernenApp.swift  # App-Einstieg, StudyStore, Backup-API & Onboarding
 │   ├── DesignSystem.swift            # Adaptives Klinik-Theme (Light/Dark), Karten & Haptik
-│   ├── MedicalVisuals.swift          # 16 native EKG-Muster + digitales Lineal, Labor & Vitalmonitor
-│   ├── TodayView.swift               # Tages-Cockpit (Countdown, Streak, Tagesziel, Schnellstart)
+│   ├── MedicalVisuals.swift          # 16 EKG-Muster, Live-Monitor-Animation, Lineal, Labor & Vitalmonitor
+│   ├── TodayView.swift               # Tages-Cockpit (Challenge, Heatmap, Radar, Countdown & Schnellstart)
+│   ├── DailyChallengeView.swift      # 90-Sek.-Tages-Challenge (EKG + BGA/Labor + Klinik-Frage)
 │   ├── CurriculumView.swift          # Durchsuchbarer 6-Phasen-Lehrplan
 │   ├── LessonView.swift              # High-Yield-Briefing, eigene Notizen, Quiz & Schnellcheck
 │   ├── FlashcardsView.swift          # Karten-Stapel & 3D-Flip SM-2-Abfrage
+│   ├── PagerChallengeView.swift      # Nachtdienst-Pager-Triage (3 parallele Anrufe + Telefon-Anordnung)
 │   ├── DrillTrainerView.swift        # Blinder EKG-/BGA-/Labor-Schnelltrainer & 16-Muster-EKG-Atlas
-│   ├── CasesView.swift               # Klinik-Tab (Befund-Drill, Dienstfälle & Mistral KI-Trainer)
+│   ├── CasesView.swift               # Klinik-Tab (Pager, Drills, Fälle & Mistral KI-Trainer)
 │   ├── ReferenceView.swift           # Kitteltasche (Nachschlagen + Rechner & Scores)
 │   ├── CalculatorsView.swift         # UI für 9 interaktive Klinik-Rechner & Scores
 │   ├── NotificationManager.swift     # Lokale tägliche iOS-Lern-Erinnerungen
@@ -108,13 +111,14 @@ Detailübersicht: [Lernplan-Assistenzarzt.md](Lernplan-Assistenzarzt.md)
 │   ├── MistralService.swift          # Keychain-Speicherung & Mistral Chat Completions API
 │   └── Assets.xcassets/              # App-Icon (1024×1024)
 ├── Core/                       # Plattformunabhängige Swift-Kernlogik (reines Foundation)
-│   ├── Models.swift                  # Datenmodelle für Lehrplan, Lektionen, Drills, Fälle & Kitteltasche
+│   ├── Models.swift                  # Datenmodelle für Lehrplan, Lektionen, Drills, Pager, Fälle & Kitteltasche
 │   ├── CurriculumLoader.swift        # Laden & strenge Validierung aller JSON-Inhalte
-│   ├── SpacedRepetition.swift        # SM-2-Algorithmus, Streaks, Notizen, Drill-Statistik & Migration
+│   ├── SpacedRepetition.swift        # SM-2, Heatmap, Schwachstellen-Radar, Tages-Challenge & Migration
 │   └── ClinicalCalculators.swift     # Unit-getestete klinische Formeln & Risiko-Scores
 ├── Content/                    # Gebündelte Offline-Lerninhalte (JSON)
 │   ├── curriculum.json               # 6 Phasen & 36 Lektionen
 │   ├── lessons/*.json                # 36 Lektionen (233 Karten, 108 Quizfragen)
+│   ├── pager.json                    # 10 Nachtdienst-Pager-Szenarien (30 parallele Anrufe)
 │   ├── drills.json                   # 42 blinde Befund-Drills (16 EKG, 13 BGA, 13 Labor)
 │   ├── cases.json                    # 12 mehrstufige klinische Fälle
 │   └── reference.json                # 74 Kitteltaschen-Einträge in 7 Kategorien
@@ -149,7 +153,7 @@ Der Workflow **iPhone-App bauen** läuft automatisch bei jedem Push auf `main` (
 
 ## Mistral API (optional)
 
-Die App ist **vollständig offline nutzbar**. Für unbegrenzte freie KI-Fallsimulationen im Tab **Klinik → KI-Trainer**:
+Die App ist **vollständig offline nutzbar**. Für unbegrenzte freie KI-Fallsimulationen im Tab **Klinik → KI**:
 1. In der App **Heute → Zahnrad (Einstellungen) → Mistral KI-Falltrainer** öffnen.
 2. Eigenen Mistral API-Key einfügen, gewünschtes Modell wählen (`mistral-small-latest`, `mistral-medium-latest` oder `mistral-large-latest`) und auf **Verbindung testen** tippen.
 3. Der Key verlässt das Gerät ausschließlich direkt in Richtung `https://api.mistral.ai/v1/chat/completions` und wird lokal in der iOS-Keychain gespeichert.
@@ -157,6 +161,12 @@ Die App ist **vollständig offline nutzbar**. Für unbegrenzte freie KI-Fallsimu
 ---
 
 ## Änderungsprotokoll (Changelog)
+
+### Version 2.3.0 · Nachtdienst-Pager, Live-EKG-Monitor, Tages-Challenge, Heatmap & UI-Polish
+- **Nachtdienst-Pager (`PagerChallengeView`, `Content/pager.json`):** 10 realistische Nachtdienst-Szenarien mit jeweils 3 parallelen Stations-Anrufen, optionalem 90-Sekunden-Timer, Tap-to-Rank-Priorisierung (`1 → 2 → 3`), telefonischer Sofort-Anordnung an die Pflege und Oberarzt-Merksatz.
+- **Animierter Live-EKG-Monitor (`MedicalVisuals`):** Jeder der 16 EKG-Streifen lässt sich per 1-Tap vom Papier-EKG in einen dunklen Bedside-Monitor-Modus mit laufender grüner Phosphor-Kurve (`TimelineView` + `Canvas`) umschalten (im Blind-Modus ohne Diagnose-/BPM-Spoiler).
+- **90-Sek.-Tages-Challenge, 4-Wochen-Heatmap & Schwachstellen-Radar (`DailyChallengeView`, `TodayView`, `SpacedRepetition`):** Tägliche 3-teilige Mini-Challenge (1 EKG, 1 BGA/Labor, 1 Klinik-Frage), 28-Tage-Aktivitäts-Heatmap und automatische Erkennung verfehlter Befunde, wackeliger Karten und offener Quiz-Lücken.
+- **iOS-UI-Polish & App-Umbenennung:** App-Anzeigename auf dem Homescreen auf **KlinikStart** umgestellt, „Heute“-Tab-Icon auf `sun.max.fill` korrigiert, solide Tab-Bar-Hintergründe ergänzt sowie EKG-Titel und Lineal-Messleiste ohne Textabschneiden überarbeitet.
 
 ### Version 2.2.0 · Klinik-Rechner & Scores, Lern-Erinnerung, Backup & Notizen
 - **9 interaktive Klinik-Rechner & Scores in der Kitteltasche (`CalculatorsView`, `ClinicalCalculators`):** Neuer Reiter **Rechner & Scores** direkt in der Kitteltasche – 100 % offline mit CHA₂DS₂-VA (ESC 2024), Wells-Score LAE & TVT, CRB-65, qSOFA & GCS, Anionenlücke (inkl. Albumin-Korrektur) & Winter-Formel, korrigiertem Ca²⁺ & Na⁺, QTc-Rechner (Bazett & Fridericia) sowie gewichtsbezogenem Dosisrechner (`mg/kg`).

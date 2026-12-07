@@ -97,20 +97,60 @@ struct CardSchedule: Codable, Equatable {
     }
 }
 
-// MARK: - User Study Progress (Backward-compatible across app updates)
+// MARK: - Heatmap, Weak-Spot Radar & Daily Challenge Models
+
+struct HeatmapDay: Identifiable, Hashable {
+    let dayKey: String
+    let date: Date
+    let intensity: Int // 0...3
+    let isToday: Bool
+
+    var id: String { dayKey }
+}
+
+struct WeakSpot: Identifiable {
+    enum ActionKind {
+        case missedDrills([DiagnosticDrill])
+        case trickyCards(String, [DeckCard])
+        case lessonReview(String)
+    }
+
+    let id: String
+    let title: String
+    let detail: String
+    let badge: String
+    let icon: String
+    let action: ActionKind
+}
+
+struct DailyChallengePack {
+    let dayKey: String
+    let ecgDrill: DiagnosticDrill
+    let labOrBGADrill: DiagnosticDrill
+    let quizLessonTitle: String
+    let quizQuestion: QuizQuestion
+}
+
+// MARK: - User Study Progress (Backward-compatible across v2.0 → v2.3)
 
 struct StudyProgress: Codable {
     var completedLessonIDs: Set<String> = []
     var completedCaseIDs: Set<String> = []
     var solvedDrillIDs: Set<String> = []
+    var missedDrillIDs: Set<String> = []
     var drillAttempts: Int = 0
     var drillCorrect: Int = 0
+    var completedPagerIDs: Set<String> = []
+    var pagerAttempts: Int = 0
+    var pagerPerfectCount: Int = 0
+    var completedDailyChallenges: Set<String> = []
     var quizBestScores: [String: Int] = [:]
     var schedules: [String: CardSchedule] = [:]
     var flaggedCardIDs: Set<String> = []
     var lessonNotes: [String: String] = [:]
     var activeDays: Set<String> = []
     var dailyReviewCounts: [String: Int] = [:]
+    var dailyActivityCounts: [String: Int] = [:]
     var dailyCardGoal: Int = 15
     var residencyStartDate: Date? = nil
     var hasSeenOnboarding: Bool = false
@@ -119,14 +159,20 @@ struct StudyProgress: Codable {
         case completedLessonIDs
         case completedCaseIDs
         case solvedDrillIDs
+        case missedDrillIDs
         case drillAttempts
         case drillCorrect
+        case completedPagerIDs
+        case pagerAttempts
+        case pagerPerfectCount
+        case completedDailyChallenges
         case quizBestScores
         case schedules
         case flaggedCardIDs
         case lessonNotes
         case activeDays
         case dailyReviewCounts
+        case dailyActivityCounts
         case dailyCardGoal
         case residencyStartDate
         case hasSeenOnboarding
@@ -139,29 +185,36 @@ struct StudyProgress: Codable {
         completedLessonIDs = try c.decodeIfPresent(Set<String>.self, forKey: .completedLessonIDs) ?? []
         completedCaseIDs = try c.decodeIfPresent(Set<String>.self, forKey: .completedCaseIDs) ?? []
         solvedDrillIDs = try c.decodeIfPresent(Set<String>.self, forKey: .solvedDrillIDs) ?? []
+        missedDrillIDs = try c.decodeIfPresent(Set<String>.self, forKey: .missedDrillIDs) ?? []
         drillAttempts = try c.decodeIfPresent(Int.self, forKey: .drillAttempts) ?? 0
         drillCorrect = try c.decodeIfPresent(Int.self, forKey: .drillCorrect) ?? 0
+        completedPagerIDs = try c.decodeIfPresent(Set<String>.self, forKey: .completedPagerIDs) ?? []
+        pagerAttempts = try c.decodeIfPresent(Int.self, forKey: .pagerAttempts) ?? 0
+        pagerPerfectCount = try c.decodeIfPresent(Int.self, forKey: .pagerPerfectCount) ?? 0
+        completedDailyChallenges = try c.decodeIfPresent(Set<String>.self, forKey: .completedDailyChallenges) ?? []
         quizBestScores = try c.decodeIfPresent([String: Int].self, forKey: .quizBestScores) ?? [:]
         schedules = try c.decodeIfPresent([String: CardSchedule].self, forKey: .schedules) ?? [:]
         flaggedCardIDs = try c.decodeIfPresent(Set<String>.self, forKey: .flaggedCardIDs) ?? []
         lessonNotes = try c.decodeIfPresent([String: String].self, forKey: .lessonNotes) ?? [:]
         activeDays = try c.decodeIfPresent(Set<String>.self, forKey: .activeDays) ?? []
         dailyReviewCounts = try c.decodeIfPresent([String: Int].self, forKey: .dailyReviewCounts) ?? [:]
+        dailyActivityCounts = try c.decodeIfPresent([String: Int].self, forKey: .dailyActivityCounts) ?? [:]
         dailyCardGoal = try c.decodeIfPresent(Int.self, forKey: .dailyCardGoal) ?? 15
         residencyStartDate = try c.decodeIfPresent(Date.self, forKey: .residencyStartDate)
         hasSeenOnboarding = try c.decodeIfPresent(Bool.self, forKey: .hasSeenOnboarding) ?? false
     }
 
-    // MARK: Day Formatting
+    // MARK: Day Formatting & Heatmap
 
     static func dayKey(for date: Date, calendar: Calendar = .current) -> String {
         let comps = calendar.dateComponents([.year, .month, .day], from: date)
         return String(format: "%04d-%02d-%02d", comps.year ?? 2026, comps.month ?? 1, comps.day ?? 1)
     }
 
-    mutating func recordActivity(at date: Date = Date(), reviewedCards: Int = 0) {
+    mutating func recordActivity(at date: Date = Date(), reviewedCards: Int = 0, weight: Int = 1) {
         let key = Self.dayKey(for: date)
         activeDays.insert(key)
+        dailyActivityCounts[key, default: 0] += max(1, weight)
         if reviewedCards > 0 {
             dailyReviewCounts[key, default: 0] += reviewedCards
         }
@@ -169,6 +222,38 @@ struct StudyProgress: Codable {
 
     func reviewsToday(at date: Date = Date()) -> Int {
         dailyReviewCounts[Self.dayKey(for: date)] ?? 0
+    }
+
+    func isDailyChallengeDone(at date: Date = Date()) -> Bool {
+        completedDailyChallenges.contains(Self.dayKey(for: date))
+    }
+
+    func heatmapDays(endingAt date: Date = Date(), count: Int = 28, calendar: Calendar = .current) -> [HeatmapDay] {
+        let todayStart = calendar.startOfDay(for: date)
+        let todayKey = Self.dayKey(for: todayStart, calendar: calendar)
+        var result: [HeatmapDay] = []
+        for offset in stride(from: count - 1, through: 0, by: -1) {
+            guard let d = calendar.date(byAdding: .day, value: -offset, to: todayStart) else { continue }
+            let key = Self.dayKey(for: d, calendar: calendar)
+            let score = (dailyActivityCounts[key] ?? 0) + (dailyReviewCounts[key] ?? 0)
+            let active = activeDays.contains(key)
+            let intensity: Int
+            if !active && score == 0 {
+                intensity = 0
+            } else if score >= 15 {
+                intensity = 3
+            } else if score >= 5 {
+                intensity = 2
+            } else {
+                intensity = 1
+            }
+            result.append(HeatmapDay(dayKey: key, date: d, intensity: intensity, isToday: key == todayKey))
+        }
+        return result
+    }
+
+    func activeDaysInLast28(at date: Date = Date(), calendar: Calendar = .current) -> Int {
+        heatmapDays(endingAt: date, count: 28, calendar: calendar).filter { $0.intensity > 0 }.count
     }
 
     func currentStreak(at date: Date = Date(), calendar: Calendar = .current) -> Int {
@@ -199,6 +284,93 @@ struct StudyProgress: Codable {
     var drillAccuracyPercent: Int? {
         guard drillAttempts > 0 else { return nil }
         return Int(round(Double(drillCorrect) / Double(drillAttempts) * 100.0))
+    }
+
+    // MARK: Weak-Spot Radar & Deterministic Daily Challenge
+
+    func weakSpots(in bundle: CurriculumBundle) -> [WeakSpot] {
+        var spots: [WeakSpot] = []
+
+        // 1. Missed diagnostic drills
+        let missedDrills = bundle.drills.filter { missedDrillIDs.contains($0.id) }
+        if !missedDrills.isEmpty {
+            spots.append(
+                WeakSpot(
+                    id: "weak-drills",
+                    title: "Verfehlte Befunde wiederholen",
+                    detail: "\(missedDrills.count) EKG-/BGA-/Labor-Befund\(missedDrills.count == 1 ? "" : "e") zuletzt daneben gelegen",
+                    badge: "\(missedDrills.count) offen",
+                    icon: "waveform.path.ecg",
+                    action: .missedDrills(missedDrills)
+                )
+            )
+        }
+
+        // 2. Tricky flashcards (lapsed or low ease factor)
+        let trickyCards = bundle.allDeckCards.filter { item in
+            guard let s = schedules[item.id] else { return false }
+            return s.lapses >= 1 || s.easeFactor < 2.2
+        }
+        if !trickyCards.isEmpty {
+            spots.append(
+                WeakSpot(
+                    id: "weak-cards",
+                    title: "Wackelige Karteikarten festigen",
+                    detail: "\(trickyCards.count) Karte\(trickyCards.count == 1 ? "" : "n") häufiger mit „Nochmal“ oder „Schwer“ bewertet",
+                    badge: "\(trickyCards.count) Karten",
+                    icon: "rectangle.stack.fill",
+                    action: .trickyCards("Schwachstellen-Karten", trickyCards)
+                )
+            )
+        }
+
+        // 3. Lessons where quiz wasn't aced yet
+        for summary in bundle.allLessonSummaries {
+            guard let score = quizBestScores[summary.id],
+                  let total = bundle.lessonsByID[summary.id]?.questions.count,
+                  score < total else { continue }
+            spots.append(
+                WeakSpot(
+                    id: "weak-lesson-\(summary.id)",
+                    title: summary.title,
+                    detail: "Quiz-Bestwert bisher \(score)/\(total) – kurz auffrischen",
+                    badge: "\(score)/\(total)",
+                    icon: "checklist",
+                    action: .lessonReview(summary.id)
+                )
+            )
+            if spots.count >= 3 { break }
+        }
+
+        return Array(spots.prefix(3))
+    }
+
+    static func dailyChallenge(in bundle: CurriculumBundle, for date: Date = Date()) -> DailyChallengePack? {
+        let key = dayKey(for: date)
+        let ecgs = bundle.drills(for: .ecg)
+        let labOrBGA = bundle.drills.filter { $0.modality == .bga || $0.modality == .lab }
+        let questions = bundle.allQuestions
+        guard !ecgs.isEmpty, !labOrBGA.isEmpty, !questions.isEmpty else { return nil }
+
+        // Deterministic stable hash from yyyy-MM-dd
+        var hash: UInt64 = 14_695_981_039_346_656_037
+        for byte in key.utf8 {
+            hash ^= UInt64(byte)
+            hash = hash &* 1_099_511_628_211
+        }
+
+        let ecgIdx = Int(hash % UInt64(ecgs.count))
+        let labIdx = Int((hash >> 11) % UInt64(labOrBGA.count))
+        let qIdx = Int((hash >> 23) % UInt64(questions.count))
+        let pickedQ = questions[qIdx]
+
+        return DailyChallengePack(
+            dayKey: key,
+            ecgDrill: ecgs[ecgIdx],
+            labOrBGADrill: labOrBGA[labIdx],
+            quizLessonTitle: pickedQ.lessonTitle,
+            quizQuestion: pickedQ.question
+        )
     }
 
     // MARK: Lesson & Card Queries
@@ -246,7 +418,7 @@ struct StudyProgress: Codable {
 
     mutating func markLessonCompleted(_ lessonID: String, at date: Date = Date()) {
         completedLessonIDs.insert(lessonID)
-        recordActivity(at: date)
+        recordActivity(at: date, weight: 4)
     }
 
     mutating func recordQuizScore(lessonID: String, score: Int, at date: Date = Date()) {
@@ -254,12 +426,12 @@ struct StudyProgress: Codable {
         if score > prev {
             quizBestScores[lessonID] = score
         }
-        recordActivity(at: date)
+        recordActivity(at: date, weight: 2)
     }
 
     mutating func rateCard(_ cardID: String, as rating: CardRating, at date: Date = Date()) {
         schedules[cardID] = CardSchedule.next(after: rating, previous: schedules[cardID], at: date)
-        recordActivity(at: date, reviewedCards: 1)
+        recordActivity(at: date, reviewedCards: 1, weight: 1)
     }
 
     mutating func toggleFlag(for cardID: String) {
@@ -272,7 +444,7 @@ struct StudyProgress: Codable {
 
     mutating func markCaseCompleted(_ caseID: String, at date: Date = Date()) {
         completedCaseIDs.insert(caseID)
-        recordActivity(at: date)
+        recordActivity(at: date, weight: 4)
     }
 
     mutating func recordDrillResult(drillID: String, isCorrect: Bool, at date: Date = Date()) {
@@ -280,8 +452,27 @@ struct StudyProgress: Codable {
         if isCorrect {
             drillCorrect += 1
             solvedDrillIDs.insert(drillID)
+            missedDrillIDs.remove(drillID)
+        } else {
+            missedDrillIDs.insert(drillID)
         }
-        recordActivity(at: date)
+        recordActivity(at: date, weight: 1)
+    }
+
+    mutating func recordPagerResult(scenarioID: String, priorityExact: Bool, phoneOrderCorrect: Bool, at date: Date = Date()) {
+        pagerAttempts += 1
+        if priorityExact && phoneOrderCorrect {
+            pagerPerfectCount += 1
+        }
+        if priorityExact || phoneOrderCorrect {
+            completedPagerIDs.insert(scenarioID)
+        }
+        recordActivity(at: date, weight: 3)
+    }
+
+    mutating func markDailyChallengeCompleted(at date: Date = Date()) {
+        completedDailyChallenges.insert(Self.dayKey(for: date))
+        recordActivity(at: date, weight: 3)
     }
 
     mutating func setNote(_ text: String, for lessonID: String) {

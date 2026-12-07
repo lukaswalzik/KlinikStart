@@ -8,6 +8,7 @@ enum CurriculumError: Error, LocalizedError {
     case duplicateCardID(String)
     case invalidCase(String)
     case invalidDrill(String)
+    case invalidPager(String)
     case emptyReference
 
     var errorDescription: String? {
@@ -19,6 +20,7 @@ enum CurriculumError: Error, LocalizedError {
         case .duplicateCardID(let id): return "Doppelte Karten-ID: \(id)"
         case .invalidCase(let id): return "Ungültiger Fall: \(id)"
         case .invalidDrill(let id): return "Ungültiger Befund-Drill: \(id)"
+        case .invalidPager(let id): return "Ungültiges Pager-Szenario: \(id)"
         case .emptyReference: return "Kitteltasche enthält keine Kategorien."
         }
     }
@@ -29,6 +31,7 @@ struct CurriculumBundle {
     let lessonsByID: [String: Lesson]
     let cases: [ClinicalCase]
     let drills: [DiagnosticDrill]
+    let pagerScenarios: [PagerScenario]
     let referenceCategories: [ReferenceCategory]
 
     var allLessonSummaries: [LessonSummary] {
@@ -167,6 +170,20 @@ struct CurriculumBundle {
             throw CurriculumError.invalidDrill(d.id)
         }
 
+        // Load Nachtdienst-Pager triage scenarios
+        let pagerURL = directory.appendingPathComponent("pager.json")
+        guard FileManager.default.fileExists(atPath: pagerURL.path) else {
+            throw CurriculumError.missingFile("pager.json")
+        }
+        let pagerCatalog = try decoder.decode(PagerCatalog.self, from: Data(contentsOf: pagerURL))
+        guard !pagerCatalog.scenarios.isEmpty,
+              Set(pagerCatalog.scenarios.map(\.id)).count == pagerCatalog.scenarios.count else {
+            throw CurriculumError.invalidPager("Leere oder doppelte Pager-IDs.")
+        }
+        for s in pagerCatalog.scenarios where !s.isValid {
+            throw CurriculumError.invalidPager(s.id)
+        }
+
         // Load pocket reference
         let refURL = directory.appendingPathComponent("reference.json")
         guard FileManager.default.fileExists(atPath: refURL.path) else {
@@ -183,6 +200,7 @@ struct CurriculumBundle {
             lessonsByID: lessonsByID,
             cases: caseCatalog.cases,
             drills: drillCatalog.drills,
+            pagerScenarios: pagerCatalog.scenarios,
             referenceCategories: refCatalog.categories
         )
     }

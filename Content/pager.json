@@ -1,0 +1,454 @@
+{
+  "scenarios": [
+    {
+      "id": "pager-pe-vs-headache",
+      "shiftTime": "23:15 Uhr · Internistischer & Chirurgischer Nachtdienst",
+      "title": "Akute Luftnot post-OP vs. hoher Blutdruck",
+      "difficulty": "Basis",
+      "calls": [
+        {
+          "id": "pager-pe-vs-headache-c1",
+          "station": "Station 2B · Innere Medizin",
+          "caller": "Pfleger Lukas",
+          "message": "Herr M. (68 J.) hatte eben beim abendlichen Messen einen RR von 175/95 mmHg. Er ist komplett beschwerdefrei, keine Kopfschmerzen, kein Thoraxschmerz, keine Dyspnoe. Soll ich schon was geben?",
+          "priorityRank": 2,
+          "urgencyLabel": "Dringend · Zeitnah",
+          "reasoning": "Asymptomatische Blutdruckerhöhung ohne Endorganschaden (keine hypertensiven Notfallzeichen). Nach kurzer Ruhephase Kontrollmessung durchführen und erst nach Stabilisierung des akuten Notfalls zeitnah evaluieren — keine überstürzte Blutdrucksenkung!"
+        },
+        {
+          "id": "pager-pe-vs-headache-c2",
+          "station": "Station 4A · Orthopädie/Unfallchirurgie",
+          "caller": "Sr. Hannah",
+          "message": "Bitte sofort kommen! Frau K. (64 J., Hüft-TEP Tag 3) hat plötzlich starke Luftnot beim Aufstehen bekommen. SpO₂ fällt auf 86 % unter Raumluft, Puls 122/min, RR 104/66 mmHg, sie ist sehr ängstlich und kaltschweißig!",
+          "priorityRank": 1,
+          "urgencyLabel": "Sofort · Lebensbedrohlich",
+          "reasoning": "Akute Hypoxämie (SpO₂ 86 %) + Sinustachykardie (122/min) + grenzwertiger RR am 3. Tag nach Hüft-TEP sind hochverdächtig auf eine akute Lungenarterienembolie (LAE) mit drohender Rechtsherzdekompensation — sofortige ärztliche Präsenz (A/B/C-Problem)!"
+        },
+        {
+          "id": "pager-pe-vs-headache-c3",
+          "station": "Station 2A · Gastroenterologie",
+          "caller": "Pflegerin Jana",
+          "message": "Frau S. in Zimmer 14 kann wegen des Schnarchens ihrer Bettnachbarin nicht einschlafen und fragt nach einer Schlaftablette für die Nacht. Vitalparameter sind unauffällig.",
+          "priorityRank": 3,
+          "urgencyLabel": "Routine · Aufschiebbar",
+          "reasoning": "Reine Schlafstörung ohne organische Gefährdung oder akute Agitation. Kann problemlos zurückgestellt und erst nach allen dringlichen Aufgaben (möglichst zunächst nicht-medikamentös) geklärt werden."
+        }
+      ],
+      "phoneOrderPrompt": "Sie laufen sofort auf Station 4A zu Frau K. (SpO₂ 86 %, HF 122/min, V. a. akute Lungenembolie). Welche telefonische Sofortanordnung geben Sie Sr. Hannah?",
+      "phoneOrderOptions": [
+        "Erst einmal 2 l/min O₂ über die Nasenbrille geben, 5 mg Metoprolol gegen die Tachykardie vorbereiten und in 15 Minuten erneut messen.",
+        "Patientin flach lagern, 1.000 ml Vollelektrolytlösung im Schuss einlaufen lassen und schon ein D-Dimer abnehmen.",
+        "Oberkörper hochlagern, hochdosiert O₂ (6–10 l/min über Maske mit Reservoir) anlegen, engmaschiges Monitoring (EKG, SpO₂, RR alle 5 Min.) anschließen, 12-Kanal-EKG & Notfallwagen bereithalten und zweiten großlumigen Zugang vorbereiten.",
+        "Sofort 20 mg Furosemid i.v. spritzen und direkt ein Röntgen-Thorax im Bett anmelden, bevor ich eintreffe."
+      ],
+      "phoneOrderCorrectIndex": 2,
+      "phoneOrderFeedback": "Richtig! Bei hochgradigem Verdacht auf akute Lungenembolie sichern Sie sofort die Oxygenierung (Ziel-SpO₂ > 94 % über O₂-Maske mit Reservoir, Oberkörperhochlagerung) und lückenloses Monitoring inkl. 12-Kanal-EKG und Notfallbereitschaft. Betablocker sind bei drohendem Rechtsherzversagen gefährlich, unkritische Volumenboli (1.000 ml im Schuss) überdehnen den rechten Ventrikel, und D-Dimere sind postoperativ unspezifisch. Vor Ort folgen BGA, fokussierte Echokardiographie, Nutzen-Risiko-Abwägung der Antikoagulation (z. B. UFH 5.000 IE i.v. vs. postoperatives Blutungsrisiko) und CT-PA.",
+      "oberarztPearl": "Jede plötzliche Hypoxämie + Tachykardie nach OP oder Immobilisation ist bis zum Beweis des Gegenteils eine Lungenembolie — erst Sauerstoff und Monitoring sichern, niemals blind Betablocker oder Furosemid geben!"
+    },
+    {
+      "id": "pager-hyperkalemia",
+      "shiftTime": "01:10 Uhr · Internistischer Nachtdienst",
+      "title": "Laboralarm K⁺ 7,1 mmol/l bei Dialysepatient",
+      "difficulty": "Fortgeschritten",
+      "calls": [
+        {
+          "id": "pager-hyperkalemia-c1",
+          "station": "Zentrallabor (für Station 3B · Nephrologie)",
+          "caller": "MTLA Fr. Weber",
+          "message": "Kritischer Laborwert für Herrn B. (69 J., Station 3B, Dialysepatient, Dialyse gestern ausgefallen): Kalium 7,1 mmol/l! Probe nicht hämolytisch, Zweitmessung bestätigt. Die Pflege auf 3B meldet gerade zunehmende Muskelschwäche.",
+          "priorityRank": 1,
+          "urgencyLabel": "Sofort · Lebensbedrohlich",
+          "reasoning": "Bestätigte schwere Hyperkaliämie (7,1 mmol/l) mit klinischer Symptomatik (Muskelschwäche) bei fehlender renaler Ausscheidung! Es besteht unmittelbare Gefahr maligner Herzrhythmusstörungen (Kammerflimmern, Asystolie) — höchste Priorität!"
+        },
+        {
+          "id": "pager-hyperkalemia-c2",
+          "station": "Station 3A · Kardiologie",
+          "caller": "Pfleger Denis",
+          "message": "Bei Frau W. steht morgen um 9 Uhr die Entlassung an, aber im Entlassmedikationsplan fehlt noch die Unterschrift für das neue Statin. Könnten Sie das heute Nacht noch nachtragen?",
+          "priorityRank": 3,
+          "urgencyLabel": "Routine · Aufschiebbar",
+          "reasoning": "Rein administrativer Vorgang ohne zeitliche Dringlichkeit in der Nacht. Kann in ruhiger Minute oder durch den Frühdienst vor der Entlassung erledigt werden."
+        },
+        {
+          "id": "pager-hyperkalemia-c3",
+          "station": "Station 4B · Viszeralchirurgie",
+          "caller": "Sr. Miriam",
+          "message": "Herr T. (42 J., laparoskopische Cholezystektomie heute Nachmittag) hat eben zweimal erbrochen und klagt über Übelkeit. Kreislauf stabil (RR 128/78, HF 84/min), Bauch weich, kein Fieber.",
+          "priorityRank": 2,
+          "urgencyLabel": "Dringend · Zeitnah",
+          "reasoning": "Postoperative Übelkeit und Erbrechen (PONV) bei stabilen Vitalparametern und weichem Abdomen ist unangenehm und zeitnah behandlungsbedürftig (z. B. Ondansetron 4 mg i.v. + kurzer klinischer Blick), aber nicht unmittelbar lebensbedrohlich."
+        }
+      ],
+      "phoneOrderPrompt": "Sie rufen im Sprint direkt Station 3B an, wo Herr B. (K⁺ 7,1 mmol/l, Dialysepatient, Muskelschwäche) liegt. Was ordnen Sie der Pflege sofort an?",
+      "phoneOrderOptions": [
+        "Sofort 12-Kanal-EKG schreiben und kontinuierliches EKG-Monitoring anlegen, sicheren i.v.-Zugang prüfen, Calciumgluconat 10 % (10–30 ml) sowie 10 IE Normalinsulin + Glucose (z. B. 250 ml G10 %) bereitlegen und Notfallwagen ans Bett bringen.",
+        "Zunächst eine zweite venöse Blutentnahme abnehmen, um eine Pseudohyperkaliämie auszuschließen, und bis zum Laborbefund nichts am Patienten machen.",
+        "Sofort 40 mg Furosemid i.v. und einen oralen Kaliumbinder (z. B. Natriumzirconiumcyclosilikat) geben — ein EKG schreiben wir danach in Ruhe.",
+        "1.000 ml Vollelektrolytlösung (z. B. Jonosteril) im Schuss anhängen, um das Kalium im Serum rasch zu verdünnen."
+      ],
+      "phoneOrderCorrectIndex": 0,
+      "phoneOrderFeedback": "Exakt richtig! Bei K⁺ 7,1 mmol/l + Symptomen zählt jede Sekunde für Kardioprotektion und Rhythmusüberwachung: Sofort EKG + Monitor! Bei EKG-Veränderungen (spitze T-Wellen, verbreiterter QRS) oder K⁺ ≥ 6,5 mmol/l geben Sie sofort Calciumgluconat 10 % 10–30 ml langsam i.v. über 2–5 Min. zur Membranstabilisierung (senkt K⁺ nicht, schützt aber das Herz!), direkt gefolgt vom intrazellulären Shift mit 10 IE Normalinsulin + 25 g Glucose (z. B. 250 ml G10 % über 15–30 Min., BZ-Kontrollen!) plus Salbutamol-Inhalation (10–20 mg) und sofortiger Rücksprache Nephrologie zur Notfalldialyse. Furosemid wirkt bei Anurie nicht, und kaliumhaltige VEL ist kontraindiziert.",
+      "oberarztPearl": "Bei schwerer Hyperkaliämie gilt die Trias: Erst das Herz schützen (Calciumgluconat i.v.), dann Kalium in die Zelle shiften (Insulin/Glucose + Salbutamol), dann aus dem Körper entfernen (Notfalldialyse)!"
+    },
+    {
+      "id": "pager-anaphylaxis",
+      "shiftTime": "22:35 Uhr · Stations- & ZNA-Dienst",
+      "title": "Stridor nach i.v.-Antibiose",
+      "difficulty": "Klinik",
+      "calls": [
+        {
+          "id": "pager-anaphylaxis-c1",
+          "station": "Station 1B · Pneumologie",
+          "caller": "Pfleger Timo",
+          "message": "Bei Herrn G. ist der PVK am rechten Handrücken para gelaufen und verstopft. Die nächste Antibiose läuft erst morgen früh um 6 Uhr, aktuell braucht er nichts i.v.",
+          "priorityRank": 3,
+          "urgencyLabel": "Routine · Aufschiebbar",
+          "reasoning": "Kein akuter Bedarf für einen i.v.-Zugang bis 06:00 Uhr. Der alte PVK sollte entfernt werden, die Neuanlage ist eine klassische Routineaufgabe für ruhigere Momente."
+        },
+        {
+          "id": "pager-anaphylaxis-c2",
+          "station": "Station 2B · Innere Medizin",
+          "caller": "Sr. Sabine",
+          "message": "Frau R. (bekannter Typ-2-Diabetes) hat beim späten Messen einen Blutzucker von 265 mg/dl. Sie ist komplett wach, orientiert, trinkt gut, keine Übelkeit, kein Bauchschmerz, Vitalparameter stabil.",
+          "priorityRank": 2,
+          "urgencyLabel": "Dringend · Zeitnah",
+          "reasoning": "Moderater Blutzuckeranstieg ohne Hinweise auf Ketoazidose oder hyperosmolares Syndrom. Zeitnah prüfen (Korrekturschema, Flüssigkeitszufuhr, Infektsuche/Kortison als Auslöser), aber nicht akut lebensbedrohlich."
+        },
+        {
+          "id": "pager-anaphylaxis-c3",
+          "station": "Station 3A · Innere Medizin",
+          "caller": "Pflegerin Ayşe",
+          "message": "Notfall in Zimmer 8! 4 Minuten nach Start der Ceftriaxon-Kurzinfusion bekommt Herr L. (47 J.) plötzlich pfeifende Einatmung (Stridor), Luftnot, juckende Quaddeln am ganzen Körper und der RR ist auf 78/46 mmHg abgestürzt!",
+          "priorityRank": 1,
+          "urgencyLabel": "Sofort · Lebensbedrohlich",
+          "reasoning": "Klassische Anaphylaxie Grad III (Atemwegsödem mit inspiratorischem Stridor + anaphylaktischer Schock mit RR 78/46 mmHg) unmittelbar nach i.v.-Antibiotikum! Es droht binnen Minuten eine akute Atemwegsverlegung oder ein Herz-Kreislauf-Stillstand."
+        }
+      ],
+      "phoneOrderPrompt": "Sie rennen sofort in Zimmer 8 auf Station 3A zu Herrn L. (Anaphylaxie Grad III mit Stridor & RR 78/46 mmHg). Was befehlen Sie Pflegerin Ayşe sofort am Telefon?",
+      "phoneOrderOptions": [
+        "Antibiotikum langsam weiterlaufen lassen, sofort 250 mg Prednisolon und Dimetinden i.v. spritzen und 10 Minuten beobachten.",
+        "Antibiotikum-Infusion sofort stoppen und Leitung abklemmen (nicht nachspülen!), auf meine telefonische Anordnung 0,5 mg Adrenalin unverdünnt i.m. in den lateralen Oberschenkel geben, O₂ 15 l/min über Maske anlegen sowie 1.000 ml Vollelektrolytlösung und Notfallwagen bereithalten.",
+        "1 mg Adrenalin unverdünnt als schnellen Bolus direkt über den liegenden PVK i.v. spritzen und den Patienten aufrecht hinsetzen.",
+        "Zwei Hübe Salbutamol-Spray geben, Blutdruck in 5 Minuten nachmessen und schon einmal einen zweiten PVK legen."
+      ],
+      "phoneOrderCorrectIndex": 1,
+      "phoneOrderFeedback": "Goldrichtig nach S2k-Leitlinie Anaphylaxie! Erste Maßnahme: Allergenzufuhr sofort stoppen (Leitung diskonnektieren, NICHT den Rest aus dem Schlauch einspülen!). Einzig lebensrettendes Erstlinienmedikament bei Grad III ist Adrenalin 0,5 mg unverdünnt i.m. in den M. vastus lateralis (ggf. nach 5 Min. wiederholen; bei inspiratorischem Stridor zusätzlich Adrenalin 2–4 mg vernebelt!). Dazu maximaler Sauerstoff (15 l/min), zügige Volumengabe (500–1.000 ml VEL) und Atemwegs-/Notfallbereitschaft. Unverdünntes Adrenalin i.v. droht Kammerflimmern, und Kortison/Antihistaminika wirken viel zu spät (nur Begleittherapie).",
+      "oberarztPearl": "Bei Anaphylaxie ab Grad II/III zögern Sie keine Sekunde mit Adrenalin 0,5 mg i.m. in den Oberschenkel — Kortison und Fenistil retten in den ersten 10 Minuten keinen Atemweg!"
+    },
+    {
+      "id": "pager-stroke",
+      "shiftTime": "00:40 Uhr · Neurologie & Innere Nachtdienst",
+      "title": "Plötzliche Aphasie auf Station — Lyse-Fenster!",
+      "difficulty": "Klinik",
+      "calls": [
+        {
+          "id": "pager-stroke-c1",
+          "station": "Station 5A · Geriatrie",
+          "caller": "Pfleger Kevin",
+          "message": "Herr D. (81 J.) ist eben beim Toilettengang ausgerutscht und sanft auf das Gesäß gefallen. GCS 15, keine Kopfanprallstelle, keine Schmerzen, nimmt keine Antikoagulanzien, RR 134/78 mmHg.",
+          "priorityRank": 3,
+          "urgencyLabel": "Routine · Aufschiebbar",
+          "reasoning": "Sturz ohne Kopftrauma, ohne Antikoagulation, ohne Schmerzen und bei völlig normaler Neurologie (GCS 15). Eine strukturierte Sturzuntersuchung und Dokumentation sind nötig, können aber nach akuten Notfällen erfolgen."
+        },
+        {
+          "id": "pager-stroke-c2",
+          "station": "Station 2A · Innere Medizin",
+          "caller": "Sr. Katrin",
+          "message": "Kommen Sie bitte sofort! Frau H. (73 J., aufgenommen wegen Vorhofflimmern) hat seit ca. 20 Minuten plötzlich einen hängenden rechten Mundwinkel, kann kaum sprechen und der rechte Arm sinkt sofort ab!",
+          "priorityRank": 1,
+          "urgencyLabel": "Sofort · Lebensbedrohlich",
+          "reasoning": "Hochgradiger Verdacht auf akuten ischämischen Schlaganfall (oder intrakranielle Blutung) im akuten Lyse-Zeitfenster (Symptombeginn vor 20 Minuten)! „Time is Brain“ — jede Minute entscheidet über Thrombolyse/Thrombektomie und bleibende Behinderung."
+        },
+        {
+          "id": "pager-stroke-c3",
+          "station": "Station 1B · Pneumologie",
+          "caller": "Pflegerin Lisa",
+          "message": "Herr N. (59 J., Pneumonie unter laufender Ampicillin/Sulbactam-Therapie seit gestern) hat jetzt 38,4 °C Fieber gemessen. Er ist wach, RR 124/76 mmHg, HF 92/min, SpO₂ 95 % unter 2 l O₂.",
+          "priorityRank": 2,
+          "urgencyLabel": "Dringend · Zeitnah",
+          "reasoning": "Fieber unter laufender Pneumonie-Therapie bei aktuell stabilen Vitalparametern (kein Schock, keine Hypoxämie). Zeitnah prüfen, ob Blutkulturen/Antipyrese (z. B. Paracetamol 1 g) oder eine Therapieanpassung nötig sind."
+        }
+      ],
+      "phoneOrderPrompt": "Sie eilen sofort auf Station 2A zu Frau H. (akute Aphasie & Hemiparese seit 20 Minuten). Welche Sofortanordnung geben Sie Sr. Katrin am Telefon?",
+      "phoneOrderOptions": [
+        "Sofort 300 mg ASS oral geben und den Blutdruck mit 10 mg Nifedipin rasch unter 140/80 mmHg senken.",
+        "Die Patientin 30 Minuten beobachten, ob es sich nur um eine TIA handelt, und für morgen früh ein MRT anmelden.",
+        "500 ml Glucose 5 % im Schuss anhängen und ein Langzeit-EKG vorbereiten, ich sehe sie direkt nach dem Fieberpatienten.",
+        "Sofort Blutzucker messen (Ausschluss Hypoglykämie!), Vitalparameter (RR, SpO₂, EKG) erheben, exakten Symptombeginn („Last Seen Well“) & aktuelle Antikoagulation aus der Kurve heraussuchen, Patientin streng nüchtern lassen und sicheren PVK prüfen."
+      ],
+      "phoneOrderCorrectIndex": 3,
+      "phoneOrderFeedback": "Perfekt reagiert! Vor dem Notfall-cCT (+ CT-Angiographie) müssen sofort vier Dinge stehen: 1) BZ-Messung zum Ausschluss einer Hypoglykämie (wichtigster Stroke-Mimic!), 2) exaktes „Last Seen Well“ und Prüfung auf Antikoagulanzien/Lyse-Kontraindikationen (bei VHF oft DOAK/Marcumar!), 3) streng nüchtern lassen (Dysphagie/Aspirationsgefahr) und 4) Vitalparameter messen — aber RR NICHT blind senken (permissive Hypertonie bis 220/120 mmHg bzw. vor systemischer Lyse vorsichtig < 185/110 mmHg z. B. mit Urapidil i.v.). Niemals ASS vor Blutungsausschluss im CT!",
+      "oberarztPearl": "Bei akutem Stroke-Verdacht auf Station sofort BZ messen, „Last Seen Well“ + Antikoagulation klären und die CT-Schiene aktivieren — niemals ASS oder schnelle Blutdrucksenkung vor dem Kopf-CT!"
+    },
+    {
+      "id": "pager-hypoglycemia",
+      "shiftTime": "03:25 Uhr · Internistischer Nachtdienst",
+      "title": "Somnolenz & BZ 34 mg/dl unter Insulin",
+      "difficulty": "Basis",
+      "calls": [
+        {
+          "id": "pager-hypoglycemia-c1",
+          "station": "Station 2B · Innere Medizin",
+          "caller": "Pfleger Marco",
+          "message": "Hilfe, kommen Sie schnell! Herr K. (62 J., insulinpflichtiger Diabetes) liegt völlig durchgeschwitzt im Bett, ist kaum noch erweckbar und stöhnt nur unverständlich. Kapillärer BZ ist 34 mg/dl!",
+          "priorityRank": 1,
+          "urgencyLabel": "Sofort · Lebensbedrohlich",
+          "reasoning": "Schwere Hypoglykämie mit akuter Neuroglykopenie (Somnolenz, Kaltschweißigkeit, BZ 34 mg/dl)! Ohne sofortige parenterale Glucosezufuhr drohen Krampfanfall, Koma, Aspiration und irreversible Hirnschädigung."
+        },
+        {
+          "id": "pager-hypoglycemia-c2",
+          "station": "Station 3A · Kardiologie",
+          "caller": "Sr. Elena",
+          "message": "Bei Frau P. (76 J.) zeigt der Monitor seit 10 Minuten neu aufgetretenes Vorhofflimmern mit einer Herzfrequenz von 112/min. Sie ist wach, keine Brustschmerzen, keine Luftnot, RR 136/82 mmHg, SpO₂ 97 %.",
+          "priorityRank": 2,
+          "urgencyLabel": "Dringend · Zeitnah",
+          "reasoning": "Neu aufgetretenes tachykardes Vorhofflimmern bei hämodynamisch stabiler, beschwerdearmer Patientin. Muss zeitnah mittels 12-Kanal-EKG dokumentiert, frequenzkontrolliert (z. B. Betablocker) und hinsichtlich Auslösern/Antikoagulation abgeklärt werden."
+        },
+        {
+          "id": "pager-hypoglycemia-c3",
+          "station": "Station 1A · Allgemeine Innere",
+          "caller": "Pflegerin Nina",
+          "message": "Herr Z. (39 J., unkomplizierte Gastroenteritis, stabil, wach und voll orientiert) packt gerade seine Tasche und möchte auf eigene Verantwortung gegen ärztlichen Rat nach Hause gehen.",
+          "priorityRank": 3,
+          "urgencyLabel": "Routine · Aufschiebbar",
+          "reasoning": "Bei einem einwilligungsfähigen, stabilen Patienten ohne akute Eigen- oder Fremdgefährdung erfordert die Entlassung gegen ärztlichen Rat ein ruhiges Aufklärungsgespräch und Unterschrift — das hat nach akuten Lebensgefahren Zeit (Pflege soll ihn kurz bitten zu warten)."
+        }
+      ],
+      "phoneOrderPrompt": "Sie sprinten auf Station 2B zu Herrn K. (kaum erweckbar, BZ 34 mg/dl). Welche Sofortmaßnahme ordnen Sie Pfleger Marco telefonisch an?",
+      "phoneOrderOptions": [
+        "Patienten in stabile Seitenlage bringen, absolut nichts oral einflößen (Aspirationsgefahr!), sofort PVK-Durchgängigkeit prüfen und Glucose 40 % (40–50 ml) bzw. Glucose 20 % (100 ml) für die sofortige i.v.-Gabe bereithalten — falls kein Zugang liegt, Glukagon 1 mg i.m./s.c. vorbereiten.",
+        "Dem Patienten sofort 200 ml Apfelsaft mit aufgelöstem Traubenzucker einflößen und in 15 Minuten den BZ nachkontrollieren.",
+        "Zuerst venöses Blut für eine Labor-Glucose abnehmen, um einen Messfehler des kapillären Geräts sicher auszuschließen, und dann auf mich warten.",
+        "Das Insulin pausieren und 500 ml NaCl 0,9 % im Schuss anhängen, um die Durchblutung des Gehirns zu stabilisieren."
+      ],
+      "phoneOrderCorrectIndex": 0,
+      "phoneOrderFeedback": "Absolut korrekt! Bei eingeschränktem Bewusstsein (Somnolenz) darf NIEMALS etwas oral eingeflößt werden — akute Aspirationsgefahr! Stattdessen Seitenlage, Atemwege sichern und sofort 15–20 g Glucose i.v. über einen sicher liegenden Zugang (z. B. 40–50 ml G40 % langsam spritzen, Cave: streng intravenös wegen Gewebsnekrose bei Paravasat!, oder 100 ml G20 %). Ohne Zugang: Glukagon 1 mg i.m./s.c. (oder 3 mg nasal). Danach BZ-Kontrolle nach 10–15 Min. und bei Langzeitinsulin/Sulfonylharnstoffen engmaschige Nachkontrollen + ggf. G10 %-Infusion!",
+      "oberarztPearl": "Schläfriger Patient + Hypoglykämie = strenges Oralverbot! Immer erst Seitenlage und parenterale Glucose i.v. (oder Glukagon i.m.) — und nach dem Aufwachen unbedingt nach der Ursache (Basalinsulin? Niereninsuffizienz? Nüchternheit?) fahnden!"
+    },
+    {
+      "id": "pager-stemi",
+      "shiftTime": "01:55 Uhr · ZNA & Kardiologischer Nachtdienst",
+      "title": "Kaltschweißiger Thoraxschmerz mit Kieferausstrahlung",
+      "difficulty": "Basis",
+      "calls": [
+        {
+          "id": "pager-stemi-c1",
+          "station": "Station 4B · HNO / Allgemeine Station",
+          "caller": "Pflegerin Clara",
+          "message": "Herr V. (70 J., nimmt ASS 100 mg) hat seit 10 Minuten leichtes Nasenbluten rechts. Mit Nasenflügel-Kompression und Kühlpack im Nacken wird es schon schwächer, RR 138/84 mmHg, HF 78/min.",
+          "priorityRank": 2,
+          "urgencyLabel": "Dringend · Zeitnah",
+          "reasoning": "Leichte anteriore Epistaxis unter ASS bei stabilem Kreislauf und Besserung unter Kompression. Nach Akutversorgung des ACS zeitnah inspizieren (Blutungsstillung, RR-Kontrolle, ggf. Tamponade/HNO-Konsil)."
+        },
+        {
+          "id": "pager-stemi-c2",
+          "station": "Station 2A · Innere Medizin",
+          "caller": "Pfleger Tobias",
+          "message": "Frau M. (66 J.) läuft unruhig über den Flur, sagt sie habe Heimweh und könne einfach nicht schlafen. Sie ist orientiert, keine Schmerzen, Vitalparameter im Normbereich.",
+          "priorityRank": 3,
+          "urgencyLabel": "Routine · Aufschiebbar",
+          "reasoning": "Situative Schlafstörung und Unruhe ohne akute somatische oder psychiatrische Gefährdung. Zuwendung durch die Pflege und ggf. spätere ruhige Klärung reichen völlig aus."
+        },
+        {
+          "id": "pager-stemi-c3",
+          "station": "Station 3A · Kardiologie",
+          "caller": "Sr. Petra",
+          "message": "Sofort in Zimmer 3 kommen! Herr S. (58 J., Raucher, Hypertonie) klagt seit 15 Minuten über vernichtende, drückende Brustschmerzen mit Ausstrahlung in den Unterkiefer. Er ist blass, kaltschweißig, RR 105/68 mmHg, HF 98/min, SpO₂ 95 %!",
+          "priorityRank": 1,
+          "urgencyLabel": "Sofort · Lebensbedrohlich",
+          "reasoning": "Hochgradiger Verdacht auf akutes Koronarsyndrom / STEMI (typischer vernichtender Thoraxschmerz + Kieferausstrahlung + vegetative Begleitsymptomatik)! Akute Gefahr von Kammerflimmern, kardiogenem Schock und Myokardverlust."
+        }
+      ],
+      "phoneOrderPrompt": "Sie laufen sofort in Zimmer 3 auf Station 3A zu Herrn S. (kaltschweißiger Thoraxschmerz, V. a. ACS/STEMI). Was ordnen Sie Sr. Petra sofort telefonisch an?",
+      "phoneOrderOptions": [
+        "Zuerst Troponin im Labor abnehmen und das Ergebnis in 45 Minuten abwarten, bevor wir ein EKG schreiben.",
+        "Sofort 2 Hübe Nitrospray geben und 10 l/min Sauerstoff anlegen; ein 12-Kanal-EKG schreiben wir in Ruhe, wenn ich da bin.",
+        "Sofort innerhalb von 10 Minuten ein 12-Kanal-EKG schreiben, Monitor und Defibrillator (Pads bereit!) ans Bett stellen, Oberkörper leicht erhöht lagern, sicheren PVK prüfen und ASS 250 mg i.v. sowie Analgesie bereitlegen.",
+        "Dem Patienten erst einmal 40 mg Pantoprazol oral und 1 g Novaminsulfon geben, falls es sich um Reflux handelt."
+      ],
+      "phoneOrderCorrectIndex": 2,
+      "phoneOrderFeedback": "Genau nach ESC-ACS-Leitlinie! Das 12-Kanal-EKG muss binnen ≤ 10 Minuten vorliegen (bei inferioren Hebungen auch V3R/V4R mitdenken!), denn nur so erkennen Sie den STEMI ohne Zeitverlust und aktivieren sofort das Herzkatheterlabor! Gleichzeitig gehören Monitor + Defibrillator ans Bett (Kammerflimmern droht gerade in den ersten Minuten!). Sauerstoff ist erst bei SpO₂ < 90 % indiziert, und Nitro darf nie blind vor RR-/Rechtsherzinfarkt- und PDE-5-Hemmer-Prüfung gegeben werden. Nach Diagnose folgen ASS 250 mg i.v. (oder 150–300 mg p.o.), UFH (z. B. 70–100 IE/kg i.v.) und titrierte Schmerztherapie (z. B. Morphin 2–5 mg i.v.).",
+      "oberarztPearl": "Beim akuten Thoraxschmerz gilt die 10-Minuten-Regel für das 12-Kanal-EKG — und der Defibrillator steht neben dem Bett, nicht erst im Flur!"
+    },
+    {
+      "id": "pager-sepsis",
+      "shiftTime": "02:45 Uhr · Internistischer Nachtdienst",
+      "title": "Schüttelfrost, Verwirrtheit & RR 82/48 — Septischer Schock",
+      "difficulty": "Klinik",
+      "calls": [
+        {
+          "id": "pager-sepsis-c1",
+          "station": "Station 4B · Viszeralchirurgie",
+          "caller": "Pfleger Fabian",
+          "message": "Bei Frau O. (1. Tag nach Leistenhernien-OP) war der Wundverband leicht blutig durchgeschlagen. Nach 5 Minuten sanfter Kompression und neuem Verband ist es jetzt trocken; RR 122/74, HF 76/min, keine Schmerzen.",
+          "priorityRank": 2,
+          "urgencyLabel": "Dringend · Zeitnah",
+          "reasoning": "Oberflächliche Wundnachblutung, aktuell unter Kompression sistiert und hämodynamisch völlig stabil. Zeitnahe Wund- und Hämatomkontrolle (sowie ggf. Hb-Verlauf prüfen) nach Versorgung des Schockpatienten."
+        },
+        {
+          "id": "pager-sepsis-c2",
+          "station": "Station 2B · Innere Medizin",
+          "caller": "Sr. Julia",
+          "message": "Herr E. (79 J., Dauerkatheter, seit gestern Harnwegsinfekt) hat plötzlich heftigen Schüttelfrost, ist neu verwirrt, atmet sehr schnell (AF 26/min), Temp 39,2 °C, HF 118/min und der RR ist auf 82/48 mmHg abgefallen!",
+          "priorityRank": 1,
+          "urgencyLabel": "Sofort · Lebensbedrohlich",
+          "reasoning": "Vollbild einer Urosepsis im beginnenden septischen Schock (qSOFA 3/3: Verwirrtheit, AF ≥ 22/min, RR syst. ≤ 100 mmHg)! Lebensbedrohlicher Zeitnotfall („Hour-1-Bundle“) mit hoher Mortalität bei verzögerter Therapie."
+        },
+        {
+          "id": "pager-sepsis-c3",
+          "station": "Station 3B · Innere Medizin",
+          "caller": "Pflegerin Sandra",
+          "message": "Die Tochter von Herrn L. ruft gerade auf der Station an und möchte unbedingt jetzt telefonisch wissen, wie das heutige Koloskopie-Ergebnis ihres Vaters ausgefallen ist.",
+          "priorityRank": 3,
+          "urgencyLabel": "Routine · Aufschiebbar",
+          "reasoning": "Kein medizinischer Notfall; zudem sind telefonische Befundauskünfte an Angehörige nachts ohne gesicherte Schweigepflichtentbindung und Identitätsprüfung unzulässig. Freundlich auf das reguläre Arztgespräch am Tag verweisen."
+        }
+      ],
+      "phoneOrderPrompt": "Sie eilen sofort auf Station 2B zu Herrn E. (qSOFA 3/3, RR 82/48 mmHg, V. a. Urosepsis/septischer Schock). Was ordnen Sie Sr. Julia sofort telefonisch an?",
+      "phoneOrderOptions": [
+        "Erst 1 g Paracetamol i.v. gegen das Fieber geben, Urinkultur für morgen früh bestellen und in einer Stunde den Blutdruck kontrollieren.",
+        "Sofort 2 großlumige PVK vorbereiten/prüfen, 2 Paar Blutkulturen (aerob/anaerob) + Notfalllabor inkl. venöser BGA/Laktat abnehmen, zügig 500–1.000 ml balancierte Vollelektrolytlösung starten, Monitoring & O₂ bei Bedarf anlegen und Breitspektrum-Antibiotikum (z. B. Piperacillin/Tazobactam 4,5 g) bereitlegen.",
+        "Das Antibiotikum sofort ohne Blutkulturen anhängen und auf Flüssigkeit verzichten, bis ein ZVK auf der Intensivstation liegt.",
+        "Sofort den Dauerkatheter ziehen und dem Patienten einen Liter Tee zu trinken geben, um den Kreislauf anzuheben."
+      ],
+      "phoneOrderCorrectIndex": 1,
+      "phoneOrderFeedback": "Vorbildliches Hour-1-Bundle der Surviving Sepsis Campaign! Innerhalb der ersten Stunde zählen: 1) BGA + Laktat bestimmen, 2) 2 Paar Blutkulturen (+ Urinkultur) unmittelbar VOR Antibiotikagabe ohne relevanten Zeitverlust abnehmen, 3) kalkulierte i.v.-Breitspektrum-Antibiose starten (z. B. Piperacillin/Tazobactam 4,5 g oder Meropenem nach Fokus/Vorkeimen), 4) balancierte Kristalloide zügig peripher geben (initial 500–1.000 ml, weiter unter engmaschiger Reevaluation bis 30 ml/kg) und 5) bei persistierendem MAD < 65 mmHg frühzeitig Noradrenalin-Perfusor & ITS/IMC-Übernahme organisieren. Der DK bleibt zunächst zur Urinbilanzierung (bzw. steriler Wechsel unter laufender Antibiose).",
+      "oberarztPearl": "Verwirrtheit + Tachypnoe + Hypotonie = Sepsis-Alarm! Blutkulturen, Laktat, Volumen und i.v.-Breitspektrum-Antibiose müssen in der ersten Stunde laufen — und früh die Intensivstation ins Boot holen!"
+    },
+    {
+      "id": "pager-status",
+      "shiftTime": "04:15 Uhr · Neurologie & ZNA-Dienst",
+      "title": "Krampfanfall > 5 Minuten — Status epilepticus!",
+      "difficulty": "Klinik",
+      "calls": [
+        {
+          "id": "pager-status-c1",
+          "station": "Station 5B · Neurologie",
+          "caller": "Sr. Melanie",
+          "message": "Notfall in Zimmer 11! Herr R. (54 J., Z. n. Schlaganfall) krampft seit über 5 Minuten generalisiert tonisch-klonisch, ist zyanotisch um die Lippen und reagiert nicht. Er hört einfach nicht auf!",
+          "priorityRank": 1,
+          "urgencyLabel": "Sofort · Lebensbedrohlich",
+          "reasoning": "Generalisierter konvulsiver Status epilepticus (Anfallsdauer > 5 Minuten) mit beginnender Zyanose! Unmittelbare Gefahr von Hypoxie, Aspiration, Rhabdomyolyse und neuronaler Schädigung — sofortige medikamentöse Durchbrechung zwingend."
+        },
+        {
+          "id": "pager-status-c2",
+          "station": "Station 1A · Innere Medizin",
+          "caller": "Pfleger Niklas",
+          "message": "Für die morgendliche Blutentnahme um 6:30 Uhr fehlt bei Frau B. noch der Laboranforderungszettel im System. Könnten Sie das Profil kurz anklicken?",
+          "priorityRank": 3,
+          "urgencyLabel": "Routine · Aufschiebbar",
+          "reasoning": "Reine Routine-Vorbereitung für den kommenden Morgen ohne jede akute Patientenrelevanz. Kann am Ende der Nachtrunde erledigt werden."
+        },
+        {
+          "id": "pager-status-c3",
+          "station": "Station 4B · Viszeralchirurgie",
+          "caller": "Pflegerin Lea",
+          "message": "Herr F. (28 J., 1. Abend nach laparoskopischer Appendektomie) hat zunehmende Wundschmerzen NRS 6/10. Bauch im Rahmen des Post-OP-Verlaufs druckschmerzhaft ohne Abwehrspannung, RR 130/80, HF 88/min, kein Fieber.",
+          "priorityRank": 2,
+          "urgencyLabel": "Dringend · Zeitnah",
+          "reasoning": "Relevante postoperative Schmerzen (NRS 6/10) bei stabilen Vitalparametern. Zeitnah eine Bedarfsanalgesie (z. B. nach WHO-Schema / Piritramid-Kurzinfusion oder Novaminsulfon) anordnen und das Abdomen kurz klinisch kontrollieren."
+        }
+      ],
+      "phoneOrderPrompt": "Sie stürmen auf Station 5B in Zimmer 11 zu Herrn R. (generalisierter Krampfanfall seit > 5 Minuten). Welche Sofortanordnung geben Sie Sr. Melanie am Telefon?",
+      "phoneOrderOptions": [
+        "Sofort einen Beißkeil zwischen die Zähne schieben und Arme sowie Beine kräftig festhalten, damit er sich nicht verletzt.",
+        "Noch 5 Minuten abwarten, ob der Anfall spontan sistiert, und schon einmal ein Routine-EEG für morgen früh anmelden.",
+        "Sofort Levetiracetam 1.000 mg als Kurzinfusion starten und Benzodiazepine wegen der Atemdepression unbedingt vermeiden.",
+        "Patienten vor Verletzungen schützen (Kopf polstern, nichts in den Mund!), hochdosiert O₂ über Maske vorhalten, Pulsoxymetrie & Absaugung/Notfallwagen ans Bett bringen, BZ-Messgerät sowie Lorazepam (2–4 mg i.v.) bzw. Midazolam (10 mg i.m./bukkal/intranasal, falls kein Zugang liegt) bereitlegen."
+      ],
+      "phoneOrderCorrectIndex": 3,
+      "phoneOrderFeedback": "Exakt nach DGN-Leitlinie Status epilepticus! Niemals Beißkeil schieben oder Gliedmaßen gewaltsam fixieren (Fraktur- und Atemwegsgefahr). Ab 5 Minuten erfolgt sofort Stufe 1 mit einem ausreichend dosierten Benzodiazepin: Lorazepam 0,1 mg/kg (typ. 4 mg langsam i.v., ggf. einmalig wiederholen) oder — wenn kein sicherer Zugang liegt — Midazolam 10 mg i.m. bzw. intranasal/bukkal! Parallel O₂, SpO₂-Monitoring, Absaugbereitschaft und sofortige BZ-Messung (Hypoglykämie ausschließen!). Persistiert der Anfall trotzdem, folgt Stufe 2 (z. B. Levetiracetam 60 mg/kg, max. 4.500 mg i.v., oder Valproat/Lacosamid) + Intensivteam.",
+      "oberarztPearl": "Krampfanfall > 5 Minuten = Status epilepticus! Unterdosierte Benzodiazepine sind der häufigste Fehler — mutig 4 mg Lorazepam i.v. oder 10 mg Midazolam i.m./intranasal geben, und BZ niemals vergessen!"
+    },
+    {
+      "id": "pager-gi-bleed",
+      "shiftTime": "03:50 Uhr · Internistischer & ZNA-Dienst",
+      "title": "Schwallartiges Bluterbrechen unter Marcumar",
+      "difficulty": "Fortgeschritten",
+      "calls": [
+        {
+          "id": "pager-gi-bleed-c1",
+          "station": "Station 2B · Innere Medizin",
+          "caller": "Pflegerin Mara",
+          "message": "Aus dem Spätlabor kam eben bei Herrn C. (stabil, unter HCT-Therapie) ein Kalium von 3,3 mmol/l zurück. Er schläft ruhig, keine Beschwerden, im Routine-EKG heute Mittag unauffällig.",
+          "priorityRank": 3,
+          "urgencyLabel": "Routine · Aufschiebbar",
+          "reasoning": "Milde, asymptomatische Hypokaliämie (3,3 mmol/l) ohne akute Rhythmusstörung. Eine moderate orale Kaliumsubstitution (z. B. Kalinor) und morgendliche Kontrolle reichen vollkommen aus."
+        },
+        {
+          "id": "pager-gi-bleed-c2",
+          "station": "Station 1B · Pneumologie",
+          "caller": "Pfleger Jonas",
+          "message": "Frau A. (61 J., beginnende Bronchitis unter ACE-Hemmer) hat trockenen Reizhusten, der sie wachhält. Sie ist komplett stabil, SpO₂ 97 %, keine Dyspnoe, kein Fieber, RR 128/76 mmHg.",
+          "priorityRank": 2,
+          "urgencyLabel": "Dringend · Zeitnah",
+          "reasoning": "Störender, aber klinisch stabiler Reizhusten ohne respiratorische Einschränkung. Nach Stabilisierung des Notfalls zeitnah auskultieren (Ausschluss Herzinsuffizienz/Bronchospasmus) und symptomatisch lindern."
+        },
+        {
+          "id": "pager-gi-bleed-c3",
+          "station": "Station 2A · Gastroenterologie",
+          "caller": "Sr. Tanja",
+          "message": "Bitte sofort kommen! Herr W. (75 J., nimmt Marcumar wegen mechanischer Aortenklappe/VHF) hat eben zweimal schwallartig hellrotes Blut erbrochen! Er ist blass, kaltschweißig, RR 88/54 mmHg, HF 128/min!",
+          "priorityRank": 1,
+          "urgencyLabel": "Sofort · Lebensbedrohlich",
+          "reasoning": "Akute obere Gastrointestinalblutung (Hämatemesis) mit manifestem hämorrhagischem Schock (RR 88/54 mmHg, HF 128/min, Schockindex 1,45) unter Vitamin-K-Antagonist! Akute Verblutungs- und Aspirationsgefahr!"
+        }
+      ],
+      "phoneOrderPrompt": "Sie rennen auf Station 2A zu Herrn W. (Hämatemesis, RR 88/54, HF 128/min unter Marcumar). Welche Sofortanordnung geben Sie Sr. Tanja am Telefon?",
+      "phoneOrderOptions": [
+        "Dem Patienten 40 mg Pantoprazol oral geben und ihn schluckweise Eiswasser trinken lassen, damit sich die Gefäße zusammenziehen.",
+        "Zuerst eine dicke Magensonde legen und mit kaltem NaCl spülen, bevor Blut abgenommen oder Infusionen gestartet werden.",
+        "Sofort 2 großlumige PVK (≥ 18 G, besser 16 G) vorbereiten/legen, Notfalllabor inkl. Blutbild, Gerinnung (INR), Kreuzblut (für 2–4 EKs) & venöser BGA abnehmen, zügig Vollelektrolytlösung anhängen, Monitoring + Absaugung + Seitenlage/Aspirationsschutz sichern und Pantoprazol 80 mg i.v. sowie PPSB + Vitamin K bereitlegen.",
+        "Sofort 10 mg Vitamin K oral geben und bis zur regulären Routine-Gastroskopie morgen um 8 Uhr engmaschig überwachen."
+      ],
+      "phoneOrderCorrectIndex": 2,
+      "phoneOrderFeedback": "Lehrbuchmäßig nach S2k-Leitlinie GI-Blutung! Priorität haben 2 großlumige Zugänge, zügige balancierte Volumentherapie, Kreuzblut (EK-Bereitstellung!), venöse BGA (Hb/Laktat) und Aspirationsschutz (nüchtern, Absaugung bereit!). Da Vitamin K erst nach vielen Stunden wirkt, müssen Sie bei lebensbedrohlicher Marcumar-Blutung sofort mit PPSB (INR-/gewichtsadaptiert, typ. 25–50 IE/kg i.v.) + Vitamin K 10 mg langsam i.v. antagonisieren — bei mechanischer Klappe eng mit Kardiologie/Gastroenterologie abstimmen! Dazu Pantoprazol 80 mg i.v., ggf. Erythromycin 250 mg i.v. vor Endoskopie und sofortige Notfall-ÖGD + ITS/IMC organisieren. Eiswasser ist obsolet!",
+      "oberarztPearl": "Bei oberer GI-Blutung im Schock retten zwei dicke Zugänge, Kreuzblut, rasche Gerinnungskorrektur (PPSB bei Marcumar!) und der frühe Anruf beim Endoskopie-Rufdienst das Leben!"
+    },
+    {
+      "id": "pager-avblock",
+      "shiftTime": "05:05 Uhr · Kardiologischer & ZNA-Dienst",
+      "title": "Synkope im Bad & Puls 34/min — AV-Block III°",
+      "difficulty": "Fortgeschritten",
+      "calls": [
+        {
+          "id": "pager-avblock-c1",
+          "station": "Station 4A · Urologie/Chirurgie",
+          "caller": "Pfleger Dominik",
+          "message": "Herr K. (77 J., bekannte BPH) kann seit dem späten Abend kein Wasser mehr lassen und hat jetzt deutliche Unterbauchschmerzen. Blase palpabel prall gefüllt, RR 148/86 mmHg, HF 82/min, kreislaufstabil.",
+          "priorityRank": 2,
+          "urgencyLabel": "Dringend · Zeitnah",
+          "reasoning": "Akuter, schmerzhafter Harnverhalt erfordert zeitnahe Entlastung mittels transurethralem Dauerkatheter (sonographische Kontrolle, bei Prostatahyperplasie ggf. Tiemann-Katheter/Urologie), ist aber bei stabilem Kreislauf nachrangig zur instabilen Bradykardie."
+        },
+        {
+          "id": "pager-avblock-c2",
+          "station": "Station 3A · Kardiologie",
+          "caller": "Sr. Andrea",
+          "message": "Notfall im Bad von Zimmer 6! Frau G. (80 J.) ist auf der Toilette kurz bewusstlos geworden. Sie ist wieder wach, aber extrem schwindelig und blass — der Puls liegt bei 34/min, RR 84/50 mmHg!",
+          "priorityRank": 1,
+          "urgencyLabel": "Sofort · Lebensbedrohlich",
+          "reasoning": "Symptomatische, hämodynamisch instabile Bradykardie (Puls 34/min, RR 84/50 mmHg, Synkope — V. a. AV-Block III° / Adams-Stokes-Anfall)! Akute Gefahr der Asystolie und des kardiogenen Schocks."
+        },
+        {
+          "id": "pager-avblock-c3",
+          "station": "Station 2B · Innere Medizin",
+          "caller": "Pflegerin Katharina",
+          "message": "Bei Herrn M. ist die Einstichstelle seines 3 Tage alten PVK am Unterarm leicht gerötet (ca. 1 cm), kein Eiter, kein Fieber, Schmerzen minimal. Ich ziehe ihn schon mal, oder möchten Sie ihn erst anschauen?",
+          "priorityRank": 3,
+          "urgencyLabel": "Routine · Aufschiebbar",
+          "reasoning": "Beginnende lokale Thrombophlebitis ohne systemische Infektzeichen. PVK entfernen, lokal kühlen (z. B. Octenisept/Rivanol-Umschlag nach Hausstandard) und im Verlauf kontrollieren — eindeutig aufschiebbar."
+        }
+      ],
+      "phoneOrderPrompt": "Sie rennen auf Station 3A zu Frau G. im Bad (Synkope, Puls 34/min, RR 84/50 mmHg). Welche Sofortanordnung geben Sie Sr. Andrea am Telefon?",
+      "phoneOrderOptions": [
+        "Patientin sicher flach lagern (Beine leicht hoch, keinesfalls aufstehen lassen!), sofort Monitor + 12-Kanal-EKG und Defibrillator mit aufgeklebten Pacing-Pads ans Bett/ins Bad bringen, sicheren i.v.-Zugang prüfen und Atropin 0,5 mg i.v. sowie Adrenalin-Perfusor-Zubehör bereitlegen.",
+        "Patientin langsam mit Unterstützung zurück ins Bett laufen lassen, den Betablocker absetzen und morgen früh ein Langzeit-EKG anlegen.",
+        "Sofort Amiodaron 300 mg i.v. aufziehen, um den Herzrhythmus zu stabilisieren und eine erneute Synkope zu verhindern.",
+        "500 ml Vollelektrolytlösung zügig laufen lassen und die Patientin aufrecht hinsetzen, damit sie freier atmen kann."
+      ],
+      "phoneOrderCorrectIndex": 0,
+      "phoneOrderFeedback": "Exakt nach ERC-Bradykardie-Algorithmus! Sofort Flachlagerung (nicht mobilisieren — drohende erneute Synkope!), 12-Kanal-EKG, kontinuierliches Monitoring und Defibrillator mit aufgeklebten Pacing-Pads bereithalten (sofortige Bereitschaft für transkutanes Pacing!). Erstes Medikament ist Atropin 0,5 mg i.v. (alle 3–5 Min. bis max. 3 mg) — Achtung: Bei infrahisärem AV-Block III° mit breitem Kammerersatzrhythmus wirkt Atropin oft nicht! Dann sofort transkutanes Pacing (unter Analgosedierung!) oder Katecholamin-Perfusor (Adrenalin 2–10 µg/min bzw. Isoprenalin/Orciprenalin), reversible Ursachen (Hyperkaliämie! Digitalis/Betablocker! Inferiorer STEMI!) abklären und Kardiologie für Schrittmacher informieren. Amiodaron ist streng kontraindiziert!",
+      "oberarztPearl": "Puls 34/min + Synkope + Hypotonie = Defi-Pads sofort auf die Brust kleben! Wer bei AV-Block III° nur auf Atropin hofft, verliert kostbare Minuten vor der Asystolie."
+    }
+  ]
+}

@@ -91,6 +91,16 @@ final class StudyStore: ObservableObject {
         persist()
     }
 
+    func recordPagerResult(scenarioID: String, priorityExact: Bool, phoneOrderCorrect: Bool) {
+        progress.recordPagerResult(scenarioID: scenarioID, priorityExact: priorityExact, phoneOrderCorrect: phoneOrderCorrect)
+        persist()
+    }
+
+    func markDailyChallengeCompleted() {
+        progress.markDailyChallengeCompleted()
+        persist()
+    }
+
     func setLessonNote(_ text: String, for lessonID: String) {
         progress.setNote(text, for: lessonID)
         persist()
@@ -160,6 +170,8 @@ struct MainTabView: View {
     @State private var activeFlashcards: FlashcardSessionConfig? = nil
     @State private var activeQuickQuiz: QuickQuizConfig? = nil
     @State private var activeDrillSession: DrillSessionConfig? = nil
+    @State private var activeDailyChallenge: DailyChallengeSessionConfig? = nil
+    @State private var activePagerSession: PagerSessionConfig? = nil
     @State private var showReferenceSheet = false
     @State private var showOnboarding = false
 
@@ -178,6 +190,13 @@ struct MainTabView: View {
                     },
                     onStartQuickQuiz: startQuickQuiz,
                     onStartDrillMix: startQuickDrillMix,
+                    onStartCustomDrills: { title, drills in
+                        guard !drills.isEmpty else { return }
+                        Haptics.medium()
+                        activeDrillSession = DrillSessionConfig(title: title, drills: drills)
+                    },
+                    onStartDailyChallenge: startDailyChallenge,
+                    onStartPager: startRandomPager,
                     onOpenReference: { showReferenceSheet = true },
                     onSwitchToCurriculum: { selectedTab = .curriculum },
                     onSwitchToCases: { selectedTab = .cases }
@@ -186,8 +205,10 @@ struct MainTabView: View {
                     lessonDestination(lessonID)
                 }
             }
+            .toolbarBackground(.visible, for: .tabBar)
+            .toolbarBackground(Theme.surface, for: .tabBar)
             .tabItem {
-                Label("Heute", systemImage: "sun.horizon.fill")
+                Label("Heute", systemImage: "sun.max.fill")
             }
             .tag(AppTab.today)
 
@@ -197,6 +218,8 @@ struct MainTabView: View {
                         lessonDestination(lessonID)
                     }
             }
+            .toolbarBackground(.visible, for: .tabBar)
+            .toolbarBackground(Theme.surface, for: .tabBar)
             .tabItem {
                 Label("Lehrplan", systemImage: "list.bullet.clipboard.fill")
             }
@@ -207,6 +230,8 @@ struct MainTabView: View {
                     startFlashcards(title: title, cards: cards)
                 }
             }
+            .toolbarBackground(.visible, for: .tabBar)
+            .toolbarBackground(Theme.surface, for: .tabBar)
             .tabItem {
                 Label("Karten", systemImage: "rectangle.stack.fill")
             }
@@ -215,6 +240,8 @@ struct MainTabView: View {
             NavigationStack {
                 CasesView(store: store, bundle: bundle)
             }
+            .toolbarBackground(.visible, for: .tabBar)
+            .toolbarBackground(Theme.surface, for: .tabBar)
             .tabItem {
                 Label("Klinik", systemImage: "stethoscope")
             }
@@ -233,6 +260,16 @@ struct MainTabView: View {
         .sheet(item: $activeDrillSession) { config in
             NavigationStack {
                 DrillSessionView(store: store, config: config)
+            }
+        }
+        .sheet(item: $activeDailyChallenge) { config in
+            NavigationStack {
+                DailyChallengeSessionView(store: store, pack: config.pack)
+            }
+        }
+        .sheet(item: $activePagerSession) { config in
+            NavigationStack {
+                PagerChallengePlayerView(store: store, scenario: config.scenario, useTimer: config.useTimer)
             }
         }
         .sheet(isPresented: $showReferenceSheet) {
@@ -269,6 +306,20 @@ struct MainTabView: View {
         guard !picked.isEmpty else { return }
         Haptics.medium()
         activeDrillSession = DrillSessionConfig(title: "Befund-Schnelltrainer", drills: picked)
+    }
+
+    private func startDailyChallenge() {
+        guard let pack = StudyProgress.dailyChallenge(in: bundle) else { return }
+        Haptics.medium()
+        activeDailyChallenge = DailyChallengeSessionConfig(pack: pack)
+    }
+
+    private func startRandomPager() {
+        let unsolved = bundle.pagerScenarios.filter { !store.progress.completedPagerIDs.contains($0.id) }
+        let pool = unsolved.isEmpty ? bundle.pagerScenarios : unsolved
+        guard let pick = pool.randomElement() else { return }
+        Haptics.warning()
+        activePagerSession = PagerSessionConfig(scenario: pick, useTimer: true)
     }
 
     private func startQuickQuiz() {

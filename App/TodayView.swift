@@ -6,6 +6,9 @@ struct TodayView: View {
     let onStartFlashcards: (String, [DeckCard]) -> Void
     let onStartQuickQuiz: () -> Void
     let onStartDrillMix: () -> Void
+    let onStartCustomDrills: (String, [DiagnosticDrill]) -> Void
+    let onStartDailyChallenge: () -> Void
+    let onStartPager: () -> Void
     let onOpenReference: () -> Void
     let onSwitchToCurriculum: () -> Void
     let onSwitchToCases: () -> Void
@@ -31,13 +34,22 @@ struct TodayView: View {
         return min(1.0, Double(reviewsToday) / Double(store.progress.dailyCardGoal))
     }
 
+    private var weakSpots: [WeakSpot] {
+        store.progress.weakSpots(in: bundle)
+    }
+
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
                 headerStatusStrip
+                dailyChallengeBanner
                 nextLessonHeroCard
                 dueFlashcardsCard
                 quickToolsGrid
+                if !weakSpots.isEmpty {
+                    weakSpotRadarSection
+                }
+                activityHeatmapSection
                 phaseProgressSection
             }
             .padding(.horizontal, 18)
@@ -73,7 +85,6 @@ struct TodayView: View {
 
     private var headerStatusStrip: some View {
         HStack(spacing: 12) {
-            // Streak & Daily Goal Card
             HStack(spacing: 12) {
                 ZStack {
                     CircularProgressRing(
@@ -116,7 +127,6 @@ struct TodayView: View {
                     )
             )
 
-            // Countdown to Residency Start
             VStack(alignment: .leading, spacing: 4) {
                 HStack(spacing: 5) {
                     Image(systemName: "calendar.badge.clock")
@@ -150,6 +160,48 @@ struct TodayView: View {
                     )
             )
         }
+    }
+
+    // MARK: - 90-Second Daily Challenge Card
+
+    private var dailyChallengeBanner: some View {
+        let done = store.progress.isDailyChallengeDone()
+        return Button {
+            onStartDailyChallenge()
+        } label: {
+            HStack(spacing: 13) {
+                ZStack {
+                    RoundedRectangle(cornerRadius: 13, style: .continuous)
+                        .fill(done ? Theme.emeraldTint : Theme.amberTint)
+                        .frame(width: 44, height: 44)
+                    Image(systemName: done ? "checkmark.seal.fill" : "bolt.circle.fill")
+                        .font(.title3.weight(.bold))
+                        .foregroundStyle(done ? Theme.emerald : Theme.amber)
+                }
+
+                VStack(alignment: .leading, spacing: 3) {
+                    HStack(spacing: 6) {
+                        Text(done ? "Tages-Challenge gemeistert" : "90-Sek.-Tages-Challenge")
+                            .font(.subheadline.weight(.bold))
+                            .foregroundStyle(Theme.textPrimary)
+                    }
+                    Text(done ? "Stark! Morgen warten 3 neue Befunde & Fragen." : "1 blindes EKG · 1 BGA/Labor · 1 Klinik-Frage")
+                        .font(.caption)
+                        .foregroundStyle(Theme.textSecondary)
+                }
+
+                Spacer(minLength: 4)
+
+                Text(done ? "Nochmal" : "Start")
+                    .font(.caption.weight(.bold))
+                    .foregroundStyle(done ? Theme.emerald : .white)
+                    .padding(.horizontal, 12)
+                    .padding(.vertical, 7)
+                    .background(done ? Theme.emeraldTint : Theme.amber, in: Capsule())
+            }
+            .clinicalCard(padding: 14, cornerRadius: 18)
+        }
+        .buttonStyle(.plain)
     }
 
     // MARK: - Hero Next Lesson Card
@@ -220,7 +272,7 @@ struct TodayView: View {
                         Text("Alle 36 Lektionen gemeistert!")
                             .font(.title3.weight(.bold))
                             .foregroundStyle(.white)
-                        Text("Halte dein Wissen jetzt mit Karteikarten und Dienstfällen frisch.")
+                        Text("Halte dein Wissen jetzt mit Karteikarten, Pager und Dienstfällen frisch.")
                             .font(.subheadline)
                             .foregroundStyle(Color.white.opacity(0.85))
                     }
@@ -319,6 +371,19 @@ struct TodayView: View {
 
             LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
                 Button {
+                    onStartPager()
+                } label: {
+                    QuickActionTile(
+                        icon: "bell.badge.fill",
+                        color: Theme.orange,
+                        tint: Theme.orangeTint,
+                        title: "Nachtdienst-Pager",
+                        subtitle: "Triage (\(store.progress.completedPagerIDs.count)/\(bundle.pagerScenarios.count) gelöst)"
+                    )
+                }
+                .buttonStyle(.plain)
+
+                Button {
                     onStartDrillMix()
                 } label: {
                     QuickActionTile(
@@ -327,19 +392,6 @@ struct TodayView: View {
                         tint: Theme.crimsonTint,
                         title: "Befund-Trainer",
                         subtitle: "EKG · BGA · Labor (\(store.progress.solvedDrillIDs.count)/\(bundle.drills.count))"
-                    )
-                }
-                .buttonStyle(.plain)
-
-                Button {
-                    onStartQuickQuiz()
-                } label: {
-                    QuickActionTile(
-                        icon: "checklist",
-                        color: Theme.violet,
-                        tint: Theme.violetTint,
-                        title: "5-Min-Quiz",
-                        subtitle: "5 gemischte Klinikfragen"
                     )
                 }
                 .buttonStyle(.plain)
@@ -359,19 +411,141 @@ struct TodayView: View {
                 .buttonStyle(.plain)
 
                 Button {
-                    Haptics.light()
-                    onSwitchToCases()
+                    onStartQuickQuiz()
                 } label: {
                     QuickActionTile(
-                        icon: "cross.case.fill",
-                        color: Theme.orange,
-                        tint: Theme.orangeTint,
-                        title: "Dienstfälle",
-                        subtitle: "\(store.progress.completedCaseIDs.count)/\(bundle.cases.count) gelöst + KI"
+                        icon: "checklist",
+                        color: Theme.violet,
+                        tint: Theme.violetTint,
+                        title: "5-Min-Quiz",
+                        subtitle: "5 gemischte Klinikfragen"
                     )
                 }
                 .buttonStyle(.plain)
             }
+        }
+    }
+
+    // MARK: - Weak-Spot Radar Section
+
+    private var weakSpotRadarSection: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            SectionHeaderLabel(
+                title: "Schwachstellen-Radar",
+                subtitle: "Automatisch erkannt aus verfehlten Befunden & Karten",
+                icon: "scope"
+            )
+
+            VStack(spacing: 10) {
+                ForEach(weakSpots) { spot in
+                    switch spot.action {
+                    case .missedDrills(let drills):
+                        Button {
+                            onStartCustomDrills("Schwachstellen-Befunde", drills)
+                        } label: {
+                            weakSpotRow(spot)
+                        }
+                        .buttonStyle(.plain)
+
+                    case .trickyCards(let title, let cards):
+                        Button {
+                            onStartFlashcards(title, cards)
+                        } label: {
+                            weakSpotRow(spot)
+                        }
+                        .buttonStyle(.plain)
+
+                    case .lessonReview(let lessonID):
+                        NavigationLink(value: lessonID) {
+                            weakSpotRow(spot)
+                        }
+                        .buttonStyle(.plain)
+                    }
+                }
+            }
+        }
+    }
+
+    private func weakSpotRow(_ spot: WeakSpot) -> some View {
+        HStack(spacing: 12) {
+            Image(systemName: spot.icon)
+                .font(.subheadline.weight(.bold))
+                .foregroundStyle(Theme.crimson)
+                .frame(width: 36, height: 36)
+                .background(Theme.crimsonTint, in: RoundedRectangle(cornerRadius: 11, style: .continuous))
+
+            VStack(alignment: .leading, spacing: 2) {
+                Text(spot.title)
+                    .font(.subheadline.weight(.bold))
+                    .foregroundStyle(Theme.textPrimary)
+                Text(spot.detail)
+                    .font(.caption)
+                    .foregroundStyle(Theme.textSecondary)
+            }
+
+            Spacer(minLength: 4)
+
+            CategoryPill(text: spot.badge, color: Theme.crimson, tint: Theme.crimsonTint)
+        }
+        .clinicalCard(padding: 14, cornerRadius: 16)
+    }
+
+    // MARK: - 4-Week Study Activity Heatmap
+
+    private var activityHeatmapSection: some View {
+        let days = store.progress.heatmapDays(count: 28)
+        let activeCount = days.filter { $0.intensity > 0 }.count
+
+        return VStack(alignment: .leading, spacing: 12) {
+            HStack(alignment: .firstTextBaseline) {
+                SectionHeaderLabel(
+                    title: "Lern-Heatmap (4 Wochen)",
+                    subtitle: "\(activeCount) von 28 Tagen aktiv",
+                    icon: "square.grid.3x3.fill"
+                )
+            }
+
+            VStack(alignment: .leading, spacing: 10) {
+                LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 6), count: 7), spacing: 6) {
+                    ForEach(days) { day in
+                        RoundedRectangle(cornerRadius: 6, style: .continuous)
+                            .fill(heatmapColor(for: day.intensity))
+                            .frame(height: 24)
+                            .overlay(
+                                RoundedRectangle(cornerRadius: 6, style: .continuous)
+                                    .strokeBorder(day.isToday ? Theme.textPrimary.opacity(0.65) : Theme.border.opacity(0.35), lineWidth: day.isToday ? 1.5 : 0.7)
+                            )
+                    }
+                }
+
+                HStack(spacing: 6) {
+                    Text("Weniger")
+                        .font(.caption2)
+                        .foregroundStyle(Theme.textMuted)
+                    ForEach(0...3, id: \.self) { level in
+                        RoundedRectangle(cornerRadius: 3, style: .continuous)
+                            .fill(heatmapColor(for: level))
+                            .frame(width: 11, height: 11)
+                    }
+                    Text("Mehr")
+                        .font(.caption2)
+                        .foregroundStyle(Theme.textMuted)
+                    Spacer()
+                    Text("Heute umrandet")
+                        .font(.caption2)
+                        .foregroundStyle(Theme.textMuted)
+                }
+            }
+            .clinicalCard(padding: 15)
+        }
+    }
+
+    private func heatmapColor(for intensity: Int) -> Color {
+        switch intensity {
+        case 0: return Theme.surfaceElevated
+        case 1: return Theme.primary.opacity(0.32)
+        case 2: return Theme.primary.opacity(0.64)
+        default: return Theme.emerald
         }
     }
 

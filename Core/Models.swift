@@ -187,6 +187,27 @@ enum ECGPreset: String, Codable, CaseIterable, Identifiable {
         }
     }
 
+    var bpmEstimate: Int {
+        switch self {
+        case .sinus: return 72
+        case .brady: return 44
+        case .afib: return 118
+        case .aflutter: return 100
+        case .svt: return 176
+        case .stemi: return 94
+        case .pericarditis: return 83
+        case .lbbb: return 75
+        case .rbbb: return 77
+        case .avblock2m1: return 62
+        case .avblock3: return 38
+        case .vtach: return 165
+        case .torsade: return 220
+        case .hyperkalemia: return 67
+        case .wpw: return 75
+        case .pacemaker: return 70
+        }
+    }
+
     var paperSpeedLabel: String {
         "25 mm/s · 10 mm/mV"
     }
@@ -402,6 +423,67 @@ struct DiagnosticDrill: Codable, Identifiable {
             guard let labItems, !labItems.isEmpty else { return false }
             return labItems.allSatisfy { !$0.name.isEmpty && !$0.value.isEmpty }
         }
+    }
+}
+
+// MARK: - Nachtdienst-Pager Triage Scenarios
+
+struct PagerCatalog: Codable {
+    let scenarios: [PagerScenario]
+}
+
+struct PagerScenario: Codable, Identifiable {
+    let id: String
+    let shiftTime: String
+    let title: String
+    let difficulty: String
+    let calls: [PagerCall]
+    let phoneOrderPrompt: String
+    let phoneOrderOptions: [String]
+    let phoneOrderCorrectIndex: Int
+    let phoneOrderFeedback: String
+    let oberarztPearl: String
+
+    var sortedCorrectCallIDs: [String] {
+        calls.sorted { $0.priorityRank < $1.priorityRank }.map(\.id)
+    }
+
+    var mostUrgentCall: PagerCall? {
+        calls.first { $0.priorityRank == 1 }
+    }
+
+    var isValid: Bool {
+        guard !id.isEmpty,
+              !shiftTime.isEmpty,
+              !title.isEmpty,
+              calls.count == 3,
+              Set(calls.map(\.id)).count == 3,
+              Set(calls.map(\.priorityRank)) == Set([1, 2, 3]),
+              calls.allSatisfy({ $0.isValid }),
+              !phoneOrderPrompt.isEmpty,
+              phoneOrderOptions.count == 4,
+              phoneOrderOptions.indices.contains(phoneOrderCorrectIndex),
+              phoneOrderOptions.allSatisfy({ !$0.isEmpty }),
+              !phoneOrderFeedback.isEmpty,
+              !oberarztPearl.isEmpty else {
+            return false
+        }
+        return true
+    }
+}
+
+struct PagerCall: Codable, Identifiable, Hashable {
+    let id: String
+    let station: String
+    let caller: String
+    let message: String
+    let priorityRank: Int
+    let urgencyLabel: String
+    let reasoning: String
+
+    var isValid: Bool {
+        !id.isEmpty && !station.isEmpty && !caller.isEmpty && !message.isEmpty
+            && (1...3).contains(priorityRank) && !urgencyLabel.isEmpty && !reasoning.isEmpty
     }
 }
 

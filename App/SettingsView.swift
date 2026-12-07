@@ -44,7 +44,7 @@ struct SettingsView: View {
     @AppStorage("mistral-model") private var selectedModel: String = MistralModel.small.rawValue
 
     private var backupFilename: String {
-        "AssistenzarztLernen-Backup-\(StudyProgress.dayKey(for: Date()))"
+        "KlinikStart-Backup-\(StudyProgress.dayKey(for: Date()))"
     }
 
     var body: some View {
@@ -184,6 +184,7 @@ struct SettingsView: View {
                 if let acc = store.progress.drillAccuracyPercent {
                     LabeledContent("Befund-Trefferquote", value: "\(acc) %")
                 }
+                LabeledContent("Nachtdienst-Pager gelöst", value: "\(store.progress.completedPagerIDs.count) / \(bundle.pagerScenarios.count)")
                 LabeledContent("Gelöste Dienstfälle", value: "\(store.progress.completedCaseIDs.count) / \(bundle.cases.count)")
                 LabeledContent("Sicher gelernte Karten", value: "\(store.progress.masteredCardCount(in: bundle)) / \(bundle.allDeckCards.count)")
                 LabeledContent("Eigene Lektionsnotizen", value: "\(store.progress.lessonNotes.count)")
@@ -197,7 +198,7 @@ struct SettingsView: View {
                     Label("Lernfortschritt zurücksetzen", systemImage: "arrow.counterclockwise")
                 }
             } footer: {
-                Text("Assistenzarzt Lernen 2.2 · Entwickelt für den sicheren Start in die Klinik. Hinweis: Lern- und Auffrischungstool, ersetzt im Akutfall keine ärztliche Leitlinie oder Rücksprache.")
+                Text("KlinikStart 2.3 · Entwickelt für den sicheren Start in die Klinik. Hinweis: Lern- und Auffrischungstool, ersetzt im Akutfall keine ärztliche Leitlinie oder Rücksprache.")
             }
         }
         .navigationTitle("Einstellungen")

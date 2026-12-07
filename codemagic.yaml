@@ -1,0 +1,17 @@
+workflows:
+  ios-unsigned-ipa:
+    name: KlinikStart iOS IPA (unsigniert)
+    instance_type: mac_mini_m2
+    max_build_duration: 20
+    environment:
+      xcode: latest
+    scripts:
+      - name: Inhalte & Swift-Core-Tests prüfen
+        script: |
+          python3 Scripts/validate-content.py
+          bash Scripts/check-core.sh
+      - name: Unsignierte IPA bauen
+        script: |
+          bash Scripts/build-ipa.sh
+    artifacts:
+      - build/AssistenzarztLernen.ipa

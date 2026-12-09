@@ -8,7 +8,7 @@
   "keyTakeaways": [
     "Jeder Schock bedeutet zelluläre Hypoxie (Laktat↑, Rekap > 2 s, Oligurie, Verwirrtheit) – warten Sie niemals, bis der Blutdruck unter 70 mmHg fällt!",
     "Die 4 Schockformen: Hypovolämisch (leer), Distributiv (weit: Sepsis, Anaphylaxie, neurogen), Kardiogen (Pumpe schwach) und Obstruktiv (Fluss blockiert: LAE, Spannungspneu, Tamponade).",
-    "Bei Anaphylaxie ab Grad II (Atemwegs-, Atemnot- oder Kreislaufbeteiligung) ist ADRENALIN 0,5 mg i.m. (M. vastus lateralis = Oberschenkel-Außenseite) das EINZIGE lebensrettende Medikament der 1. Wahl – Antihistaminika und Kortison sind nur Zusatz!",
+    "Bei Anaphylaxie mit Atemwegs-, Atmungs- oder Kreislaufproblemen und erhaltenem Puls ist ADRENALIN 0,5 mg i.m. (M. vastus lateralis = Oberschenkel-Außenseite) das EINZIGE lebensrettende Medikament der 1. Wahl – Antihistaminika und Kortison sind nur Zusatz!",
     "Nach jeder schweren Anaphylaxie mindestens 12–24 h stationär überwachen (Gefahr der biphasischen Reaktion!) und bei Entlassung Adrenalin-Autoinjektor + Allergiepass verordnen."
   ],
   "redFlags": [
@@ -93,7 +93,7 @@
             [
               "Grad III",
               "Schock (RR < 90), Bronchospasmus, Larynxödem/Stridor, Bewusstseinsstörung",
-              "SOFORT Adrenalin 0,5 mg i.m. (ggf. alle 5–10 min wiederholen!), 100 % O₂, 1000 ml VEL im Schuss, bei Stridor Adrenalin inhalativ, Anästhesie/ICU!"
+              "SOFORT Adrenalin 0,5 mg i.m. (ggf. alle 5 min wiederholen!), 100 % O₂, 1000 ml VEL im Schuss, bei Stridor Adrenalin inhalativ, Anästhesie/ICU!"
             ],
             [
               "Grad IV",
@@ -117,7 +117,7 @@
           "title": "Ihr 5-Punkte-Rezept für die ersten 5 Minuten",
           "items": [
             "1. Auslöser sofort stoppen (Infusion abklemmen, Leitung abziehen – Zugang liegen lassen!) & Hilfe/Notfallwagen rufen.",
-            "2. Adrenalin 0,5 mg (0,5 ml der 1 mg/ml-Ampulle = 1:1000) UNVERDÜNNT tief i.m. in den M. vastus lateralis (Oberschenkel-Außenseite). Bei fehlender Besserung nach 5–10 min wiederholen! (Adrenalin i.v. nur im Schockraum/ICU verdünnt durch Erfahrene wegen Arrhythmiegefahr!)",
+            "2. Adrenalin 0,5 mg (0,5 ml der 1 mg/ml-Ampulle = 1:1000) UNVERDÜNNT tief i.m. in den M. vastus lateralis (Oberschenkel-Außenseite). Bei fehlender Besserung nach 5 min wiederholen! (Adrenalin i.v. nur im Schockraum/ICU verdünnt durch Erfahrene wegen Arrhythmiegefahr!)",
             "3. Lagerung & O₂: Bei Kreislaufproblemen flach legen + Beine hoch (Schocklage); bei führender Atemnot/Larynxödem Oberkörper hoch! Immer hochdosiert O₂ (10–15 l/min über Reservoir-Maske).",
             "4. Volumen & Atemweg: 500–1000 ml Vollelektrolytlösung im Schuss über großlumigen Zugang. Bei inspiratorischem Stridor: Adrenalin 2–4 mg pur vernebeln. Bei Giemen/Bronchospasmus: Salbutamol inhalativ.",
             "5. Sekundärmedikation (erst NACH Adrenalin!): Dimetinden (Fenistil) 4–8 mg i.v. (0,1 mg/kg) + Prednisolon 250 mg i.v. (verhindert Spät-/biphasische Reaktionen, wirkt aber NICHT akut!)."
@@ -173,7 +173,7 @@
     {
       "id": "shock-anaphylaxis-c1",
       "front": "Wie lautet die exakte Adrenalin-Dosierung und Applikationsart bei Anaphylaxie Grad II/III (Erwachsene)?",
-      "back": "0,5 mg Adrenalin (= 0,5 ml der 1 mg/ml-Lösung) UNVERDÜNNT tief i.m. in die Oberschenkel-Außenseite (M. vastus lateralis).\nBei ausbleibender Besserung nach 5–10 min wiederholen!",
+      "back": "0,5 mg Adrenalin (= 0,5 ml der 1 mg/ml-Lösung) UNVERDÜNNT tief i.m. in die Oberschenkel-Außenseite (M. vastus lateralis).\nBei ausbleibender Besserung nach 5 min wiederholen!",
       "tag": "Anaphylaxie"
     },
     {

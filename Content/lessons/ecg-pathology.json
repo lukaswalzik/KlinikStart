@@ -9,7 +9,7 @@
     "Jede regelmäßige Breitkomplextachykardie (QRS ≥ 120 ms, HF > 120/min) ist bis zum Beweis des Gegenteils eine Kammertachykardie (VT) – niemals blind Verapamil oder Adenosin geben!",
     "Ein STEMI erfordert sofortige Katheter-Alarmierung (Reperfusion ≤ 90 min); bei neuem LSB mit Thoraxschmerz gelten die Sgarbossa-Kriterien.",
     "AV-Block II° Typ Mobitz II und AV-Block III° sind klare Schrittmacherindikationen – bei Instabilität transkutanes Pacing vorbereiten.",
-    "Spitz-zeltförmige T-Wellen und ein sich verbreiternder QRS sind EKG-Alarmsignale einer schweren Hyperkaliämie → sofort 10 ml Calciumgluconat 10 % i.v. zum Membranschutz."
+    "Spitz-zeltförmige T-Wellen und ein sich verbreiternder QRS sind EKG-Alarmsignale einer schweren Hyperkaliämie → sofort 30 ml Calciumgluconat 10 % i.v. über 10 min zum Membranschutz."
   ],
   "redFlags": [
     "Hämodynamische Instabilität (RR < 90 mmHg, Bewusstseinstrübung, Thoraxschmerz, Lungenödem) bei jeder Tachyarrhythmie → sofortige synchronisierte Elektrokardioversion (nach Kurznarkose).",
@@ -113,7 +113,7 @@
             [
               "SVT (regelmäßig, schmal)",
               "Synchronisierte Kardioversion (50–100 J)",
-              "Modifiziertes Valsalva-Manöver → Adenosin 6 mg → 12 mg → 12 mg i.v. (großlumig + NaCl-Flush, Defi bereit!)"
+              "Modifiziertes Valsalva-Manöver → Adenosin 6 mg → 12 mg → ggf. 18 mg i.v. (großlumig + NaCl-Flush, Defi bereit!)"
             ],
             [
               "VT (regelmäßig, breit)",
@@ -140,13 +140,13 @@
             "AV-Block I°: PQ konstant > 200 ms, jede P-Welle übergeleitet → meist harmlos, Medikation (Betablocker, Verapamil) prüfen.",
             "AV-Block II° Typ Wenckebach (Mobitz I): PQ wird schrittweise länger, bis ein QRS ausfällt → meist AV-nodal, oft reversibel/benigne.",
             "AV-Block II° Typ Mobitz II: PQ bleibt konstant, plötzlich fällt ein QRS aus → infranodal, hohes Risiko für kompletten Block → Schrittmacherindikation!",
-            "AV-Block III°: Vollständige AV-Dissoziation → Monitor, Defi-Pads für transkutanes Pacing aufkleben, Atropin 0,5 mg i.v. (wirkt bei breitem Ersatzrhythmus oft NICHT!), ggf. Adrenalin-Perfusor (2–10 µg/min) und sofort Kardiologie für passageren/permanenten Schrittmacher."
+            "AV-Block III°: Vollständige AV-Dissoziation → Monitor, Defi-Pads für transkutanes Pacing aufkleben, bei breitem Ersatzrhythmus kein Atropin, ggf. Adrenalin-Perfusor (2–10 µg/min) und sofort Kardiologie für passageren/permanenten Schrittmacher."
           ]
         },
         {
           "type": "redFlag",
           "title": "Atropin-Falle beim AV-Block III°",
-          "content": "Bei einem AV-Block III° mit breitem Kammerersatzrhythmus liegt der Block tief (infranodal/His-Purkinje). Atropin wirkt dort oft gar nicht oder kann durch Beschleunigung der Vorhoffrequenz sogar schaden. Kleben Sie bei symptomatischem AV-Block III° frühzeitig Pacing-Pads auf und holen Sie den Hintergrund!"
+          "content": "Bei einem AV-Block III° mit breitem Kammerersatzrhythmus liegt der Block tief (infranodal/His-Purkinje). Atropin hier vermeiden: Es kann durch Beschleunigung der Vorhoffrequenz sogar schaden. Kleben Sie bei symptomatischem AV-Block III° frühzeitig Pacing-Pads auf und holen Sie den Hintergrund!"
         }
       ]
     },
@@ -162,7 +162,7 @@
         {
           "type": "practice",
           "title": "Was mache ich in den ersten 5 Minuten bei EKG-Veränderungen + K⁺ > 6,0 mmol/l?",
-          "content": "1. Membranschutz SOFORT (wirkt in 1–3 min, senkt K⁺ aber nicht): Calciumgluconat 10 % 10 ml (1 g) langsam i.v. über 3–5 min unter Monitor (bei Bedarf wiederholen).\n2. Intrazellulärer Shift (wirkt in 15–30 min): 10 IE Normalinsulin + 25 g Glukose (z. B. 50 ml Glukose 50 % oder 250 ml G10 %) i.v. + Salbutamol 10–20 mg inhalativ.\n3. Elimination: Furosemid i.v. (bei erhaltener Diurese), Kaliumbinder (z. B. Natrium-Zirkonium-Cyclosilikat), bei Anurie/Refraktärität sofort Dialyse/Nephrologie alarmieren."
+          "content": "1. Membranschutz SOFORT (wirkt in 1–3 min, senkt K⁺ aber nicht): Calciumgluconat 10 % 30 ml i.v. über 10 min unter Monitor (bei Bedarf wiederholen).\n2. Intrazellulärer Shift (wirkt in 15–30 min): 10 IE Normalinsulin + 25 g Glukose (z. B. 50 ml Glukose 50 % oder 250 ml G10 %) i.v. + Salbutamol 10–20 mg inhalativ.\n3. Elimination: Furosemid i.v. (bei erhaltener Diurese), Kaliumbinder (z. B. Natrium-Zirkonium-Cyclosilikat), bei Anurie/Refraktärität sofort Dialyse/Nephrologie alarmieren."
         }
       ]
     }
@@ -186,13 +186,13 @@
       "prompt": "Ein 72-jähriger Patient mit Niereninsuffizienz zeigt dieses EKG. Die venöse BGA meldet Kalium 7,2 mmol/l. Welches Medikament geben Sie als ALLERERSTES i.v.?",
       "ecgPreset": "hyperkalemia",
       "options": [
-        "Calciumgluconat 10 % 10 ml langsam i.v.",
+        "Calciumgluconat 10 % 30 ml i.v. über 10 min",
         "Furosemid 40 mg i.v.",
         "Amiodaron 300 mg i.v.",
         "Natriumbikarbonat 8,4 % 100 ml i.v."
       ],
       "correctIndex": 0,
-      "explanation": "Bei Hyperkaliämie mit EKG-Veränderungen (Zelt-T, QRS-Verbreiterung) hat der sofortige Membranschutz höchste Priorität: Calciumgluconat 10 % 10 ml i.v. stabilisiert das Myokard innerhalb von 1–3 Minuten. Erst danach folgen Shift (Insulin/Glukose, Salbutamol) und Elimination."
+      "explanation": "Bei Hyperkaliämie mit EKG-Veränderungen (Zelt-T, QRS-Verbreiterung) hat der sofortige Membranschutz höchste Priorität: Calciumgluconat 10 % 30 ml i.v. über 10 min stabilisiert das Myokard innerhalb von 1–3 Minuten. Erst danach folgen Shift (Insulin/Glukose, Salbutamol) und Elimination."
     },
     {
       "id": "ecg-pathology-q3",
@@ -236,7 +236,7 @@
     {
       "id": "ecg-pathology-c5",
       "front": "Wie behandeln Sie eine stabile, regelmäßige Schmalkomplextachykardie (SVT) stufenweise?",
-      "back": "1. Modifiziertes Valsalva-Manöver (15 s pressen, dann flach legen + Beine 45° hoch).\n2. Adenosin 6 mg → 12 mg → 12 mg i.v. schnell in großlumigen Zugang + NaCl-Flush (Monitor + Defi bereit, Patient vorwarnen!).",
+      "back": "1. Modifiziertes Valsalva-Manöver (15 s pressen, dann flach legen + Beine 45° hoch).\n2. Adenosin 6 mg → 12 mg → ggf. 18 mg i.v. schnell in großlumigen Zugang + NaCl-Flush (Monitor + Defi bereit, Patient vorwarnen!).",
       "tag": "SVT"
     },
     {
@@ -248,7 +248,7 @@
     {
       "id": "ecg-pathology-c7",
       "front": "Was ist die Erstmaßnahme bei Hyperkaliämie mit EKG-Veränderungen und warum?",
-      "back": "Calciumgluconat 10 % 10 ml (1 g) langsam i.v. über 3–5 min unter Monitor. Stabilisiert das Ruhemembranpotenzial in 1–3 min (senkt K⁺ aber nicht → direkt danach Insulin/Glukose + Salbutamol).",
+      "back": "Calciumgluconat 10 % 30 ml i.v. über 10 min unter Monitor. Stabilisiert das Ruhemembranpotenzial in 1–3 min (senkt K⁺ aber nicht → direkt danach Insulin/Glukose + Salbutamol).",
       "tag": "Notfalltherapie"
     }
   ]

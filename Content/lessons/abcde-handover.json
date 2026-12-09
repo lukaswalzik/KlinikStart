@@ -6,7 +6,7 @@
   "clinicalHook": "Ihr erster Wochenenddienst, 03:45 Uhr: Eine Pflegekraft ruft hektisch an: „Herr Becker auf Zimmer 12 ist irgendwie komisch und atmet ganz schnell, kommen Sie bitte sofort!“ Im Zimmer liegen Kurve, Monitor und ein kaltschweißiger Patient – wo fangen Sie an?",
   "objective": "Jeden akut verschlechterten Patienten nach dem ABCDE-Schema systematisch stabilisieren („Treat first what kills first“), kritische Vitalwert-Trends sofort erkennen und den Oberarzt mit ISBAR in 45 Sekunden präzise informieren.",
   "keyTakeaways": [
-    "ABCDE gilt IMMER streng von A nach E: Ein lebensbedrohliches Problem bei A oder B wird sofort behoben, bevor Sie zu C oder D weitergehen – und nach jeder Intervention neu bewerten!",
+    "Bei unmittelbar lebensbedrohlicher äußerer Blutung zuerst die Blutung stillen (cABCDE). Sonst von A nach E: Ein lebensbedrohliches Problem bei A oder B wird sofort behoben, bevor Sie zu C oder D weitergehen – und nach jeder Intervention neu bewerten!",
     "Die Atemfrequenz (AF) ist der empfindlichste Frühwarnparameter für eine klinische Verschlechterung (Sepsis, LAE, Azidose) – wird aber im Alltag am häufigsten vergessen!",
     "Schockindex (HF / RRsys) > 1,0 und ein steigender NEWS2-Score (≥ 5 Punkte oder ein einzelner Parameter mit 3 Punkten) bedeuten: Sofort ans Bett, nicht erst in 20 Minuten.",
     "Mit ISBAR (Identify, Situation, Background, Assessment, Recommendation) rufen Sie den Oberarzt ruhig, klar und mit einer konkreten Bitte an."
@@ -116,7 +116,7 @@
           "type": "bullets",
           "title": "3 klinische Vitalwert-Perlen",
           "items": [
-            "Schockindex = HF / RRsys (Norm 0,5–0,7): Ab ≥ 1,0 (z. B. HF 115, RR 105) liegt klinisch ein manifester Schock vor, obwohl der Blutdruck noch dreistellig ist!",
+            "Schockindex = HF / RRsys (Norm 0,5–0,7): Ab ≥ 1,0 (z. B. HF 115, RR 105) besteht Schockverdacht; Perfusion und Verlauf beurteilen, obwohl der Blutdruck noch dreistellig ist!",
             "Relativer Blutdruckabfall zählt: Ein Patient mit chronischer Hypertonie (sonst 170/95 mmHg) ist bei 105/60 mmHg bereits schwer hypoton und oligurisch.",
             "Fieber fehlt oft bei Älteren und Immunsupprimierten – eine Temperatur von 35,4 °C mit AF 26/min und neuer Verwirrtheit ist hochverdächtig auf eine schwere Sepsis!"
           ]
@@ -224,7 +224,7 @@
     {
       "id": "abcde-handover-c3",
       "front": "Wie berechnen Sie den Schockindex und ab welchem Wert besteht akute Schockgefahr?",
-      "back": "Schockindex = Herzfrequenz / systolischer Blutdruck (HF / RRsys).\nNorm: 0,5–0,7.\n≥ 1,0 = manifester Schock (auch wenn RRsys noch > 90–100 mmHg liegt!).",
+      "back": "Schockindex = Herzfrequenz / systolischer Blutdruck (HF / RRsys).\nNorm: 0,5–0,7.\n≥ 1,0 = Warnzeichen für einen Schock (auch wenn RRsys noch > 90–100 mmHg liegt!).",
       "tag": "Kreislauf"
     },
     {

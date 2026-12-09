@@ -7,12 +7,12 @@
   "objective": "Hypoglykämie, diabetische Ketoazidose (DKA) und hyperosmolares Syndrom (HHS) mit exakter Flüssigkeits-, Kalium- und Insulin-Steuerung behandeln sowie die thyreotoxische Krise sicher erkennen und notfallmäßig blockieren.",
   "keyTakeaways": [
     "Hypoglykämie (< 70 mg/dl bzw. schwer mit Bewusstseinsstörung): Bei erhaltenem Schlucken 20 g schnelle Kohlenhydrate, bei Bewusstseinsstörung sofort Glukose 20 % 40–80 ml (oder G40 % 20–40 ml verdünnt) i.v. – BZ nach 15 min kontrollieren.",
-    "Diabetische Ketoazidose (DKA): Reihenfolge der Therapie ist VOLUMEN zuerst, dann KALIUM prüfen/ausgleichen, erst danach INSULIN-Perfusor (0,1 IE/kg/h; bei K⁺ < 3,3 mmol/l Insulin verzögern!).",
+    "Diabetische Ketoazidose (DKA): Reihenfolge der Therapie ist VOLUMEN zuerst, dann KALIUM prüfen/ausgleichen, erst danach INSULIN-Perfusor (0,1 IE/kg/h; bei K⁺ < 3,5 mmol/l Insulin verzögern!).",
     "Euglykämische DKA unter SGLT2-Hemmern: Normaler/leicht erhöhter BZ schließt eine Ketoazidose NICHT aus – immer BGA + Ketone messen!",
     "Thyreotoxische Krise: Nicht auf Laborbestätigung warten – klinische Verdachtsdiagnose sofort mit Thiamazol i.v., Betablocker (Propranolol), Hydrocortison und Kühlung behandeln."
   ],
   "redFlags": [
-    "Insulinstart bei DKA trotz Serum-Kalium < 3,3 mmol/l: Insulin treibt Kalium in die Zellen → akute tödliche Hypokaliämie/Kammerflimmern! Erst Kalium substituieren.",
+    "Insulinstart bei DKA trotz Serum-Kalium < 3,5 mmol/l: Insulin treibt Kalium in die Zellen → akute tödliche Hypokaliämie/Kammerflimmern! Erst Kalium substituieren.",
     "Subkutanes Insulin-Basisschema bei DKA oder HHS: Unzuverlässige Resorption bei Zentralisation – akute Entgleisungen brauchen einen i.v.-Insulin-Perfusor auf IMC/ICU!",
     "Thyreotoxische Krise (Fieber > 39 °C, Tachyarrhythmie > 140/min, Agitation/Delir, Diarrhö): Letalität 10–30 % – sofort IMC/ICU und niemals Jod-Kontrastmittel ohne Blockade!"
   ],
@@ -79,7 +79,7 @@
         },
         {
           "type": "table",
-          "title": "DKA-Therapieprotokoll (DDG-Leitlinie, IMC/ICU)",
+          "title": "DKA-Therapieprotokoll (EASD-Konsensus 2024, IMC/ICU)",
           "columns": [
             "Säule",
             "Konkrete Anordnung",
@@ -93,18 +93,18 @@
             ],
             [
               "2. Kalium (vor/mit Insulin)",
-              "K⁺ < 3,3: Insulin pausieren, 20–40 mmol KCl/h! K⁺ 3,3–5,2: 20–30 mmol KCl pro Liter Infusion. K⁺ > 5,2: kein K⁺, stündlich prüfen",
+              "K⁺ < 3,5: Insulin pausieren, 10 mmol KCl/h unter Kontrolle! K⁺ 3,5 bis < 5,0: 20–30 mmol KCl pro Liter Infusion. K⁺ ≥ 5,0: kein K⁺, stündlich prüfen",
               "Ziel-Kalium 4,0–5,0 mmol/l"
             ],
             [
               "3. Insulin i.v.",
-              "Normalinsulin-Perfusor 0,05–0,1 IE/kg/h (kein Bolus nötig bei DKA!)",
+              "Normalinsulin-Perfusor 0,1 IE/kg/h (kein Bolus nötig bei DKA!)",
               "BZ-Abfall max. 50–75 mg/dl pro Stunde (Hirnödem-Schutz!)"
             ],
             [
               "4. Glukose-Zugabe",
-              "Sobald BZ < 250 mg/dl: G5% oder G10% parallel infundieren und Insulin weiterlaufen lassen!",
-              "Insulin erst beenden, wenn Azidose & Ketone behoben (pH > 7,3, HCO₃⁻ > 18) – 1–2 h überlappend s.c.-Basalinsulin geben!"
+              "Sobald BZ < 250 mg/dl: G5% oder G10% parallel infundieren und Insulin reduziert (0,05 IE/kg/h) weiterlaufen lassen!",
+              "Insulin erst beenden, wenn Azidose & Ketone behoben (β-Hydroxybutyrat < 0,6 mmol/l und entweder pH ≥ 7,3 oder HCO₃⁻ ≥ 18 mmol/l) – 1–2 h überlappend s.c.-Basalinsulin geben!"
             ]
           ]
         },
@@ -149,10 +149,10 @@
         "Subkutanes Basalinsulin 30 IE spritzen und BZ in 4 Stunden messen",
         "Sofort 20 IE Normalinsulin im Bolus i.v. spritzen",
         "Natriumbikarbonat 200 ml i.v. als alleinige Erstmaßnahme",
-        "Vollelektrolytlösung + Kaliumsubstitution (20–40 mmol KCl/h) beginnen und Insulin-Perfusor erst starten, wenn Kalium ≥ 3,3–3,5 mmol/l erreicht"
+        "Vollelektrolytlösung + Kaliumsubstitution (10 mmol KCl/h unter Kontrolle) beginnen und Insulin-Perfusor erst starten, wenn Kalium über 3,5 mmol/l liegt"
       ],
       "correctIndex": 3,
-      "explanation": "Bei Kalium < 3,3 mmol/l ist der sofortige Insulinstart kontraindiziert, da der intrazelluläre Kaliumshift eine tödliche Hypokaliämie auslöst. Zuerst Volumen und Kalium zuführen, dann den Insulin-Perfusor (ohne Bolus, 0,05–0,1 IE/kg/h) starten."
+      "explanation": "Bei Kalium < 3,5 mmol/l ist der sofortige Insulinstart kontraindiziert, da der intrazelluläre Kaliumshift eine tödliche Hypokaliämie auslöst. Zuerst Volumen und Kalium zuführen, dann den Insulin-Perfusor (ohne Bolus, 0,1 IE/kg/h) starten."
     },
     {
       "id": "diabetes-endocrine-q2",
@@ -189,19 +189,19 @@
     {
       "id": "diabetes-endocrine-c2",
       "front": "Ab welchem Serum-Kalium darf bei DKA der Insulin-Perfusor NICHT sofort gestartet werden?",
-      "back": "Bei K⁺ < 3,3 mmol/l! Zuerst Volumen + Kalium (20–40 mmol/h) substituieren, erst ab K⁺ ≥ 3,3–3,5 mmol/l Insulin starten.",
+      "back": "Bei K⁺ < 3,5 mmol/l! Zuerst Volumen + Kalium (10 mmol/h unter Kontrolle) substituieren, erst ab K⁺ > 3,5 mmol/l Insulin starten.",
       "tag": "DKA"
     },
     {
       "id": "diabetes-endocrine-c3",
       "front": "Warum wird bei DKA ab einem BZ < 250 mg/dl Glukose (G5%/G10%) parallel infundiert?",
-      "back": "Weil der Insulin-Perfusor weiterlaufen muss, bis die Ketoazidose (pH > 7,3, HCO₃⁻ > 18, Ketone negativ) behoben ist – Glukose verhindert dabei eine Hypoglykämie.",
+      "back": "Weil der Insulin-Perfusor weiterlaufen muss, bis die Ketoazidose (β-Hydroxybutyrat < 0,6 mmol/l und entweder pH ≥ 7,3 oder HCO₃⁻ ≥ 18 mmol/l) behoben ist – Glukose verhindert dabei eine Hypoglykämie.",
       "tag": "DKA"
     },
     {
       "id": "diabetes-endocrine-c4",
       "front": "Was ist eine euglykämische Ketoazidose und welches Medikament löst sie klassisch aus?",
-      "back": "Metabolische Azidose mit hoher Anionenlücke und positiven Ketonen trotz BZ < 250 mg/dl; klassischer Auslöser sind SGLT2-Hemmer (Empa-/Dapagliflozin) bei OP, Infekt oder Fasten.",
+      "back": "Metabolische Azidose mit hoher Anionenlücke und positiven Ketonen trotz BZ < 200 mg/dl; klassischer Auslöser sind SGLT2-Hemmer (Empa-/Dapagliflozin) bei OP, Infekt oder Fasten.",
       "tag": "DKA"
     },
     {

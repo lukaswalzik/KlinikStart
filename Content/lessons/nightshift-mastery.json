@@ -75,7 +75,7 @@
             "2. 'Patient ist plötzlich verwirrt/agitiert': Immer zuerst an Hypoxie (SpO₂!), Hypoglykämie (BZ!), Sepsis, Harnverhalt oder Blutung denken – niemals blind sedieren!",
             "3. 'Keine Urinausscheidung seit 6 Stunden': Vor Furosemid-Gabe IMMER erst mit dem Sono (oder Palpation) die Blase prüfen! Bei vollem Harnverhalt macht Furosemid alles nur schlimmer.",
             "4. 'Neue Tachykardie 125/min': Nicht einfach blind Betablocker geben! Suche die Ursache: Volumenmangel/Blutung, Sepsis/Fieber, Schmerz, Lungenembolie, Hypoxie oder echte Rhythmusstörung (EKG schreiben!).",
-            "5. 'Kalium 6,2 mmol/L aus dem Labor': Sofort EKG schreiben (Zelt-T? QRS verbreitert?) UND prüfen, ob hämolytisch (Parallel-BGA aus frischer Punktion!) – bei EKG-Veränderungen sofort Kalziumglukonat 10 % i.v.!"
+            "5. 'Kalium 6,2 mmol/L aus dem Labor': Sofort EKG schreiben (Zelt-T? QRS verbreitert?) UND prüfen, ob hämolytisch (frische atraumatische Probe, Hämolyseindex im Labor!) – bei EKG-Veränderungen sofort Kalziumglukonat 10 % i.v.!"
           ]
         }
       ]
@@ -190,7 +190,7 @@
     {
       "id": "nightshift-mastery-c7",
       "front": "Was ist die erste Maßnahme bei einer gemeldeten Hyperkaliämie (z. B. 6,3 mmol/L) aus dem Nachtlabor?",
-      "back": "Sofort zum Patienten + 12-Kanal-EKG schreiben (Zelt-T? QRS-Verbreiterung?) UND frische BGA zur Ausschluss-Prüfung auf Pseudohyperkaliämie (Hämolyse). Bei EKG-Veränderungen sofort Kalziumglukonat 10 % i.v.!",
+      "back": "Sofort zum Patienten + 12-Kanal-EKG schreiben (Zelt-T? QRS-Verbreiterung?) UND frische Kontrollprobe für Plasma-K⁺ und Hämolyseindex. Bei EKG-Veränderungen sofort Kalziumglukonat 10 % i.v.!",
       "tag": "Notfall"
     }
   ]

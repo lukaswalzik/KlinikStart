@@ -134,7 +134,7 @@
             ],
             [
               "Apixaban / Rivaroxaban / Edoxaban",
-              "4-Faktoren-PPSB 25–50 IE/kg i.v. ODER Andexanet alfa (v. a. Apixaban/Rivaroxaban bei ICB/lebensbedrohlich)",
+              "4-Faktoren-PPSB 25–50 IE/kg i.v. ODER Andexanet alfa (zugelassen bei Apixaban/Rivaroxaban und lebensbedrohlicher oder unkontrollierbarer Blutung)",
               "Einnahme < 2–4 h zurückliegend? Aktivkohle 50 g p.o. erwägen! Tranexamsäure 1 g i.v. als Adjuvans"
             ],
             [
@@ -154,7 +154,7 @@
           "title": "Kurzregeln vor Eingriffen / Punktionen",
           "items": [
             "DOAK bei niedrigem Blutungsrisiko (z. B. Endoskopie ohne große Polypektomie): 24 h vorher pausieren (1 Dosis/Tag auslassen).",
-            "DOAK bei hohem Blutungsrisiko (OP, rückenmarksnahe Punktion, Organbiopsie): 48 h vorher pausieren (bei Dabigatran + CrCl 30–50 ml/min sogar 72–96 h!). Niemals mit NMH bridgen!",
+            "Vor OP mit hohem Blutungsrisiko DOAK nach Wirkstoff und CrCl pausieren. Rückenmarksnahe Verfahren bei therapeutischer Dosis: mindestens 72 h Abstand, bei eingeschränkter Nierenfunktion zusätzlich substanzspezifische Spiegel nach SOP prüfen.",
             "VKA (Marcumar) ohne Blutung bei supratherapeutischem INR: INR 4,5–10 ohne Blutung → Marcumar pausieren (meist reicht das, ggf. 1–2,5 mg Vitamin K p.o. bei Blutungsrisiko). Kein PPSB ohne Blutung!",
             "HIT Typ II (heparininduzierte Thrombozytopenie): Verdacht bei Thrombozytenabfall > 50 % ab Tag 5–10 nach Heparinstart oder neuer Thrombose unter Heparin → 4T-Score berechnen, PF4-Antikörper abnehmen, Heparin SOFORT stoppen und mit Argatroban oder Danaparoid weiter antikoagulieren (Thrombosegefahr, KEINE Thrombozyten transfundieren!)."
           ]

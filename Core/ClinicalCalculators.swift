@@ -45,7 +45,7 @@ enum ClinicalCalculators {
             return CHA2DS2VAResult(
                 score: score,
                 headline: "Niedriges Thromboembolie-Risiko",
-                recommendation: "Keine dauerhafte orale Antikoagulation indiziert (ESC 2024: Geschlecht wird im CHA₂DS₂-VA nicht mehr als eigener Punkt gewertet).",
+                recommendation: "Aus dem Score allein ergibt sich keine Dauer-OAK. Unabhängige Indikationen prüfen, z. B. Vorhofflimmern bei hypertropher Kardiomyopathie oder kardialer Amyloidose.",
                 severity: .low
             )
         } else if score == 1 {
@@ -96,7 +96,7 @@ enum ClinicalCalculators {
             return WellsPEResult(
                 score: score,
                 headline: "LAE unwahrscheinlich (≤ 4,0 Punkte)",
-                recommendation: "Hochsensitive D-Dimere bestimmen (altersadjustierter Grenzwert > 50 J.: Alter × 10 µg/l). Bei negativem D-Dimer ist eine LAE sicher ausgeschlossen.",
+                recommendation: "Hochsensitive D-Dimere bestimmen (altersadjustierter Grenzwert > 50 J.: Alter × 10 µg/l FEU). Bei hämodynamisch stabilen Patienten und negativem Test ist im validierten Algorithmus keine CT-PA erforderlich.",
                 severity: .low
             )
         } else {
@@ -182,7 +182,7 @@ enum ClinicalCalculators {
             return CRB65Result(
                 score: score,
                 headline: "Erhöhtes Risiko (\(score) Punkt\(score == 1 ? "" : "e"))",
-                recommendation: "Stationäre Aufnahme und kalkulierte Antibiose empfohlen; engmaschige Überwachung von SpO₂, Laktat und Kreislauf.",
+                recommendation: "Stationäre Behandlung anhand von Oxygenierung, Vitalwerten, Komorbidität und Versorgung prüfen. Alter als einziger Punkt erzwingt keine Aufnahme.",
                 severity: .moderate
             )
         default:
@@ -210,7 +210,7 @@ enum ClinicalCalculators {
             return QSOFAResult(
                 score: score,
                 headline: "Positiver qSOFA (≥ 2 Punkte) – Sepsis-Alarm!",
-                recommendation: "Hohes Risiko für Organdysfunktion und Letalität! Sofort BGA/Laktat, 2×2 Blutkulturen, Fokussuche, Vollelektrolytlösung und kalkulierte i.v.-Antibiose im 1-Stunden-Bundle.",
+                recommendation: "Bei Infektverdacht sofort Organdysfunktion, Laktat, Blutkulturen und Fokus prüfen. Bei Sepsis rasch i.v.-Antibiose, im septischen Schock idealerweise innerhalb einer Stunde. Kristalloide bei Hypoperfusion nach Wirkung titrieren.",
                 severity: .critical
             )
         } else {
@@ -234,18 +234,24 @@ enum ClinicalCalculators {
         let severity: Severity
     }
 
-    static func bgaAnionGapAndWinter(sodium: Double, chloride: Double, bicarb: Double, albuminGPerDL: Double) -> BGACalcResult {
+    static func bgaAnionGapAndWinter(sodium: Double, chloride: Double, bicarb: Double, albuminGPerDL: Double) -> BGACalcResult? {
+        guard [sodium, chloride, bicarb, albuminGPerDL].allSatisfy({ $0.isFinite && $0 > 0 }) else { return nil }
         let ag = sodium - (chloride + bicarb)
         let corrAG = ag + 2.5 * (4.0 - albuminGPerDL)
         let expectedPCO2 = 1.5 * bicarb + 8.0
         let winterLow = max(0, expectedPCO2 - 2.0)
         let winterHigh = expectedPCO2 + 2.0
 
+        guard corrAG.isFinite, winterHigh.isFinite else { return nil }
+
         let interpretation: String
         let severity: Severity
         if corrAG > 12.0 {
-            interpretation = "Erhöhte Anionenlücke (HAGMA > 12 mmol/l): Denke an KUSMAUL / GOLDMARK – Laktatazidose, Ketoazidose, Urämie, Intoxikation."
+            interpretation = "Erhöhte Anionenlücke (> 12 mmol/l). Bei metabolischer Azidose denke an KUSMAUL / GOLDMARK – Laktatazidose, Ketoazidose, Urämie, Intoxikation."
             severity = corrAG >= 18.0 ? .critical : .high
+        } else if corrAG < 8 {
+            interpretation = "Anionenlücke unter dem Orientierungsbereich. Laborreferenz, Albumin und Messwerte prüfen."
+            severity = .moderate
         } else {
             interpretation = "Normale Anionenlücke (8–12 mmol/l): Bei metabolischer Azidose an Bikarbonatverlust (Diarrhö, RTA) oder hyperchlorämische Azidose (NaCl 0,9 %) denken."
             severity = .low
@@ -263,15 +269,29 @@ enum ClinicalCalculators {
 
     // MARK: 7. Korrigiertes Kalzium & Korrigiertes Natrium
 
-    static func correctedCalcium(measuredCalciumMmolL: Double, albuminGPerDL: Double) -> Double {
+    static func correctedCalcium(measuredCalciumMmolL: Double, albuminGPerDL: Double) -> Double? {
+        guard measuredCalciumMmolL.isFinite, measuredCalciumMmolL > 0, albuminGPerDL.isFinite, albuminGPerDL > 0 else { return nil }
         // Standard Payne formula: Ca_corr (mmol/l) = Ca + 0.02 * (40 - Albumin_g/l) = Ca + 0.2 * (4.0 - Albumin_g/dl)
-        measuredCalciumMmolL + 0.2 * (4.0 - albuminGPerDL)
+        let result = measuredCalciumMmolL + 0.2 * (4.0 - albuminGPerDL)
+        return result.isFinite && result > 0 ? result : nil
     }
 
-    static func correctedSodium(measuredSodiumMmolL: Double, glucoseMgPerDL: Double) -> Double {
+    static func calciumAssessment(_ value: Double) -> (headline: String, severity: Severity) {
+        switch value {
+        case ..<2.15: return ("Hypokalzämie", .high)
+        case ...2.55: return ("Im Orientierungsbereich (2,15–2,55 mmol/l)", .low)
+        case ..<3: return ("Hyperkalzämie", .high)
+        case ...3.5: return ("Deutliche Hyperkalzämie – Symptome und Verlauf prüfen", .high)
+        default: return ("Schwere Hyperkalzämie (> 3,5 mmol/l)", .critical)
+        }
+    }
+
+    static func correctedSodium(measuredSodiumMmolL: Double, glucoseMgPerDL: Double) -> Double? {
+        guard measuredSodiumMmolL.isFinite, measuredSodiumMmolL > 0, glucoseMgPerDL.isFinite, glucoseMgPerDL > 0 else { return nil }
         guard glucoseMgPerDL > 100.0 else { return measuredSodiumMmolL }
         // Katz estimate: use a single coefficient across the input range.
-        return measuredSodiumMmolL + 1.6 * ((glucoseMgPerDL - 100.0) / 100.0)
+        let result = measuredSodiumMmolL + 1.6 * ((glucoseMgPerDL - 100.0) / 100.0)
+        return result.isFinite ? result : nil
     }
 
     // MARK: 8. QTc-Rechner (Bazett & Fridericia)
@@ -284,13 +304,14 @@ enum ClinicalCalculators {
         let severity: Severity
     }
 
-    static func qtc(qtMs: Double, heartRateBPM: Double) -> QTcResult {
-        let safeHR = max(20.0, min(260.0, heartRateBPM))
-        let rrSec = 60.0 / safeHR
+    static func qtc(qtMs: Double, heartRateBPM: Double) -> QTcResult? {
+        guard qtMs.isFinite, qtMs > 0, heartRateBPM.isFinite, heartRateBPM > 0 else { return nil }
+        let rrSec = 60.0 / heartRateBPM
         let bazett = qtMs / sqrt(rrSec)
         let fridericia = qtMs / cbrt(rrSec)
+        guard rrSec.isFinite, bazett.isFinite, fridericia.isFinite else { return nil }
         // Use Fridericia at extreme HR (<60 or >100), Bazett otherwise for clinical severity
-        let primary = (safeHR < 60 || safeHR > 100) ? fridericia : bazett
+        let primary = (heartRateBPM < 60 || heartRateBPM > 100) ? fridericia : bazett
 
         if primary >= 500.0 {
             return QTcResult(
@@ -320,7 +341,7 @@ enum ClinicalCalculators {
             return QTcResult(
                 bazettMs: bazett,
                 fridericiaMs: fridericia,
-                headline: "Normwertige QTc-Zeit",
+                headline: "Keine QTc-Verlängerung",
                 recommendation: "Keine akute QTc-Verlängerung. Bei HF < 60 oder > 100/min ist die Fridericia-Formel verlässlicher als Bazett.",
                 severity: .low
             )
@@ -334,9 +355,11 @@ enum ClinicalCalculators {
         let dailyDoseMg: Double
     }
 
-    static func weightBasedDose(weightKg: Double, mgPerKg: Double, dosesPerDay: Int) -> WeightDoseResult {
-        let single = max(0, weightKg) * max(0, mgPerKg)
-        let daily = single * Double(max(1, dosesPerDay))
+    static func weightBasedDose(weightKg: Double, mgPerKg: Double, dosesPerDay: Int) -> WeightDoseResult? {
+        guard weightKg.isFinite, weightKg > 0, mgPerKg.isFinite, mgPerKg > 0, dosesPerDay > 0 else { return nil }
+        let single = weightKg * mgPerKg
+        let daily = single * Double(dosesPerDay)
+        guard single > 0, daily.isFinite else { return nil }
         return WeightDoseResult(singleDoseMg: single, dailyDoseMg: daily)
     }
 }

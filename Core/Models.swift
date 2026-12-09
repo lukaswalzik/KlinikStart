@@ -221,6 +221,22 @@ struct ECGPaperScale {
     static let traceWidth = 95.0
     static let totalWidth = calibrationWidth + traceWidth
 
+    // The live surface uses the entire width (no calibration pulse).
+    static let sweepDuration = totalWidth / speed
+
+    static func sweepPosition(at time: Double) -> Double {
+        let phase = time.truncatingRemainder(dividingBy: sweepDuration)
+        return (phase < 0 ? phase + sweepDuration : phase) / sweepDuration
+    }
+
+    static func caliperMilliseconds(between first: Double, and second: Double) -> Int {
+        Int((intervalSeconds(between: first, and: second) * 100).rounded()) * 10
+    }
+
+    static func canDraw(width: Double, height: Double) -> Bool {
+        width.isFinite && height.isFinite && width >= 1 && height >= 1
+    }
+
     let displayWidth: Double
 
     var pointsPerMillimetre: Double { displayWidth / Self.totalWidth }

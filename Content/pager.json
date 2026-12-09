@@ -38,11 +38,11 @@
       "phoneOrderOptions": [
         "Erst einmal 2 l/min O₂ über die Nasenbrille geben, 5 mg Metoprolol gegen die Tachykardie vorbereiten und in 15 Minuten erneut messen.",
         "Patientin flach lagern, 1.000 ml Vollelektrolytlösung im Schuss einlaufen lassen und schon ein D-Dimer abnehmen.",
-        "Oberkörper hochlagern, hochdosiert O₂ (6–10 l/min über Maske mit Reservoir) anlegen, engmaschiges Monitoring (EKG, SpO₂, RR alle 5 Min.) anschließen, 12-Kanal-EKG & Notfallwagen bereithalten und zweiten großlumigen Zugang vorbereiten.",
+        "Oberkörper hochlagern, hochdosiert O₂ (initial 15 l/min über Maske mit Reservoir) anlegen, engmaschiges Monitoring (EKG, SpO₂, RR alle 5 Min.) anschließen, 12-Kanal-EKG & Notfallwagen bereithalten und zweiten großlumigen Zugang vorbereiten.",
         "Sofort 20 mg Furosemid i.v. spritzen und direkt ein Röntgen-Thorax im Bett anmelden, bevor ich eintreffe."
       ],
       "phoneOrderCorrectIndex": 2,
-      "phoneOrderFeedback": "Richtig! Bei hochgradigem Verdacht auf akute Lungenembolie sichern Sie sofort die Oxygenierung (Ziel-SpO₂ > 94 % über O₂-Maske mit Reservoir, Oberkörperhochlagerung) und lückenloses Monitoring inkl. 12-Kanal-EKG und Notfallbereitschaft. Betablocker sind bei drohendem Rechtsherzversagen gefährlich, unkritische Volumenboli (1.000 ml im Schuss) überdehnen den rechten Ventrikel, und D-Dimere sind postoperativ unspezifisch. Vor Ort folgen BGA, fokussierte Echokardiographie, Nutzen-Risiko-Abwägung der Antikoagulation (z. B. UFH 5.000 IE i.v. vs. postoperatives Blutungsrisiko) und CT-PA.",
+      "phoneOrderFeedback": "Richtig! Bei hochgradigem Verdacht auf akute Lungenembolie sichern Sie sofort die Oxygenierung (Ziel-SpO₂ 92–96 % über O₂-Maske mit Reservoir, Oberkörperhochlagerung) und lückenloses Monitoring inkl. 12-Kanal-EKG und Notfallbereitschaft. Betablocker sind bei drohendem Rechtsherzversagen gefährlich, unkritische Volumenboli (1.000 ml im Schuss) überdehnen den rechten Ventrikel, und D-Dimere sind postoperativ unspezifisch. Vor Ort folgen BGA, fokussierte Echokardiographie, Nutzen-Risiko-Abwägung der Antikoagulation (z. B. UFH 5.000 IE i.v. vs. postoperatives Blutungsrisiko) und CT-PA.",
       "oberarztPearl": "Jede plötzliche Hypoxämie + Tachykardie nach OP oder Immobilisation ist bis zum Beweis des Gegenteils eine Lungenembolie — erst Sauerstoff und Monitoring sichern, niemals blind Betablocker oder Furosemid geben!"
     },
     {
@@ -81,13 +81,13 @@
       ],
       "phoneOrderPrompt": "Sie rufen im Sprint direkt Station 3B an, wo Herr B. (K⁺ 7,1 mmol/l, Dialysepatient, Muskelschwäche) liegt. Was ordnen Sie der Pflege sofort an?",
       "phoneOrderOptions": [
-        "Sofort 12-Kanal-EKG schreiben und kontinuierliches EKG-Monitoring anlegen, sicheren i.v.-Zugang prüfen, Calciumgluconat 10 % (10–30 ml) sowie 10 IE Normalinsulin + Glucose (z. B. 250 ml G10 %) bereitlegen und Notfallwagen ans Bett bringen.",
+        "Sofort 12-Kanal-EKG schreiben und kontinuierliches EKG-Monitoring anlegen, sicheren i.v.-Zugang prüfen, Calciumgluconat 10 % (30 ml) sowie 10 IE Normalinsulin + Glucose (z. B. 250 ml G10 %) bereitlegen und Notfallwagen ans Bett bringen.",
         "Zunächst eine zweite venöse Blutentnahme abnehmen, um eine Pseudohyperkaliämie auszuschließen, und bis zum Laborbefund nichts am Patienten machen.",
         "Sofort 40 mg Furosemid i.v. und einen oralen Kaliumbinder (z. B. Natriumzirconiumcyclosilikat) geben — ein EKG schreiben wir danach in Ruhe.",
         "1.000 ml Vollelektrolytlösung (z. B. Jonosteril) im Schuss anhängen, um das Kalium im Serum rasch zu verdünnen."
       ],
       "phoneOrderCorrectIndex": 0,
-      "phoneOrderFeedback": "Exakt richtig! Bei K⁺ 7,1 mmol/l + Symptomen zählt jede Sekunde für Kardioprotektion und Rhythmusüberwachung: Sofort EKG + Monitor! Bei EKG-Veränderungen (spitze T-Wellen, verbreiterter QRS) oder K⁺ ≥ 6,5 mmol/l geben Sie sofort Calciumgluconat 10 % 10–30 ml langsam i.v. über 2–5 Min. zur Membranstabilisierung (senkt K⁺ nicht, schützt aber das Herz!), direkt gefolgt vom intrazellulären Shift mit 10 IE Normalinsulin + 25 g Glucose (z. B. 250 ml G10 % über 15–30 Min., BZ-Kontrollen!) plus Salbutamol-Inhalation (10–20 mg) und sofortiger Rücksprache Nephrologie zur Notfalldialyse. Furosemid wirkt bei Anurie nicht, und kaliumhaltige VEL ist kontraindiziert.",
+      "phoneOrderFeedback": "Exakt richtig! Bei K⁺ 7,1 mmol/l + Symptomen zählt jede Sekunde für Kardioprotektion und Rhythmusüberwachung: Sofort EKG + Monitor! Bei EKG-Veränderungen (spitze T-Wellen, verbreiterter QRS) geben Sie sofort Calciumgluconat 10 % 30 ml i.v. über 10 min zur Membranstabilisierung (senkt K⁺ nicht, schützt aber das Herz!), direkt gefolgt vom intrazellulären Shift mit 10 IE Normalinsulin + 25 g Glucose (z. B. 250 ml G10 % über 15–30 Min., BZ-Kontrollen!) plus Salbutamol-Inhalation (10–20 mg) und sofortiger Rücksprache Nephrologie zur Notfalldialyse. Furosemid wirkt bei Anurie nicht, und kaliumhaltige VEL ist kontraindiziert.",
       "oberarztPearl": "Bei schwerer Hyperkaliämie gilt die Trias: Erst das Herz schützen (Calciumgluconat i.v.), dann Kalium in die Zelle shiften (Insulin/Glucose + Salbutamol), dann aus dem Körper entfernen (Notfalldialyse)!"
     },
     {
@@ -318,7 +318,7 @@
     {
       "id": "pager-status",
       "shiftTime": "04:15 Uhr · Neurologie & ZNA-Dienst",
-      "title": "Krampfanfall > 5 Minuten — Status epilepticus!",
+      "title": "Generalisierter Krampfanfall ab 5 Minuten — Status epilepticus!",
       "difficulty": "Klinik",
       "calls": [
         {
@@ -354,11 +354,11 @@
         "Sofort einen Beißkeil zwischen die Zähne schieben und Arme sowie Beine kräftig festhalten, damit er sich nicht verletzt.",
         "Noch 5 Minuten abwarten, ob der Anfall spontan sistiert, und schon einmal ein Routine-EEG für morgen früh anmelden.",
         "Sofort Levetiracetam 1.000 mg als Kurzinfusion starten und Benzodiazepine wegen der Atemdepression unbedingt vermeiden.",
-        "Patienten vor Verletzungen schützen (Kopf polstern, nichts in den Mund!), hochdosiert O₂ über Maske vorhalten, Pulsoxymetrie & Absaugung/Notfallwagen ans Bett bringen, BZ-Messgerät sowie Lorazepam (2–4 mg i.v.) bzw. Midazolam (10 mg i.m./bukkal/intranasal, falls kein Zugang liegt) bereitlegen."
+        "Patienten vor Verletzungen schützen (Kopf polstern, nichts in den Mund!), hochdosiert O₂ über Maske vorhalten, Pulsoxymetrie & Absaugung/Notfallwagen ans Bett bringen, BZ-Messgerät sowie Lorazepam (0,1 mg/kg, max. 4 mg i.v.) bzw. Midazolam (10 mg i.m./bukkal/intranasal, falls kein Zugang liegt) bereitlegen."
       ],
       "phoneOrderCorrectIndex": 3,
-      "phoneOrderFeedback": "Exakt nach DGN-Leitlinie Status epilepticus! Niemals Beißkeil schieben oder Gliedmaßen gewaltsam fixieren (Fraktur- und Atemwegsgefahr). Ab 5 Minuten erfolgt sofort Stufe 1 mit einem ausreichend dosierten Benzodiazepin: Lorazepam 0,1 mg/kg (typ. 4 mg langsam i.v., ggf. einmalig wiederholen) oder — wenn kein sicherer Zugang liegt — Midazolam 10 mg i.m. bzw. intranasal/bukkal! Parallel O₂, SpO₂-Monitoring, Absaugbereitschaft und sofortige BZ-Messung (Hypoglykämie ausschließen!). Persistiert der Anfall trotzdem, folgt Stufe 2 (z. B. Levetiracetam 60 mg/kg, max. 4.500 mg i.v., oder Valproat/Lacosamid) + Intensivteam.",
-      "oberarztPearl": "Krampfanfall > 5 Minuten = Status epilepticus! Unterdosierte Benzodiazepine sind der häufigste Fehler — mutig 4 mg Lorazepam i.v. oder 10 mg Midazolam i.m./intranasal geben, und BZ niemals vergessen!"
+      "phoneOrderFeedback": "Exakt nach DGN-Leitlinie Status epilepticus! Niemals Beißkeil schieben oder Gliedmaßen gewaltsam fixieren (Fraktur- und Atemwegsgefahr). Ab 5 Minuten erfolgt sofort Stufe 1 mit einem ausreichend dosierten Benzodiazepin: Lorazepam 0,1 mg/kg (typ. 4 mg langsam i.v., ggf. einmalig wiederholen) oder — wenn kein sicherer Zugang liegt — Midazolam 10 mg i.m. bzw. intranasal/bukkal! Parallel O₂, SpO₂-Monitoring, Absaugbereitschaft und sofortige BZ-Messung (Hypoglykämie ausschließen!). Persistiert der Anfall trotzdem, folgt Stufe 2 (z. B. Levetiracetam 60 mg/kg, max. 4.500 mg i.v., oder Valproat/Fosphenytoin) + Intensivteam.",
+      "oberarztPearl": "Generalisierter Krampfanfall ab 5 Minuten = Status epilepticus! Unterdosierte Benzodiazepine sind der häufigste Fehler — mutig 4 mg Lorazepam i.v. oder 10 mg Midazolam i.m./intranasal geben, und BZ niemals vergessen!"
     },
     {
       "id": "pager-gi-bleed",
@@ -370,19 +370,19 @@
           "id": "pager-gi-bleed-c1",
           "station": "Station 2B · Innere Medizin",
           "caller": "Pflegerin Mara",
-          "message": "Aus dem Spätlabor kam eben bei Herrn C. (stabil, unter HCT-Therapie) ein Kalium von 3,3 mmol/l zurück. Er schläft ruhig, keine Beschwerden, im Routine-EKG heute Mittag unauffällig.",
-          "priorityRank": 3,
-          "urgencyLabel": "Routine · Aufschiebbar",
-          "reasoning": "Milde, asymptomatische Hypokaliämie (3,3 mmol/l) ohne akute Rhythmusstörung. Eine moderate orale Kaliumsubstitution (z. B. Kalinor) und morgendliche Kontrolle reichen vollkommen aus."
+          "message": "Aus dem Spätlabor kam eben bei Herrn C. (stabil, unter HCT-Therapie) ein Kalium von 2,9 mmol/l zurück. Er ist wach und kreislaufstabil, hat neu Muskelkrämpfe. Ein aktuelles EKG fehlt.",
+          "priorityRank": 2,
+          "urgencyLabel": "Dringend · Zeitnah",
+          "reasoning": "Symptomatische Hypokaliämie unter Thiazid: parallel ein EKG veranlassen, dann zeitnah Kalium und Magnesium prüfen, substituieren und den Verlauf kontrollieren."
         },
         {
           "id": "pager-gi-bleed-c2",
           "station": "Station 1B · Pneumologie",
           "caller": "Pfleger Jonas",
           "message": "Frau A. (61 J., beginnende Bronchitis unter ACE-Hemmer) hat trockenen Reizhusten, der sie wachhält. Sie ist komplett stabil, SpO₂ 97 %, keine Dyspnoe, kein Fieber, RR 128/76 mmHg.",
-          "priorityRank": 2,
-          "urgencyLabel": "Dringend · Zeitnah",
-          "reasoning": "Störender, aber klinisch stabiler Reizhusten ohne respiratorische Einschränkung. Nach Stabilisierung des Notfalls zeitnah auskultieren (Ausschluss Herzinsuffizienz/Bronchospasmus) und symptomatisch lindern."
+          "priorityRank": 3,
+          "urgencyLabel": "Routine · Aufschiebbar",
+          "reasoning": "Störender, aber klinisch stabiler Reizhusten ohne respiratorische Einschränkung. Nach Versorgung der beiden dringlicheren Patienten auskultieren (Ausschluss Herzinsuffizienz/Bronchospasmus) und symptomatisch lindern."
         },
         {
           "id": "pager-gi-bleed-c3",
@@ -447,7 +447,7 @@
         "500 ml Vollelektrolytlösung zügig laufen lassen und die Patientin aufrecht hinsetzen, damit sie freier atmen kann."
       ],
       "phoneOrderCorrectIndex": 0,
-      "phoneOrderFeedback": "Exakt nach ERC-Bradykardie-Algorithmus! Sofort Flachlagerung (nicht mobilisieren — drohende erneute Synkope!), 12-Kanal-EKG, kontinuierliches Monitoring und Defibrillator mit aufgeklebten Pacing-Pads bereithalten (sofortige Bereitschaft für transkutanes Pacing!). Erstes Medikament ist Atropin 0,5 mg i.v. (alle 3–5 Min. bis max. 3 mg) — Achtung: Bei infrahisärem AV-Block III° mit breitem Kammerersatzrhythmus wirkt Atropin oft nicht! Dann sofort transkutanes Pacing (unter Analgosedierung!) oder Katecholamin-Perfusor (Adrenalin 2–10 µg/min bzw. Isoprenalin/Orciprenalin), reversible Ursachen (Hyperkaliämie! Digitalis/Betablocker! Inferiorer STEMI!) abklären und Kardiologie für Schrittmacher informieren. Amiodaron ist streng kontraindiziert!",
+      "phoneOrderFeedback": "Exakt nach ERC-Bradykardie-Algorithmus! Sofort Flachlagerung (nicht mobilisieren — drohende erneute Synkope!), 12-Kanal-EKG, kontinuierliches Monitoring und Defibrillator mit aufgeklebten Pacing-Pads bereithalten (sofortige Bereitschaft für transkutanes Pacing!). Bei instabiler Bradykardie ohne hochgradigen Block mit breitem QRS: Atropin 0,5 mg i.v. (alle 3–5 Min. bis max. 3 mg) — Achtung: Bei infrahisärem AV-Block III° mit breitem Kammerersatzrhythmus kein Atropin geben! Dann sofort transkutanes Pacing (unter Analgosedierung!) oder Katecholamin-Perfusor (Adrenalin 2–10 µg/min bzw. Isoprenalin/Orciprenalin), reversible Ursachen (Hyperkaliämie! Digitalis/Betablocker! Inferiorer STEMI!) abklären und Kardiologie für Schrittmacher informieren. Amiodaron ist streng kontraindiziert!",
       "oberarztPearl": "Puls 34/min + Synkope + Hypotonie = Defi-Pads sofort auf die Brust kleben! Wer bei AV-Block III° nur auf Atropin hofft, verliert kostbare Minuten vor der Asystolie."
     }
   ]

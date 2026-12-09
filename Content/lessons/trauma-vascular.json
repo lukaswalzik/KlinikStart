@@ -6,7 +6,7 @@
   "clinicalHook": "Ein 72-jähriger Mann wird wegen plötzlich aufgetretener heftigster Schmerzen im rechten Unterschenkel gebracht. Der Fuß ist kalkweiß, eiskalt, die Fußpulse fehlen, und das EKG zeigt ein Vorhofflimmern.",
   "objective": "Extremitäten- und lebensbedrohliche Trauma- und Gefäßnotfälle (Kompartmentsyndrom, offene Fraktur, SHT unter Antikoagulation, TVT, akuter arterieller Gefäßverschluss) rasch erkennen und korrekt erstversorgen.",
   "keyTakeaways": [
-    "Akuter arterieller Gefäßverschluss = 6 P nach Pratt (Pain, Paleness, Pulselessness, Paresthesia, Paralysis, Prostration). Bei motorischem oder sensiblem Defizit (Stadium IIb) zählt jede Minute → sofort Gefäßchirurgie + 5.000 IE UFH i.v.!",
+    "Akuter arterieller Gefäßverschluss = 6 P nach Pratt (Pain, Paleness, Pulselessness, Paresthesia, Paralysis, Prostration). Bei neuem motorischem Defizit oder Sensibilitätsausfall über die Zehen hinaus (Rutherford IIb) zählt jede Minute → sofort Gefäßchirurgie + 5.000 IE UFH i.v.!",
     "Kompartmentsyndrom ist eine klinische Diagnose: 'Pain out of proportion' (Schmerz trotz Opiaten, besonders bei passiver Dehnung) und prall-gespannte Loge – NICHT auf den Pulsverlust warten!",
     "Jeder Patient mit Schädel-Hirn-Trauma (SHT) unter Antikoagulation (DOAK/Marcumar) oder mit GCS <15/Erbrechen/Amnesie braucht ein cCT zum Ausschluss einer intrakraniellen Blutung.",
     "Tiefe Venenthrombose (TVT): Wahrscheinlichkeit per Wells-Score bestimmen → bei niedriger Wahrscheinlichkeit D-Dimere, bei hoher Wahrscheinlichkeit direkt Kompressionssonografie und therapeutische Antikoagulation."
@@ -96,7 +96,7 @@
           "type": "bullets",
           "title": "Diagnostischer Algorithmus & Akuttherapie der TVT",
           "items": [
-            "Wells-Score < 2 (niedrige Wahrscheinlichkeit): D-Dimere bestimmen. Sind sie negativ (altersadjustiert ab 50 J.: Alter × 10 µg/L bzw. 0,01 mg/L), ist die TVT sicher ausgeschlossen.",
+            "Wells-Score < 2 (niedrige Wahrscheinlichkeit): D-Dimere bestimmen. Sind sie negativ (altersadjustiert ab 50 J.: Alter × 10 µg/L FEU bzw. Alter × 0,01 mg/L FEU), ist die TVT sicher ausgeschlossen.",
             "Wells-Score ≥ 2 (hohe Wahrscheinlichkeit) ODER positive D-Dimere: Kompressionssonografie (KUS) der Beinvenen (keine alleinige D-Dimer-Bestimmung bei hohem Risiko!).",
             "Therapie sofort nach Bestätigung (oder bereits bei hohem Verdacht, wenn KUS sich verzögert): Therapeutische Antikoagulation – z. B. Apixaban 10 mg 2×/d für 7 Tage (dann 5 mg 2×/d), Rivaroxaban 15 mg 2×/d für 21 Tage (dann 20 mg 1×/d) oder NMH (z. B. Enoxaparin 1 mg/kg 2×/d s.c.).",
             "Keine strenge Bettruhe bei unkomplizierter TVT! Frühzeitige Mobilisation und Kompressionstherapie (Klasse II bei Symptomen, vorher pAVK ausschließen!)."

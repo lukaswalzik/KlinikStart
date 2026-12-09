@@ -667,12 +667,12 @@ private struct CorrectedElectrolytesView: View {
             .clinicalCard(padding: 15)
 
             if let val = corrCa {
-                let sev: ClinicalCalculators.Severity = val >= 3.0 ? .critical : (val > 2.65 || val < 2.10 ? .high : .low)
+                let assessment = ClinicalCalculators.calciumAssessment(val)
                 ScoreResultBanner(
-                    scoreText: "Ca²⁺ korr.: \(formatDE(val, decimals: 2)) mmol/l",
-                    headline: val >= 3.0 ? "Schwere Hyperkalzämie (≥ 3,0 mmol/l)!" : (val > 2.65 ? "Hyperkalzämie" : (val < 2.10 ? "Hypokalzämie" : "Normwertig (2,15–2,60 mmol/l)")),
-                    recommendation: "Bei kritischen Patienten (Intensiv/Azidose) im Zweifel immer das direkt gemessene ionisierte Ca²⁺ in der BGA (Norm 1,15–1,32 mmol/l) heranziehen.",
-                    severity: sev
+                    scoreText: "Gesamt-Ca korr.: \(formatDE(val, decimals: 2)) mmol/l",
+                    headline: assessment.headline,
+                    recommendation: "Bei kritischen Patienten (Intensiv/Azidose) im Zweifel immer das direkt gemessene ionisierte Ca²⁺ in der BGA (Orientierung 1,15–1,35 mmol/l; Laborreferenz beachten) heranziehen.",
+                    severity: assessment.severity
                 )
             }
 

@@ -96,8 +96,8 @@ final class StudyStore: ObservableObject {
         persist()
     }
 
-    func markDailyChallengeCompleted() {
-        progress.markDailyChallengeCompleted()
+    func markDailyChallengeCompleted(for dayKey: String) {
+        progress.markDailyChallengeCompleted(for: dayKey)
         persist()
     }
 

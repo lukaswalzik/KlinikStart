@@ -18,8 +18,7 @@ struct ECGStripView: View {
     private let liveTraceSeconds: Double = ECGPaperScale.traceWidth / ECGPaperScale.speed
 
     private var measuredMs: Int {
-        let seconds = ECGPaperScale.intervalSeconds(between: Double(leftHandle), and: Double(rightHandle))
-        return max(10, Int(round(seconds * 1000.0 / 10.0) * 10))
+        ECGPaperScale.caliperMilliseconds(between: Double(leftHandle), and: Double(rightHandle))
     }
 
     private var measuredBPM: Int {
@@ -150,13 +149,13 @@ struct ECGStripView: View {
             GeometryReader { geo in
                 ZStack {
                     Canvas { context, size in
-                        guard size.width > 0 else { return }
+                        guard ECGPaperScale.canDraw(width: Double(size.width), height: Double(size.height)) else { return }
                         let scale = ECGPaperScale(displayWidth: Double(size.width))
                         drawECGGrid(context: &context, size: size, scale: scale)
                         drawECGTrace(context: &context, size: size, scale: scale)
                     }
 
-                    if caliperActive {
+                    if caliperActive, ECGPaperScale.canDraw(width: Double(geo.size.width), height: Double(geo.size.height)) {
                         caliperOverlay(in: geo.size)
                     }
                 }
@@ -187,11 +186,11 @@ struct ECGStripView: View {
     private var liveMonitorSurface: some View {
         TimelineView(.animation(minimumInterval: 1.0 / 45.0)) { timeline in
             let elapsed = timeline.date.timeIntervalSinceReferenceDate
-            let sweepDuration = liveTraceSeconds
-            let sweepPos = elapsed.truncatingRemainder(dividingBy: sweepDuration) / sweepDuration
+            let sweepPos = ECGPaperScale.sweepPosition(at: elapsed)
 
             ZStack(alignment: .topLeading) {
                 Canvas { context, size in
+                    guard ECGPaperScale.canDraw(width: Double(size.width), height: Double(size.height)) else { return }
                     drawMonitorGrid(context: &context, size: size)
                     drawLiveMonitorTrace(context: &context, size: size, preset: preset, elapsed: elapsed, sweepPos: sweepPos)
                 }
@@ -201,7 +200,7 @@ struct ECGStripView: View {
                         Circle()
                             .fill(Color(hex: 0x22C55E))
                             .frame(width: 6, height: 6)
-                        Text("II · LIVE")
+                        Text("EKG · LIVE")
                             .font(.caption2.weight(.bold).monospaced())
                             .foregroundStyle(Color(hex: 0x4ADE80))
                     }
@@ -239,7 +238,8 @@ struct ECGStripView: View {
     }
 
     private func drawMonitorGrid(context: inout GraphicsContext, size: CGSize) {
-        let step: CGFloat = 22
+        let step = CGFloat(ECGPaperScale(displayWidth: Double(size.width)).pointsPerMillimetre * 5)
+        guard step >= 1 else { return }
         var grid = Path()
         var x: CGFloat = step
         while x < size.width {
@@ -258,10 +258,11 @@ struct ECGStripView: View {
 
     private func drawLiveMonitorTrace(context: inout GraphicsContext, size: CGSize, preset: ECGPreset, elapsed: Double, sweepPos: Double) {
         let baseline = size.height * 0.62
-        let amp = size.height * 0.30
+        let amp = CGFloat(ECGPaperScale(displayWidth: Double(size.width)).pointsPerMillimetre * ECGPaperScale.millimetresPerMillivolt)
         let steps = Int(max(260, size.width * 1.4))
         let eraseGap = 0.065
-        let cycleIndex = floor(elapsed / liveTraceSeconds)
+        let duration = ECGPaperScale.sweepDuration
+        let sweepStart = elapsed - sweepPos * duration
 
         var trailPath = Path()
         var freshPath = Path()
@@ -281,7 +282,7 @@ struct ECGStripView: View {
             }
 
             let isFresh = frac <= sweepPos
-            let sampleSec = (isFresh ? cycleIndex : max(0, cycleIndex - 1)) * liveTraceSeconds + frac * liveTraceSeconds
+            let sampleSec = sweepStart + (isFresh ? frac : frac - 1) * duration
             let signal = sampleECG(preset: preset, seconds: sampleSec)
             let y = baseline - CGFloat(signal) * amp
             let pt = CGPoint(x: x, y: y)
@@ -392,6 +393,7 @@ struct ECGStripView: View {
 
     private func drawECGGrid(context: inout GraphicsContext, size: CGSize, scale: ECGPaperScale) {
         let smallStep = CGFloat(scale.pointsPerMillimetre)
+        guard smallStep >= 1 else { return }
         let majorEvery = 5
 
         var minorPath = Path()

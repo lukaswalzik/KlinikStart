@@ -123,6 +123,52 @@ struct WeakSpot: Identifiable {
     let action: ActionKind
 }
 
+struct DailyChallengeSession {
+    private(set) var step = 0
+    private(set) var chosenOption: Int?
+    private(set) var correctCount = 0
+
+    mutating func answer(_ index: Int, correctIndex: Int, at expectedStep: Int) -> Bool {
+        guard step == expectedStep, step < 3, chosenOption == nil else { return false }
+        chosenOption = index
+        if index == correctIndex { correctCount += 1 }
+        return true
+    }
+
+    mutating func advance() -> Bool {
+        guard step < 3, chosenOption != nil else { return false }
+        chosenOption = nil
+        step += 1
+        return step == 3
+    }
+}
+
+struct PagerSessionState {
+    private(set) var selectedPhoneOrder: Int?
+    private var deadline: ContinuousClock.Instant?
+    private(set) var remainingSeconds = 90
+
+    mutating func start(at now: ContinuousClock.Instant = .now) {
+        guard deadline == nil else { return }
+        deadline = now.advanced(by: .seconds(90))
+    }
+
+    mutating func update(at now: ContinuousClock.Instant = .now) {
+        guard selectedPhoneOrder == nil, remainingSeconds > 0, let deadline else { return }
+        let remaining = now.duration(to: deadline)
+        guard remaining > .zero else { remainingSeconds = 0; return }
+        let parts = remaining.components
+        remainingSeconds = min(90, Int(parts.seconds) + (parts.attoseconds > 0 ? 1 : 0))
+    }
+
+    mutating func submit(_ index: Int, at now: ContinuousClock.Instant = .now) -> Bool {
+        guard selectedPhoneOrder == nil else { return false }
+        update(at: now)
+        selectedPhoneOrder = index
+        return true
+    }
+}
+
 struct DailyChallengePack {
     let dayKey: String
     let ecgDrill: DiagnosticDrill
@@ -214,7 +260,7 @@ struct StudyProgress: Codable {
     mutating func recordActivity(at date: Date = Date(), reviewedCards: Int = 0, weight: Int = 1) {
         let key = Self.dayKey(for: date)
         activeDays.insert(key)
-        dailyActivityCounts[key, default: 0] += max(1, weight)
+        dailyActivityCounts[key, default: dailyReviewCounts[key] ?? 0] += max(1, weight)
         if reviewedCards > 0 {
             dailyReviewCounts[key, default: 0] += reviewedCards
         }
@@ -229,13 +275,15 @@ struct StudyProgress: Codable {
     }
 
     func heatmapDays(endingAt date: Date = Date(), count: Int = 28, calendar: Calendar = .current) -> [HeatmapDay] {
+        guard count > 0 else { return [] }
         let todayStart = calendar.startOfDay(for: date)
         let todayKey = Self.dayKey(for: todayStart, calendar: calendar)
         var result: [HeatmapDay] = []
         for offset in stride(from: count - 1, through: 0, by: -1) {
             guard let d = calendar.date(byAdding: .day, value: -offset, to: todayStart) else { continue }
             let key = Self.dayKey(for: d, calendar: calendar)
-            let score = (dailyActivityCounts[key] ?? 0) + (dailyReviewCounts[key] ?? 0)
+            // Since 2.3 each review is already included in the activity weight.
+            let score = dailyActivityCounts[key] ?? dailyReviewCounts[key] ?? 0
             let active = activeDays.contains(key)
             let intensity: Int
             if !active && score == 0 {
@@ -470,8 +518,8 @@ struct StudyProgress: Codable {
         recordActivity(at: date, weight: 3)
     }
 
-    mutating func markDailyChallengeCompleted(at date: Date = Date()) {
-        completedDailyChallenges.insert(Self.dayKey(for: date))
+    mutating func markDailyChallengeCompleted(for dayKey: String, at date: Date = Date()) {
+        guard completedDailyChallenges.insert(dayKey).inserted else { return }
         recordActivity(at: date, weight: 3)
     }
 
@@ -529,14 +577,57 @@ struct StudyProgressBackup: Codable {
             }
         }
 
+        let optionalFields: [StudyProgress.CodingKeys] = [
+            .completedPagerIDs, .pagerAttempts, .pagerPerfectCount, .missedDrillIDs,
+            .completedDailyChallenges, .dailyActivityCounts
+        ]
+        for field in optionalFields where fields.contains(field) {
+            if try fields.decodeNil(forKey: field) { throw BackupError.invalidProgress }
+        }
         let progress = try StudyProgress(from: progressDecoder)
         guard (5...60).contains(progress.dailyCardGoal),
-              progress.drillAttempts >= 0,
+              Self.validCounter(progress.drillAttempts),
               (0...progress.drillAttempts).contains(progress.drillCorrect),
-              progress.dailyReviewCounts.values.allSatisfy({ $0 >= 0 }) else {
+              Self.validCounter(progress.pagerAttempts),
+              (0...progress.pagerAttempts).contains(progress.pagerPerfectCount),
+              progress.completedPagerIDs.count <= progress.pagerAttempts,
+              progress.pagerPerfectCount == 0 || !progress.completedPagerIDs.isEmpty,
+              progress.missedDrillIDs.count <= progress.drillAttempts - progress.drillCorrect,
+              progress.completedPagerIDs.allSatisfy(Self.validID),
+              progress.missedDrillIDs.allSatisfy(Self.validID),
+              progress.completedDailyChallenges.allSatisfy(Self.validDay),
+              progress.dailyReviewCounts.keys.allSatisfy(Self.validDay),
+              progress.dailyActivityCounts.keys.allSatisfy(Self.validDay),
+              progress.dailyActivityCounts.values.allSatisfy(Self.validCounter),
+              progress.dailyReviewCounts.values.allSatisfy(Self.validCounter),
+              progress.schedules.values.allSatisfy({ schedule in
+                  Self.validCounter(schedule.repetitions) && Self.validCounter(schedule.lapses) &&
+                  (0...180).contains(schedule.intervalDays) && (1.3...3).contains(schedule.easeFactor)
+              }) else {
             throw BackupError.invalidProgress
         }
         self.init(progress: progress)
+    }
+
+    private static func validCounter(_ value: Int) -> Bool {
+        // Even a lifelong learning history fits here; leave headroom for future increments.
+        (0...Int(Int32.max)).contains(value)
+    }
+
+    private static func validID(_ value: String) -> Bool {
+        !value.isEmpty && !value.contains(where: { $0.isWhitespace })
+    }
+
+    private static func validDay(_ key: String) -> Bool {
+        guard key.utf8.count == 10 else { return false }
+        let parts = key.split(separator: "-")
+        guard parts.count == 3, let year = Int(parts[0]), let month = Int(parts[1]),
+              let day = Int(parts[2]), year > 0 else { return false }
+        // dayKey used the device calendar in earlier exports.
+        return [Calendar(identifier: .gregorian), Calendar.current].contains { calendar in
+            guard let date = calendar.date(from: DateComponents(year: year, month: month, day: day)) else { return false }
+            return StudyProgress.dayKey(for: date, calendar: calendar) == key
+        }
     }
 
     private enum BackupError: LocalizedError {

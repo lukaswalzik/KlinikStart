@@ -37,7 +37,7 @@
             [
               "A – Alkohol / Azidose",
               "Intoxikation, Alkoholentzug (Delirium tremens!), Laktat-/Ketoazidose",
-              "vBGA, Fremdanamnese, Foetor, Tremor/Schwitzen (bei Alkohol: IMMER Thiamin 100–200 mg i.v. VOR Glukose!)"
+              "vBGA, Fremdanamnese, Foetor, Tremor/Schwitzen (bei Alkohol: Thiamin 100–200 mg i.v. frühzeitig geben; bei Hypoglykämie Glukose nicht verzögern!)"
             ],
             [
               "E – Elektrolyte / Endokrin / Enzephalopathie",
@@ -230,7 +230,7 @@
         "Ausschließlich Pipamperon 20 mg oral"
       ],
       "correctIndex": 1,
-      "explanation": "Es liegt ein klassisches Alkoholentzugsdelir (Delirium tremens) mit vegetativer Entgleisung vor. Im Gegensatz zum geriatrischen Delir sind hier Benzodiazepine (GABA-Agonismus) die lebensrettende Therapie der 1. Wahl – immer kombiniert mit Thiamin i.v. (vor jeder Glukosegabe!) zur Prophylaxe der Wernicke-Enzephalopathie."
+      "explanation": "Es liegt ein klassisches Alkoholentzugsdelir (Delirium tremens) mit vegetativer Entgleisung vor. Im Gegensatz zum geriatrischen Delir sind hier Benzodiazepine (GABA-Agonismus) die lebensrettende Therapie der 1. Wahl – immer kombiniert mit Thiamin i.v. (bei Hypoglykämie ohne Verzögerung der Glukosegabe) zur Prophylaxe der Wernicke-Enzephalopathie."
     }
   ],
   "cards": [
@@ -272,8 +272,8 @@
     },
     {
       "id": "altered-mental-status-c7",
-      "front": "Warum müssen Sie bei alkoholkranken/mangelernährten Patienten Thiamin (Vitamin B1) VOR einer Glukose-Infusion geben?",
-      "back": "Glukose verbraucht im Stoffwechsel die letzten Thiamin-Reserven und kann akut eine Wernicke-Enzephalopathie (Trias: Verwirrtheit, Ataxie, Augenmuskellähmung) auslösen. Dosis: Thiamin 100–200 mg i.v.",
+      "front": "Warum geben Sie bei Alkoholkrankheit oder Mangelernährung frühzeitig Thiamin (Vitamin B1)?",
+      "back": "Längere Kohlenhydratzufuhr kann bei Thiaminmangel eine Wernicke-Enzephalopathie (Trias: Verwirrtheit, Ataxie, Augenmuskellähmung) auslösen. Zur Prophylaxe Thiamin 100–200 mg i.v.; bei akuter Hypoglykämie Glukose sofort geben.",
       "tag": "Notfall"
     }
   ]

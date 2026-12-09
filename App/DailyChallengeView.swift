@@ -12,9 +12,11 @@ struct DailyChallengeSessionView: View {
     let pack: DailyChallengePack
     @Environment(\.dismiss) private var dismiss
 
-    @State private var step = 0 // 0 = EKG, 1 = BGA/Lab, 2 = Red Flag Quiz, 3 = Summary
-    @State private var chosenOption: Int? = nil
-    @State private var correctCount = 0
+    @State private var session = DailyChallengeSession()
+
+    private var step: Int { session.step }
+    private var chosenOption: Int? { session.chosenOption }
+    private var correctCount: Int { session.correctCount }
 
     var body: some View {
         ScrollViewReader { proxy in
@@ -48,12 +50,11 @@ struct DailyChallengeSessionView: View {
 
                         if chosenOption != nil {
                             Button {
+                                guard chosenOption != nil, step < 3 else { return }
                                 Haptics.light()
                                 withAnimation {
-                                    chosenOption = nil
-                                    step += 1
-                                    if step == 3 {
-                                        store.markDailyChallengeCompleted()
+                                    if session.advance() {
+                                        store.markDailyChallengeCompleted(for: pack.dayKey)
                                     }
                                 }
                             } label: {
@@ -122,10 +123,10 @@ struct DailyChallengeSessionView: View {
                 .foregroundStyle(Theme.textPrimary)
             ForEach(drill.options.indices, id: \.self) { idx in
                 optionRow(text: drill.options[idx], index: idx, correctIndex: drill.correctIndex) {
-                    chosenOption = idx
+                    let expectedStep = drill.modality == .ecg ? 0 : 1
+                    guard session.answer(idx, correctIndex: drill.correctIndex, at: expectedStep) else { return }
                     let right = idx == drill.correctIndex
                     if right {
-                        correctCount += 1
                         Haptics.success()
                     } else {
                         Haptics.error()
@@ -163,9 +164,8 @@ struct DailyChallengeSessionView: View {
             question: question,
             selectedOption: chosenOption
         ) { picked in
-            chosenOption = picked
+            guard session.answer(picked, correctIndex: question.correctIndex, at: 2) else { return }
             if picked == question.correctIndex {
-                correctCount += 1
                 Haptics.success()
             } else {
                 Haptics.error()

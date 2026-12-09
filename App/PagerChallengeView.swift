@@ -161,9 +161,10 @@ struct PagerChallengePlayerView: View {
 
     @State private var selectedOrder: [String] = []
     @State private var priorityLocked = false
-    @State private var selectedPhoneOrder: Int? = nil
-    @State private var remainingSeconds: Int = 90
-    @State private var timerActive = true
+    private var selectedPhoneOrder: Int? { session.selectedPhoneOrder }
+    @Environment(\.scenePhase) private var scenePhase
+    @State private var session = PagerSessionState()
+    private var remainingSeconds: Int { session.remainingSeconds }
 
     private let ticker = Timer.publish(every: 1, on: .main, in: .common).autoconnect()
 
@@ -291,9 +292,12 @@ struct PagerChallengePlayerView: View {
                 Button("Schließen") { dismiss() }
             }
         }
+        .onAppear { if useTimer { session.start() } }
+        .onChange(of: scenePhase) { phase in
+            if phase == .active && useTimer && selectedPhoneOrder == nil { session.update() }
+        }
         .onReceive(ticker) { _ in
-            guard useTimer, timerActive, selectedPhoneOrder == nil, remainingSeconds > 0 else { return }
-            remainingSeconds -= 1
+            if useTimer && selectedPhoneOrder == nil { session.update() }
         }
     }
 
@@ -494,8 +498,7 @@ struct PagerChallengePlayerView: View {
         }
 
         return Button {
-            selectedPhoneOrder = idx
-            timerActive = false
+            guard session.submit(idx) else { return }
             let right = idx == scenario.phoneOrderCorrectIndex
             if right {
                 Haptics.success()

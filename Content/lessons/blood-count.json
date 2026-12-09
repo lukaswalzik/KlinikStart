@@ -13,7 +13,7 @@
   ],
   "redFlags": [
     "Fieber ≥ 38,3 °C (einmalig) oder ≥ 38,0 °C (> 1 h) bei Neutropenie (< 0,5/nl Granulozyten) → Febrile Neutropenie! Sofort Blutkulturen + Breitspektrum-Antibiose (z. B. Piperacillin/Tazobactam) innerhalb von 60 Minuten.",
-    "Anämie + Thrombozytopenie + Fragmentozyten (Schistozyten) + LDH↑/Haptoglobin↓ → V. a. thrombotische Mikroangiopathie (TTP/HUS) → KEINE Thrombozyten transfundieren, sofort Hämatologie/Plasmapherese!",
+    "Anämie + Thrombozytopenie + Fragmentozyten (Schistozyten) + LDH↑/Haptoglobin↓ → V. a. thrombotische Mikroangiopathie (TTP/HUS) → sofort Hämatologie. Bei Verdacht auf immunvermittelte TTP Blut für ADAMTS13 vor Therapie abnehmen und Plasmaaustausch unverzüglich organisieren. TK nur bei zwingender Blutungsindikation.",
     "Thrombozyten < 10/nl (oder < 50/nl mit aktiver Blutung) bzw. rascher Thrombozytenabfall > 50 % ab Tag 5 unter Heparin → HIT Typ II abklären (4T-Score, sofort Heparin stoppen, auf Argatroban/Danaparoid umstellen)."
   ],
   "sections": [
@@ -208,7 +208,7 @@
         {
           "type": "redFlag",
           "title": "Metamizol-Agranulozytose nicht übersehen!",
-          "content": "In Deutschland ist Metamizol (Novaminsulfon) extrem verbreitet. Entwickelt ein Patient unter Metamizol plötzlich Fieber, Halsschmerzen (Angina agranulocytotica) oder Schleimhautulzerationen, bestimmen Sie sofort ein Differentialblutbild! Bei Agranulozytose Metamizol lebenslang sperren, Notfallausweis ausstellen und wie eine febrile Neutropenie behandeln."
+          "content": "In Deutschland ist Metamizol (Novaminsulfon) extrem verbreitet. Entwickelt ein Patient unter Metamizol plötzlich Fieber, Halsschmerzen (Angina agranulocytotica) oder Schleimhautulzerationen, setzen Sie Metamizol sofort ab und bestimmen Sie ein Differentialblutbild! Bei Agranulozytose Metamizol lebenslang sperren, Notfallausweis ausstellen und wie eine febrile Neutropenie behandeln."
         }
       ]
     },
@@ -218,7 +218,7 @@
         {
           "type": "practice",
           "title": "Wann transfundiere ich Erythrozytenkonzentrate (EK)? (Querschnitts-Leitlinien BÄK)",
-          "content": "Grundsatz: Nicht den Laborwert, sondern den Patienten behandeln – restriktiv transfundieren (Einzel-EK-Strategie, danach Kontrolle)!\n• Hb < 7 g/dl: In der Regel Transfusionsindikation.\n• Hb 7–8 g/dl: Bei kardiovaskulärer Vorerkrankung (KHK, ACS), symptomatischer Anämie (Dyspnoe, Angina, Tachykardie) oder aktiver Blutung.\n• Hb > 8–9 g/dl: Meist KEINE Indikation (Ausnahme: akutes Koronarsyndrom mit Ischämiezeichen oder massive akute Blutung).\n• Immer vorher: Aufklärung (wenn möglich), Blutgruppe + AK-Suchtest + Kreuzblut, Bedside-Test direkt am Patientenbett (AB0-Identität)!"
+          "content": "Grundsatz: Nicht den Laborwert, sondern den Patienten behandeln – restriktiv transfundieren (Einzel-EK-Strategie, danach Kontrolle)!\n• Hb < 7 g/dl: In der Regel Transfusionsindikation.\n• Hb 7–8 g/dl: Bei kardiovaskulärer Vorerkrankung (KHK, ACS), symptomatischer Anämie (Dyspnoe, Angina, Tachykardie) oder aktiver Blutung.\n• Hb 8 bis < 10 g/dl: Bei klinischen Zeichen anämischer Hypoxie. Bei Massivblutung entscheidet die Klinik unabhängig vom ersten Hb.\n• Immer vorher: Aufklärung (wenn möglich), Blutgruppe + AK-Suchtest + Kreuzblut, Bedside-Test direkt am Patientenbett (AB0-Identität)!"
         }
       ]
     }

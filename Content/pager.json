@@ -589,7 +589,7 @@
       "id": "pager-lungenoedem",
       "shiftTime": "01:42 Uhr · Nachtdienst",
       "title": "Die Patientin kann nicht mehr flach liegen",
-      "difficulty": "Fortgeschritten",
+      "difficulty": "Klinik",
       "calls": [
         {
           "id": "pager-lungenoedem-c3",
@@ -634,7 +634,7 @@
       "id": "pager-nachblutung",
       "shiftTime": "02:03 Uhr · Nachtdienst",
       "title": "Frisches Blut in der Drainage",
-      "difficulty": "Fortgeschritten",
+      "difficulty": "Klinik",
       "calls": [
         {
           "id": "pager-nachblutung-c2",
@@ -724,7 +724,7 @@
       "id": "pager-entzug",
       "shiftTime": "03:48 Uhr · Nachtdienst",
       "title": "Unruhe in der zweiten Nacht",
-      "difficulty": "Fortgeschritten",
+      "difficulty": "Klinik",
       "calls": [
         {
           "id": "pager-entzug-c2",
@@ -769,7 +769,7 @@
       "id": "pager-ketoazidose",
       "shiftTime": "04:05 Uhr · Nachtdienst",
       "title": "Tiefe Atmung bei Pumpenausfall",
-      "difficulty": "Fortgeschritten",
+      "difficulty": "Klinik",
       "calls": [
         {
           "id": "pager-ketoazidose-c1",
@@ -814,7 +814,7 @@
       "id": "pager-harnstau",
       "shiftTime": "04:32 Uhr · Nachtdienst",
       "title": "Flankenschmerz mit Kreislaufabfall",
-      "difficulty": "Fortgeschritten",
+      "difficulty": "Klinik",
       "calls": [
         {
           "id": "pager-harnstau-c2",
@@ -859,7 +859,7 @@
       "id": "pager-hyperkalzaemie",
       "shiftTime": "05:19 Uhr · Nachtdienst",
       "title": "Durst, Polyurie und neue Verwirrtheit",
-      "difficulty": "Fortgeschritten",
+      "difficulty": "Klinik",
       "calls": [
         {
           "id": "pager-hyperkalzaemie-c1",

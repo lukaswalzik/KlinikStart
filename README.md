@@ -124,6 +124,9 @@ Detailübersicht: [Lernplan-Assistenzarzt.md](Lernplan-Assistenzarzt.md)
 │   ├── drills.json                   # 42 blinde Befund-Drills (16 EKG, 13 BGA, 13 Labor)
 │   ├── cases.json                    # 18 mehrstufige klinische Fälle
 │   └── reference.json                # 74 Kitteltaschen-Einträge in 7 Kategorien
+├── docs/
+│   ├── CLINICAL_SOURCES.md           # Klinisches Quellen- & Leitlinienverzeichnis nach 6 Phasen
+│   └── screenshots/                  # App-Vorschaubilder für die Dokumentation
 ├── Tests/
 │   └── main.swift                    # Automatisierte Swift-Core-, Formel- & Integritätstests
 ├── Scripts/
@@ -164,12 +167,10 @@ Die App ist **vollständig offline nutzbar**. Für unbegrenzte freie KI-Fallsimu
 
 ## Änderungsprotokoll (Changelog)
 
-### In Vorbereitung · Erweiterung der klinischen Inhalte
-
-- 20 Nachtdienst-Pager mit 60 Stationsanrufen, davon 10 neue Szenarien.
-- 18 Offline-Dienstfälle mit 54 Entscheidungen, davon 6 neue dreistufige Verläufe.
-- Klinisches Quellenverzeichnis für alle sechs Lehrplanphasen ergänzt.
-
+### Version 2.4.0 · 20 Nachtdienst-Pager, 18 Dienstfälle, Leitlinien-Audit & Kern-Härtung
+- **Erweiterung des Nachtdiensttrainings (`Content/pager.json`, `Content/cases.json`):** Ausbau auf **20 Nachtdienst-Pager** (60 Stationsanrufe; u. a. Spannungspneumothorax, neutropenes Fieber, Aortendissektion, akutes Lungenödem, postoperative Blutung, Hodentorsion, Entzugsdelir, DKA, obstruktive Urosepsis, Hyperkalzämie) und **18 dreistufige Dienstfälle** (54 Entscheidungen; neu: Torsade de pointes, Perikarditis, Vorhofflattern, Fieber in Neutropenie, biliäre Pankreatitis, schwere Hyponatriämie/SIADH).
+- **Klinisches Quellenverzeichnis (`docs/CLINICAL_SOURCES.md`) & Leitlinien-Audit:** Fachlicher Abgleich von 27 Inhaltsdateien (u. a. S3 Sepsis 2025, ERC/GRC 2025, DGN Meningitis & Status epilepticus, STIKO 2026 Tetanus, BÄK-Transfusionstrigger, BfArM Rote-Hand-Brief Metamizol) sowie strukturiertes Quellenverzeichnis nach allen 6 Lehrplanphasen.
+- **Technik-Härtung & Regressionstests (`Core`, `MedicalVisuals`, `Tests/main.swift`):** Live-EKG-Monitor auf exakten Papier-Maßstab (`25 mm/s`, `10 mm/mV`) kalibriert, monotoner `ContinuousClock`-Timer im Pager über App-Wechsel hinweg, Heatmap-Doppelzählung behoben, `StudyProgressBackup`-Validierung für alle 2.3/2.4-Felder verschärft, Rechner-Randfälle (`0`/Negativ/`NaN`/Overflow) abgesichert und Bestandszahlen in der UI dynamisch aus dem Bundle geladen.
 
 ### Version 2.3.0 · Nachtdienst-Pager, Live-EKG-Monitor, Tages-Challenge, Heatmap & UI-Polish
 - **Nachtdienst-Pager (`PagerChallengeView`, `Content/pager.json`):** 10 realistische Nachtdienst-Szenarien mit jeweils 3 parallelen Stations-Anrufen, optionalem 90-Sekunden-Timer, Tap-to-Rank-Priorisierung (`1 → 2 → 3`), telefonischer Sofort-Anordnung an die Pflege und Oberarzt-Merksatz.

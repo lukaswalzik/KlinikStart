@@ -198,7 +198,7 @@ struct SettingsView: View {
                     Label("Lernfortschritt zurücksetzen", systemImage: "arrow.counterclockwise")
                 }
             } footer: {
-                Text("KlinikStart 2.3 · Entwickelt für den sicheren Start in die Klinik. Hinweis: Lern- und Auffrischungstool, ersetzt im Akutfall keine ärztliche Leitlinie oder Rücksprache.")
+                Text("KlinikStart 2.4 · Entwickelt für den sicheren Start in die Klinik. Hinweis: Lern- und Auffrischungstool, ersetzt im Akutfall keine ärztliche Leitlinie oder Rücksprache.")
             }
         }
         .navigationTitle("Einstellungen")

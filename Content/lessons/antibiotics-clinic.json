@@ -6,7 +6,7 @@
   "clinicalHook": "Samstag 22:30 Uhr: Du nimmst eine 75-jährige Patientin aus dem Pflegeheim mit Fieber 39,2 °C, Flankenschmerz und Leukozytose auf. Sie war vor 3 Wochen stationär und gibt an, „gegen Penicillin allergisch“ zu sein. Welches Antibiotikum ordnest du nach Abnahme der Kulturen an?",
   "objective": "Die wichtigsten klinischen Antibiotika-Klassen und ihre Wirklücken sicher beherrschen, kalkulierte Initialtherapien nach Fokus (Lunge, Harnwege, Abdomen, Haut) korrekt ansetzen sowie Penicillinallergien, ESBL/MRSA und Deeskalation souverän managen.",
   "keyTakeaways": [
-    "„Erst Kulturen, dann Antibiose“: Vor jeder i.v.-Antibiotikagabe 2 Paar Blutkulturen (aerob + anaerob) plus Fokusmaterial (Urin, Sputum, Aszites) abnehmen – aber bei Sepsis nie > 45 min verzögern!",
+    "„Erst Kulturen, dann Antibiose“: Bei Verdacht auf Sepsis vor der ersten Antibiotikadosis 2 Paar Blutkulturen (aerob + anaerob) plus Fokusmaterial (Urin, Sputum, Aszites) abnehmen – aber bei Sepsis nie > 45 min verzögern!",
     "Die 4 großen Klinik-Arbeitspferde kennen: Ampicillin/Sulbactam (CAP/Haut/leichte Infekte), Ceftriaxon (Pyelonephritis/Meningitis/SBP – Achtung: Enterokokken-Lücke!), Piperacillin/Tazobactam (Pseudomonas/nosokomial/Abdomen), Meropenem (ESBL/schwerste Sepsis).",
     "Echte Penicillin-Anaphylaxie (Typ I) aktiv hinterfragen: > 85 % der „Penicillinallergien“ sind keine! Selbst bei echter Allergie sind Ceftriaxon/Meropenem wegen anderer Seitenkette meist extrem risikoarm (im Zweifel lokal/ABS prüfen).",
     "Tag-3-Check („Time-out“): Nach 48–72 h IMMER Mikrobiologie prüfen, gezielt deeskalieren (Schmalspektrum!), auf p.o. umstellen wenn stabil und klare Therapiedauer festlegen (meist 5–7 Tage)."

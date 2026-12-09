@@ -7,7 +7,7 @@
   "objective": "Akute Nierenschädigungen (AKI) zügig in prä-, intra- und postrenal differenzieren, die lebensbedrohliche Hyperkaliämie im Stufenschema sofort beherrschen und eine Hyponatriämie ohne Risiko einer osmotischen Demyelinisierung korrigieren.",
   "keyTakeaways": [
     "Jedes AKI beginnt mit drei Sofortchecks: (1) Blasensonographie/Nierensono (postrenal sofort behebbar!), (2) Volumenstatus prüfen, (3) Nephrotoxine & „Sick-Day-Medikamente“ (NSAR, ACE-I/ARB, Diuretika, Metformin) pausieren.",
-    "Hyperkaliämie mit EKG-Veränderungen oder K⁺ ≥ 6,5 mmol/l: ZUERST Membranstabilisierung mit Calciumgluconat 10 % 10 ml langsam i.v. (wirkt in 1–3 min!), danach Shift (Insulin-Glukose + Salbutamol) und Elimination.",
+    "Hyperkaliämie mit EKG-Veränderungen: ZUERST Membranstabilisierung mit Calciumgluconat 10 % 30 ml i.v. über 10 min (wirkt in 1–3 min!), danach Shift (Insulin-Glukose + Salbutamol) und Elimination.",
     "Hyponatriämie-Korrekturlimit: Maximal +8 mmol/l in 24 Stunden (bei Hochrisiko für ODS wie Alkoholismus/Malnutrition max. +6–8 mmol/l)! Ausnahme: akute schwere Neurologie → initial 100–150 ml NaCl 3 % Bolus.",
     "Akute Dialyse-Indikationen merken („AEIOU“): Azidose (refraktär), Elektrolyte (K⁺ refraktär), Intoxikation, Overload (Lungenödem), Urämie (Perikarditis/Enzephalopathie)."
   ],
@@ -57,13 +57,13 @@
           "rows": [
             [
               "1. Membranstabilisierung",
-              "Calciumgluconat 10 %: 10 ml (1 Amp.) langsam i.v. über 3–5 min",
+              "Calciumgluconat 10 % 30 ml i.v. über 10 min",
               "1–3 min! Senkt K⁺ NICHT, schützt aber das Herz für 30–60 min; bei persistierendem EKG-Befund wiederholbar."
             ],
             [
               "2. Intrazellulärer Shift",
-              "10 IE Normalinsulin i.v. + 25–50 g Glukose (z. B. 250 ml G10% oder 125 ml G20%) über 15–30 min",
-              "15–30 min (Senkung ~0,5–1,2 mmol/l). BZ nach 30, 60, 120 min kontrollieren (Hypoglykämie-Gefahr bei AKI!)"
+              "10 IE Normalinsulin i.v. + 25 g Glukose (z. B. 250 ml G10% oder 125 ml G20%) über 15–30 min",
+              "15–30 min (Senkung ~0,5–1,2 mmol/l). BZ anfangs engmaschig und mindestens 6 h kontrollieren (Hypoglykämie-Gefahr bei AKI!)"
             ],
             [
               "2b. Shift additiv",
@@ -85,7 +85,7 @@
         {
           "type": "pearl",
           "title": "Pseudohyperkaliämie ausschließen – aber nie auf Kosten der Sicherheit!",
-          "content": "Langes Stauen bei der Blutentnahme, Hämolyse oder extreme Thrombozytose/Leukozytose täuschen eine Hyperkaliämie vor. Lösung: sofort eine venöse BGA (heparinisiertes Vollblut) abnehmen und ein 12-Kanal-EKG schreiben – innerhalb von 2 Minuten weißt du, ob die Gefahr echt ist."
+          "content": "Langes Stauen bei der Blutentnahme, Hämolyse oder extreme Thrombozytose/Leukozytose täuschen eine Hyperkaliämie vor. Lösung: sofort eine venöse BGA (heparinisiertes Vollblut) abnehmen und ein 12-Kanal-EKG schreiben – bei Diskrepanz Plasma-K⁺ und Hämolyseindex im Labor prüfen. Ein unauffälliges EKG schließt eine echte Hyperkaliämie nicht aus."
         }
       ]
     },
@@ -149,10 +149,10 @@
         "Metoprolol 5 mg i.v. zum Schutz vor Herzrhythmusstörungen",
         "NaCl 0,9 % 1000 ml im Schuss",
         "Oralen Kaliumbinder (Patiromer) verabreichen und in 4 Stunden kontrollieren",
-        "Calciumgluconat 10 % 10 ml langsam i.v. über 3–5 Minuten"
+        "Calciumgluconat 10 % 30 ml i.v. über 10 min"
       ],
       "correctIndex": 3,
-      "explanation": "Bei EKG-Veränderungen durch Hyperkaliämie steht die sofortige myokardiale Membranstabilisierung mit Calciumgluconat 10 % 10 ml langsam i.v. (Wirkeintritt 1–3 min) an erster Stelle, direkt gefolgt von Insulin-Glukose/Salbutamol und Elimination."
+      "explanation": "Bei EKG-Veränderungen durch Hyperkaliämie steht die sofortige myokardiale Membranstabilisierung mit Calciumgluconat 10 % 30 ml i.v. über 10 min (Wirkeintritt 1–3 min) an erster Stelle, direkt gefolgt von Insulin-Glukose/Salbutamol und Elimination."
     },
     {
       "id": "kidney-electrolytes-q2",
@@ -183,13 +183,13 @@
     {
       "id": "kidney-electrolytes-c1",
       "front": "Erster Therapieschritt bei Hyperkaliämie mit EKG-Veränderungen (Medikament + Dosis)?",
-      "back": "Calciumgluconat 10 %: 10 ml langsam i.v. über 3–5 min (stabilisiert das Myokard in 1–3 min, senkt K⁺ aber nicht!).",
+      "back": "Calciumgluconat 10 % 30 ml i.v. über 10 min (stabilisiert das Myokard in 1–3 min, senkt K⁺ aber nicht!).",
       "tag": "Hyperkaliämie"
     },
     {
       "id": "kidney-electrolytes-c2",
       "front": "Insulin-Glukose-Schema bei Hyperkaliämie und wichtigste Kontrolle danach?",
-      "back": "10 IE Normalinsulin i.v. + 25–50 g Glukose (z. B. 250 ml G10% über 15–30 min). Zwingend engmaschige BZ-Kontrollen (nach 30, 60, 120 min) – hohe Hypoglykämiegefahr bei Niereninsuffizienz!",
+      "back": "10 IE Normalinsulin i.v. + 25 g Glukose (z. B. 250 ml G10% über 15–30 min). Zwingend engmaschige BZ-Kontrollen (bis mindestens 6 h) – hohe Hypoglykämiegefahr bei Niereninsuffizienz!",
       "tag": "Hyperkaliämie"
     },
     {

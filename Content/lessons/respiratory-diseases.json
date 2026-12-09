@@ -6,7 +6,7 @@
   "clinicalHook": "Aufnahme in der ZNA: Ein 67-jähriger Patient mit bekannter COPD GOLD III hat seit 3 Tagen zunehmende Luftnot und purulenten Auswurf. AF 28/min, SpO₂ 84 % unter Raumluft; nach 6 l/min O₂ durch den Rettungsdienst wird er zunehmend schläfrig.",
   "objective": "Ambulant erworbene Pneumonien nach CRB-65 risikostratifizieren und kalkuliert behandeln, COPD-Exazerbationen mit zielgerichteter O₂-Gabe und NIV steuern sowie den schweren Asthmaanfall sicher durchbrechen.",
   "keyTakeaways": [
-    "Pneumonie (CAP): CRB-65 + Oxygenierung (SpO₂ < 90 %) + instabile Komorbiditäten entscheiden über ambulant vs. stationär vs. IMC/ICU; Antibiose bei Sepsis innerhalb 1 Stunde starten.",
+    "Pneumonie (CAP): CRB-65 + Oxygenierung (SpO₂ < 90 %) + instabile Komorbiditäten entscheiden über ambulant vs. stationär vs. IMC/ICU; Antibiose bei Sepsis rasch, im septischen Schock möglichst innerhalb 1 Stunde starten.",
     "COPD-Exazerbation: Ziel-SpO₂ ist strikt 88–92 %! Unkontrollierter High-Flow-O₂ führt zu CO₂-Narkose – immer rasch BGA kontrollieren.",
     "NIV (nicht-invasive Beatmung) ist die lebensrettende Standardtherapie bei hyperkapnischer COPD-Exazerbation mit respiratorischer Azidose (pH < 7,35 und PaCO₂ > 45 mmHg).",
     "Schwerer Asthmaanfall: Ein „normaler“ oder steigender PaCO₂ bei erschöpftem Asthmatiker ist ein alarmierendes Zeichen drohender Atemerschöpfung (Intubationsbereitschaft!)."
@@ -23,7 +23,7 @@
         {
           "type": "text",
           "title": "Risikostratifizierung nach S3-Leitlinie CAP",
-          "content": "Der CRB-65-Score (Confusion, Respiratory rate ≥ 30/min, Blood pressure < 90/60 mmHg, Alter ≥ 65 Jahre) liefert eine schnelle Ersteinschätzung. Entscheidend für die stationäre Aufnahme sind zusätzlich SpO₂ < 90 % (bzw. neu O₂-pflichtig) und dekompensierte Begleiterkrankungen (z. B. Herzinsuffizienz, Niereninsuffizienz)."
+          "content": "Der CRB-65-Score (Confusion, Respiratory rate ≥ 30/min, RR systolisch < 90 oder diastolisch ≤ 60 mmHg, Alter ≥ 65 Jahre) liefert eine schnelle Ersteinschätzung. Entscheidend für die stationäre Aufnahme sind zusätzlich SpO₂ < 90 % (bzw. neu O₂-pflichtig) und dekompensierte Begleiterkrankungen (z. B. Herzinsuffizienz, Niereninsuffizienz)."
         },
         {
           "type": "table",

@@ -26,12 +26,12 @@
           "question": "Welche Diagnose stellen Sie und welches Vorgehen hat jetzt oberste Priorität?",
           "options": [
             "Erst das hochsensitive Troponin T abwarten, um einen NSTEMI sicher von einem STEMI abzugrenzen.",
-            "Sofortige Diagnose Vorderwand-STEMI: Katheterlabor umgehend aktivieren, Zielzeit Door-to-Wire ≤ 60 Minuten.",
+            "Sofortige Diagnose Vorderwand-STEMI: Katheterlabor umgehend aktivieren, Zielzeit Diagnose bis Drahtpassage ≤ 60 Minuten.",
             "Sofortige systemische Lysetherapie in der ZNA einleiten, da dies schneller wirkt als der Transport ins HKL.",
             "Bei normwertigem Blutdruck zunächst ein Thorax-Röntgen zum Ausschluss einer Aortendissektion anfordern."
           ],
           "correctIndex": 1,
-          "feedback": "Bei eindeutigem STEMI im 12-Kanal-EKG wird die Diagnose klinisch-elektrokardiographisch gestellt — auf Troponin darf niemals gewartet werden! Im PCI-Zentrum gilt das Ziel Door-to-Wire ≤ 60 Minuten (ab Erstkontakt ≤ 90 Min., bei Transfer ≤ 120 Min.). Eine Lysetherapie ist nur indiziert, wenn eine PCI nicht innerhalb von 120 Minuten erreichbar ist."
+          "feedback": "Bei eindeutigem STEMI im 12-Kanal-EKG wird die Diagnose klinisch-elektrokardiographisch gestellt — auf Troponin darf niemals gewartet werden! Im PCI-Zentrum gilt das Ziel Diagnose bis Drahtpassage ≤ 60 Minuten (bei Verlegung Ziel ≤ 90 Min. ab STEMI-Diagnose). Bei Symptombeginn innerhalb von 12 h und erwarteter Zeit von Diagnose bis Drahtpassage > 120 min ist die Fibrinolyse bei fehlenden Kontraindikationen indiziert."
         },
         {
           "id": "case-stemi-step-2",
@@ -45,7 +45,7 @@
             "ASS 250 mg i.v., Fondaparinux 2,5 mg s.c. und sofortige hochdosierte Furosemid-Gabe."
           ],
           "correctIndex": 2,
-          "feedback": "Standard beim STEMI sind ASS (150–300 mg i.v. oder p.o.) und UFH i.v. (alternativ Enoxaparin; Fondaparinux ist bei primärer PCI kontraindiziert wegen Katheterthrombosen). Sauerstoff wird gemäß ESC-Leitlinie erst bei SpO₂ < 90 % gegeben, da Hyperoxie vasokonstriktiv wirkt. Titriertes Morphin lindert Schmerz und Sympathikusaktivierung; P2Y12-Inhibitor (Prasugrel/Ticagrelor) erfolgt nach Hausstandard bzw. im HKL."
+          "feedback": "Standard beim STEMI sind ASS (150–300 mg p.o.; wenn oral nicht möglich, 75–250 mg i.v.) und UFH i.v. (alternativ Enoxaparin; Fondaparinux ist bei primärer PCI kontraindiziert wegen Katheterthrombosen). Sauerstoff wird gemäß ESC-Leitlinie erst bei SpO₂ < 90 % gegeben, da Hyperoxie vasokonstriktiv wirkt. Titriertes Morphin lindert Schmerz und Sympathikusaktivierung; P2Y12-Inhibitor (Prasugrel/Ticagrelor) erfolgt nach Hausstandard bzw. im HKL."
         },
         {
           "id": "case-stemi-step-3",
@@ -67,7 +67,7 @@
         "summary": "Beim Vorderwand-STEMI zählt jede Minute bis zur Wiedereröffnung des Gefäßes (RIVA). Diagnostik aus dem 12-Kanal-EKG binnen 10 Minuten, gezielte Antithrombotika ohne unnötige Sauerstoffgabe und konsequente Defi-Bereitschaft retten Leben.",
         "keyActions": [
           "12-Kanal-EKG innerhalb von 10 Minuten schreiben und sofort befunden.",
-          "Herzkatheterlabor direkt alarmieren (Door-to-Wire ≤ 60 Min.) — niemals auf Troponin warten.",
+          "Herzkatheterlabor direkt alarmieren (Diagnose bis Drahtpassage ≤ 60 Min.) — niemals auf Troponin warten.",
           "ASS i.v. + UFH i.v. + titrierte Analgesie; O₂ erst ab SpO₂ < 90 %.",
           "Defi-Pads frühzeitig kleben; instabile VT mit Puls sofort synchronisiert kardiovertieren."
         ],
@@ -136,13 +136,13 @@
           ],
           "question": "Welche Maßnahme hat in den nächsten 60 Sekunden absolute Priorität?",
           "options": [
-            "10 ml Calciumgluconat 10 % langsam i.v. über 2–5 Minuten unter kontinuierlichem EKG-Monitoring.",
+            "30 ml Calciumgluconat 10 % i.v. über 10 min unter kontinuierlichem EKG-Monitoring.",
             "Sofortige Gabe von 80 mg Furosemid i.v. zur raschen renalen Kaliumausscheidung.",
             "Orale Gabe eines Kaliumbinders (Natriumzirconiumcyclosilicat) und EKG-Kontrolle in 2 Stunden.",
             "Erst venöse Blutabnahme fürs Zentrallabor abwarten, um eine Pseudohyperkaliämie durch Hämolyse auszuschließen."
           ],
           "correctIndex": 0,
-          "feedback": "Bei Hyperkaliämie mit EKG-Veränderungen (Zelt-T, QRS-Verbreiterung) drohen unmittelbar Kammerflimmern oder Asystolie! Calciumgluconat 10 % (10 ml langsam i.v.) stabilisiert innerhalb von 1–3 Minuten das myokardiale Ruhemembranpotential (Wirkdauer ca. 30–60 Min.). Es senkt den Kaliumspiegel NICHT, verschafft aber lebensrettende Zeit. Bei EKG-Veränderungen niemals auf das Zentrallabor warten!"
+          "feedback": "Bei Hyperkaliämie mit EKG-Veränderungen (Zelt-T, QRS-Verbreiterung) drohen unmittelbar Kammerflimmern oder Asystolie! Calciumgluconat 10 % (30 ml i.v. über 10 min) stabilisiert innerhalb von 1–3 Minuten das myokardiale Ruhemembranpotential (Wirkdauer ca. 30–60 Min.). Es senkt den Kaliumspiegel NICHT, verschafft aber lebensrettende Zeit. Bei EKG-Veränderungen niemals auf das Zentrallabor warten!"
         },
         {
           "id": "case-hyperkalemia-step-2",
@@ -153,7 +153,7 @@
             "100 ml Natriumbikarbonat 8,4 % als alleinige Monotherapie im Schuss.",
             "Calciumgluconat dreimal im Abstand von 5 Minuten wiederholen, bis Kalium < 5,5 mmol/L fällt.",
             "20 mg Dexamethason i.v. und 1.000 ml Ringer-Laktat-Lösung über 30 Minuten.",
-            "10 IE Normalinsulin i.v. kombiniert mit 25–50 g Glukose (z. B. 250 ml G10 %) plus Salbutamol 10–20 mg vernebelt."
+            "10 IE Normalinsulin i.v. kombiniert mit 25 g Glukose (z. B. 250 ml G10 %) plus Salbutamol 10–20 mg vernebelt."
           ],
           "correctIndex": 3,
           "feedback": "Insulin stimuliert die Na⁺/K⁺-ATPase und senkt K⁺ innerhalb von 15–30 Minuten um ca. 0,6–1,0 mmol/L (Wirkung 2–4 h). Glukose verhindert eine Hypoglykämie — bei Niereninsuffizienz engmaschige BZ-Kontrollen über mindestens 6 Stunden wegen verzögerten Insulinabbaus! Hochdosiertes inhalatives Salbutamol (10–20 mg) wirkt synergistisch. Ringer-Laktat enthält Kalium und ist hier ungünstig."
@@ -176,7 +176,7 @@
       "debrief": {
         "summary": "Die lebensbedrohliche Hyperkaliämie folgt dem klaren 3-Säulen-Prinzip: (1) Membranstabilisierung mit Calciumgluconat, (2) intrazellulärer Shift mit Insulin/Glukose + Salbutamol und (3) definitive Elimination (bei Anurie: Notfall-Dialyse).",
         "keyActions": [
-          "Bei EKG-Veränderungen sofort 10 ml Calciumgluconat 10 % i.v. unter Monitorüberwachung.",
+          "Bei EKG-Veränderungen sofort 30 ml Calciumgluconat 10 % i.v. über 10 min unter Monitorüberwachung.",
           "Insulin (10 IE Normalinsulin) + Glukose (z. B. 250 ml G10 %) + Salbutamol vernebelt zum Shift.",
           "Engmaschige Blutzuckerkontrollen über 6 h (erhöhtes Hypoglykämierisiko bei Niereninsuffizienz).",
           "Definitive Elimination sichern: Notfall-Hämodialyse bei Anurie/Dialysepflicht."
@@ -389,7 +389,7 @@
             "Eine Kardioversion ist bei erstmaligem Vorhofflimmern grundsätzlich kontraindiziert."
           ],
           "correctIndex": 1,
-          "feedback": "Bei einem CHA₂DS₂-VA-Score ≥ 2 (hier 3 Punkte: Alter 65–74, Hypertonie, Diabetes) besteht eine klare Klasse-I-Indikation zur dauerhaften oralen Antikoagulation (vorzugsweise DOAK) — unabhängig davon, ob kardiovertiert wird! ASS schützt beim VHF nicht ausreichend vor Schlaganfällen. Bei sicherem Beginn < 24 h (ESC 2024) darf unter sofort begonnener therapeutischer Antikoagulation auch ohne vorherige TEE kardiovertiert werden; bei unklarem Onset oder > 24 h sind TEE oder 3 Wochen effektive OAK vorab nötig."
+          "feedback": "Bei einem CHA₂DS₂-VA-Score ≥ 2 (hier 3 Punkte: Alter 65–74, Hypertonie, Diabetes) besteht eine klare Klasse-I-Indikation zur dauerhaften oralen Antikoagulation (vorzugsweise DOAK) — unabhängig davon, ob kardiovertiert wird! ASS schützt beim VHF nicht ausreichend vor Schlaganfällen. Bei sicherem Beginn < 24 h (ESC 2024) darf unter sofort begonnener therapeutischer Antikoagulation auch ohne vorherige TEE kardiovertiert werden; bei unklarem Onset oder ≥ 24 h sind TEE oder 3 Wochen effektive OAK vorab nötig."
         }
       ],
       "debrief": {
@@ -400,7 +400,7 @@
           "Bei stabiler TAA und guter LVEF Betablocker zur Frequenzkontrolle (Ziel < 110/min).",
           "Schlaganfallrisiko per CHA₂DS₂-VA berechnen; ab ≥ 2 Punkten dauerhafte OAK (DOAK) einleiten."
         ],
-        "pitfall": "Eine Kardioversion bei unklarem Symptombeginn oder > 24–48 h ohne vorherige TEE oder 3-wöchige Antikoagulation kann linksatriale Thromben mobilisieren und einen schweren Schlaganfall auslösen."
+        "pitfall": "Eine Kardioversion bei unklarem Symptombeginn oder ≥ 24 h ohne vorherige TEE oder 3-wöchige Antikoagulation kann linksatriale Thromben mobilisieren und einen schweren Schlaganfall auslösen."
       }
     },
     {
@@ -501,11 +501,11 @@
           "options": [
             "Sofort 2.000 ml Kristalloid im Schuss geben, um den rechten Ventrikel maximal vorzuladen.",
             "Auf eine Reperfusion verzichten und die UFH-Dosis lediglich verdoppeln.",
-            "Volumengabe streng begrenzen (max. ≤ 500 ml!), Noradrenalin zur Stabilisierung des Koronarperfusionsdrucks starten und umgehend eine Reperfusion (kathetergestützte Thrombektomie bei frischer OP-Anamnese oder Rescue-Lyse im PERT-Team) einleiten.",
+            "Volumengabe streng begrenzen (max. ≤ 500 ml!), Noradrenalin zur Stabilisierung des Koronarperfusionsdrucks starten und umgehend eine Reperfusion (kathetergestützte Thrombektomie oder chirurgische Embolektomie nach frischer großer OP, sofort PERT aktivieren) einleiten.",
             "Sofortige Gabe von Furosemid 80 mg i.v. und Betablocker zur Frequenzsenkung."
           ],
           "correctIndex": 2,
-          "feedback": "Beim akuten Rechtsherzversagen führt aggressive Volumengabe zur Überdehnung des RV, Septum-Shift nach links und weiterer Abnahme des linksventrikulären Schlagvolumens! Daher Volumen restriktiv (≤ 500 ml), frühzeitig Noradrenalin einsetzen und rasche Reperfusion über das Lungenembolie-Team (PERT) organisieren: Bei relativer Lyse-Kontraindikation (Knie-TEP vor 10 Tagen) ist die kathetergestützte Thrombektomie oft die ideale Option, sonst Rescue-Lyse."
+          "feedback": "Beim akuten Rechtsherzversagen führt aggressive Volumengabe zur Überdehnung des RV, Septum-Shift nach links und weiterer Abnahme des linksventrikulären Schlagvolumens! Daher Volumen restriktiv (≤ 500 ml), frühzeitig Noradrenalin einsetzen und rasche Reperfusion über das Lungenembolie-Team (PERT) organisieren: Eine große OP in den letzten 3 Wochen gilt als absolute Kontraindikation zur systemischen Lyse. Umgehend kathetergestützte oder chirurgische Reperfusion mit dem PERT organisieren."
         }
       ],
       "debrief": {
@@ -551,7 +551,7 @@
             },
             {
               "name": "pH",
-              "value": "7,08",
+              "value": "7,14",
               "unit": "",
               "reference": "7,35–7,45",
               "status": "criticalLow"
@@ -597,10 +597,10 @@
             "Sofort 20 IE Normalinsulin im Bolus spritzen, damit der Blutzucker rasch unter 200 mg/dL fällt.",
             "Auf Kaliumgabe verzichten, da bei Azidose immer ein Gesamtkörper-Kaliumüberschuss besteht.",
             "Sofort 200 ml Natriumbikarbonat 8,4 % infundieren, um den pH rasch auf 7,40 zu normalisieren.",
-            "Zuerst Volumen (z. B. 1.000 ml Kristalloid) UND sofortige i.v.-Kaliumsubstitution starten; Insulin erst beginnen, wenn Kalium ≥ 3,3–3,5 mmol/L liegt."
+            "Zuerst Volumen (z. B. 1.000 ml Kristalloid) UND sofortige i.v.-Kaliumsubstitution starten; Insulin erst beginnen, wenn Kalium > 3,5 mmol/L liegt."
           ],
           "correctIndex": 3,
-          "feedback": "Achtung, klassische Lebensgefahr bei DKA! Durch osmotische Diurese besteht fast immer ein massives Gesamtkörper-Kaliumdefizit. Ist das Serumkalium trotz schwerer Azidose bereits < 3,3 mmol/L, stürzt es unter Insulin in den lebensbedrohlichen Arrhythmiebereich! Daher ZUERST Volumen + Kalium ersetzen und Insulin erst ab K⁺ ≥ 3,3–3,5 mmol/L starten. Natriumbikarbonat wird erst bei pH < 6,9–7,0 erwogen."
+          "feedback": "Achtung, klassische Lebensgefahr bei DKA! Durch osmotische Diurese besteht fast immer ein massives Gesamtkörper-Kaliumdefizit. Ist das Serumkalium trotz schwerer Azidose bereits < 3,5 mmol/L, stürzt es unter Insulin in den lebensbedrohlichen Arrhythmiebereich! Daher ZUERST Volumen + Kalium ersetzen und Insulin erst bei K⁺ > 3,5 mmol/L starten. Natriumbikarbonat wird erst bei pH < 7,0 erwogen."
         },
         {
           "id": "case-dka-step-2",
@@ -622,22 +622,22 @@
           "narrative": "Nach 7 Stunden Therapie liegt der Blutzucker bei 178 mg/dL. Die aktuelle BGA zeigt jedoch noch einen pH von 7,22, ein Bikarbonat von 12,5 mmol/L und Blutketone von 2,5 mmol/L.",
           "question": "Wie passen Sie die laufende Therapie jetzt korrekt an?",
           "options": [
-            "Insulinperfusor NICHT absetzen! Glukose 5–10 % parallel infundieren und Insulin reduziert weiterlaufen lassen, bis die Ketoazidose (pH > 7,3, HCO₃⁻ ≥ 15–18, Anionenlücke normal) behoben ist.",
+            "Insulinperfusor NICHT absetzen! Glukose 5–10 % parallel infundieren und Insulin reduziert weiterlaufen lassen, bis die Ketoazidose (β-Hydroxybutyrat < 0,6 mmol/L und entweder pH ≥ 7,3 oder HCO₃⁻ ≥ 18 mmol/L) behoben ist.",
             "Insulinperfusor sofort abschalten, da sonst eine Hypoglykämie droht.",
             "Ab sofort nur noch orale Apfelsaftschorle geben und den Patienten auf die Normalstation verlegen.",
             "Sofort auf Metformin p.o. umstellen."
           ],
           "correctIndex": 0,
-          "feedback": "Der Blutzucker normalisiert sich bei DKA deutlich schneller als die Ketonämie und Azidose! Wird der Insulinperfusor zu früh gestoppt, schießt die Ketogenese sofort wieder an (Rebound-DKA). Ab BZ ≤ 200–250 mg/dL wird daher Glukose 5–10 % parallel zugeführt und Insulin weitergegeben, bis pH > 7,3, HCO₃⁻ ≥ 15–18 mmol/L und Ketone normalisiert sind — erst dann erfolgt die überlappende Umstellung auf s.c.-Insulin (1–2 h vor Perfusor-Stopp)."
+          "feedback": "Der Blutzucker normalisiert sich bei DKA deutlich schneller als die Ketonämie und Azidose! Wird der Insulinperfusor zu früh gestoppt, schießt die Ketogenese sofort wieder an (Rebound-DKA). Ab BZ < 250 mg/dL wird daher Glukose 5–10 % parallel zugeführt und Insulin weitergegeben, bis β-Hydroxybutyrat < 0,6 mmol/L und entweder pH ≥ 7,3 oder HCO₃⁻ ≥ 18 mmol/L erreicht sind — erst dann erfolgt die überlappende Umstellung auf s.c.-Insulin (1–2 h vor Perfusor-Stopp)."
         }
       ],
       "debrief": {
         "summary": "Die diabetische Ketoazidose wird kontrolliert über Volumen, Kalium und niedrigdosierten Insulinperfusor behandelt — Ziel ist nicht primär ein schneller BZ-Sturz, sondern die sichere Auflösung der Ketoazidose.",
         "keyActions": [
-          "Kalium vor Insulin prüfen: Bei K⁺ < 3,3 mmol/L erst Volumen + Kalium, dann Insulin!",
+          "Kalium vor Insulin prüfen: Bei K⁺ < 3,5 mmol/L erst Volumen + Kalium, dann Insulin!",
           "Flüssigkeitsausgleich mit Kristalloiden (initial ca. 1 L in der 1. Stunde, dann angepasst).",
           "Normalinsulin-Perfusor mit 0,1 IE/kg/h ohne Bolus; engmaschige BZ- und BGA-Kontrollen.",
-          "Bei BZ < 200–250 mg/dL Glukose parallel zuführen und Insulin bis zur Azidose-Auflösung fortsetzen."
+          "Bei BZ < 250 mg/dL Glukose parallel zuführen und Insulin bis zur Azidose-Auflösung fortsetzen."
         ],
         "pitfall": "Insulin bei Hypokaliämie zu starten kann tödliche Arrhythmien auslösen; den Perfusor bei BZ < 200 mg/dL trotz fortbestehender Azidose zu stoppen führt zuverlässig zum DKA-Rebound."
       }
@@ -681,13 +681,13 @@
           "narrative": "Der Patient bleibt hypoton (82/46 mmHg) und klagt über zunehmendes Schwarzwerden vor den Augen. Ein Defibrillator mit Schrittmacherfunktion steht neben dem Bett.",
           "question": "Welches Vorgehen entspricht dem ERC-Algorithmus für instabile Bradykardien?",
           "options": [
-            "Atropin 0,5 mg i.v. als Erstversuch (max. 3 mg), gleichzeitig sofort Defi-Pads kleben und transkutanes Pacing bzw. Adrenalin-/Orciprenalin-Perfusor startklar machen.",
+            "Sofort Defi-Pads kleben und transkutan stimulieren. Bei Bedarf Adrenalin-Perfusor zur Überbrückung und transvenöses Pacing organisieren.",
             "Ausschließlich Atropin alle 10 Minuten bis zu einer Gesamtdosis von 10 mg spritzen.",
             "Metoprolol 5 mg i.v. geben, um die Vorhoffrequenz zu verlangsamen.",
             "Den Patienten sofort unbegleitet zum Röntgen-Thorax schicken."
           ],
           "correctIndex": 0,
-          "feedback": "Im ERC-Algorithmus wird initial Atropin 0,5 mg i.v. gegeben. Wichtig zu wissen: Bei infranodalem AV-Block III° mit breitem QRS-Komplex wirkt Atropin oft kaum oder gar nicht! Daher darf keine Zeit verloren werden — Defi-Pads sofort aufkleben, transkutanes Pacing (unter Analgosedierung!) oder Katecholamin-Bridging (Adrenalin 2–10 µg/min oder Orciprenalin/Isoprenalin) sofort einsetzen."
+          "feedback": "Bei hochgradigem AV-Block mit breitem QRS soll nach ERC 2025 kein Atropin gegeben werden: Es kann die Überleitung weiter verschlechtern. Daher darf keine Zeit verloren werden — Defi-Pads sofort aufkleben, transkutanes Pacing (unter Analgosedierung!) oder Katecholamin-Bridging (Adrenalin 2–10 µg/min oder Orciprenalin/Isoprenalin) sofort einsetzen."
         },
         {
           "id": "case-avblock-step-3",
@@ -902,7 +902,7 @@
               "name": "Blutzucker (POCT)",
               "value": "118",
               "unit": "mg/dL",
-              "reference": "70–100",
+              "reference": "< 140 (Gelegenheitswert)",
               "status": "normal"
             },
             {
@@ -1076,10 +1076,10 @@
             "Ciprofloxacin 400 mg i.v. als alleinige Monotherapie.",
             "Aciclovir i.v. als alleinige Monotherapie bis zum Ausschluss einer HSV-Enzephalitis.",
             "Amoxicillin/Clavulansäure 875/125 mg oral über eine Magensonde.",
-            "Ceftriaxon 2 g i.v. (plus Dexamethason 10 mg i.v.; bei Alter > 50, Immunsuppression oder Schwangerschaft zusätzlich Ampicillin 2 g i.v. gegen Listerien)."
+            "Dexamethason 10 mg i.v. vor oder mit der ersten Antibiose: Ceftriaxon 2 g i.v. plus Ampicillin 2 g i.v."
           ],
           "correctIndex": 3,
-          "feedback": "Leitliniengerechte Erstlinie bei ambulant erworbener bakterieller Meningitis ist ein liquorgängiges Cephalosporin der Gruppe 3a (Ceftriaxon 2 g i.v., 2×/d oder Cefotaxim) kombiniert mit Dexamethason 10 mg i.v. (senkt Mortalität und Hörverlust insbesondere bei Pneumokokken). Bei Alter > 50 Jahre, Immunsuppression, Alkoholkrankheit oder Schwangerschaft wird obligat Ampicillin (Listerien!) ergänzt; bei unklarem Bild/Enzephalitis-Verdacht zusätzlich Aciclovir erwägen."
+          "feedback": "Leitliniengerechte Erstlinie bei ambulant erworbener bakterieller Meningitis ist ein liquorgängiges Cephalosporin der Gruppe 3a (Ceftriaxon 2 g i.v., 2×/d oder Cefotaxim) kombiniert mit Dexamethason 10 mg i.v. (senkt Mortalität und Hörverlust insbesondere bei Pneumokokken). Auch bei jüngeren immunkompetenten Erwachsenen wird empirisch Ampicillin 2 g i.v. alle 4 h zur Listerienabdeckung ergänzt; bei unklarem Bild/Enzephalitis-Verdacht zusätzlich Aciclovir erwägen."
         },
         {
           "id": "case-meningitis-step-3",
@@ -1118,7 +1118,7 @@
               "name": "Serum-Glukose",
               "value": "112",
               "unit": "mg/dL",
-              "reference": "70–100",
+              "reference": "< 140 (Gelegenheitswert)",
               "status": "normal"
             }
           ],
@@ -1136,7 +1136,7 @@
       "debrief": {
         "summary": "Die bakterielle Meningitis ist ein hochakuter neuro-infektiologischer Notfall. Bei Bewusstseinstrübung, fokalem Defizit oder Krampfanfall darf die Bildgebung niemals den Start von Dexamethason und Antibiotika verzögern.",
         "keyActions": [
-          "Reihenfolge einhalten: Blutkulturen → Dexamethason 10 mg + Ceftriaxon 2 g i.v. (ggf. + Ampicillin) → cCT → LP.",
+          "Reihenfolge einhalten: Blutkulturen → Dexamethason 10 mg + Ceftriaxon 2 g + Ampicillin 2 g i.v. → cCT → LP.",
           "Typischer bakterieller Liquor: hohe granulozytäre Zellzahl, Laktat > 3,5 mmol/L, Glukose stark erniedrigt, Eiweiß hoch.",
           "Bei Meningokokken-Verdacht sofort Tröpfchenisolation (24 h), IfSG-Meldung und Chemoprophylaxe für enge Kontakte.",
           "Auf Intensivstation überwachen (Risiko für Waterhouse-Friderichsen-Syndrom, Hirnödem, Krampfanfälle)."

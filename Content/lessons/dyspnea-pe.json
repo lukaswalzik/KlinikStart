@@ -7,7 +7,7 @@
   "objective": "Akute Dyspnoe strukturiert in kardiale, pulmonale und vaskuläre Notfälle aufschlüsseln, den Lungenembolie-Algorithmus (Wells, altersadaptierte D-Dimere, CT-PA, Risikostratifizierung) beherrschen und akutes Lungenödem sowie Spannungspneumothorax sicher erstversorgen.",
   "keyTakeaways": [
     "Eine saubere Lungenauskultation bei akuter Dyspnoe und Hypoxämie ist KEINE Entwarnung – im Gegenteil: Sie ist der Klassiker der akuten Lungenembolie (LAE)!",
-    "D-Dimere niemals ungezielt anfordern: Nur bei niedriger/mittlerer klinischer Wahrscheinlichkeit (Wells ≤ 4) sinnvoll, und ab 50 Jahren altersadaptiert bewerten (Alter × 10 µg/l). Bei hohem Verdacht direkt CT-PA!",
+    "D-Dimere niemals ungezielt anfordern: Nur bei niedriger/mittlerer klinischer Wahrscheinlichkeit (Wells ≤ 4) sinnvoll, und ab 50 Jahren altersadaptiert bewerten (Alter × 10 µg/l FEU). Bei hohem Verdacht direkt CT-PA!",
     "Bei hohem LAE-Verdacht ohne Blutungs-Kontraindikation therapeutische Antikoagulation (z. B. Heparin/NMH) bereits VOR dem CT starten!",
     "Akutes kardiales Lungenödem = Oberkörper hoch, O₂/NIV-CPAP frühzeitig, Nitro i.v./s.l. (wenn RRsys > 100–110 mmHg) + Furosemid 40 mg i.v.!"
   ],
@@ -218,7 +218,7 @@
   "questions": [
     {
       "id": "dyspnea-pe-q1",
-      "prompt": "Eine 74-jährige Patientin ohne OP/Immobilisation und ohne TVT-Zeichen (Wells-Score 1,5) stellt sich mit leichter atemabhängiger Brustenge vor. Vitalwerte stabil (HF 82, SpO₂ 97 %). Das Labor meldet D-Dimere 640 µg/l. Wie gehen Sie nach ESC-Leitlinie vor?",
+      "prompt": "Eine 74-jährige Patientin ohne OP/Immobilisation und ohne TVT-Zeichen (Wells-Score 1,5) stellt sich mit leichter atemabhängiger Brustenge vor. Vitalwerte stabil (HF 82, SpO₂ 97 %). Das Labor meldet D-Dimere 640 µg/l FEU. Wie gehen Sie nach ESC-Leitlinie vor?",
       "labItems": [
         {
           "name": "D-Dimere",
@@ -235,7 +235,7 @@
         "Sofort CT-PA anmelden, da D-Dimere > 500 µg/l sind"
       ],
       "correctIndex": 0,
-      "explanation": "Ab einem Alter von 50 Jahren gilt der altersadaptierte D-Dimer-Cutoff (Alter × 10 µg/l). Bei 74 Jahren liegt der Grenzwert bei 740 µg/l – 640 µg/l schließt bei niedriger/mittlerer klinischer Wahrscheinlichkeit (Wells ≤ 4) eine LAE sicher aus und erspart unnötige Strahlen- und Kontrastmittelbelastung."
+      "explanation": "Ab einem Alter von 50 Jahren gilt der altersadaptierte D-Dimer-Cutoff (Alter × 10 µg/l FEU). Bei 74 Jahren liegt der Grenzwert bei 740 µg/l – 640 µg/l schließt bei niedriger/mittlerer klinischer Wahrscheinlichkeit (Wells ≤ 4) eine LAE sicher aus und erspart unnötige Strahlen- und Kontrastmittelbelastung."
     },
     {
       "id": "dyspnea-pe-q2",

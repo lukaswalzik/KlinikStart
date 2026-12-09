@@ -9,7 +9,7 @@
         {
           "name": "Hämoglobin (Hb)",
           "value": "♀ 12–16 · ♂ 13,5–17,5 g/dL",
-          "note": "Transfusion meist erst < 7 g/dL (bei KHK/akuter Ischämie < 8 g/dL); bei akuter Blutung hinkt der Hb-Abfall oft Stunden hinterher!"
+          "note": "EK bei akuter normovolämischer Anämie meist unter 7 g/dL; bei eingeschränkter Kompensation oder anämischer Hypoxie auch darüber. Bei akuter Blutung kann der Hb-Abfall verzögert sein."
         },
         {
           "name": "Leukozyten",
@@ -72,7 +72,7 @@
         {
           "name": "Kalium (K⁺)",
           "value": "3,5–5,1 mmol/L",
-          "note": "> 6,5 mmol/L oder EKG-Zeichen (Zelt-T, breiter QRS) = sofort 10 ml Calciumgluconat 10 % i.v.! Hypokaliämie < 3,0 mmol/L fördert Torsades/Arrhythmien (immer Mg²⁺ mitprüfen!)."
+          "note": "≥ 6,5 mmol/L: Notfalltherapie! Bei EKG-Zeichen (Zelt-T, breiter QRS) sofort 30 ml Calciumgluconat 10 % i.v. über 10 min! Hypokaliämie < 3,0 mmol/L fördert Torsades/Arrhythmien (immer Mg²⁺ mitprüfen!)."
         },
         {
           "name": "Calcium (gesamt / ionisiert)",
@@ -82,7 +82,7 @@
         {
           "name": "Magnesium (Mg²⁺)",
           "value": "0,7–1,05 mmol/L",
-          "note": "Refraktäre Hypokaliämie lässt sich ohne Mg-Ausgleich kaum beheben! Bei Torsades de Pointes: 2 g MgSO₄ langsam i.v. über 10–15 Min."
+          "note": "Refraktäre Hypokaliämie lässt sich ohne Mg-Ausgleich kaum beheben! Bei Torsades de Pointes: 2 g MgSO₄ bei erhaltenem Kreislauf i.v. über 10 Min."
         },
         {
           "name": "Phosphat",
@@ -160,7 +160,7 @@
         {
           "name": "SpO₂-Zielwerte (O₂-Therapie)",
           "value": "92–96 % (COPD/Hyperkapnie: 88–92 %)",
-          "note": "Bei bekannter hyperkapnischer COPD niemals blind auf 100 % aufdrehen (Risiko der CO₂-Narkose). Beim STEMI/Stroke O₂ erst bei SpO₂ < 90–94 %."
+          "note": "Bei bekannter hyperkapnischer COPD niemals blind auf 100 % aufdrehen (Risiko der CO₂-Narkose). Beim ACS O₂ bei SpO₂ < 90 %, beim akuten ischämischen Schlaganfall bei SpO₂ < 95 %."
         },
         {
           "name": "Anionenlücke (AG)",
@@ -265,8 +265,8 @@
         },
         {
           "name": "D-Dimere",
-          "value": "< 0,5 mg/L (< 500 µg/L) · Altersadjustiert",
-          "note": "Ab 50 Jahren: Cutoff = Alter × 10 µg/L (z. B. 70 J. → 0,7 mg/L). Hohe Sensitivität zum Ausschluss von TVT/LE bei niedriger/mittlerer Vortestwahrscheinlichkeit — niemals bei hoher Vortestwahrscheinlichkeit abwarten!"
+          "value": "< 0,5 mg/L FEU (< 500 µg/L FEU) · altersadjustiert",
+          "note": "Ab 50 Jahren: Cutoff = Alter × 10 µg/L FEU (z. B. 70 J. → 0,7 mg/L). Hohe Sensitivität zum Ausschluss von TVT/LE bei niedriger/mittlerer Vortestwahrscheinlichkeit — niemals bei hoher Vortestwahrscheinlichkeit abwarten!"
         },
         {
           "name": "Anti-Xa-Aktivität",
@@ -286,7 +286,7 @@
         {
           "name": "Faktor-Xa-DOAK-Reversal (Apixaban/Rivaroxaban)",
           "value": "Andexanet alfa ODER 4-Faktor-PPSB 25–50 IE/kg",
-          "note": "Bei schwerer Blutung unter Apixaban/Rivaroxaban/Edoxaban: lokale SOP beachten (Andexanet alfa bei intrakranieller/lebensbedrohlicher Blutung bzw. PPSB + Tranexamsäure 1 g i.v.)."
+          "note": "Andexanet alfa ist bei lebensbedrohlicher oder unkontrollierbarer Blutung unter Apixaban oder Rivaroxaban zugelassen. Bei Edoxaban oder fehlender Verfügbarkeit 4-Faktor-PPSB nach SOP erwägen."
         },
         {
           "name": "UFH-Perfusor (Standardstart)",
@@ -295,8 +295,8 @@
         },
         {
           "name": "Transfusionsgrenzen (EK & TK)",
-          "value": "EK: Hb < 7 (KHK < 8) g/dL · TK: < 10 /nL",
-          "note": "1 EK hebt Hb um ca. 1 g/dL. Bedside-Test (ABO) immer unmittelbar vor Transfusion durch den Arzt! TK-Gabe vor invasiven Eingriffen meist Ziel > 50 /nL (Neurochirurgie > 100 /nL)."
+          "value": "EK: Hb, Kompensation & Hypoxiezeichen · TK: Blutung & Indikation",
+          "note": "1 EK hebt Hb um ca. 1 g/dL. AB0-Test unmittelbar am Empfänger durch den transfundierenden Arzt oder unter seiner direkten Aufsicht. TK-Gabe vor invasiven Eingriffen meist Ziel > 50 /nL (Neurochirurgie > 100 /nL)."
         }
       ]
     },
@@ -317,24 +317,24 @@
           "note": "VF/pVT: sofort Defi, nach 3. Schock Adrenalin 1 mg + Amiodaron 300 mg (nach 5. Schock 150 mg). PEA/Asystolie: sofort Adrenalin 1 mg alle 3–5 Min. 4 H & HITS abarbeiten!"
         },
         {
-          "name": "Sepsis Hour-1-Bundle",
-          "value": "BK → Antibiose < 1 h · Kristalloide · MAD ≥ 65",
-          "note": "2 Paar Blutkulturen + Fokusmaterial, sofort i.v.-Breitspektrum-Antibiose, balancierte Kristalloide, Laktat-Kontrolle, frühzeitig Noradrenalin (notfalls peripher bis ZVK liegt)."
+          "name": "Sepsis & septischer Schock",
+          "value": "BK → rasche Antibiose · im Schock möglichst ≤ 1 h",
+          "note": "2 Paar Blutkulturen + Fokusmaterial, bei Sepsis rasch i.v.-Antibiose. Bei Hypoperfusion balancierte Kristalloide und Re-Evaluation; bei anhaltender Hypotonie Noradrenalin (notfalls peripher bis ZVK liegt)."
         },
         {
-          "name": "Anaphylaxie Grad II–IV",
+          "name": "Anaphylaxie mit Atemwegs-/Kreislaufbeteiligung und Puls",
           "value": "Adrenalin 0,5 mg i.m. (Oberschenkel außen)",
           "note": "Allergen stoppen, Hilfe rufen, 100 % O₂, sofort Adrenalin 0,5 mg i.m. (alle 5 Min. wiederholbar), zügig Volumen; H1-Blocker/Kortison erst als Zweitlinie! 12–24 h überwachen."
         },
         {
-          "name": "Hyperkaliämie-Notfall (> 6,5 / EKG)",
-          "value": "Ca-Gluc 10 ml → Insulin 10 IE + G10% → Dialyse",
-          "note": "1) Membranschutz: 10 ml Calciumgluconat 10 % langsam i.v. 2) Shift: 10 IE Normalinsulin + 25–50 g Glukose + Salbutamol vernebelt. 3) Elimination: Furosemid (bei Diurese) oder Dialyse."
+          "name": "Hyperkaliämie-Notfall (≥ 6,5 mmol/L oder EKG-Zeichen)",
+          "value": "EKG → ggf. Calcium · Insulin + Glukose · K⁺ eliminieren",
+          "note": "1) Bei EKG-Veränderungen: 30 ml Calciumgluconat 10 % i.v. über 10 min. 2) Shift: 10 IE Normalinsulin + 25 g Glukose + Salbutamol vernebelt. 3) Elimination: Furosemid (bei Diurese) oder Dialyse."
         },
         {
           "name": "Status epilepticus (Stufenschema)",
-          "value": "1. Lorazepam 4 mg i.v. → 2. Levetiracetam 60 mg/kg",
-          "note": "Ab > 5 Min. Anfallsdauer! Stufe 1: Lorazepam 4 mg langsam i.v. (oder Midazolam 10 mg i.m./intranasal), 1× wiederholbar. Stufe 2 (bei Persistenz): Levetiracetam (max. 4,5 g) oder Valproat/Lacosamid. Immer BZ prüfen!"
+          "value": "1. Lorazepam 0,1 mg/kg (max. 4 mg i.v.) → 2. Levetiracetam 60 mg/kg",
+          "note": "Ab 5 Min. generalisierter Krampfaktivität! Stufe 1: Lorazepam 0,1 mg/kg (max. 4 mg) langsam i.v. (oder Midazolam 10 mg i.m./intranasal), 1× wiederholbar. Stufe 2 (bei Persistenz): Levetiracetam (max. 4,5 g) oder Valproat/Fosphenytoin. Immer BZ prüfen!"
         },
         {
           "name": "Akuter Schlaganfall (Blutdruck & Lyse)",
@@ -343,13 +343,13 @@
         },
         {
           "name": "STEMI-Zeitziele (ESC)",
-          "value": "EKG ≤ 10 Min. · Door-to-Wire ≤ 60 Min.",
-          "note": "FMC-to-Wire ≤ 90 Min. (bei Verlegung ≤ 120 Min.). ASS + UFH i.v., O₂ erst bei SpO₂ < 90 %, Defi-Pads frühzeitig kleben. Niemals auf Troponin warten!"
+          "value": "EKG ≤ 10 Min. · Diagnose bis Drahtpassage ≤ 60 Min.",
+          "note": "Bei Transfer Ziel ≤ 90 Min. ab Diagnose. Bei erwarteter Drahtpassage > 120 Min., Symptomen < 12 h und fehlenden Kontraindikationen Fibrinolyse prüfen. ASS + UFH i.v., O₂ erst bei SpO₂ < 90 %, Defi-Pads frühzeitig kleben. Niemals auf Troponin warten!"
         },
         {
           "name": "Instabile Bradykardie (ERC)",
           "value": "Atropin 0,5 mg i.v. → Pacing / Adrenalin",
-          "note": "Instabilität = Schock, Synkope, Myokardischämie, Herzinsuffizienz. Atropin bis max. 3 mg, aber bei AV-Block III° mit breitem QRS rasch transkutanes Pacing oder Adrenalin 2–10 µg/min einsetzen!"
+          "note": "Instabilität = Schock, Synkope, Myokardischämie, Herzinsuffizienz. Atropin bis max. 3 mg, bei hochgradigem AV-Block mit breitem QRS kein Atropin geben, rasch transkutanes Pacing oder Adrenalin 2–10 µg/min einsetzen!"
         },
         {
           "name": "Hypertensiver Notfall (Endorganschaden)",
@@ -367,7 +367,7 @@
         {
           "name": "Metamizol (Novaminsulfon)",
           "value": "500–1.000 mg p.o. / langsam als Kurzinfusion",
-          "note": "Max. 4 g/Tag. Immer langsam über ≥ 15 Min. infundieren (Hypotonie-/Schockgefahr!). Bei Fieber/Halsschmerzen unter Therapie an Agranulozytose denken (Blutbild!)."
+          "note": "Max. 4 g/Tag. Immer langsam über ≥ 15 Min. infundieren (Hypotonie-/Schockgefahr!). Bei Fieber/Halsschmerzen unter Therapie Metamizol sofort absetzen und Differentialblutbild prüfen."
         },
         {
           "name": "Piritramid (Dipidolor)",
@@ -377,7 +377,7 @@
         {
           "name": "Morphin",
           "value": "2–5 mg langsam i.v. (titriert)",
-          "note": "Bewährt bei ACS, starker Dyspnoe/Lungenödem und Palliativmedizin (z. B. 10 mg auf 10 ml NaCl = 1 mg/ml). Vorsicht bei schwerer Niereninsuffizienz (Kumulation aktiver Metaboliten)."
+          "note": "Bei starken ACS-Schmerzen oder palliativer Dyspnoe; beim akuten kardialen Lungenödem keine Routinegabe (z. B. 10 mg auf 10 ml NaCl = 1 mg/ml). Vorsicht bei schwerer Niereninsuffizienz (Kumulation aktiver Metaboliten)."
         },
         {
           "name": "Paracetamol",
@@ -386,7 +386,7 @@
         },
         {
           "name": "Ondansetron / Dimenhydrinat",
-          "value": "Ondansetron 4 mg i.v. · Vomex 62 mg KI",
+          "value": "Ondansetron 4 mg i.v. · Dimenhydrinat 62 mg langsam i.v.",
           "note": "Ondansetron sediert nicht (Achtung: QTc-Verlängerung!). Dimenhydrinat gut bei vestibulärem Schwindel/Übelkeit (macht müde, bei Älteren Delir-Risiko beachten)."
         },
         {
@@ -422,7 +422,7 @@
         {
           "name": "Normalinsulin (Hyperkaliämie vs. DKA)",
           "value": "K⁺-Shift: 10 IE + G10% · DKA: 0,1 IE/kg/h",
-          "note": "Bei Hyperkaliämie immer ausreichend Glukose (25–50 g) mitgeben und BZ 6 h kontrollieren. Bei DKA erst ab K⁺ ≥ 3,3 mmol/L starten und keinen i.v.-Bolus geben!"
+          "note": "Bei Hyperkaliämie immer ausreichend Glukose (25 g) mitgeben und BZ 6 h kontrollieren. Bei DKA nach Hypokaliämie erst bei K⁺ > 3,5 mmol/L starten und keinen i.v.-Bolus geben!"
         }
       ]
     }

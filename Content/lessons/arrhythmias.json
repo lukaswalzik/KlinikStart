@@ -14,7 +14,7 @@
   "redFlags": [
     "Instabile Tachykardie (RRsys < 90 mmHg, Bewusstseinstrübung, Angina pectoris, Lungenödem): Keine Zeit mit oralen Betablockern verlieren – Kurznarkose + synchronisierte Kardioversion!",
     "Präexzitations-VHF (WPW + Vorhofflimmern, extrem schnelle polymorphe Breitkomplexe): AV-Knoten-Blocker (Betablocker, Verapamil, Adenosin, Digitalis) sind kontraindiziert (Kammerflimmern-Gefahr!) – sofort Kardioversion oder Ajmalin/Flecainid.",
-    "AV-Block III° oder symptomatische Bradykardie < 40/min: Atropin hilft bei infranodalem Block oft nicht – Defibrillator mit Pacing-Pads frühzeitig bereithalten und OA/Kardiologie rufen."
+    "AV-Block III° oder symptomatische Bradykardie < 40/min: bei hochgradigem Block mit breitem QRS kein Atropin – Defibrillator mit Pacing-Pads frühzeitig bereithalten und OA/Kardiologie rufen."
   ],
   "sections": [
     {
@@ -74,7 +74,7 @@
             "Auslöser suchen: Infekt/Fieber, Exsikkose, Elektrolyte (K⁺ < 4,0 mmol/l, Mg²⁺!), Hyperthyreose (TSH), Schmerz, Post-OP-Stress, Lungenembolie.",
             "Frequenzkontrolle (Ziel initial < 110/min): Metoprolol 2,5–5 mg langsam i.v. (bis 15 mg), alternativ Bisoprolol 2,5–5 mg p.o. Bei HFrEF/Dekompensation: Amiodaron 300 mg in 250 ml G5% über 30–60 min (oder Digitoxin).",
             "Antikoagulation prüfen (ESC 2024: CHA₂DS₂-VA-Score): Ab ≥ 2 Punkten klare Indikation (bei 1 Punkt erwägen), sofern keine Blutungs-KI. Akut oft NMH halb-/volltherapeutisch oder direkt DOAK nach Rücksprache.",
-            "Kardioversions-Fenster: Nur wenn sicher < 48 h (bei hohem Risiko sogar < 12–24 h) ODER mind. 3 Wochen suffizient antikoaguliert ODER nach TEE-Ausschluss eines LAA-Thrombus!"
+            "Geplante Kardioversion bei stabilem VHF: Beginn sicher < 24 h unter therapeutischer Antikoagulation ODER mind. 3 Wochen suffizient antikoaguliert ODER nach TEE-Ausschluss eines LAA-Thrombus!"
           ]
         },
         {
@@ -115,7 +115,7 @@
           "title": "Symptomatische Bradykardie (< 50/min mit Hypotonie/Schwindel/Synkope)",
           "items": [
             "Medikamente sofort prüfen & pausieren (Betablocker, Verapamil/Diltiazem, Amiodaron, Digitalis, Donepezil) und Hyperkaliämie per BGA ausschließen!",
-            "Akutmedikation: Atropin 0,5 mg i.v., bei Bedarf alle 3–5 min wiederholen bis max. 3 mg (wirkt gut bei Sinusbradykardie/AV-Block I–II° Typ Wenckebach, schlecht bei AV-Block II° Mobitz II und III°).",
+            "Akutmedikation: Atropin 0,5 mg i.v., bei Bedarf alle 3–5 min wiederholen bis max. 3 mg (wirkt gut bei Sinusbradykardie/AV-Block I–II° Typ Wenckebach, kein Atropin bei hochgradigem AV-Block mit breitem QRS).",
             "Überbrückung bei Therapieresistenz: Orciprenalin oder Adrenalin-Perfusor (2–10 µg/min) oder transkutanes Pacing (Analgesie/Sedierung nicht vergessen!) bis zum passageren/permanenten Schrittmacher."
           ]
         }
@@ -179,7 +179,7 @@
     {
       "id": "arrhythmias-c3",
       "front": "Wann darf man ein Vorhofflimmern ohne vorherige TEE sicher kardiovertieren?",
-      "back": "Nur bei sicherem Beginn < 48 h (bei hohem Thromboembolierisiko konservativ < 12–24 h) ODER durchgehender suffizienter Antikoagulation seit ≥ 3 Wochen. Sonst erst TEE zum LAA-Thrombus-Ausschluss!",
+      "back": "Bei sicherem Beginn < 24 h unter therapeutischer Antikoagulation ODER durchgehender suffizienter Antikoagulation seit ≥ 3 Wochen. Sonst erst TEE zum LAA-Thrombus-Ausschluss!",
       "tag": "VHF"
     },
     {

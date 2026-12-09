@@ -6,7 +6,7 @@
   "clinicalHook": "Visite auf der Inneren: Das Morgenlabor einer 76-jährigen Patientin unter HCT und Marcumar zeigt Natrium 119 mmol/l, Kalium 5,9 mmol/l, Kreatinin 2,6 mg/dl und INR 4,8. Welche Werte dulden keinen Aufschub, und wo droht Gefahr durch zu schnelle Korrektur?",
   "objective": "Die klinischen Routineparameter (Elektrolyte, Niere, Infekt, Leber, Gerinnung) im Zusammenhang interpretieren, kritische Grenzwerte sofort behandeln und gefährliche Überkorrekturen vermeiden.",
   "keyTakeaways": [
-    "Bei Kalium > 6,0 mmol/l (oder < 2,8 mmol/l) IMMER sofort ein 12-Kanal-EKG schreiben und eine Hämolyse der Blutprobe per BGA-Gegenkontrolle ausschließen.",
+    "Bei Kalium > 6,0 mmol/l (oder < 2,8 mmol/l) IMMER sofort ein 12-Kanal-EKG schreiben und bei Hämolyseverdacht frisch und atraumatisch abnehmen: Plasma-K⁺ mit Hämolyseindex im Labor kontrollieren.",
     "Bei chronischer Hyponatriämie (> 48 h) niemals zu schnell korrigieren: maximal 6–8 mmol/l in 24 h (Obergrenze 10 mmol/l), sonst droht die osmotische Demyelinisierung!",
     "CRP steigt verzögert (12–24 h) und ist unspezifisch; Procalcitonin (PCT) steigt schneller (3–6 h) und hilft bei bakterieller Infektion und Antibiotika-Deeskalation.",
     "DOAKs (Apixaban, Rivaroxaban, Edoxaban, Dabigatran) verändern Quick/INR und aPTT unzuverlässig – ein normaler Quick schließt eine volle DOAK-Wirkung NICHT aus!"
@@ -74,7 +74,7 @@
             [
               "Hyperkaliämie",
               "K⁺ > 6,0 mmol/l (oder EKG-Zeichen)",
-              "1. EKG sofort! 2. BGA gegen Pseudohyperkaliämie (Hämolyse). 3. Bei EKG-Zeichen: Calciumgluconat 10 % 10 ml i.v., dann Insulin/Glukose + Salbutamol."
+              "1. EKG sofort! 2. Frische Kontrollprobe für Plasma-K⁺ und Hämolyseindex. 3. Bei EKG-Zeichen: Calciumgluconat 10 % 30 ml i.v. über 10 min, dann Insulin/Glukose + Salbutamol."
             ],
             [
               "Hypokaliämie",
@@ -220,7 +220,7 @@
           "name": "Glukose",
           "value": "104",
           "unit": "mg/dl",
-          "reference": "70–100",
+          "reference": "< 140 (Gelegenheitswert)",
           "status": "normal"
         }
       ],
@@ -262,7 +262,7 @@
       "options": [
         "Apixaban verlängert ausschließlich die aPTT – bei normaler aPTT ist keine Wirkung vorhanden",
         "Normale Gerinnung – der Patient hat das Medikament offenbar nicht eingenommen",
-        "Apixaban (Eliquis) wird durch Quick/INR und aPTT nicht zuverlässig abgebildet – es besteht weiterhin volle therapeutische Antikoagulation; zur Spiegelbestimmung ist ein kalibrierter Anti-Xa-Test nötig",
+        "Apixaban (Eliquis) wird durch Quick/INR und aPTT nicht zuverlässig abgebildet – eine klinisch relevante Antikoagulation ist weiterhin möglich; zur Spiegelbestimmung ist ein kalibrierter Anti-Xa-Test nötig",
         "Sofort Vitamin K 10 mg i.v. als spezifisches Antidot verabreichen"
       ],
       "correctIndex": 2,

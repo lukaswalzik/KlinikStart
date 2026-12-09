@@ -4,11 +4,11 @@
   "category": "Notaufnahme",
   "minutes": 14,
   "clinicalHook": "Notaufnahme, 21:10 Uhr: Eine 79-jährige Heimbewohnerin wird mit „Verwirrtheit und Schwäche“ gebracht. Temperatur 35,7 °C (!), RR 86/52 mmHg, HF 118/min, AF 26/min, Rekapillarisierungszeit 4 s. Der Angehörige sagt: „Sie hat ja gar kein Fieber, dann ist es wohl nichts Schlimmes.“",
-  "objective": "Sepsis und septischen Schock auch ohne Fieber blitzschnell erkennen, das 1-Stunden-Bundle sicher umsetzen, den Infektfokus systematisch identifizieren und die passende kalkulierte Erstantibiose wählen.",
+  "objective": "Sepsis und septischen Schock auch ohne Fieber blitzschnell erkennen, die Akuttherapie nach Kreislauflage steuern, den Infektfokus systematisch identifizieren und die passende kalkulierte Erstantibiose wählen.",
   "keyTakeaways": [
     "Sepsis = lebensbedrohliche Organdysfunktion durch Fehlregulation der Wirtsantwort auf eine Infektion (SOFA-Anstieg ≥ 2 Punkte) – sie tritt oft OHNE Fieber (oder sogar mit Hypothermie < 36 °C!) auf.",
     "Septischer Schock = Sepsis + Vasopressorbedarf für MAP ≥ 65 mmHg + Laktat > 2 mmol/l trotz adäquater Volumengabe.",
-    "Das 1-Stunden-Bundle sitzt im Reflex: (1) Laktat messen (BGA), (2) 2 Paar Blutkulturen VOR Antibiose (aber Therapie nicht verzögern!), (3) kalkulierte Breitspektrum-Antibiose i.v. innerhalb ≤ 1 h, (4) balancierte Vollelektrolytlösung (bei Hypotonie/Laktat ≥ 4: rasch beginnen, bis ~30 ml/kg unter Re-Evaluation), (5) frühzeitig Noradrenalin für MAP ≥ 65 mmHg.",
+    "Bei Sepsis zählt frühe Behandlung: (1) Laktat messen (BGA), (2) 2 Paar Blutkulturen VOR Antibiose (aber Therapie nicht verzögern!), (3) kalkulierte Breitspektrum-Antibiose i.v. rasch, im septischen Schock idealerweise innerhalb 1 h, (4) balancierte Vollelektrolytlösung (bei Hypotonie/Laktat ≥ 4: rasch beginnen, bis ~30 ml/kg unter Re-Evaluation), (5) frühzeitig Noradrenalin für MAP ≥ 65 mmHg.",
     "Antibiose ohne Fokussanierung (z. B. gestaute Niere bei Urosepsis, Abszess, infizierter ZVK/Port, Cholangitis) scheitert – immer aktiv nach sanierbarem Fokus suchen!"
   ],
   "redFlags": [
@@ -89,11 +89,11 @@
       ]
     },
     {
-      "title": "2. Das Sepsis 1-Stunden-Bundle (AWMF / Surviving Sepsis Campaign)",
+      "title": "2. Sepsis-Akuttherapie (AWMF-S3)",
       "blocks": [
         {
           "type": "table",
-          "title": "Die 5 Pflichtmaßnahmen innerhalb von 60 Minuten",
+          "title": "Fünf Maßnahmen und ihre Zeitziele",
           "columns": [
             "Maßnahme",
             "Konkrete Umsetzung am Bett",
@@ -113,7 +113,7 @@
             [
               "3. Breitspektrum-Antibiose i.v.",
               "Sofort gewichts-/fokusgerecht starten (z. B. Piperacillin/Tazobactam 4,5 g i.v. oder Meropenem 1–2 g i.v.)",
-              "Jede Stunde Verzögerung im septischen Schock erhöht die Sterblichkeit signifikant! Erste Dosis immer voll dosieren (auch bei Niereninsuffizienz!)."
+              "Bei Sepsis sofort beginnen, im septischen Schock idealerweise ≤ 1 h. Bei bloßem Verdacht ohne Schock rasch abklären und bei fortbestehendem Infektionsverdacht innerhalb von 3 h behandeln."
             ],
             [
               "4. Volumentherapie",
@@ -130,7 +130,7 @@
         {
           "type": "redFlag",
           "title": "Erstdosis Antibiotika bei akutem Nierenversagen NICHT reduzieren!",
-          "content": "Ein klassischer Anfängerfehler: Bei Sepsis mit Kreatinin 2,5 mg/dl wird schon die allererste Antibiotikagabe halbiert. Das führt zu subtherapeutischen Wirkspiegeln in der kritischsten Stunde! Die Loading Dose (Erstdosis) wird IMMER voll gegeben – erst ab der zweiten Dosis (nach 24 h) erfolgt die Nierenanpassung."
+          "content": "Ein klassischer Anfängerfehler: Bei Sepsis mit Kreatinin 2,5 mg/dl wird schon die allererste Antibiotikagabe halbiert. Das führt zu subtherapeutischen Wirkspiegeln in der kritischsten Stunde! Die Loading Dose (Erstdosis) wird IMMER voll gegeben – die Erhaltungsdosis und das Dosierungsintervall nach Wirkstoff und Nierenfunktion anpassen."
         }
       ]
     },
@@ -250,8 +250,8 @@
   "cards": [
     {
       "id": "sepsis-fever-c1",
-      "front": "Welche 5 Elemente umfasst das Sepsis 1-Stunden-Bundle?",
-      "back": "1. Laktat bestimmen (und bei > 2 mmol/l kontrollieren)\n2. Mind. 2 Paar Blutkulturen VOR Antibiose\n3. Kalkulierte Breitspektrum-Antibiose i.v. (≤ 1 h!)\n4. Balancierte Vollelektrolytlösung (bei Hypotonie / Laktat ≥ 4: zügig starten, bis ~30 ml/kg unter Re-Evaluation)\n5. Frühzeitig Noradrenalin bei Hypotonie (Ziel-MAP ≥ 65 mmHg).",
+      "front": "Welche fünf Maßnahmen gehören zur frühen Sepsisbehandlung?",
+      "back": "1. Laktat bestimmen (und bei > 2 mmol/l kontrollieren)\n2. Mind. 2 Paar Blutkulturen VOR Antibiose\n3. Kalkulierte Breitspektrum-Antibiose i.v. rasch, im Schock idealerweise ≤ 1 h\n4. Balancierte Vollelektrolytlösung (bei Hypotonie / Laktat ≥ 4: zügig starten, bis ~30 ml/kg unter Re-Evaluation)\n5. Frühzeitig Noradrenalin bei Hypotonie (Ziel-MAP ≥ 65 mmHg).",
       "tag": "Bundle"
     },
     {

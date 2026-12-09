@@ -136,7 +136,7 @@
         "Regionales Muster über der Vorderwand (V2–V4) spricht für akuten RIVA-Verschluss.",
         "Hochrisiko-Notfall: Jede Verzögerung kostet unmittelbar vitales Myokard."
       ],
-      "immediateAction": "Sofort Herzkatheterlabor aktivieren (Ziel Door-to-Wire ≤ 60 Min.), Defi-Pads kleben, ASS 250 mg i.v. + UFH 70–100 IE/kg i.v. verabreichen und Schmerzen mit Morphin i.v. titrieren; bei SpO₂ 96 % keinen Sauerstoff geben."
+      "immediateAction": "Sofort Herzkatheterlabor aktivieren (Ziel Diagnose bis Drahtpassage ≤ 60 Min.), Defi-Pads kleben, ASS 250 mg i.v. + UFH 70–100 IE/kg i.v. verabreichen und Schmerzen mit Morphin i.v. titrieren; bei SpO₂ 96 % keinen Sauerstoff geben."
     },
     {
       "id": "drill-ecg-pericarditis",
@@ -251,7 +251,7 @@
         "Ständig wechselnde, zufällige Abstände zwischen P-Wellen und den langsamen, breiten Ersatz-QRS-Komplexen.",
         "Klinisch klassisches Adams-Stokes-Syndrom mit akuter Hypoperfusion und Asystolie-Risiko."
       ],
-      "immediateAction": "Sofort Defi-Pads kleben und transkutanes Pacing vorbereiten bzw. bei Instabilität unmittelbar starten (Analgosedierung!); überbrückend Adrenalin-Perfusor (2–10 µg/min) oder Orciprenalin erwägen (Atropin wirkt bei infranodalem Block oft schlecht), reversible Ursachen (K⁺, Ischämie, Medikation) klären und rasche Schrittmacherversorgung organisieren."
+      "immediateAction": "Sofort Defi-Pads kleben und transkutanes Pacing vorbereiten bzw. bei Instabilität unmittelbar starten (Analgosedierung!); überbrückend Adrenalin-Perfusor (2–10 µg/min) oder Orciprenalin erwägen (kein Atropin bei hochgradigem Block mit breitem QRS), reversible Ursachen (K⁺, Ischämie, Medikation) klären und rasche Schrittmacherversorgung organisieren."
     },
     {
       "id": "drill-ecg-vtach",
@@ -297,7 +297,7 @@
         "Typischer Trigger: Kombination QT-verlängernder Medikamente (Citalopram + Clarithromycin) plus Diuretika-induzierte Hypokaliämie/Hypomagnesiämie.",
         "Hohe Gefahr der Degeneration in Kammerflimmern — Amiodaron ist hier kontraindiziert (verlängert QTc weiter!)."
       ],
-      "immediateAction": "Bei Anhalten und Instabilität sofort unsynchronisiert defibrillieren! Medikamentös sofort Magnesiumsulfat 2 g i.v. über 1–2 Min. (auch bei normalem Serum-Mg²⁺!), Kalium zügig auf > 4,5 mmol/L anheben, alle QTc-verlängernden Medikamente absetzen und bei bradykardieabhängigen Rezidiven Frequenz mittels Overdrive-Pacing anheben."
+      "immediateAction": "Bei Anhalten und Instabilität sofort unsynchronisiert defibrillieren! Medikamentös sofort Magnesiumsulfat 2 g bei erhaltenem Kreislauf i.v. über 10 Min. (auch bei normalem Serum-Mg²⁺!), Kalium zügig auf > 4,5 mmol/L anheben, alle QTc-verlängernden Medikamente absetzen und bei bradykardieabhängigen Rezidiven Frequenz mittels Overdrive-Pacing anheben."
     },
     {
       "id": "drill-ecg-hyperkalemia",
@@ -320,7 +320,7 @@
         "Abgeflachte bis verschwindende P-Wellen und verlängerte PQ-Zeit.",
         "Beginnende QRS-Verbreiterung als unmittelbares Warnzeichen vor Sinuswellen-EKG und Asystolie/Kammerflimmern."
       ],
-      "immediateAction": "Sofort Kardioprotektion mit Calciumgluconat 10 % 10 ml langsam i.v. über 2–3 Min. unter EKG-Monitoring (stabilisiert die Membran in 1–3 Min.), unmittelbar gefolgt von Kalium-Shift (10 IE Altinsulin in 250 ml Glukose 10 % oder 50 ml G40 % i.v. + Salbutamol-Inhalation) sowie Kalium-Elimination (Schleifendiuretikum / Kaliumbinder / Notfalldialyse)."
+      "immediateAction": "Sofort Kardioprotektion mit Calciumgluconat 10 % 30 ml i.v. über 10 min unter EKG-Monitoring (stabilisiert die Membran in 1–3 Min.), unmittelbar gefolgt von Kalium-Shift (10 IE Altinsulin in 250 ml Glukose 10 % i.v. + Salbutamol-Inhalation) sowie Kalium-Elimination (Schleifendiuretikum / Kaliumbinder / Notfalldialyse)."
     },
     {
       "id": "drill-ecg-wpw",
@@ -398,7 +398,7 @@
         "Adäquate respiratorische Kompensation (Kußmaul-Atmung) mit pCO₂ 21 mmHg (Winter-Formel: 1,5 × 7 + 8 ± 2 = 18,5 ± 2).",
         "Kalium-Falle: Trotz K⁺ 5,4 mmol/L besteht durch osmotische Diurese ein massives Gesamtkörper-K⁺-Defizit — Insulin verschiebt K⁺ rapide nach intrazellulär."
       ],
-      "immediateAction": "Sofort Volumensubstitution mit balancierter Vollelektrolytlösung (1 L in der 1. Stunde), dann Insulin-Perfusor mit 0,05–0,1 IE/kg/h (kein Bolus, BZ-Senkung max. 50–70 mg/dL/h!) und stündliche BGA-Kontrollen; Kalium ab K⁺ < 5,2 mmol/L konsequent substituieren (Ziel 4,0–5,0 mmol/L), Ketone bestimmen und Auslöser suchen."
+      "immediateAction": "Sofort Volumensubstitution mit balancierter Vollelektrolytlösung (1 L in der 1. Stunde), dann Insulin-Perfusor mit 0,1 IE/kg/h (kein Bolus, BZ-Senkung max. 50–70 mg/dL/h!) und stündliche BGA-Kontrollen; Kalium bei K⁺ < 5,0 mmol/L konsequent substituieren (Ziel 4,0–5,0 mmol/L), Ketone bestimmen und Auslöser suchen."
     },
     {
       "id": "drill-bga-copd",
@@ -703,7 +703,7 @@
         "Kritische Hyperkaliämie (6,6 mmol/L) und Kreatinin 8,4 mg/dL bei Oligoanurie und urämischer Symptomatik (Somnolenz, Pruritus).",
         "Klassische „AEIOU“-Notfalldialyse-Kriterien (Azidose, Elektrolyte/K⁺, Urämie) sind mehrfach erfüllt."
       ],
-      "immediateAction": "Sofort 12-Kanal-EKG und Monitorüberwachung! Bei EKG-Veränderungen oder K⁺ ≥ 6,5 mmol/L Calciumgluconat 10 % 10 ml i.v., Kalium-Shift mit Insulin/Glukose i.v. + Salbutamol, Sonographie der Nieren zum raschen Ausschluss eines postrenalen Harnstaus und umgehende Organisation einer Notfall-Hämodialyse (Nephrologie)."
+      "immediateAction": "Sofort 12-Kanal-EKG und Monitorüberwachung! Bei hyperkaliämietypischen EKG-Veränderungen Calciumgluconat 10 % 30 ml i.v. über 10 min, Kalium-Shift mit Insulin/Glukose i.v. + Salbutamol, Sonographie der Nieren zum raschen Ausschluss eines postrenalen Harnstaus und umgehende Organisation einer Notfall-Hämodialyse (Nephrologie)."
     },
     {
       "id": "drill-bga-salicylat",
@@ -807,7 +807,7 @@
         { "name": "MCV", "value": "116", "unit": "fL", "reference": "80–96", "status": "criticalHigh" },
         { "name": "Leukozyten", "value": "3,1", "unit": "/nL", "reference": "4,0–10,0", "status": "low" },
         { "name": "Thrombozyten", "value": "112", "unit": "/nL", "reference": "150–400", "status": "low" },
-        { "name": "Retikulozyten", "value": "0,5", "unit": "%", "reference": "0,5–2,0", "status": "low" },
+        { "name": "Retikulozyten", "value": "0,4", "unit": "%", "reference": "0,5–2,0", "status": "low" },
         { "name": "LDH", "value": "840", "unit": "U/L", "reference": "< 250", "status": "criticalHigh" },
         { "name": "Indirektes Bilirubin", "value": "2,1", "unit": "mg/dL", "reference": "< 0,8", "status": "high" },
         { "name": "Vitamin B12", "value": "92", "unit": "pg/mL", "reference": "200–900", "status": "criticalLow" }
@@ -822,7 +822,7 @@
       "correctIndex": 2,
       "diagnosisTitle": "Makrozytäre Vitamin-B12-Mangelanämie (mit Panzytopenie)",
       "keyFindings": [
-        "Ausgeprägte Makrozytose (MCV 116 fL) mit Panzytopenie (Hb↓, Leukos↓, Thrombos↓) und adäquat fehlender Retikulozytenantwort (0,5 %).",
+        "Ausgeprägte Makrozytose (MCV 116 fL) mit Panzytopenie (Hb↓, Leukos↓, Thrombos↓) und inadäquat niedriger Retikulozytenantwort (0,4 %).",
         "Starke LDH-Erhöhung (840 U/L) + indirektes Bilirubin (2,1 mg/dL) entstehen durch massiven vorzeitigen Zerfall von Megaloblasten im Knochenmark („Pseudohämolyse“).",
         "Gangunsicherheit und Fußparästhesien weisen auf die neurologische Notfallkomplikation (funikuläre Myelose) hin."
       ],
@@ -1061,7 +1061,7 @@
       "options": [
         "Prärenales ANV durch „Triple Whammy“ → zunächst nur Ibuprofen absetzen und morgen Labor kontrollieren",
         "Urämie bei chronischer Dialysepflicht → ausschließlich orale Kaliumbinder geben",
-        "Akutes Nierenversagen (Triple Whammy) mit lebensbedrohlicher Hyperkaliämie (7,1 mmol/L) → SOFORT 12-Kanal-EKG, Monitor und Calciumgluconat i.v. + K⁺-Shift!",
+        "Akutes Nierenversagen (Triple Whammy) mit lebensbedrohlicher Hyperkaliämie (7,1 mmol/L) → SOFORT 12-Kanal-EKG, Monitor und K⁺-Shift; Calcium i.v. bei EKG-Veränderungen!",
         "SIADH durch NSAR → strenge Trinkmengenrestriktion"
       ],
       "correctIndex": 2,
@@ -1071,7 +1071,7 @@
         "Kritische Hyperkaliämie von 7,1 mmol/L bei Bradykardie (54/min) und Muskelschwäche — akute Gefahr für Asystolie oder Kammerflimmern!",
         "Begleitende metabolische Azidose (HCO₃⁻ 15,4 mmol/L) verstärkt die Hyperkaliämie zusätzlich."
       ],
-      "immediateAction": "Ohne Zeitverlust 12-Kanal-EKG + Monitor, sofort Calciumgluconat 10 % 10 ml langsam i.v. (Kardioprotektion), gefolgt von 10 IE Altinsulin + Glukose i.v. und Salbutamol-Inhalation; alle Nephrotoxine/K⁺-Erhöher (Ibuprofen, Ramipril) absetzen, Nierensonographie (Harnstau?) durchführen und bei Anurie/therapierefraktärem K⁺ sofortige Dialyse einleiten."
+      "immediateAction": "Ohne Zeitverlust 12-Kanal-EKG + Monitor, bei EKG-Veränderungen sofort Calciumgluconat 10 % 30 ml i.v. über 10 min (Kardioprotektion), gefolgt von 10 IE Altinsulin + Glukose i.v. und Salbutamol-Inhalation; alle Nephrotoxine/K⁺-Erhöher (Ibuprofen, Ramipril) absetzen, Nierensonographie (Harnstau?) durchführen und bei Anurie/therapierefraktärem K⁺ sofortige Dialyse einleiten."
     },
     {
       "id": "drill-lab-siadh",
@@ -1081,16 +1081,16 @@
       "labItems": [
         { "name": "Natrium (Na⁺)", "value": "118", "unit": "mmol/L", "reference": "135–145", "status": "criticalLow" },
         { "name": "Serum-Osmolalität", "value": "248", "unit": "mosm/kg", "reference": "275–295", "status": "criticalLow" },
-        { "name": "Urin-Osmolalität", "value": "480", "unit": "mosm/kg", "reference": "50–1200", "status": "high" },
+        { "name": "Urin-Osmolalität", "value": "480", "unit": "mosm/kg", "reference": "bei Hypotonizität erwartet ≤ 100", "status": "high" },
         { "name": "Urin-Natrium", "value": "68", "unit": "mmol/L", "reference": "< 30 (bei Hypovolämie)", "status": "high" },
         { "name": "Harnsäure", "value": "2,4", "unit": "mg/dL", "reference": "3,5–7,0", "status": "low" },
         { "name": "Kalium (K⁺)", "value": "4,1", "unit": "mmol/L", "reference": "3,5–5,1", "status": "normal" },
         { "name": "Kreatinin", "value": "0,7", "unit": "mg/dL", "reference": "0,7–1,2", "status": "normal" },
         { "name": "Glukose", "value": "94", "unit": "mg/dL", "reference": "70–100", "status": "normal" }
       ],
-      "question": "Welche Diagnose belegt diese Elektrolyt- und Urinkonstellation — und wie schnell darf Na⁺ steigen?",
+      "question": "Für welche Diagnose spricht diese Elektrolyt- und Urinkonstellation — und wie schnell darf Na⁺ steigen?",
       "options": [
-        "Hyperglykäme Pseudohyponatriämie → Insulintherapie",
+        "Hyperglykämiebedingte hypertone Hyponatriämie → Insulintherapie",
         "Hypovoläme Hyponatriämie → 2 Liter NaCl 0,9 % im Schuss (Ziel-Na⁺ 135 mmol/L noch heute)",
         "Hypervoläme Hyponatriämie bei Herzinsuffizienz → hochdosiert Furosemid i.v.",
         "Euvoläme hypotone Hyponatriämie bei SIADH → langsame Korrektur (max. 8–10 mmol/L in 24 h!) + Tumorsuche (v. a. SCLC)"

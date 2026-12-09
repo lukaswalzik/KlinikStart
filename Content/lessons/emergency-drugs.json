@@ -6,8 +6,8 @@
   "clinicalHook": "Nachts um 03:10 Uhr drückt die Pflege den Notfallknopf: Eine Patientin auf deiner Station krampft seit 4 Minuten generalisiert – zwei Zimmer weiter meldet der Monitor eines anderen Patienten plötzlich ein akutes Lungenödem. Jetzt müssen Dosierungen und Verdünnungen ohne Nachschlagen sitzen.",
   "objective": "Die wichtigsten Notfallmedikamente auf Station und im Schockraum mit exakten Dosierungen, Applikationswegen, typischen Verdünnungen und tödlichen Verwechslungsfallen aus dem Effeff beherrschen.",
   "keyTakeaways": [
-    "Adrenalin-Regel gegen die tödlichste Verwechslung im Krankenhaus: Anaphylaxie = 0,5 mg i.m. unverdünnt (Oberschenkel lateral!); Reanimation (CPR) = 1 mg i.v. (mit NaCl-Flush); Kreislaufstütze bei Puls = NUR stark verdünnt (1:100 = 10 µg/ml)!",
-    "Krampfanfall > 5 Minuten (Status epilepticus): Sofort Lorazepam 2–4 mg langsam i.v. (oder Midazolam 10 mg i.m./intranasal wenn kein Zugang!) – Unterdosierung verlängert den Status!",
+    "Adrenalin-Regel gegen die tödlichste Verwechslung im Krankenhaus: Anaphylaxie = 0,5 mg i.m. unverdünnt (Oberschenkel lateral!); Reanimation (CPR) = 1 mg i.v. (mit NaCl-Flush); Kreislaufstütze bei Puls = NUR stark verdünnt (1 mg auf 100 ml Gesamtvolumen = 10 µg/ml)!",
+    "Generalisierter Krampfanfall ab 5 Minuten (Status epilepticus): Sofort Lorazepam 0,1 mg/kg (max. 4 mg) langsam i.v. (oder Midazolam 10 mg i.m./intranasal wenn kein Zugang!) – Unterdosierung verlängert den Status!",
     "Amiodaron im Notfall: Bei CPR (nach 3. Schock VF/pVT) 300 mg i.v. als Bolus (nach 5. Schock 150 mg); beim Patienten MIT Puls (stabile VT/Tachy-VHF) 300 mg in 250 ml G5% langsam über 20–60 min!",
     "Immer die Konzentration auf der Ampulle laut vorlesen („Closed-Loop-Kommunikation“): Milligramm (mg) ≠ Milliliter (ml) – besonders bei Adrenalin, Kaliumchlorid, Noradrenalin und Morphin!"
   ],
@@ -66,8 +66,8 @@
             ],
             [
               "Lorazepam (Tavor)",
-              "Status epilepticus (> 5 min)",
-              "2–4 mg langsam i.v. (max. 2 mg/min); ohne Zugang: Midazolam 10 mg i.m. oder intranasal"
+              "Status epilepticus (ab 5 min)",
+              "0,1 mg/kg (max. 4 mg) langsam i.v. (max. 2 mg/min); ohne Zugang: Midazolam 10 mg i.m. oder intranasal"
             ],
             [
               "Glukose 20 % / 40 %",
@@ -77,7 +77,7 @@
             [
               "Calciumgluconat 10 %",
               "Hyperkaliämie mit EKG-Veränderung",
-              "10 ml (= 1 Amp.) langsam i.v. über 3–5 min am Monitor"
+              "30 ml i.v. über 10 min am Monitor"
             ]
           ]
         }
@@ -116,7 +116,7 @@
         {
           "type": "pearl",
           "title": "Die „Push-Dose“-Falle: Adrenalin & Akrinor im Schock",
-          "content": "Brauchst du bei kritischer Hypotonie (z. B. nach Intubation oder im Schock) kurzfristig eine Kreislaufstütze bis der Noradrenalin-Perfusor läuft, ist im deutschen Klinikalltag Cafedrin/Theodrenalin (Akrinor: 1 Amp. auf 10 ml NaCl, davon 1–2 ml titriert i.v.) verbreitet. Wenn du Adrenalin bei einem Patienten MIT Puls i.v. nutzen musst (Notarzt/ICU-Erfahrung!), dann NUR 1:100 verdünnt (1 mg auf 100 ml NaCl = 10 µg/ml, davon 1–2 ml = 10–20 µg titriert)!"
+          "content": "Brauchst du bei kritischer Hypotonie (z. B. nach Intubation oder im Schock) kurzfristig eine Kreislaufstütze bis der Noradrenalin-Perfusor läuft, ist im deutschen Klinikalltag Cafedrin/Theodrenalin (Akrinor: 1 Amp. auf 10 ml NaCl, davon 1–2 ml titriert i.v.) verbreitet. Wenn du Adrenalin bei einem Patienten MIT Puls i.v. nutzen musst (Notarzt/ICU-Erfahrung!), dann NUR verdünnt (1 mg auf 100 ml Gesamtvolumen = 10 µg/ml, davon 1–2 ml = 10–20 µg titriert)!"
         },
         {
           "type": "practice",
@@ -185,8 +185,8 @@
     },
     {
       "id": "emergency-drugs-c4",
-      "front": "Erstlinien-Benzodiazepin & Dosis bei Status epilepticus (> 5 min) mit vs. ohne i.v.-Zugang?",
-      "back": "Mit i.v.-Zugang: Lorazepam 2–4 mg langsam i.v. (max. 2 mg/min) oder Midazolam 5–10 mg i.v. Ohne i.v.-Zugang: Midazolam 10 mg i.m. (oder intranasal/bukkal)!",
+      "front": "Erstlinien-Benzodiazepin & Dosis bei Status epilepticus (ab 5 min) mit vs. ohne i.v.-Zugang?",
+      "back": "Mit i.v.-Zugang: Lorazepam 0,1 mg/kg (max. 4 mg) langsam i.v. (max. 2 mg/min) oder Midazolam 5–10 mg i.v. Ohne i.v.-Zugang: Midazolam 10 mg i.m. (oder intranasal/bukkal)!",
       "tag": "Neurologie"
     },
     {

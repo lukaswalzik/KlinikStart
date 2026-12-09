@@ -6,13 +6,13 @@
   "clinicalHook": "Um 02:10 Uhr ruft die Innere Station im Eiltempo: Ein 56-jähriger Patient mit Alkoholentzug krampft seit 6 Minuten generalisiert tonisch-klonisch und hört nicht von selbst auf.",
   "objective": "Einen Status epilepticus nach dem DGN-Stufenplan ausreichend hoch dosiert durchbrechen, akute Auslöser (Hypoglykämie, Hyponatriämie, ICB, Meningitis, Entzug) rasch identifizieren und Erstanfälle sicher abklären.",
   "keyTakeaways": [
-    "Ein generalisierter tonisch-klonischer Anfall >5 Minuten (oder Serie ohne Bewusstseinserholung) ist ein Status epilepticus – ab Minute 5 sofort Benzodiazepine in voller Dosis geben!",
-    "Häufigster Anfängerfehler: Benzodiazepine unterdosieren! Leitliniengerecht (DGN): Lorazepam 2–4 mg i.v. (0,1 mg/kg, max. 4 mg/Gabe, ggf. 1× wiederholen) ODER Midazolam 10 mg i.m. (falls noch kein i.v.-Zugang liegt!).",
+    "Ein generalisierter tonisch-klonischer Anfall ≥5 Minuten (oder Serie ohne Bewusstseinserholung) ist ein Status epilepticus – ab Minute 5 sofort Benzodiazepine in voller Dosis geben!",
+    "Häufigster Anfängerfehler: Benzodiazepine unterdosieren! Leitliniengerecht (DGN): Lorazepam 0,1 mg/kg i.v. (max. 4 mg/Gabe, ggf. 1× wiederholen) ODER Midazolam 10 mg i.m. (falls noch kein i.v.-Zugang liegt!).",
     "Parallel zum Durchbrechen immer Blutzucker, venöse BGA/Elektrolyte (Na⁺!), Temperatur und Anamnese (Alkohol, Antiepileptika-Compliance, Trauma/ICB) prüfen – bei Alkohol/Mangelernährung Thiamin 100–200 mg i.v. vor/mit Glukose!",
-    "Stufe 2 (falls nach Benzodiazepin weiter krampfend): Levetiracetam 60 mg/kg i.v. (max. 4.500 mg über 10 min) ODER Valproat 40 mg/kg i.v. (nicht bei Schwangeren/Leberversagen!) ODER Lacosamid."
+    "Stufe 2 (falls nach Benzodiazepin weiter krampfend): Levetiracetam 60 mg/kg i.v. (max. 4.500 mg über 10 min) ODER Valproat 40 mg/kg i.v. (nicht bei Schwangeren/Leberversagen!) ODER Fosphenytoin."
   ],
   "redFlags": [
-    "Anfallsdauer >5 Minuten oder rezidivierende Anfälle ohne Aufklaren dazwischen → Status epilepticus (sofortige Stufentherapie + Intensiv/Anästhesie informieren!).",
+    "Anfallsdauer ≥5 Minuten oder rezidivierende Anfälle ohne Aufklaren dazwischen → Status epilepticus (sofortige Stufentherapie + Intensiv/Anästhesie informieren!).",
     "Anhaltende Vigilanzminderung nach scheinbarem Ende der Krämpfe ('Patient wacht nicht auf') → non-konvulsiven Status epilepticus (NCSE), Hypoglykämie oder intrakranielle Blutung ausschließen!",
     "Krampfanfall + Fieber + Kopfschmerz/Nackensteife → akute Meningitis/Enzephalitis; Krampfanfall in der Schwangerschaft (>20. SSW) → Eklampsie (Magnesiumsulfat i.v.!)."
   ],
@@ -41,8 +41,8 @@
             ],
             [
               "Stufe 2 (ca. 15–30 min)\nEtablierter Status",
-              "Levetiracetam i.v. ODER\nValproat i.v. ODER\nFosphenytoin / Lacosamid",
-              "Levetiracetam 60 mg/kg (max. 4.500 mg über 10 min; sehr verträglich!)\nValproat 40 mg/kg (max. 3.000 mg; KI: Schwangerschaft, Leberinsuffizienz, Mitochondriopathie)\nLacosamid 200–400 mg i.v. (EKG: AV-Block prüfen)"
+              "Levetiracetam i.v. ODER\nValproat i.v. ODER\nFosphenytoin i.v.",
+              "Levetiracetam 60 mg/kg (max. 4.500 mg über 10 min; sehr verträglich!)\nValproat 40 mg/kg (max. 3.000 mg; KI: Schwangerschaft, Leberinsuffizienz, Mitochondriopathie)\nFosphenytoin 20 mg PE/kg (max. 1.500 mg PE; PE = Phenytoin-Äquivalente)"
             ],
             [
               "Stufe 3 (>30–60 min)\nRefraktärer Status",
@@ -190,7 +190,7 @@
         "Paracetamol 1 g i.v. zur Krampfschwellenerhöhung"
       ],
       "correctIndex": 0,
-      "explanation": "In Stufe 2 (etablierter Status epilepticus) wird ein gewichtsadaptiert hochdosiertes i.v.-Antikonvulsivum gegeben: z. B. Levetiracetam 60 mg/kg (max. 4.500 mg), Valproat 40 mg/kg oder Fosphenytoin/Lacosamid. Zu niedrige Standard-Erhaltungsdosen (250–500 mg) sind im Status unwirksam."
+      "explanation": "In Stufe 2 (etablierter Status epilepticus) wird ein gewichtsadaptiert hochdosiertes i.v.-Antikonvulsivum gegeben: z. B. Levetiracetam 60 mg/kg (max. 4.500 mg), Valproat 40 mg/kg oder Fosphenytoin. Zu niedrige Standard-Erhaltungsdosen (250–500 mg) sind im Status unwirksam."
     },
     {
       "id": "seizure-status-q3",

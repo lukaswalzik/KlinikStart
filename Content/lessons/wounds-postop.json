@@ -47,18 +47,18 @@
               "Keine Impfung, kein TIG"
             ],
             [
-              "≥ 3 Impfungen, letzte 5–10 Jahre",
+              "≥ 3 Impfungen, letzte 5 bis < 10 Jahre",
               "Keine Impfung, kein TIG",
               "Tdap / Td-Auffrischung (kein TIG)"
             ],
             [
-              "≥ 3 Impfungen, letzte > 10 Jahre",
+              "≥ 3 Impfungen, letzte ≥ 10 Jahre",
               "Tdap / Td-Auffrischung",
               "Tdap / Td-Auffrischung (kein TIG)"
             ],
             [
               "Unbekannt oder < 3 Impfungen",
-              "Tdap / Td beginnen (kein TIG)",
+              "Ungeimpft/unbekannt: aktive Impfung + TIG; bei 1–2 dokumentierten Dosen Impfserie nach Mindestabstand fortsetzen, kein TIG",
               "Tdap / Td + Tetanus-Immunglobulin (TIG 250 IE i.m. kontralateral)"
             ]
           ]
@@ -233,7 +233,7 @@
     {
       "id": "wounds-postop-c3",
       "front": "Wann wird bei einer Verletzung zusätzlich zur Tetanus-Impfung auch Tetanus-Immunglobulin (TIG) gegeben?",
-      "back": "Bei verschmutzten/tiefen/Biss-Wunden, wenn der Patient weniger als 3 dokumentierte Tetanus-Impfungen hat oder der Impfstatus unbekannt ist (Simultanimpfung kontralateral).",
+      "back": "Saubere geringfügige Wunde: TIG bei ungeimpftem oder unbekanntem Status. Alle anderen Wunden: TIG bei weniger als 3 dokumentierten Dosen oder unbekanntem Status. Aktivimpfung nach Impfstatus und Mindestabstand, ggf. simultan kontralateral.",
       "tag": "Tetanus"
     },
     {

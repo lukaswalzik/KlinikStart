@@ -8,11 +8,11 @@
   "keyTakeaways": [
     "Infusionen sind Medikamente: Balancierte Vollelektrolytlösungen (z. B. Jonosteril, Sterofundin, Ringer-Acetat) sind in fast allen Situationen 1. Wahl – große Mengen NaCl 0,9 % verursachen eine hyperchlorämische Azidose und Nierenschädigung!",
     "Volumenbolus („Fluid Challenge“): 250–500 ml rasch über 15–30 min geben und sofort klinisch reevaluieren (RR, HF, Lunge auskultieren!) – bei Lungenstauung sofort stoppen!",
-    "Restriktive Transfusionsstrategie (BÄK-Leitlinie): Hb < 7,0 g/dl fast immer Indikation; Hb 7–8 g/dl (bzw. bis 8–9 g/dl bei akutem Koronarsyndrom/kardialer Ischämie) nur bei Symptomen oder kardialer Risikokonstellation; Hb > 10 g/dl fast nie! Immer „Single-Unit-Policy“ (1 EK geben, dann Hb + Klinik prüfen).",
-    "Rechtliche Pflicht vor JEDER EK-Transfusion in Deutschland: Der transfundierende ARZT selbst führt den AB0-Bedside-Test mit dem Empfängerblut am Bett durch, prüft Identität + Konservennummer + Verfallsdatum und leitet die Transfusion persönlich ein!"
+    "Restriktive Transfusionsstrategie (BÄK-Leitlinie): Hb < 7,0 g/dl fast immer Indikation; Hb 7 bis < 8 g/dl bei eingeschränkter Kompensation oder anämischer Hypoxie; Hb 8 bis < 10 g/dl bei Zeichen anämischer Hypoxie; Hb ≥ 10 g/dl fast nie! Immer „Single-Unit-Policy“ (1 EK geben, dann Hb + Klinik prüfen).",
+    "Rechtliche Pflicht vor JEDER EK-Transfusion in Deutschland: Der transfundierende Arzt führt den AB0-Bedside-Test am Empfänger selbst durch oder beaufsichtigt ihn direkt, prüft Identität + Konservennummer + Verfallsdatum und leitet die Transfusion persönlich ein!"
   ],
   "redFlags": [
-    "Verwechslung von Patienten oder EK-Konserven (AB0-Inkompatibilität): Häufigste Ursache tödlicher Transfusionszwischenfälle – Bedside-Test NIEMALS delegieren und NIEMALS am Schreibtisch statt am Bett machen!",
+    "Verwechslung von Patienten oder EK-Konserven (AB0-Inkompatibilität): Häufigste Ursache tödlicher Transfusionszwischenfälle – Bedside-Test unmittelbar am Empfänger, durch den transfundierenden Arzt oder unter seiner direkten Aufsicht!",
     "Akute Transfusionsreaktion (Fieber > +1 °C, Schüttelfrost, Rückenschmerzen, Dyspnoe, Urtikaria, Hypotonie): Transfusion SOFORT stoppen, Zugang mit NaCl offen halten, Vitalwerte sichern, Blutbank informieren und Konserve + neue Blutproben einsenden!",
     "TACO (Transfusions-assoziierte Volumenüberladung): Häufigste schwere Komplikation bei älteren/herzkranken Patienten – langsam transfundieren (2–3 h/EK) und ggf. Furosemid 20 mg i.v. begleiten!"
   ],
@@ -76,17 +76,17 @@
               "1 EK hebt den Hb bei 70 kg um ca. 1,0 g/dl (≈ 0,6 mmol/l)"
             ],
             [
-              "7,0–8,0 g/dl",
+              "≥ 7,0 bis < 8,0 g/dl",
               "Transfusion bei klinischer Anämiesymptomatik (Tachykardie, Dyspnoe, Schwindel) oder kardiovaskulärer Vorerkrankung",
               "„Single-Unit-Policy“: 1 EK geben, dann Klinik + Hb prüfen!"
             ],
             [
-              "8,0–9,0 g/dl",
-              "Nur bei akutem Koronarsyndrom (ACS), aktiver Blutung oder deutlicher myokardialer Ischämie",
+              "≥ 8,0 bis < 10,0 g/dl",
+              "Bei Zeichen anämischer Hypoxie; Massivblutung separat nach Klinik behandeln",
               "Bei stabilem Patienten ohne Ischämie KEINE Transfusion!"
             ],
             [
-              "> 10,0 g/dl",
+              "≥ 10,0 g/dl",
               "Keine Transfusionsindikation (außer akute Massivblutung vor Hb-Abfall)",
               "Achtung: Akuter Blutverlust zeigt sich initial NICHT im Hb – Klinik/RR entscheidet!"
             ]
@@ -109,7 +109,7 @@
             "1. Aufklärung & schriftliche Einwilligung einholen (im vitalen Notfall nachholen und dokumentieren!).",
             "2. Blutgruppe + Antikörpersuchtest + Kreuzprobe anfordern (gültig 72 Stunden!).",
             "3. Identitäts- & Konservenkontrolle AM BETT: Name/Geburtsdatum des Patienten aktiv erfragen, Konservennummer, Blutgruppe, Kreuzproben-Begleitschein, Verfallsdatum und visuelle Unversehrtheit (keine Klumpen/Verfärbung!) prüfen.",
-            "4. AB0-Bedside-Test (Empfängerblut!) persönlich am Patientenbett durchführen und auf der Karte dokumentieren (bei Eigenblut auch Konserve testen).",
+            "4. AB0-Bedside-Test (Empfängerblut!) am Patientenbett selbst oder unter direkter ärztlicher Aufsicht durchführen und auf der Karte dokumentieren (bei Eigenblut auch Konserve testen).",
             "5. Transfusion über spezielles Transfusionsbesteck (Filter 170–230 µm!) persönlich starten, die ersten 5–10 Minuten engmaschig beobachten (biologische Vorprobe / Vitalwerte vor & nach Transfusion), Laufzeit meist 1–2 h (bei Herzinsuffizienz 2–3 h, max. 6 h!).",
             "6. Dokumentation (Konserven-Aufkleber mit Chargennummer, Uhrzeit, Arztunterschrift in Kurve) und leeren Beutel 24 Stunden bei 2–6 °C aufbewahren!"
           ]
@@ -139,13 +139,13 @@
       "id": "fluids-transfusion-q2",
       "prompt": "Bei einem 72-jährigen Patienten mit stabiler KHK und Hb 7,6 g/dl nach OP (Schwindel, HF 112/min) ist die Indikation zur EK-Transfusion gestellt. Wer darf den AB0-Bedside-Test durchführen?",
       "options": [
-        "Der transfundierende Arzt selbst unmittelbar am Patientenbett direkt vor der Transfusion",
+        "Der transfundierende Arzt oder eine Person unter seiner direkten Aufsicht, unmittelbar vor der Transfusion am Empfänger",
         "Der Bedside-Test entfällt, wenn bereits eine gültige Kreuzprobe vorliegt",
         "Die Pflegekraft im Stationszimmer vorab",
         "Das Labor bereits am Vortag bei der Blutgruppenbestimmung"
       ],
       "correctIndex": 0,
-      "explanation": "Nach deutschem Transfusionsrecht (Richtlinie Hämotherapie) ist der AB0-Identitätstest (Bedside-Test) unmittelbar vor Transfusion am Bett eine nicht delegierbare ärztliche Pflicht des transfundierenden Arztes (Ausnahme nur unter unmittelbarer Aufsicht)."
+      "explanation": "Nach deutschem Transfusionsrecht (Richtlinie Hämotherapie) ist der AB0-Identitätstest (Bedside-Test) unmittelbar vor Transfusion am Bett vom transfundierenden Arzt oder unter seiner direkten Aufsicht durchzuführen."
     },
     {
       "id": "fluids-transfusion-q3",
@@ -176,7 +176,7 @@
     {
       "id": "fluids-transfusion-c3",
       "front": "Allgemeine Hb-Transfusionsgrenzen nach deutscher BÄK-Leitlinie (ohne aktive Blutung)?",
-      "back": "< 7,0 g/dl: meist indiziert; 7–8 g/dl (bis 8–9 g/dl bei ACS/Ischämie): bei Symptomen oder kardialem Risiko; > 10 g/dl: fast nie indiziert.",
+      "back": "< 7,0 g/dl: meist indiziert; 7 bis < 8 g/dl: bei eingeschränkter Kompensation oder anämischer Hypoxie; 8 bis < 10 g/dl: bei Zeichen anämischer Hypoxie; ≥ 10 g/dl: fast nie indiziert.",
       "tag": "Transfusion"
     },
     {

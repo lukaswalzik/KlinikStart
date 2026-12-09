@@ -154,26 +154,26 @@ do {
     let qs = ClinicalCalculators.qsofa(rr22Plus: true, bpSys100OrLess: true, alteredMentalStatus: false)
     expect(qs.score == 2 && qs.severity == .critical, "qSOFA scoring failed")
 
-    let bga = ClinicalCalculators.bgaAnionGapAndWinter(sodium: 136, chloride: 100, bicarb: 12, albuminGPerDL: 2.0)
+    let bga = ClinicalCalculators.bgaAnionGapAndWinter(sodium: 136, chloride: 100, bicarb: 12, albuminGPerDL: 2.0)!
     expect(abs(bga.anionGap - 24.0) < 0.01 && abs(bga.correctedAnionGap - 29.0) < 0.01, "Anion gap / albumin correction failed")
     expect(abs(bga.winterLow - 24.0) < 0.01 && abs(bga.winterHigh - 28.0) < 0.01, "Winter formula failed")
 
-    let corrCa = ClinicalCalculators.correctedCalcium(measuredCalciumMmolL: 2.0, albuminGPerDL: 2.5)
+    let corrCa = ClinicalCalculators.correctedCalcium(measuredCalciumMmolL: 2.0, albuminGPerDL: 2.5)!
     expect(abs(corrCa - 2.3) < 0.001, "Corrected calcium failed")
 
-    let corrNa = ClinicalCalculators.correctedSodium(measuredSodiumMmolL: 130, glucoseMgPerDL: 500)
+    let corrNa = ClinicalCalculators.correctedSodium(measuredSodiumMmolL: 130, glucoseMgPerDL: 500)!
     expect(abs(corrNa - 136.4) < 0.01, "Corrected sodium failed")
-    let naAt400 = ClinicalCalculators.correctedSodium(measuredSodiumMmolL: 130, glucoseMgPerDL: 400)
-    let naAt401 = ClinicalCalculators.correctedSodium(measuredSodiumMmolL: 130, glucoseMgPerDL: 401)
+    let naAt400 = ClinicalCalculators.correctedSodium(measuredSodiumMmolL: 130, glucoseMgPerDL: 400)!
+    let naAt401 = ClinicalCalculators.correctedSodium(measuredSodiumMmolL: 130, glucoseMgPerDL: 401)!
     expect(abs(naAt400 - 134.8) < 0.001 && abs(naAt401 - naAt400 - 0.016) < 0.001,
            "Corrected sodium must not jump at 400 mg/dL")
     expect(ClinicalCalculators.correctedSodium(measuredSodiumMmolL: 130, glucoseMgPerDL: 100) == 130,
            "Baseline glucose requires no sodium correction")
 
-    let qtc = ClinicalCalculators.qtc(qtMs: 480, heartRateBPM: 60)
+    let qtc = ClinicalCalculators.qtc(qtMs: 480, heartRateBPM: 60)!
     expect(abs(qtc.bazettMs - 480.0) < 0.1 && abs(qtc.fridericiaMs - 480.0) < 0.1 && qtc.severity == .high, "QTc calculation failed")
 
-    let dose = ClinicalCalculators.weightBasedDose(weightKg: 80, mgPerKg: 1.0, dosesPerDay: 2)
+    let dose = ClinicalCalculators.weightBasedDose(weightKg: 80, mgPerKg: 1.0, dosesPerDay: 2)!
     expect(abs(dose.singleDoseMg - 80.0) < 0.01 && abs(dose.dailyDoseMg - 160.0) < 0.01, "Weight dose calculation failed")
 
     // 7. Verify Pager, Daily Challenge, 4-Week Heatmap & Weak-Spot Radar
@@ -183,7 +183,7 @@ do {
     let dailyA = StudyProgress.dailyChallenge(in: bundle, for: now)
     let dailyB = StudyProgress.dailyChallenge(in: bundle, for: now)
     expect(dailyA != nil && dailyA?.ecgDrill.id == dailyB?.ecgDrill.id && dailyA?.quizQuestion.id == dailyB?.quizQuestion.id, "Daily challenge should be deterministic per day")
-    progress.markDailyChallengeCompleted(at: now)
+    progress.markDailyChallengeCompleted(for: dailyA!.dayKey, at: now)
     expect(progress.isDailyChallengeDone(at: now), "Daily challenge completion flag failed")
 
     let heatmap = progress.heatmapDays(endingAt: now, count: 28)
@@ -192,6 +192,148 @@ do {
     let spots = progress.weakSpots(in: bundle)
     expect(!spots.isEmpty, "Weak-spot radar should surface the missed drill from test step 4")
 
+    // A daily pack belongs to its start day, even when finished after midnight.
+    var dailyProgress = StudyProgress()
+    let tomorrow = Calendar.current.date(byAdding: .day, value: 1, to: now)!
+    dailyProgress.markDailyChallengeCompleted(for: dailyA!.dayKey, at: tomorrow)
+    dailyProgress.markDailyChallengeCompleted(for: dailyA!.dayKey, at: tomorrow)
+    expect(dailyProgress.isDailyChallengeDone(at: now) && !dailyProgress.isDailyChallengeDone(at: tomorrow),
+           "Finishing yesterday's pack must leave today's challenge available")
+    expect(dailyProgress.dailyActivityCounts[StudyProgress.dayKey(for: tomorrow)] == 3,
+           "A repeated completion must not award activity twice")
+    var session = DailyChallengeSession()
+    expect(!session.advance() && session.step == 0, "Cannot skip an unanswered question")
+    for step in 0..<3 {
+        expect(session.answer(1, correctIndex: 1, at: step), "Accept first answer")
+        expect(!session.answer(1, correctIndex: 1, at: step), "Reject a second tap")
+        expect(session.advance() == (step == 2), "Complete only after the third answer")
+        expect(!session.answer(1, correctIndex: 1, at: step), "Ignore previous step after advancing")
+    }
+    expect(session.correctCount == 3 && !session.advance(), "A finished session cannot earn more points")
+
+    let start = ContinuousClock.now
+    var timer = PagerSessionState()
+    timer.update(at: start)
+    expect(timer.remainingSeconds == 90, "Untimed sessions keep their initial state")
+    timer.start(at: start)
+    timer.start(at: start.advanced(by: .seconds(20)))
+    timer.update(at: start.advanced(by: .milliseconds(20_500)))
+    expect(timer.remainingSeconds == 70, "Reappearance and missed ticks must not restart or slow the timer")
+    timer.update(at: start.advanced(by: .seconds(95)))
+    expect(timer.remainingSeconds == 0, "Clamp elapsed timer after backgrounding")
+    expect(PagerSessionState().remainingSeconds == 90, "New pager session starts with the full budget")
+
+    var answeredPager = PagerSessionState()
+    answeredPager.start(at: start)
+    expect(answeredPager.submit(1, at: start.advanced(by: .seconds(15))), "Accept first phone order")
+    answeredPager.update(at: start.advanced(by: .seconds(89)))
+    expect(!answeredPager.submit(2) && answeredPager.selectedPhoneOrder == 1 && answeredPager.remainingSeconds == 75,
+           "Freeze feedback time and record a phone order just once")
+    for (value, severity): (Double, ClinicalCalculators.Severity) in [
+        (2.14, .high), (2.15, .low), (2.55, .low), (2.56, .high), (3.0, .high), (3.5, .high), (3.51, .critical)
+    ] {
+        expect(ClinicalCalculators.calciumAssessment(value).severity == severity, "Calcium reference and emergency thresholds")
+    }
+    let ageOnly = ClinicalCalculators.crb65(confusion: false, rr30Plus: false, lowBP: false, age65Plus: true)
+    expect(ageOnly.score == 1 && ageOnly.recommendation.contains("Alter als einziger Punkt"), "Distinguish isolated age in CAP")
+    expect(qs.recommendation.contains("Bei Infektverdacht"), "qSOFA is a risk signal")
+    for invalidSize in [0.0, -1.0, 0.1, Double.nan, Double.infinity] {
+        expect(!ECGPaperScale.canDraw(width: invalidSize, height: 142) &&
+               !ECGPaperScale.canDraw(width: 390, height: invalidSize), "Ignore invalid or sub-point canvas")
+    }
+    expect(ECGPaperScale.canDraw(width: 390, height: 134), "Paper remains available on regular displays")
+    let lowPE = ClinicalCalculators.wellsPE(dvtSigns: false, peMostLikely: false, hrOver100: false,
+        immobilizationOrSurgery: false, previousDVTOrPE: false, hemoptysis: false, malignancy: false)
+    expect(lowPE.score == 0 && lowPE.recommendation.contains("FEU"), "D-dimer cutoff needs FEU units")
+    let lowAF = ClinicalCalculators.cha2ds2va(heartFailure: false, hypertension: false, age75Plus: false,
+        diabetes: false, strokeOrTIA: false, vascularDisease: false, age65To74: false)
+    expect(lowAF.score == 0 && lowAF.recommendation.contains("Amyloidose"), "Score zero has independent OAC indications")
+    let duration = ECGPaperScale.sweepDuration
+    expect(abs(duration - ECGPaperScale.intervalSeconds(between: 0, and: 1)) < 1e-10,
+           "Paper and live traces must sweep the same distance per second")
+    for t in [0.0, duration, duration * 2] {
+        expect(ECGPaperScale.sweepPosition(at: t) == 0, "Sweep wraps at the full paper width")
+        expect(abs(ECGPaperScale.sweepPosition(at: t + duration / 2) - 0.5) < 1e-8, "Sweep midpoint")
+    }
+    expect(ECGPaperScale.caliperMilliseconds(between: 0.3, and: 0.3) == 0, "Coincident cursors read zero")
+    expect(ECGPaperScale.caliperMilliseconds(between: 1, and: 0) == 4080, "Reversed cursors read a positive duration")
+
+    var berlin = Calendar(identifier: .gregorian)
+    berlin.timeZone = TimeZone(identifier: "Europe/Berlin")!
+    for (month, first) in [(4, "2024-03-06"), (11, "2024-10-06"), (3, "2024-02-04")] {
+        let end = berlin.date(from: DateComponents(year: 2024, month: month, day: 2, hour: 12))!
+        let days = StudyProgress().heatmapDays(endingAt: end, calendar: berlin)
+        expect(days.count == 28 && Set(days.map(\.dayKey)).count == 28 && days.first?.dayKey == first,
+               "28 consecutive local days across DST/month/leap boundaries")
+        expect(days.filter(\.isToday).count == 1 && days.last?.isToday == true, "Only the last day is today")
+        for (lhs, rhs) in zip(days, days.dropFirst()) {
+            expect(berlin.dateComponents([.day], from: lhs.date, to: rhs.date).day == 1, "No missing calendar day")
+        }
+    }
+    var cardDay = StudyProgress()
+    let key = StudyProgress.dayKey(for: now)
+    cardDay.dailyReviewCounts[key] = 2 // Legacy day with no activity weights
+    expect(cardDay.heatmapDays(endingAt: now, count: 1)[0].intensity == 1, "Display legacy reviews")
+    cardDay.rateCard(due[0].id, as: .good, at: now)
+    expect(cardDay.dailyActivityCounts[key] == 3 && cardDay.heatmapDays(endingAt: now, count: 1)[0].intensity == 1,
+           "Keep legacy activity when adding reviews and count each review only once")
+    expect(cardDay.heatmapDays(endingAt: now, count: Int.min).isEmpty, "Reject negative count without underflow")
+
+    var valid = StudyProgress()
+    valid.recordPagerResult(scenarioID: "pager-a", priorityExact: true, phoneOrderCorrect: true, at: now)
+    valid.recordDrillResult(drillID: "drill-a", isCorrect: true, at: now)
+    valid.recordDrillResult(drillID: "drill-a", isCorrect: false, at: now)
+    valid.markDailyChallengeCompleted(for: key, at: now)
+    let freshData = try JSONEncoder().encode(valid)
+    let recovered = try JSONDecoder().decode(StudyProgressBackup.self, from: freshData).progress
+    expect(recovered.completedPagerIDs == valid.completedPagerIDs && recovered.pagerAttempts == 1 &&
+           recovered.pagerPerfectCount == 1 && recovered.completedDailyChallenges == [key] &&
+           recovered.missedDrillIDs == valid.missedDrillIDs && recovered.dailyActivityCounts == valid.dailyActivityCounts,
+           "All six 2.3 fields survive a backup, including a previously solved but now missed drill")
+    let oldProgress = try JSONDecoder().decode(StudyProgressBackup.self, from: legacyV200JSON).progress
+    expect(oldProgress.completedPagerIDs.isEmpty && oldProgress.dailyActivityCounts.isEmpty, "Import pre-2.3 backups")
+    let original = try JSONSerialization.jsonObject(with: freshData) as! [String: Any]
+    let corrupt: [(String, Any)] = [
+        ("pagerAttempts", -1), ("pagerAttempts", 0), ("pagerAttempts", Int.max),
+        ("pagerPerfectCount", -1), ("pagerPerfectCount", 2), ("completedPagerIDs", [""]),
+        ("completedPagerIDs", [String]()), ("completedPagerIDs", ["a", "b"]), ("missedDrillIDs", [" "]),
+        ("missedDrillIDs", ["a", "b"]), ("completedDailyChallenges", ["2025-02-29"]),
+        ("completedDailyChallenges", ["2024-2-29"]), ("dailyActivityCounts", [key: -1]),
+        ("dailyActivityCounts", ["2024-04-31": 1]), ("dailyReviewCounts", [key: Int.max]),
+        ("schedules", ["x": ["dueAt": 0, "intervalDays": 2, "easeFactor": 2, "repetitions": Int.max, "lapses": 0]])
+    ]
+    for (name, value) in corrupt + ["completedPagerIDs", "pagerAttempts", "pagerPerfectCount", "missedDrillIDs",
+                                   "completedDailyChallenges", "dailyActivityCounts"].map({ ($0, NSNull()) }) {
+        var fields = original
+        fields[name] = value
+        let wrapper: [String: Any] = ["format": "de.klinikstart.study-progress", "version": 1, "progress": fields]
+        for object in [fields, wrapper] {
+            let data = try JSONSerialization.data(withJSONObject: object)
+            expect((try? JSONDecoder().decode(StudyProgressBackup.self, from: data)) == nil, "Reject invalid backup field: \(name)")
+        }
+    }
+
+    for invalid in [0.0, -1.0, Double.nan, Double.infinity] {
+        expect(ClinicalCalculators.bgaAnionGapAndWinter(sodium: 140, chloride: invalid, bicarb: 10, albuminGPerDL: 4) == nil,
+               "Reject invalid BGA")
+        expect(ClinicalCalculators.correctedCalcium(measuredCalciumMmolL: 2, albuminGPerDL: invalid) == nil &&
+               ClinicalCalculators.correctedSodium(measuredSodiumMmolL: 130, glucoseMgPerDL: invalid) == nil, "Reject invalid electrolytes")
+        expect(ClinicalCalculators.qtc(qtMs: 480, heartRateBPM: invalid) == nil &&
+               ClinicalCalculators.qtc(qtMs: invalid, heartRateBPM: 60) == nil, "Reject invalid QT/HR")
+        expect(ClinicalCalculators.weightBasedDose(weightKg: invalid, mgPerKg: 1, dosesPerDay: 1) == nil, "Reject invalid weight")
+    }
+    let huge = Double.greatestFiniteMagnitude
+    expect(ClinicalCalculators.bgaAnionGapAndWinter(sodium: 140, chloride: huge, bicarb: huge, albuminGPerDL: 4) == nil &&
+           ClinicalCalculators.qtc(qtMs: huge, heartRateBPM: 200) == nil &&
+           ClinicalCalculators.correctedSodium(measuredSodiumMmolL: huge, glucoseMgPerDL: huge) == nil &&
+           ClinicalCalculators.weightBasedDose(weightKg: huge, mgPerKg: 1, dosesPerDay: 2) == nil, "Reject arithmetic overflow")
+    expect(ClinicalCalculators.weightBasedDose(weightKg: 80, mgPerKg: 1, dosesPerDay: 0) == nil &&
+           ClinicalCalculators.weightBasedDose(weightKg: 80, mgPerKg: -1, dosesPerDay: 1) == nil, "No fabricated dose")
+    expect(ClinicalCalculators.correctedCalcium(measuredCalciumMmolL: 1, albuminGPerDL: 10) == nil, "No negative corrected calcium")
+    expect(ClinicalCalculators.bgaAnionGapAndWinter(sodium: 135, chloride: 108, bicarb: 24, albuminGPerDL: 4)?.severity == .moderate,
+           "A low anion gap cannot be reported as normal")
+    let extremeQT = ClinicalCalculators.qtc(qtMs: 280, heartRateBPM: 300)!
+    expect(abs(extremeQT.fridericiaMs - 280 / cbrt(0.2)) < 1e-8, "Do not silently substitute 260/min")
     print("OK · Verified \(bundle.phases.count) phases, \(bundle.lessonsByID.count) lessons, \(bundle.allDeckCards.count) flashcards, \(bundle.allQuestions.count) quiz questions, \(bundle.cases.count) clinical cases, \(bundle.pagerScenarios.count) pager scenarios, \(bundle.drills.count) blind drills (\(ECGPreset.allCases.count) ECG presets), \(bundle.referenceCategories.count) Kitteltasche categories, and 9 clinical calculators.")
 } catch {
     fputs("TEST ERROR: \(error)\n", stderr)

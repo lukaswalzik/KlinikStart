@@ -449,6 +449,456 @@
       "phoneOrderCorrectIndex": 0,
       "phoneOrderFeedback": "Exakt nach ERC-Bradykardie-Algorithmus! Sofort Flachlagerung (nicht mobilisieren — drohende erneute Synkope!), 12-Kanal-EKG, kontinuierliches Monitoring und Defibrillator mit aufgeklebten Pacing-Pads bereithalten (sofortige Bereitschaft für transkutanes Pacing!). Bei instabiler Bradykardie ohne hochgradigen Block mit breitem QRS: Atropin 0,5 mg i.v. (alle 3–5 Min. bis max. 3 mg) — Achtung: Bei infrahisärem AV-Block III° mit breitem Kammerersatzrhythmus kein Atropin geben! Dann sofort transkutanes Pacing (unter Analgosedierung!) oder Katecholamin-Perfusor (Adrenalin 2–10 µg/min bzw. Isoprenalin/Orciprenalin), reversible Ursachen (Hyperkaliämie! Digitalis/Betablocker! Inferiorer STEMI!) abklären und Kardiologie für Schrittmacher informieren. Amiodaron ist streng kontraindiziert!",
       "oberarztPearl": "Puls 34/min + Synkope + Hypotonie = Defi-Pads sofort auf die Brust kleben! Wer bei AV-Block III° nur auf Atropin hofft, verliert kostbare Minuten vor der Asystolie."
+    },
+    {
+      "id": "pager-pleuradruck",
+      "shiftTime": "22:18 Uhr · Nachtdienst",
+      "title": "Luftnot nach ZVK-Anlage",
+      "difficulty": "Fortgeschritten",
+      "calls": [
+        {
+          "id": "pager-pleuradruck-c2",
+          "station": "Orthopädie",
+          "caller": "Pflege · Orthopädie",
+          "message": "Der Patient hat nach Knie-OP trotz Bedarfsanalgesie Schmerzen 5/10. Fuß warm, Sensibilität und Motorik intakt.",
+          "priorityRank": 2,
+          "urgencyLabel": "Zeitnah",
+          "reasoning": "Analgesie und Befund zeitnah überprüfen."
+        },
+        {
+          "id": "pager-pleuradruck-c3",
+          "station": "Geriatrie",
+          "caller": "Pflege · Geriatrie",
+          "message": "Eine Angehörige bittet um den voraussichtlichen Entlasstermin.",
+          "priorityRank": 3,
+          "urgencyLabel": "Aufschiebbar",
+          "reasoning": "Planbare Rücksprache mit dem Tagteam."
+        },
+        {
+          "id": "pager-pleuradruck-c1",
+          "station": "Intensivstation",
+          "caller": "Pflege · Intensivstation",
+          "message": "Nach dem Subklavia-ZVK rechts fällt bei unserem beatmeten Patienten die Sättigung auf 79 %. Rechts höre ich kein Atemgeräusch. RR 65/40, Beatmungsdruck steigt.",
+          "priorityRank": 1,
+          "urgencyLabel": "Sofort",
+          "reasoning": "Einseitig fehlendes Atemgeräusch, Druckanstieg und Schock direkt nach Punktion sprechen für einen Spannungspneumothorax. Ein qualifiziertes Team muss unverzüglich entlasten."
+        }
+      ],
+      "phoneOrderPrompt": "Was ordnen Sie auf dem Weg zur Station Intensivstation telefonisch zuerst an?",
+      "phoneOrderOptions": [
+        "Erst ein mobiles Röntgen organisieren und die Aufnahme abwarten.",
+        "Notfallteam ans Bett, Sauerstoffkonzentration erhöhen und Material zur sofortigen Thoraxentlastung bereitlegen. Ich komme direkt.",
+        "PEEP erhöhen und nach zehn Minuten erneut Druck und Sättigung melden.",
+        "Den Patienten vor jeder Intervention zur CT bringen."
+      ],
+      "phoneOrderCorrectIndex": 1,
+      "phoneOrderFeedback": "Einseitig fehlendes Atemgeräusch, Druckanstieg und Schock direkt nach Punktion sprechen für einen Spannungspneumothorax. Ein qualifiziertes Team muss unverzüglich entlasten.",
+      "oberarztPearl": "Bei klinischem Spannungsbild mit Kreislaufversagen kostet das Warten auf ein Röntgenbild Zeit."
+    },
+    {
+      "id": "pager-neutropenie",
+      "shiftTime": "23:07 Uhr · Nachtdienst",
+      "title": "Schüttelfrost nach Chemotherapie",
+      "difficulty": "Fortgeschritten",
+      "calls": [
+        {
+          "id": "pager-neutropenie-c1",
+          "station": "Hämatologie",
+          "caller": "Pflege · Hämatologie",
+          "message": "Tag 9 nach AML-Induktion, Temperatur 39,1 °C mit Schüttelfrost, Neutrophile heute 0,1 G/L. RR 108/65.",
+          "priorityRank": 1,
+          "urgencyLabel": "Sofort",
+          "reasoning": "Bei Hochrisiko-Neutropenie kann Fieber das einzige Infektionszeichen sein. Kulturen vor Antibiotikagabe gewinnen, sofern dies die Therapie nicht verzögert."
+        },
+        {
+          "id": "pager-neutropenie-c3",
+          "station": "Reha",
+          "caller": "Pflege · Reha",
+          "message": "Für morgen fehlt noch die Transportbescheinigung.",
+          "priorityRank": 3,
+          "urgencyLabel": "Aufschiebbar",
+          "reasoning": "Administrativ bis zum Frühdienst aufschiebbar."
+        },
+        {
+          "id": "pager-neutropenie-c2",
+          "station": "Innere",
+          "caller": "Pflege · Innere",
+          "message": "Neu schmerzhaftes Wasserlassen, afebril und kreislaufstabil, keine Flankenschmerzen.",
+          "priorityRank": 2,
+          "urgencyLabel": "Zeitnah",
+          "reasoning": "Zeitnah Anamnese und Urindiagnostik."
+        }
+      ],
+      "phoneOrderPrompt": "Was ordnen Sie auf dem Weg zur Station Hämatologie telefonisch zuerst an?",
+      "phoneOrderOptions": [
+        "Nur Paracetamol geben und auf eine zweite Fieberspitze warten.",
+        "Eine Röntgenaufnahme abwarten, bevor Kulturen abgenommen werden.",
+        "Mit Antibiotika beginnen, sobald der Erreger identifiziert ist.",
+        "Vitalparameter engmaschig kontrollieren, Kulturen peripher und aus dem ZVK abnehmen und das empirische i.v.-Antibiotikum nach Hausstandard zur sofortigen Gabe bereitstellen."
+      ],
+      "phoneOrderCorrectIndex": 3,
+      "phoneOrderFeedback": "Bei Hochrisiko-Neutropenie kann Fieber das einzige Infektionszeichen sein. Kulturen vor Antibiotikagabe gewinnen, sofern dies die Therapie nicht verzögert.",
+      "oberarztPearl": "Fehlender Eiter und ein unauffälliger Auskultationsbefund schließen hier keine schwere Infektion aus."
+    },
+    {
+      "id": "pager-aorta",
+      "shiftTime": "00:26 Uhr · Nachtdienst",
+      "title": "Plötzlicher Schmerz zwischen den Schulterblättern",
+      "difficulty": "Fortgeschritten",
+      "calls": [
+        {
+          "id": "pager-aorta-c2",
+          "station": "Urologie",
+          "caller": "Pflege · Urologie",
+          "message": "Der transurethrale Katheter läuft seit einer Stunde nicht. Druck im Unterbauch, kein Fieber.",
+          "priorityRank": 2,
+          "urgencyLabel": "Zeitnah",
+          "reasoning": "Abfluss und Blasenfüllung zeitnah prüfen."
+        },
+        {
+          "id": "pager-aorta-c1",
+          "station": "Kardiologie",
+          "caller": "Pflege · Kardiologie",
+          "message": "Seit fünf Minuten maximaler Brust- und Rückenschmerz. Rechts RR 188/98, links 135/80. Der linke Arm ist jetzt kühl.",
+          "priorityRank": 1,
+          "urgencyLabel": "Sofort",
+          "reasoning": "Abrupter Maximalschmerz und neues Perfusionsdefizit sprechen für ein akutes Aortensyndrom. Bei stabilem Kreislauf folgt die dringliche CT-Angiographie."
+        },
+        {
+          "id": "pager-aorta-c3",
+          "station": "Neurologie",
+          "caller": "Pflege · Neurologie",
+          "message": "Ein Patient möchte den Befundbrief von letzter Woche kopiert haben.",
+          "priorityRank": 3,
+          "urgencyLabel": "Aufschiebbar",
+          "reasoning": "Planbare Bitte ohne Behandlungsbedarf."
+        }
+      ],
+      "phoneOrderPrompt": "Was ordnen Sie auf dem Weg zur Station Kardiologie telefonisch zuerst an?",
+      "phoneOrderOptions": [
+        "Notfallteam und Aortenteam alarmieren, Bettruhe, Monitoring und i.v.-Zugänge vorbereiten. Keine empirische Lyse oder Heparinisierung.",
+        "Bei Verdacht auf ACS sofort Heparin und einen P2Y12-Hemmer geben.",
+        "Zum Belastungs-EKG mobilisieren, solange der Blutdruck stabil ist.",
+        "Nur D-Dimere abnehmen und ihr Ergebnis vor Eskalation abwarten."
+      ],
+      "phoneOrderCorrectIndex": 0,
+      "phoneOrderFeedback": "Abrupter Maximalschmerz und neues Perfusionsdefizit sprechen für ein akutes Aortensyndrom. Bei stabilem Kreislauf folgt die dringliche CT-Angiographie.",
+      "oberarztPearl": "Ein tastbarer Radialispuls auf einer Seite sagt wenig über die Perfusion der anderen Extremitäten aus."
+    },
+    {
+      "id": "pager-lungenoedem",
+      "shiftTime": "01:42 Uhr · Nachtdienst",
+      "title": "Die Patientin kann nicht mehr flach liegen",
+      "difficulty": "Fortgeschritten",
+      "calls": [
+        {
+          "id": "pager-lungenoedem-c3",
+          "station": "Orthopädie",
+          "caller": "Pflege · Orthopädie",
+          "message": "Der Patient möchte wissen, wann morgen die Physiotherapie kommt.",
+          "priorityRank": 3,
+          "urgencyLabel": "Aufschiebbar",
+          "reasoning": "Terminfrage für den Tagdienst."
+        },
+        {
+          "id": "pager-lungenoedem-c2",
+          "station": "Chirurgie",
+          "caller": "Pflege · Chirurgie",
+          "message": "Die Wunde ist neu gerötet und druckempfindlich. Vitalwerte normal, kein rasches Fortschreiten.",
+          "priorityRank": 2,
+          "urgencyLabel": "Zeitnah",
+          "reasoning": "Wundinfekt zeitnah am Bett beurteilen."
+        },
+        {
+          "id": "pager-lungenoedem-c1",
+          "station": "Innere",
+          "caller": "Pflege · Innere",
+          "message": "Bekannte Herzinsuffizienz. Schaumiges Sputum, beidseits feuchte Rasselgeräusche, wach, RR 210/114, AF 36, SpO₂ 81 %.",
+          "priorityRank": 1,
+          "urgencyLabel": "Sofort",
+          "reasoning": "Die schwere hypoxämische Atemnot verlangt sofortige Unterstützung. Beim wachen, kooperativen Patienten früh CPAP/NIV prüfen und die hypertensive Entgleisung behandeln."
+        }
+      ],
+      "phoneOrderPrompt": "Was ordnen Sie auf dem Weg zur Station Innere telefonisch zuerst an?",
+      "phoneOrderOptions": [
+        "Flach lagern und einen Liter Kristalloid rasch infundieren.",
+        "Zur Sekretmobilisation auf dem Flur gehen lassen.",
+        "Oberkörper aufrichten, Sauerstoff geben, Monitoring anschließen und Notfallteam mit NIV-Ausrüstung ans Bett rufen.",
+        "Nur die orale Diuretikadosis erhöhen und die Ausscheidung über Nacht bilanzieren."
+      ],
+      "phoneOrderCorrectIndex": 2,
+      "phoneOrderFeedback": "Die schwere hypoxämische Atemnot verlangt sofortige Unterstützung. Beim wachen, kooperativen Patienten früh CPAP/NIV prüfen und die hypertensive Entgleisung behandeln.",
+      "oberarztPearl": "Beim hypertensiven Lungenödem beurteilen Sie den Erfolg zuerst an Atemarbeit, Oxygenierung und Blutdruck."
+    },
+    {
+      "id": "pager-nachblutung",
+      "shiftTime": "02:03 Uhr · Nachtdienst",
+      "title": "Frisches Blut in der Drainage",
+      "difficulty": "Fortgeschritten",
+      "calls": [
+        {
+          "id": "pager-nachblutung-c2",
+          "station": "Gastroenterologie",
+          "caller": "Pflege · Gastroenterologie",
+          "message": "Seit dem Abend wiederholt erbrochen, stabil, weiches Abdomen, kein Blut.",
+          "priorityRank": 2,
+          "urgencyLabel": "Zeitnah",
+          "reasoning": "Flüssigkeitshaushalt, Ursache und Antiemese zeitnah prüfen."
+        },
+        {
+          "id": "pager-nachblutung-c1",
+          "station": "Viszeralchirurgie",
+          "caller": "Pflege · Viszeralchirurgie",
+          "message": "Zwei Stunden nach Hemikolektomie plötzlich 350 ml frisches Blut in der Drainage, RR 78/46, Puls 134, kaltschweißig.",
+          "priorityRank": 1,
+          "urgencyLabel": "Sofort",
+          "reasoning": "Frische Blutung und Schock erfordern parallele Stabilisierung und operative Blutstillung. Der initiale Hb kann den Blutverlust unterschätzen."
+        },
+        {
+          "id": "pager-nachblutung-c3",
+          "station": "Reha",
+          "caller": "Pflege · Reha",
+          "message": "Der Reha-Antrag wartet auf eine zweite Unterschrift.",
+          "priorityRank": 3,
+          "urgencyLabel": "Aufschiebbar",
+          "reasoning": "Planbarer Verwaltungsbedarf."
+        }
+      ],
+      "phoneOrderPrompt": "Was ordnen Sie auf dem Weg zur Station Viszeralchirurgie telefonisch zuerst an?",
+      "phoneOrderOptions": [
+        "Erst auf den nächsten Hb-Wert warten und dann über die Alarmierung entscheiden.",
+        "Drainage abklemmen und bei trockenem Verband weiter beobachten.",
+        "Zur Blutungslokalisation ohne Begleitung ins CT schicken.",
+        "Operateur und Anästhesie sofort alarmieren, Monitoring, großlumige Zugänge und Blutprodukte nach Blutungsprotokoll vorbereiten."
+      ],
+      "phoneOrderCorrectIndex": 3,
+      "phoneOrderFeedback": "Frische Blutung und Schock erfordern parallele Stabilisierung und operative Blutstillung. Der initiale Hb kann den Blutverlust unterschätzen.",
+      "oberarztPearl": "Der Kreislauf kann kollabieren, bevor das Labor einen Hb-Abfall zeigt."
+    },
+    {
+      "id": "pager-torsion",
+      "shiftTime": "03:11 Uhr · Nachtdienst",
+      "title": "Ein Jugendlicher mit Unterbauchschmerz",
+      "difficulty": "Fortgeschritten",
+      "calls": [
+        {
+          "id": "pager-torsion-c1",
+          "station": "Kinderchirurgie",
+          "caller": "Pflege · Kinderchirurgie",
+          "message": "16-Jähriger mit abruptem einseitigem Hodenschmerz und Erbrechen seit 35 Minuten. Der betroffene Hoden steht höher, er ist afebril.",
+          "priorityRank": 1,
+          "urgencyLabel": "Sofort",
+          "reasoning": "Der hochgradige Torsionsverdacht erfordert sofortige operative Beurteilung. Dopplerdiagnostik darf die Exploration nicht verzögern."
+        },
+        {
+          "id": "pager-torsion-c3",
+          "station": "HNO",
+          "caller": "Pflege · HNO",
+          "message": "Der Patient möchte ein Attest für nächste Woche.",
+          "priorityRank": 3,
+          "urgencyLabel": "Aufschiebbar",
+          "reasoning": "Die Bescheinigung kann das Tagteam ausstellen."
+        },
+        {
+          "id": "pager-torsion-c2",
+          "station": "Innere",
+          "caller": "Pflege · Innere",
+          "message": "Peripherer Zugang ist vor der nächsten i.v.-Gabe para, keine lokale Nekrose, keine gewebetoxische Infusion.",
+          "priorityRank": 2,
+          "urgencyLabel": "Zeitnah",
+          "reasoning": "Infusion stoppen und vor der nächsten Gabe einen neuen Zugang organisieren."
+        }
+      ],
+      "phoneOrderPrompt": "Was ordnen Sie auf dem Weg zur Station Kinderchirurgie telefonisch zuerst an?",
+      "phoneOrderOptions": [
+        "Bis zum regulären Ultraschall am Morgen kühlen.",
+        "Urologie sofort ans Bett rufen, nüchtern lassen, Zugang und Analgesie vorbereiten und OP-Bereitschaft klären.",
+        "Erst Urinkultur abwarten und dann über die Urologie entscheiden.",
+        "Bei normalen Vitalwerten zunächst einen ambulanten Kontrolltermin vereinbaren."
+      ],
+      "phoneOrderCorrectIndex": 1,
+      "phoneOrderFeedback": "Der hochgradige Torsionsverdacht erfordert sofortige operative Beurteilung. Dopplerdiagnostik darf die Exploration nicht verzögern.",
+      "oberarztPearl": "Auch ein kreislaufstabiler Jugendlicher kann einen zeitkritischen Organverlust erleiden."
+    },
+    {
+      "id": "pager-entzug",
+      "shiftTime": "03:48 Uhr · Nachtdienst",
+      "title": "Unruhe in der zweiten Nacht",
+      "difficulty": "Fortgeschritten",
+      "calls": [
+        {
+          "id": "pager-entzug-c2",
+          "station": "Orthopädie",
+          "caller": "Pflege · Orthopädie",
+          "message": "Bei stabiler Patientin juckt die Haut unter einem neuen Pflaster. Keine Quaddeln, keine Luftnot.",
+          "priorityRank": 2,
+          "urgencyLabel": "Zeitnah",
+          "reasoning": "Pflaster entfernen und Hautreaktion kontrollieren."
+        },
+        {
+          "id": "pager-entzug-c3",
+          "station": "Urologie",
+          "caller": "Pflege · Urologie",
+          "message": "Der Patient fragt, ob seine Brille an der Pforte abgegeben wurde.",
+          "priorityRank": 3,
+          "urgencyLabel": "Aufschiebbar",
+          "reasoning": "Kein akuter medizinischer Auftrag."
+        },
+        {
+          "id": "pager-entzug-c1",
+          "station": "Gastroenterologie",
+          "caller": "Pflege · Gastroenterologie",
+          "message": "48 Stunden seit dem letzten Alkohol. Der Patient ist desorientiert, sieht Tiere, zittert stark, Puls 138, er möchte aus dem Bett steigen.",
+          "priorityRank": 1,
+          "urgencyLabel": "Sofort",
+          "reasoning": "Vegetative Entgleisung und Halluzinationen passen zum Entzugsdelir. Benzodiazepine unter Atemüberwachung, Thiamin und die Suche nach anderen Delirursachen gehören zur Behandlung."
+        }
+      ],
+      "phoneOrderPrompt": "Was ordnen Sie auf dem Weg zur Station Gastroenterologie telefonisch zuerst an?",
+      "phoneOrderOptions": [
+        "Allein in einem dunklen Zimmer ausschlafen lassen.",
+        "Nur Haloperidol als alleinige Entzugstherapie verabreichen.",
+        "Bei ihm bleiben, Sturzschutz, Vitalmonitor und sofort Blutzucker. Ärztliches Notfallteam zur überwachten, titrierten Entzugsbehandlung hinzuziehen.",
+        "Alkohol zum Trinken anbieten und die Vitalzeichen erst morgens kontrollieren."
+      ],
+      "phoneOrderCorrectIndex": 2,
+      "phoneOrderFeedback": "Vegetative Entgleisung und Halluzinationen passen zum Entzugsdelir. Benzodiazepine unter Atemüberwachung, Thiamin und die Suche nach anderen Delirursachen gehören zur Behandlung.",
+      "oberarztPearl": "Auch beim typischen Entzug können Hypoglykämie, Infekt oder Schädeltrauma gleichzeitig vorliegen."
+    },
+    {
+      "id": "pager-ketoazidose",
+      "shiftTime": "04:05 Uhr · Nachtdienst",
+      "title": "Tiefe Atmung bei Pumpenausfall",
+      "difficulty": "Fortgeschritten",
+      "calls": [
+        {
+          "id": "pager-ketoazidose-c1",
+          "station": "Diabetologie",
+          "caller": "Pflege · Diabetologie",
+          "message": "Typ-1-Diabetes, Insulinpumpe abgeknickt. Erbrechen, tiefe schnelle Atmung, Glukose 384 mg/dl, Blutketone 5,2 mmol/l, venöser pH 7,14. Kalium unbekannt.",
+          "priorityRank": 1,
+          "urgencyLabel": "Sofort",
+          "reasoning": "Insulin verschiebt Kalium in die Zellen. Bei K⁺ unter 3,5 mmol/l zuerst Kalium ersetzen und Insulin bis zum Anstieg über 3,5 zurückstellen."
+        },
+        {
+          "id": "pager-ketoazidose-c3",
+          "station": "Chirurgie",
+          "caller": "Pflege · Chirurgie",
+          "message": "Ein Patient fragt nach der Uhrzeit der morgigen Visite.",
+          "priorityRank": 3,
+          "urgencyLabel": "Aufschiebbar",
+          "reasoning": "Organisatorische Auskunft ist aufschiebbar."
+        },
+        {
+          "id": "pager-ketoazidose-c2",
+          "station": "Pneumologie",
+          "caller": "Pflege · Pneumologie",
+          "message": "Der Blutzucker vor dem Schlafen ist 245 mg/dl, Patient beschwerdefrei, Ketone negativ. Korrekturplan fehlt.",
+          "priorityRank": 2,
+          "urgencyLabel": "Zeitnah",
+          "reasoning": "Zeitnah Medikation und Verlauf prüfen."
+        }
+      ],
+      "phoneOrderPrompt": "Was ordnen Sie auf dem Weg zur Station Diabetologie telefonisch zuerst an?",
+      "phoneOrderOptions": [
+        "Monitoring, i.v.-Zugang, sofort Kalium bestimmen und isotone Kristalloide nach klinischem Volumenstatus beginnen. Insulin nach Kaliumbefund gemäß DKA-Protokoll.",
+        "Ohne Kaliumwert einen großen i.v.-Insulinbolus geben.",
+        "Allein Bikarbonat geben, bis sich die Atemfrequenz normalisiert.",
+        "Erst nach der nächsten Glukosekontrolle in vier Stunden Flüssigkeit geben."
+      ],
+      "phoneOrderCorrectIndex": 0,
+      "phoneOrderFeedback": "Insulin verschiebt Kalium in die Zellen. Bei K⁺ unter 3,5 mmol/l zuerst Kalium ersetzen und Insulin bis zum Anstieg über 3,5 zurückstellen.",
+      "oberarztPearl": "Die Ketone und die Azidose zeigen den Verlauf zuverlässiger als ein einzelner Glukosewert."
+    },
+    {
+      "id": "pager-harnstau",
+      "shiftTime": "04:32 Uhr · Nachtdienst",
+      "title": "Flankenschmerz mit Kreislaufabfall",
+      "difficulty": "Fortgeschritten",
+      "calls": [
+        {
+          "id": "pager-harnstau-c2",
+          "station": "Geriatrie",
+          "caller": "Pflege · Geriatrie",
+          "message": "Seit heute neue Druckstelle an der Ferse, Haut intakt, Patient stabil.",
+          "priorityRank": 2,
+          "urgencyLabel": "Zeitnah",
+          "reasoning": "Sofort druckentlasten, anschließend zeitnah inspizieren."
+        },
+        {
+          "id": "pager-harnstau-c1",
+          "station": "Urologie",
+          "caller": "Pflege · Urologie",
+          "message": "Bekannter proximaler Ureterstein mit Harnstau. Jetzt 39,8 °C, verwirrt, RR 84/49 und Puls 126.",
+          "priorityRank": 1,
+          "urgencyLabel": "Sofort",
+          "reasoning": "Der infizierte, gestaute obere Harntrakt braucht zusätzlich zur Sepsistherapie eine rasche Drainage mittels Schiene oder Nephrostomie."
+        },
+        {
+          "id": "pager-harnstau-c3",
+          "station": "Innere",
+          "caller": "Pflege · Innere",
+          "message": "Der Angehörige wünscht eine Kopie des alten Medikamentenplans für die Ablage.",
+          "priorityRank": 3,
+          "urgencyLabel": "Aufschiebbar",
+          "reasoning": "Dokumentenanfrage für das Tagteam."
+        }
+      ],
+      "phoneOrderPrompt": "Was ordnen Sie auf dem Weg zur Station Urologie telefonisch zuerst an?",
+      "phoneOrderOptions": [
+        "Auf den spontanen Steinabgang unter Tamsulosin warten.",
+        "Notfallteam und Urologie zur dringlichen Entlastung rufen. Monitoring, Zugänge, Kulturen und sofortige i.v.-Antibiose sowie Kristalloide mit Reevaluation vorbereiten.",
+        "Nur einen Blasenkatheter legen und die weitere Behandlung bis morgen vertagen.",
+        "Primär eine definitive elektive Steinzertrümmerung ohne Antibiotika organisieren."
+      ],
+      "phoneOrderCorrectIndex": 1,
+      "phoneOrderFeedback": "Der infizierte, gestaute obere Harntrakt braucht zusätzlich zur Sepsistherapie eine rasche Drainage mittels Schiene oder Nephrostomie.",
+      "oberarztPearl": "Ein Blasenkatheter überbrückt keinen verschlossenen Ureter."
+    },
+    {
+      "id": "pager-hyperkalzaemie",
+      "shiftTime": "05:19 Uhr · Nachtdienst",
+      "title": "Durst, Polyurie und neue Verwirrtheit",
+      "difficulty": "Fortgeschritten",
+      "calls": [
+        {
+          "id": "pager-hyperkalzaemie-c1",
+          "station": "Onkologie",
+          "caller": "Pflege · Onkologie",
+          "message": "Patientin mit Knochenmetastasen, jetzt schläfrig und exsikkiert. Albuminkorrigiertes Calcium 3,8 mmol/l, bisher keine Herzinsuffizienz.",
+          "priorityRank": 1,
+          "urgencyLabel": "Sofort",
+          "reasoning": "Die schwere symptomatische Hyperkalzämie verlangt zügige Rehydrierung mit Kontrolle auf Überwässerung. Parallel die ursachengerechte calciumsenkende Therapie planen."
+        },
+        {
+          "id": "pager-hyperkalzaemie-c3",
+          "station": "Chirurgie",
+          "caller": "Pflege · Chirurgie",
+          "message": "Die Patientin möchte den Termin ihrer Verlaufskontrolle auf nächste Woche verschieben.",
+          "priorityRank": 3,
+          "urgencyLabel": "Aufschiebbar",
+          "reasoning": "Terminänderung im Tagdienst klären."
+        },
+        {
+          "id": "pager-hyperkalzaemie-c2",
+          "station": "Kardiologie",
+          "caller": "Pflege · Kardiologie",
+          "message": "Neu Druckschmerz am peripheren Zugang. Infusion gestoppt, keine Schwellung, Patient stabil.",
+          "priorityRank": 2,
+          "urgencyLabel": "Zeitnah",
+          "reasoning": "Zugang und lokale Entzündungszeichen zeitnah prüfen."
+        }
+      ],
+      "phoneOrderPrompt": "Was ordnen Sie auf dem Weg zur Station Onkologie telefonisch zuerst an?",
+      "phoneOrderOptions": [
+        "Zunächst Flüssigkeit einschränken und die Morgenvisite abwarten.",
+        "Trotz klinischer Exsikkose hochdosiertes Furosemid allein geben.",
+        "Zur Kreislaufstützung Calciumgluconat i.v. geben.",
+        "Monitoring und EKG, Zugang und Bilanzierung. Isotone Kochsalzlösung kontrolliert beginnen und Nierenfunktion sowie ionisiertes Calcium bestimmen."
+      ],
+      "phoneOrderCorrectIndex": 3,
+      "phoneOrderFeedback": "Die schwere symptomatische Hyperkalzämie verlangt zügige Rehydrierung mit Kontrolle auf Überwässerung. Parallel die ursachengerechte calciumsenkende Therapie planen.",
+      "oberarztPearl": "Nach Rehydrierung weiter kontrollieren. Die Wirkung antiresorptiver Medikamente setzt verzögert ein."
     }
   ]
 }

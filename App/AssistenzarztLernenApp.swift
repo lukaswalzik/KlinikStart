@@ -283,7 +283,7 @@ struct MainTabView: View {
             }
         }
         .sheet(isPresented: $showOnboarding) {
-            WelcomeOnboardingSheet(store: store)
+            WelcomeOnboardingSheet(store: store, bundle: bundle)
                 .interactiveDismissDisabled()
         }
         .onAppear {
@@ -366,6 +366,7 @@ struct MainTabView: View {
 
 private struct WelcomeOnboardingSheet: View {
     @ObservedObject var store: StudyStore
+    let bundle: CurriculumBundle
     @Environment(\.dismiss) private var dismiss
 
     @State private var targetDate: Date = Calendar.current.date(byAdding: .day, value: 180, to: Date()) ?? Date()
@@ -387,9 +388,9 @@ private struct WelcomeOnboardingSheet: View {
                     }
 
                     VStack(alignment: .leading, spacing: 14) {
-                        OnboardingHighlightRow(icon: "waveform.path.ecg", color: Theme.primary, title: "36 kompakte Klinik-Lektionen", subtitle: "Keine Grundbiologie, keine Nischen-OPs – nur klinisch relevantes Wissen mit Red Flags.")
+                        OnboardingHighlightRow(icon: "waveform.path.ecg", color: Theme.primary, title: "\(bundle.allLessonSummaries.count) kompakte Klinik-Lektionen", subtitle: "Keine Grundbiologie, keine Nischen-OPs – nur klinisch relevantes Wissen mit Red Flags.")
                         OnboardingHighlightRow(icon: "rectangle.stack.fill", color: Theme.cobalt, title: "Smarte Karteikarten (SM-2)", subtitle: "Täglich ein paar Minuten aktive Abfrage statt passivem Lesen.")
-                        OnboardingHighlightRow(icon: "stethoscope", color: Theme.crimson, title: "Interaktive Dienstfälle & KI-Trainer", subtitle: "12 Offline-Fälle mit EKG/Labor-Monitor plus optionalem Mistral-Fallsimulator.")
+                        OnboardingHighlightRow(icon: "stethoscope", color: Theme.crimson, title: "Interaktive Dienstfälle & KI-Trainer", subtitle: "\(bundle.cases.count) Offline-Fälle mit EKG/Labor-Monitor plus optionalem Mistral-Fallsimulator.")
                     }
                     .clinicalCard()
 

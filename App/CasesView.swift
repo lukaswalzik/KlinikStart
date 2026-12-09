@@ -44,7 +44,7 @@ struct CasesView: View {
             case .offline:
                 offlineCasesList
             case .mistral:
-                MistralCaseSimulatorView()
+                MistralCaseSimulatorView(bundle: bundle)
             }
         }
         .background(Theme.canvas)
@@ -439,6 +439,8 @@ struct ClinicalCasePlayerView: View {
 // MARK: - Mistral AI Live Clinical Case Simulator
 
 struct MistralCaseSimulatorView: View {
+    let bundle: CurriculumBundle
+
     @StateObject private var simulator = MistralCaseSimulator()
     @State private var draftMessage = ""
     @State private var focusTopic = ""
@@ -481,7 +483,7 @@ struct MistralCaseSimulatorView: View {
                             VStack(alignment: .leading, spacing: 8) {
                                 Label("Key wird sicher in deiner iOS-Keychain gespeichert", systemImage: "lock.shield.fill")
                                 Label("Direkte Verbindung zu api.mistral.ai (kein Drittserver)", systemImage: "network")
-                                Label("Alle 36 Lektionen, Karten & 12 Fälle laufen komplett offline", systemImage: "wifi.slash")
+                                Label("Alle \(bundle.allLessonSummaries.count) Lektionen, Karteikarten und \(bundle.cases.count) Dienstfälle sind offline verfügbar", systemImage: "wifi.slash")
                             }
                             .font(.caption)
                             .foregroundStyle(Theme.textSecondary)

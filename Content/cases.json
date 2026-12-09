@@ -1431,14 +1431,14 @@
     },
     {
       "id": "case-flattern",
-      "title": "Regelmäßiges Herzrasen um 150/min",
+      "title": "Herzklopfen bei regelmäßigem Puls um 100/min",
       "setting": "ZNA · 01:10 Uhr",
       "category": "Kardiologie",
       "difficulty": "Fortgeschritten",
       "minutes": 6,
       "presentation": "Ein 72-Jähriger verspürt seit unklarer Zeit Herzklopfen. Er ist wach und kreislaufstabil, keine Antikoagulation, keine bekannte Präexzitation.",
       "vitals": {
-        "hr": 150,
+        "hr": 100,
         "bpSys": 128,
         "bpDia": 78,
         "spo2": 97,
@@ -1449,15 +1449,15 @@
       "steps": [
         {
           "title": "Vorhofaktivität suchen",
-          "narrative": "Regelmäßiger schmaler QRS. In II, III und aVF sägezahnartige Vorhofaktivität um 300/min, jede zweite Welle wird übergeleitet.",
+          "narrative": "Regelmäßiger schmaler QRS. In II, III und aVF sägezahnartige Vorhofaktivität um 300/min, jede dritte Welle wird übergeleitet.",
           "question": "Wie lautet die Rhythmusdiagnose?",
           "options": [
-            "Vorhofflattern mit 2:1-Überleitung.",
+            "Vorhofflattern mit 3:1-Überleitung.",
             "Vorhofflimmern mit absoluter Arrhythmie.",
             "Sinustachykardie mit einer P-Welle vor jedem QRS.",
             "Monomorphe Kammertachykardie."
           ],
-          "feedback": "Bei fixer 2:1-Überleitung ist die Kammeraktion regelmäßig. Eine Flatterwelle kann im QRS verborgen sein.",
+          "feedback": "Bei fixer 3:1-Überleitung ist die Kammeraktion regelmäßig. Bei einer Vorhoffrequenz von 300/min wird jede dritte Erregung übergeleitet. Am Handgelenk zählt man daher nur 100 Schläge/min.",
           "ecgPreset": "aflutter",
           "id": "case-flattern-step-1",
           "correctIndex": 0
@@ -1478,7 +1478,7 @@
         },
         {
           "title": "Plötzliche Verschlechterung",
-          "narrative": "Vor der geplanten TEE steigt die Kammerfrequenz wieder an. Jetzt RR 68/40, kaltschweißig und zunehmend bewusstseinsgetrübt, Puls tastbar. Das Team führt die Instabilität auf die Tachyarrhythmie zurück.",
+          "narrative": "Vor der geplanten TEE zeigt der Monitor nun eine 2:1-Überleitung mit 150/min. Jetzt RR 68/40, kaltschweißig und zunehmend bewusstseinsgetrübt, Puls tastbar. Das Team führt die Instabilität auf die Tachyarrhythmie zurück.",
           "question": "Was hat jetzt Vorrang?",
           "options": [
             "Kardioversion zwingend um drei Wochen verschieben.",

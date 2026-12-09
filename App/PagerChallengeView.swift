@@ -39,7 +39,7 @@ struct PagerHubView: View {
                 .clinicalCard(padding: 15, cornerRadius: 18)
 
                 SectionHeaderLabel(
-                    title: "Alle 10 Nachtdienst-Szenarien",
+                    title: "Alle \(bundle.pagerScenarios.count) Nachtdienst-Szenarien",
                     subtitle: "Tippe ein Szenario an oder starte oben einen zufälligen Piepser",
                     icon: "bell.badge.fill"
                 )

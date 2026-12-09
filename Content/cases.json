@@ -1259,6 +1259,505 @@
         ],
         "pitfall": "Zwei klassische Fallstricke: Aus falscher Sorge vor ‚Verschleierung‘ Schmerzmittel vorzuenthalten und bei sehr frischer Perforation ein noch niedriges CRP als Entwarnung fehlzudeuten."
       }
+    },
+    {
+      "id": "case-torsade",
+      "title": "Synkope nach mehreren Tagen Erbrechen",
+      "setting": "Aufnahmestation · 22:40 Uhr",
+      "category": "Kardiologie",
+      "difficulty": "Fortgeschritten",
+      "minutes": 6,
+      "presentation": "Eine 68-Jährige wird nach Synkope aufgenommen. Sie nimmt Sotalol und hat seit drei Tagen erbrochen. Bei Aufnahme ist sie wieder ansprechbar.",
+      "vitals": {
+        "hr": 54,
+        "bpSys": 108,
+        "bpDia": 66,
+        "spo2": 96,
+        "rr": 18,
+        "temp": 36.6,
+        "gcs": 15
+      },
+      "steps": [
+        {
+          "title": "Alarm am Monitor",
+          "narrative": "Für acht Sekunden wechseln breite QRS-Komplexe ihre Amplitude und Achse. Danach spontan Sinusrhythmus, QTc 560 ms.",
+          "question": "Welche Rhythmusstörung erklärt die Synkope?",
+          "options": [
+            "Monomorphe ventrikuläre Tachykardie.",
+            "Typisches Vorhofflattern mit fixer Überleitung.",
+            "Torsade de pointes bei verlängerter QT-Zeit.",
+            "Regelmäßige AV-Knoten-Reentrytachykardie."
+          ],
+          "feedback": "Die wechselnde QRS-Achse während der Salve und die deutlich verlängerte QTc zwischen den Episoden sprechen für Torsade de pointes.",
+          "ecgPreset": "torsade",
+          "id": "case-torsade-step-1",
+          "correctIndex": 2
+        },
+        {
+          "title": "Zwischen den Salven",
+          "narrative": "Die Patientin hat einen Puls. Defi-Pads sind geklebt, unter Telemetrie folgen weitere kurze, selbstlimitierende Salven.",
+          "question": "Was senkt jetzt das Rezidivrisiko?",
+          "options": [
+            "Magnesiumsulfat i.v. unter Monitoring, Kalium korrigieren und Sotalol pausieren.",
+            "Amiodaron zur weiteren Verlängerung der Refraktärzeit i.v. geben.",
+            "Sotaloldosis bis zur Unterdrückung aller Extrasystolen erhöhen.",
+            "Nur Kalium oral geben und die Telemetrie beenden."
+          ],
+          "feedback": "Magnesium ist bei Torsaden auch unabhängig vom gemessenen Magnesiumspiegel wirksam. Hypokaliämie und QT-verlängernde Medikamente verstärken das Risiko.",
+          "labItems": [
+            {
+              "name": "Kalium",
+              "value": "2,8",
+              "unit": "mmol/l",
+              "reference": "3,5–5,1",
+              "status": "low"
+            },
+            {
+              "name": "Magnesium",
+              "value": "0,51",
+              "unit": "mmol/l",
+              "reference": "0,70–1,05",
+              "status": "low"
+            }
+          ],
+          "id": "case-torsade-step-2",
+          "correctIndex": 0
+        },
+        {
+          "title": "Erneuter Alarm",
+          "narrative": "Jetzt anhaltende polymorphe VT, keine Reaktion, keine normale Atmung, kein zentraler Puls. Das Team ist am Bett.",
+          "question": "Wie behandeln Sie diesen Rhythmus?",
+          "options": [
+            "Vor dem Schock auf sichere R-Zacken-Synchronisation warten.",
+            "Erst die Wirkung einer zweiten Magnesiuminfusion abwarten.",
+            "Atropin geben und auf eine spontane Konversion warten.",
+            "CPR beginnen, unverzüglich unsynchronisiert defibrillieren und CPR unmittelbar fortsetzen."
+          ],
+          "feedback": "Eine pulslose polymorphe VT ist ein defibrillierbarer Kreislaufstillstand. Magnesium und die Behandlung reversibler Ursachen ergänzen den ALS-Algorithmus.",
+          "id": "case-torsade-step-3",
+          "correctIndex": 3
+        }
+      ],
+      "debrief": {
+        "summary": "Das EKG zwischen den Salven liefert mit der langen QT-Zeit den entscheidenden Hinweis. Bei Pulsverlust wechselt das Vorgehen sofort zum ALS-Algorithmus.",
+        "keyActions": [
+          "QT-verlängernde Medikamente überprüfen.",
+          "Magnesium geben und Kalium kontrolliert ersetzen.",
+          "Defibrillationsbereitschaft herstellen."
+        ],
+        "pitfall": "Eine kurze spontane Konversion schützt nicht vor einem Kreislaufstillstand."
+      }
+    },
+    {
+      "id": "case-perikarditis",
+      "title": "Thoraxschmerz nach Atemwegsinfekt",
+      "setting": "ZNA · 20:25 Uhr",
+      "category": "Kardiologie",
+      "difficulty": "Fortgeschritten",
+      "minutes": 6,
+      "presentation": "Ein 29-Jähriger berichtet über stechenden Schmerz, schlimmer bei Inspiration und im Liegen, besser im Sitzen. Bei der Auskultation hören Sie ein Reibegeräusch.",
+      "vitals": {
+        "hr": 96,
+        "bpSys": 122,
+        "bpDia": 76,
+        "spo2": 98,
+        "rr": 17,
+        "temp": 37.6,
+        "gcs": 15
+      },
+      "steps": [
+        {
+          "title": "Das Verteilungsmuster",
+          "narrative": "Das EKG zeigt diffuse konkave ST-Hebungen und PR-Senkungen, ohne territoriales Muster.",
+          "question": "Welche Arbeitsdiagnose verbindet Anamnese und Befunde?",
+          "options": [
+            "Isolierter inferiorer STEMI.",
+            "Akute Perikarditis.",
+            "Spannungspneumothorax.",
+            "Frequenzbedingte ST-Veränderungen bei SVT."
+          ],
+          "feedback": "Typischer Schmerz, Reiben und diffuse EKG-Veränderungen passen zusammen. Bei territorialen Veränderungen oder Ischämieverdacht parallel ACS abklären.",
+          "ecgPreset": "pericarditis",
+          "id": "case-perikarditis-step-1",
+          "correctIndex": 1
+        },
+        {
+          "title": "Risiko abschätzen",
+          "narrative": "Troponin seriell unauffällig, CRP erhöht. Der Blutdruck ist stabil.",
+          "question": "Welche Untersuchung sucht gezielt nach der unmittelbar gefährlichen mechanischen Komplikation?",
+          "options": [
+            "Langzeit-EKG auf ventrikuläre Extrasystolen.",
+            "Belastungs-EKG bis zur Ausbelastung.",
+            "Transthorakale Echokardiographie auf Erguss und Tamponadezeichen.",
+            "Koronarkalkmessung im CT."
+          ],
+          "feedback": "Die Echokardiographie erfasst Erguss, Kammerkollaps und Pumpfunktion. Auch ohne Erguss ist eine Perikarditis möglich.",
+          "labItems": [
+            {
+              "name": "CRP",
+              "value": "42",
+              "unit": "mg/l",
+              "reference": "< 5",
+              "status": "high"
+            }
+          ],
+          "id": "case-perikarditis-step-2",
+          "correctIndex": 2
+        },
+        {
+          "title": "Therapie planen",
+          "narrative": "Kleiner Erguss ohne hämodynamische Wirkung, normale LV-Funktion, keine Risikomerkmale. Nierenfunktion normal, keine Kontraindikationen oder relevanten Interaktionen.",
+          "question": "Welche initiale Behandlung passt?",
+          "options": [
+            "Primär hochdosiertes Cortison als Monotherapie bei unkompliziertem Erstereignis.",
+            "Ibuprofen mit Magenschutz plus Colchicin, körperliche Schonung und zeitnahe Verlaufskontrolle.",
+            "Sofortige Perikardpunktion allein wegen des kleinen Ergusses.",
+            "Therapeutisches Heparin allein zur Behandlung der Entzündung."
+          ],
+          "feedback": "Ein NSAR beziehungsweise ASS lindert die Entzündung. Colchicin vermindert Rezidive. Bei Dyspnoe, Synkope oder Kreislaufabfall sofort erneut beurteilen.",
+          "id": "case-perikarditis-step-3",
+          "correctIndex": 1
+        }
+      ],
+      "debrief": {
+        "summary": "Bei typischer Klinik klären Echo und Risikoprofil, ob eine ambulante Behandlung mit früher Kontrolle vertretbar ist.",
+        "keyActions": [
+          "Schmerz, EKG und Reibegeräusch zusammen bewerten.",
+          "Erguss und Hämodynamik prüfen.",
+          "Therapieansprechen und Entzündungsaktivität kontrollieren."
+        ],
+        "pitfall": "Die Form einer einzelnen ST-Hebung reicht zur Abgrenzung eines Infarkts nicht aus."
+      }
+    },
+    {
+      "id": "case-flattern",
+      "title": "Regelmäßiges Herzrasen um 150/min",
+      "setting": "ZNA · 01:10 Uhr",
+      "category": "Kardiologie",
+      "difficulty": "Fortgeschritten",
+      "minutes": 6,
+      "presentation": "Ein 72-Jähriger verspürt seit unklarer Zeit Herzklopfen. Er ist wach und kreislaufstabil, keine Antikoagulation, keine bekannte Präexzitation.",
+      "vitals": {
+        "hr": 150,
+        "bpSys": 128,
+        "bpDia": 78,
+        "spo2": 97,
+        "rr": 18,
+        "temp": 36.8,
+        "gcs": 15
+      },
+      "steps": [
+        {
+          "title": "Vorhofaktivität suchen",
+          "narrative": "Regelmäßiger schmaler QRS. In II, III und aVF sägezahnartige Vorhofaktivität um 300/min, jede zweite Welle wird übergeleitet.",
+          "question": "Wie lautet die Rhythmusdiagnose?",
+          "options": [
+            "Vorhofflattern mit 2:1-Überleitung.",
+            "Vorhofflimmern mit absoluter Arrhythmie.",
+            "Sinustachykardie mit einer P-Welle vor jedem QRS.",
+            "Monomorphe Kammertachykardie."
+          ],
+          "feedback": "Bei fixer 2:1-Überleitung ist die Kammeraktion regelmäßig. Eine Flatterwelle kann im QRS verborgen sein.",
+          "ecgPreset": "aflutter",
+          "id": "case-flattern-step-1",
+          "correctIndex": 0
+        },
+        {
+          "title": "Stabiler Kreislauf",
+          "narrative": "Unter Frequenzkontrolle bessern sich die Beschwerden. Eine elektive Kardioversion ist geplant, Beginn unbekannt, bisher keine Antikoagulation.",
+          "question": "Was muss vor der elektiven Kardioversion geklärt sein?",
+          "options": [
+            "Bei regelmäßigem Puls kann ohne Thromboembolieprophylaxe kardiovertiert werden.",
+            "Eine einzelne ASS-Dosis ersetzt die Antikoagulation.",
+            "Ein normales transthorakales Echo schließt Vorhofohrthromben zuverlässig aus.",
+            "Therapeutische Antikoagulation für mindestens drei Wochen oder TEE-gestütztes Vorgehen zum Thrombusausschluss mit periprozeduraler Antikoagulation."
+          ],
+          "feedback": "Auch beim Flattern gilt vor elektiver Kardioversion ein Embolieschutzkonzept. Danach in diesem Fall mindestens vier Wochen antikoagulieren und die Langzeitindikation prüfen.",
+          "id": "case-flattern-step-2",
+          "correctIndex": 3
+        },
+        {
+          "title": "Plötzliche Verschlechterung",
+          "narrative": "Vor der geplanten TEE steigt die Kammerfrequenz wieder an. Jetzt RR 68/40, kaltschweißig und zunehmend bewusstseinsgetrübt, Puls tastbar. Das Team führt die Instabilität auf die Tachyarrhythmie zurück.",
+          "question": "Was hat jetzt Vorrang?",
+          "options": [
+            "Kardioversion zwingend um drei Wochen verschieben.",
+            "Zunächst die elektive TEE am nächsten Morgen abwarten.",
+            "Sofort synchronisiert kardiovertieren, wenn möglich kurz sedieren, Antikoagulation sobald vertretbar einleiten.",
+            "Bei tastbarem Puls routinemäßig mit Thoraxkompressionen beginnen."
+          ],
+          "feedback": "Lebensbedrohliche Instabilität erfordert sofortige Rhythmuskonversion. Die elektiven Vorbedingungen dürfen die Notfallbehandlung nicht verzögern.",
+          "id": "case-flattern-step-3",
+          "correctIndex": 2
+        }
+      ],
+      "debrief": {
+        "summary": "Derselbe Rhythmus verlangt bei stabilem Kreislauf ein anderes Vorgehen als im Schock.",
+        "keyActions": [
+          "Flatterwellen und Überleitungsverhältnis bestimmen.",
+          "Bei elektiver Konversion Embolieschutz planen.",
+          "Bei Instabilität synchronisiert kardiovertieren."
+        ],
+        "pitfall": "Eine regelmäßige Kammeraktion schützt nicht vor Thromboembolien."
+      }
+    },
+    {
+      "id": "case-febrile-neutropenie",
+      "title": "Fieber am neunten Tag nach Induktion",
+      "setting": "Hämatologie · 23:20 Uhr",
+      "category": "Hämatologie & Infektiologie",
+      "difficulty": "Fortgeschritten",
+      "minutes": 6,
+      "presentation": "Eine 56-Jährige nach AML-Induktion hat Schüttelfrost. Eine tiefe Neutropenie wird für weitere zehn Tage erwartet. Sie hat einen ZVK und keine bekannte Betalaktamallergie.",
+      "vitals": {
+        "hr": 112,
+        "bpSys": 106,
+        "bpDia": 65,
+        "spo2": 96,
+        "rr": 22,
+        "temp": 39.2,
+        "gcs": 15
+      },
+      "steps": [
+        {
+          "title": "Unauffälliger Lokalbefund",
+          "narrative": "Lunge frei, ZVK-Einstichstelle reizlos, kein Husten. Das Differenzialblutbild liegt vor.",
+          "question": "Wie schätzen Sie das Risiko ein?",
+          "options": [
+            "Niedrigrisiko, weil kein Fokus sichtbar ist.",
+            "Medikamentenfieber ist ohne weitere Diagnostik gesichert.",
+            "Eine bakterielle Infektion ist ohne Leukozytose ausgeschlossen.",
+            "Hochrisiko-Fieber in Neutropenie mit dringlichem stationärem Behandlungsbedarf."
+          ],
+          "feedback": "Tiefe und erwartete Dauer der Neutropenie bestimmen das Risiko mit. Lokale Entzündungszeichen können fehlen.",
+          "labItems": [
+            {
+              "name": "Neutrophile absolut",
+              "value": "0,08",
+              "unit": "G/l",
+              "reference": "1,5–7,5",
+              "status": "criticalLow"
+            }
+          ],
+          "id": "case-febrile-neutropenie-step-1",
+          "correctIndex": 3
+        },
+        {
+          "title": "Erste Behandlung",
+          "narrative": "Kulturen lassen sich sofort gewinnen. Es gibt keinen bekannten resistenten Erreger und keine besondere lokale Resistenzlage.",
+          "question": "Was veranlassen Sie jetzt?",
+          "options": [
+            "Mit einer gezielten Therapie bis zum Antibiogramm warten.",
+            "Blutkulturen peripher und aus dem ZVK, dann unverzüglich empirisch i.v. antipseudomonal behandeln, z. B. mit Piperacillin/Tazobactam nach Hausstandard.",
+            "Allein Vancomycin geben, da ein ZVK liegt.",
+            "Ambulant Amoxicillin oral und Kontrolle in drei Tagen."
+          ],
+          "feedback": "Die initiale Therapie muss insbesondere gramnegative Erreger einschließlich Pseudomonas erfassen. Diagnostik darf den Beginn nicht verzögern.",
+          "id": "case-febrile-neutropenie-step-2",
+          "correctIndex": 1
+        },
+        {
+          "title": "Im Verlauf",
+          "narrative": "Eine Stunde später ist die Patientin verwirrt, RR 78/48. Trotz begonnener Antibiotikatherapie steigt das Laktat.",
+          "question": "Welche Reaktion ist angemessen?",
+          "options": [
+            "Intensivteam alarmieren, Perfusion und Fokus neu prüfen, balancierte Kristalloide mit Reevaluation und bei persistierender Hypotonie Noradrenalin.",
+            "Bis zur nächsten regulären Antibiotikadosis beobachten.",
+            "Antibiotikum wegen des Laktatanstiegs ersatzlos absetzen.",
+            "Den Blutdruck allein mit einem Schleifendiuretikum behandeln."
+          ],
+          "feedback": "Hypoperfusion und Bewusstseinsänderung verlangen sofortige Sepsisbehandlung, parallele Fokussuche und Prüfung der antimikrobiellen Abdeckung.",
+          "labItems": [
+            {
+              "name": "Laktat",
+              "value": "4,2",
+              "unit": "mmol/l",
+              "reference": "0,5–2,0",
+              "status": "high"
+            }
+          ],
+          "id": "case-febrile-neutropenie-step-3",
+          "correctIndex": 0
+        }
+      ],
+      "debrief": {
+        "summary": "Bei prolongierter tiefer Neutropenie beginnt die empirische Behandlung bereits beim ersten relevanten Fieber. Der Kreislauf bestimmt die nächste Eskalationsstufe.",
+        "keyActions": [
+          "Kulturen ohne Therapieverzug gewinnen.",
+          "Empirische Therapie an lokale Resistenzlage anpassen.",
+          "Perfusion wiederholt beurteilen."
+        ],
+        "pitfall": "Ein reizloser Katheter schließt eine Blutstrominfektion nicht aus."
+      }
+    },
+    {
+      "id": "case-pankreatitis",
+      "title": "Gürtelförmiger Oberbauchschmerz",
+      "setting": "ZNA · 02:35 Uhr",
+      "category": "Gastroenterologie",
+      "difficulty": "Fortgeschritten",
+      "minutes": 6,
+      "presentation": "Eine 47-Jährige mit bekannter Cholezystolithiasis berichtet über seit vier Stunden anhaltenden epigastrischen Schmerz mit Ausstrahlung in den Rücken und Erbrechen.",
+      "vitals": {
+        "hr": 105,
+        "bpSys": 109,
+        "bpDia": 69,
+        "spo2": 97,
+        "rr": 20,
+        "temp": 37.3,
+        "gcs": 15
+      },
+      "steps": [
+        {
+          "title": "Diagnose am Bett",
+          "narrative": "Das Abdomen ist epigastrisch druckschmerzhaft. Lipase 960 U/l bei oberer Normgrenze 60 U/l.",
+          "question": "Wie interpretieren Sie Klinik und Labor?",
+          "options": [
+            "Die Diagnose erfordert grundsätzlich CT und MRCP zusätzlich.",
+            "Zwei Diagnosekriterien der akuten Pankreatitis sind erfüllt.",
+            "Die Höhe der Lipase beweist eine infizierte Nekrose.",
+            "Ohne Fieber ist eine akute Pankreatitis ausgeschlossen."
+          ],
+          "feedback": "Typischer Schmerz und Lipase über dem Dreifachen der oberen Normgrenze reichen hier zur Diagnose. Die Lipasehöhe bestimmt den Schweregrad nicht.",
+          "labItems": [
+            {
+              "name": "Lipase",
+              "value": "960",
+              "unit": "U/l",
+              "reference": "≤ 60",
+              "status": "high"
+            }
+          ],
+          "id": "case-pankreatitis-step-1",
+          "correctIndex": 1
+        },
+        {
+          "title": "Erste Stunden",
+          "narrative": "Sie finden trockene Schleimhäute, keine Stauungszeichen. Die Patientin hat weiterhin Schmerzen.",
+          "question": "Welche initiale Behandlung passt?",
+          "options": [
+            "Starre hochvolumige Infusion über 48 Stunden ohne Reevaluation.",
+            "Prophylaktisch ein Carbapenem bei jeder Pankreatitis.",
+            "Parenterale Ernährung und strikte Nahrungskarenz bis zur Lipasenormalisierung.",
+            "Analgesie und bedarfsadaptierte balancierte Kristalloide, Verlauf von Perfusion, Diurese und Überwässerung kontrollieren."
+          ],
+          "feedback": "Flüssigkeit nach klinischem Bedarf und Wirkung titrieren. Bei mildem Verlauf früh oral nach Verträglichkeit ernähren.",
+          "id": "case-pankreatitis-step-2",
+          "correctIndex": 3
+        },
+        {
+          "title": "Ursache behandeln",
+          "narrative": "Sonografisch Gallenblasensteine, Gallengang unauffällig. Keine Cholestase, keine Cholangitis. Nach zwei Tagen ist der Verlauf mild und die Patientin isst wieder.",
+          "question": "Wie vermeiden Sie ein frühes biliäres Rezidiv?",
+          "options": [
+            "Cholezystektomie noch im selben Aufenthalt nach klinischer Besserung planen.",
+            "Bei jedem Gallenblasenstein sofort eine ERCP zur Gallengangsräumung durchführen.",
+            "Eine antibiotische Dauerprophylaxe bis zum nächsten Schub ansetzen.",
+            "Nach einmaliger Lipasenormalisierung auf jede Ursachenbehandlung verzichten."
+          ],
+          "feedback": "Bei milder biliärer Pankreatitis senkt die Cholezystektomie im Indexaufenthalt das Rezidivrisiko. Bei Cholangitis wäre eine rasche biliäre Drainage erforderlich.",
+          "id": "case-pankreatitis-step-3",
+          "correctIndex": 0
+        }
+      ],
+      "debrief": {
+        "summary": "Diagnose, Schweregrad und Ursache beantworten drei unterschiedliche Fragen. In diesem milden biliären Verlauf gehört die Rezidivprävention zum Behandlungsplan.",
+        "keyActions": [
+          "Diagnosekriterien prüfen.",
+          "Volumenbedarf wiederholt bewerten.",
+          "Sonografie und operative Planung veranlassen."
+        ],
+        "pitfall": "Die Lipase ist kein Therapieziel für Flüssigkeitsgabe oder Kostaufbau."
+      }
+    },
+    {
+      "id": "case-siadh",
+      "title": "Krampfanfall bei fallendem Natrium",
+      "setting": "Aufnahmestation · 05:12 Uhr",
+      "category": "Endokrinologie & Notfall",
+      "difficulty": "Fortgeschritten",
+      "minutes": 6,
+      "presentation": "Eine 63-Jährige mit kleinzelligem Bronchialkarzinom hat erstmals generalisiert gekrampft. Der Anfall ist sistiert, sie ist postiktal, der Atemweg aktuell frei. Glukose normal.",
+      "vitals": {
+        "hr": 94,
+        "bpSys": 134,
+        "bpDia": 76,
+        "spo2": 96,
+        "rr": 18,
+        "temp": 36.8,
+        "gcs": 12
+      },
+      "steps": [
+        {
+          "title": "Akute Hirnsymptomatik",
+          "narrative": "Natrium 112 mmol/l, gemessene Serumosmolalität 240 mOsm/kg. Der Vorwert und damit die Dauer der Hyponatriämie sind unbekannt.",
+          "question": "Was veranlassen Sie parallel zur ABCDE-Beurteilung?",
+          "options": [
+            "Allein Flüssigkeitsrestriktion und Kontrolle am Folgetag.",
+            "Natrium möglichst in einer Stunde auf 140 mmol/l anheben.",
+            "Überwacht 150 ml NaCl 3 % i.v. über 20 Minuten, dann Natrium und Neurologie kontrollieren und weitere Boli nach Verlauf.",
+            "Tolvaptan als alleinige Akuttherapie des Krampfanfalls."
+          ],
+          "feedback": "Schwere Symptome bei hypotoner Hyponatriämie rechtfertigen hypertone Kochsalzlösung. Initial reichen meist etwa 5 mmol/l Anstieg zur Symptombesserung.",
+          "labItems": [
+            {
+              "name": "Natrium",
+              "value": "112",
+              "unit": "mmol/l",
+              "reference": "135–145",
+              "status": "criticalLow"
+            }
+          ],
+          "id": "case-siadh-step-1",
+          "correctIndex": 2
+        },
+        {
+          "title": "Nach Stabilisierung",
+          "narrative": "Die Patientin ist klinisch euvoläm. Vor Therapie gewonnener Urin ist konzentriert, Urinnatrium 62 mmol/l. Nieren-, Schilddrüsen- und Nebennierenfunktion normal, keine Diuretika.",
+          "question": "Welche Ursache passt am besten?",
+          "options": [
+            "Syndrom der inadäquaten Antidiurese (SIADH).",
+            "Primäre Polydipsie mit maximal verdünntem Urin.",
+            "Hyperglykämische translozierte Hyponatriämie.",
+            "Natriumverlust bei ausgeprägter klinischer Hypovolämie."
+          ],
+          "feedback": "Bei hypotonem Plasma wäre ein stark verdünnter Urin zu erwarten. Euvolämie, konzentrierter Urin und erhöhtes Urinnatrium stützen nach Ausschluss wichtiger Alternativen ein SIADH.",
+          "labItems": [
+            {
+              "name": "Urinosmolalität",
+              "value": "510",
+              "unit": "mOsm/kg",
+              "reference": "bei hypotonem Plasma physiologisch ≤ 100",
+              "status": "high"
+            }
+          ],
+          "id": "case-siadh-step-2",
+          "correctIndex": 0
+        },
+        {
+          "title": "Die Diurese springt an",
+          "narrative": "Nach sechs Stunden ist die Patientin wach, Na 120 mmol/l, jetzt 400 ml Urin pro Stunde. Ausgangswert war 112.",
+          "question": "Was tun Sie bei drohender Überkorrektur?",
+          "options": [
+            "Weitere hypertone Boli bis zur unteren Normgrenze geben.",
+            "Weitere aktive Anhebung stoppen, Natrium und Diurese engmaschig kontrollieren und mit erfahrenem Team Desmopressin bzw. freies Wasser zur Begrenzung oder Rücksenkung prüfen.",
+            "Zur Beschleunigung der Korrektur Tolvaptan ergänzen.",
+            "Erst nach 24 Stunden erneut Natrium bestimmen."
+          ],
+          "feedback": "Eine Wasserdiurese kann den Anstieg stark beschleunigen. Die Korrekturgrenze ist kein Ziel. Bei hohem Demyelinisierungsrisiko gilt eine besonders enge Grenze von höchstens 8 mmol/l in 24 Stunden.",
+          "id": "case-siadh-step-3",
+          "correctIndex": 1
+        }
+      ],
+      "debrief": {
+        "summary": "Die Akuttherapie lindert Hirnödem. Danach rückt der Schutz vor osmotischer Demyelinisierung in den Vordergrund.",
+        "keyActions": [
+          "Nach jedem Bolus Klinik und Natrium prüfen.",
+          "Urinbefunde im Kontext der Plasmaosmolalität lesen.",
+          "Bei Wasserdiurese den Korrekturverlauf aktiv sichern."
+        ],
+        "pitfall": "Auch nach Ende der hypertonen Infusion kann das Natrium weiter rasch steigen."
+      }
     }
   ]
 }

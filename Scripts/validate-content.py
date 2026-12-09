@@ -111,7 +111,7 @@ for phase in phases:
 
 with open(os.path.join(content_dir, "cases.json"), encoding="utf-8") as cf:
     cases = json.load(cf)["cases"]
-check(len(cases) == 12, f"Expected 12 cases, got {len(cases)}")
+check(len(cases) == 18, f"Expected 18 cases, got {len(cases)}")
 for c in cases:
     for st in c["steps"]:
         if st.get("ecgPreset") is not None:
@@ -149,7 +149,7 @@ check(ecg_drill_presets == VALID_ECG, f"ECG drills missing presets: {VALID_ECG -
 
 with open(os.path.join(content_dir, "pager.json"), encoding="utf-8") as pf:
     pager_scenarios = json.load(pf)["scenarios"]
-check(len(pager_scenarios) >= 10, f"Expected >= 10 pager scenarios, got {len(pager_scenarios)}")
+check(len(pager_scenarios) >= 20, f"Expected >= 20 pager scenarios, got {len(pager_scenarios)}")
 seen_pager_ids = set()
 for ps in pager_scenarios:
     pid = ps.get("id")

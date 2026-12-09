@@ -29,6 +29,8 @@ Vor dem Start in die Assistenzarztzeit fehlt oft ein kompaktes Werkzeug, das **w
 
 **KlinikStart** führt Schritt für Schritt von den wichtigsten klinischen Basics (EKG, Blutbild, Basislabor, BGA, ABCDE) bis zur souveränen Nachtdienst-Triage – komplett offline nutzbar und optional mit KI-Fallsimulationen über die Mistral API erweiterbar.
 
+Die [klinischen Quellen und Leitlinien](docs/CLINICAL_SOURCES.md) sind nach den sechs Lehrplanphasen geordnet.
+
 ## Projektkontext & Rolle
 
 Das Projekt entstand aus dem eigenen Bedarf einer strukturierten klinischen Vorbereitung auf den Berufseinstieg als Assistenzarzt. Medizinisch-didaktische Konzeption, 6-Monats-Lehrplanstruktur, Produktlogik sowie die inhaltliche Qualitätsprüfung (einschließlich automatisierter Schema-Validierung und Swift-Core-Tests) stammen von mir. Die technische Umsetzung der SwiftUI-App wurde KI-gestützt realisiert.
@@ -54,14 +56,14 @@ Das Projekt entstand aus dem eigenen Bedarf einer strukturierten klinischen Vorb
   - **Klinisches Labor-Befundblatt (`LabPanelView`)** mit Referenzbereichen und farbcodierter Abweichungsmarkierung (`↓`, `↓↓`, `OK`, `↑`, `↑↑`)
   - **Bedside-Vitalmonitor (`VitalsMonitorView`)** mit HF, RR, SpO₂, AF, Temperatur, GCS, berechnetem MAP und Grenzwert-Warnungen
 - **Nachtdienst-Pager & Befund-Schnelltrainer (`Klinik`)**
-  - **10 Nachtdienst-Pager-Szenarien:** 3 parallele Stations-Anrufe unter optionalem 90-Sekunden-Timer priorisieren (`1 → 2 → 3`) und sofort die richtige telefonische Erstmaßnahme an die Pflege anordnen – inkl. Oberarzt-Merksatz
+  - **20 Nachtdienst-Pager-Szenarien:** 3 parallele Stations-Anrufe unter optionalem 90-Sekunden-Timer priorisieren (`1 → 2 → 3`) und sofort die richtige telefonische Erstmaßnahme an die Pflege anordnen – inkl. Oberarzt-Merksatz
   - **42 realistische Blind-Befunde** (16 EKG · 13 BGA · 13 Labor) ohne Diagnose-Spoiler mit **5-Sekunden-Erkennungsmerkmalen**, Sofortmaßnahme und Trefferquoten-Tracking
 - **Smarte Karteikarten mit SM-2 Spaced Repetition (`Karten`)**
   - **233 klinische High-Yield-Karteikarten** mit 3D-Flip, Haptik, Merkliste (Stern) und exakter Intervallvorschau (`Nochmal`, `Schwer`, `Gut`, `Leicht`)
   - Falsch beantwortete Karten werden noch in derselben Runde erneut eingestreut
   - Sowohl fällige Tagesrunden als auch freies Üben einzelner Phasen-Stapel
 - **Interaktive Dienstfälle & Mistral KI-Falltrainer (`Klinik`)**
-  - **12 mehrstufige Offline-Fälle** (ZNA & Nachtdienst) mit Vitalmonitor, EKG/Labor-Befunden, Entscheidungs-Checkpoints und Oberarzt-Debriefing
+  - **18 mehrstufige Offline-Fälle** (ZNA & Nachtdienst) mit Vitalmonitor, EKG/Labor-Befunden, Entscheidungs-Checkpoints und Oberarzt-Debriefing
   - **Optionaler Mistral KI-Falltrainer:** Freie, realistische Fallsimulationen per eigenem Mistral API-Key (lokal & sicher in der iOS-Keychain gespeichert, direkte Kommunikation mit `api.mistral.ai`, Modellwahl zwischen Small/Medium/Large)
 - **Durchsuchbare Kitteltasche & 9 interaktive Klinik-Rechner**
   - **Nachschlagen:** **7 Kategorien · 74 Einträge** zu Blutbild, Elektrolyten/Niere/Leber, BGA, EKG-Normwerten, Gerinnung, Notfall-Algorithmen und Standard-Dienstmedikation
@@ -118,9 +120,9 @@ Detailübersicht: [Lernplan-Assistenzarzt.md](Lernplan-Assistenzarzt.md)
 ├── Content/                    # Gebündelte Offline-Lerninhalte (JSON)
 │   ├── curriculum.json               # 6 Phasen & 36 Lektionen
 │   ├── lessons/*.json                # 36 Lektionen (233 Karten, 108 Quizfragen)
-│   ├── pager.json                    # 10 Nachtdienst-Pager-Szenarien (30 parallele Anrufe)
+│   ├── pager.json                    # 20 Nachtdienst-Pager-Szenarien (60 Stationsanrufe)
 │   ├── drills.json                   # 42 blinde Befund-Drills (16 EKG, 13 BGA, 13 Labor)
-│   ├── cases.json                    # 12 mehrstufige klinische Fälle
+│   ├── cases.json                    # 18 mehrstufige klinische Fälle
 │   └── reference.json                # 74 Kitteltaschen-Einträge in 7 Kategorien
 ├── Tests/
 │   └── main.swift                    # Automatisierte Swift-Core-, Formel- & Integritätstests
@@ -161,6 +163,13 @@ Die App ist **vollständig offline nutzbar**. Für unbegrenzte freie KI-Fallsimu
 ---
 
 ## Änderungsprotokoll (Changelog)
+
+### In Vorbereitung · Erweiterung der klinischen Inhalte
+
+- 20 Nachtdienst-Pager mit 60 Stationsanrufen, davon 10 neue Szenarien.
+- 18 Offline-Dienstfälle mit 54 Entscheidungen, davon 6 neue dreistufige Verläufe.
+- Klinisches Quellenverzeichnis für alle sechs Lehrplanphasen ergänzt.
+
 
 ### Version 2.3.0 · Nachtdienst-Pager, Live-EKG-Monitor, Tages-Challenge, Heatmap & UI-Polish
 - **Nachtdienst-Pager (`PagerChallengeView`, `Content/pager.json`):** 10 realistische Nachtdienst-Szenarien mit jeweils 3 parallelen Stations-Anrufen, optionalem 90-Sekunden-Timer, Tap-to-Rank-Priorisierung (`1 → 2 → 3`), telefonischer Sofort-Anordnung an die Pflege und Oberarzt-Merksatz.
